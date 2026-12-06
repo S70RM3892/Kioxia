@@ -1,0 +1,1187 @@
+@ crash
+- Investigators are still trying to find out what caused the plane {{crash}} in the fog. | 調査官たちは、霧の中で起きた飛行機墜落事故の原因を今も突き止めようとしている。 | If drivers wore seat belts, far fewer people would die in car {{crashes}}. | 運転する人がシートベルトを締めていれば、自動車の衝突事故で亡くなる人はずっと少なくなるだろう。
+- My laptop {{crashed}} just as I was about to save the final draft of my essay. | 作文の最終稿を保存しようとしたちょうどそのとき、ノートパソコンが固まって動かなくなった。 | Distracted by his phone, the cyclist {{crashed}} into a parked van. | 携帯電話に気を取られて、その自転車の人は駐車中のワゴン車に衝突した。
+- After the housing {{crash}}, thousands of homeowners owed more than their houses were worth. | 住宅価格の暴落の後、何千人もの持ち家所有者が家の価値を上回る借金を抱えた。 | Few economists predicted that prices would fall so far in such a sudden {{crash}}. | あれほど急激な暴落で価格がそこまで下がるとは、ほとんどの経済学者が予測していなかった。
+
+@ creator
+- Little is known about the {{creator}} of this ancient map, not even his name. | この古い地図の作者については、名前さえもほとんどわかっていない。 | Online platforms now allow young video {{creators}} to earn money from their work. | 今ではオンラインの場のおかげで、若い動画制作者が自分の作品で収入を得られる。
+
+@ criminal
+- Is it fair to treat a teenager who shoplifted once as a {{criminal}} for life? | 一度万引きをしただけの十代の若者を、一生犯罪者扱いするのは公平だろうか。 | Thanks to a witness's careful description, the {{criminals}} were caught within a day. | 目撃者の詳しい説明のおかげで、犯人たちは 1 日もたたないうちに捕まった。
+- Copying software without permission is a {{criminal}} offense in many countries. | 許可なくソフトウェアを複製することは、多くの国で刑事犯罪にあたる。 | After studying {{criminal}} law at university, she became a public defender. | 大学で刑法を学んだ後、彼女は国選弁護人になった。
+
+@ critic
+- According to one food {{critic}}, the small café serves the best curry in Kyoto. | ある料理評論家によれば、その小さな喫茶店は京都一のカレーを出すという。 | Although the {{critics}} hated the film, audiences loved it. | 批評家には酷評されたが、その映画は観客には大好評だった。
+- Even the plan's strongest {{critics}} admit that something must be done about traffic. | その計画に最も強く反対する人たちでさえ、交通問題に何か手を打たなければならないことは認めている。 | Darwin's theory had many {{critics}} among the religious leaders of his day. | ダーウィンの理論には、当時の宗教指導者の中に多くの批判者がいた。
+
+@ critical
+- Why are young people so {{critical}} of the way older generations used energy? | なぜ若者は、上の世代のエネルギーの使い方にそれほど批判的なのだろうか。 | In her review, the writer was {{critical}} of the museum's high entrance fee. | 書評の中で、筆者はその博物館の高い入館料を批判した。
+- Getting enough sleep is {{critical}} for memory, especially before an exam. | 十分な睡眠は記憶にとって決定的に重要であり、とりわけ試験前にはそうだ。 | The first few hours after an earthquake are {{critical}} to rescuing survivors. | 地震後の最初の数時間は、生存者の救出にとって極めて重要だ。
+- After the floods, the food shortage in the region reached a {{critical}} point. | 洪水の後、その地域の食料不足は危機的な状況に達した。 | Two of the climbers are still listed as being in {{critical}} condition. | 登山者のうち 2 人は依然として危篤状態だとされている。
+
+@ crop
+- A late frost destroyed much of this year's apple {{crop}} in Aomori. | 遅霜のせいで、今年の青森のリンゴの収穫の多くがだめになった。 | Because of the warm spring, farmers are expecting a good {{crop}} of rice. | 春が暖かかったので、農家は米の豊作を見込んでいる。
+
+@ crossing
+- A new pedestrian {{crossing}} was built after a child was hit near the school. | 学校の近くで子どもがはねられた後、新しい横断歩道が設けられた。 | Drivers must stop completely at a railway {{crossing}} before going over the tracks. | 運転者は線路を渡る前に、踏切で完全に停止しなければならない。
+- During the rough {{crossing}} to the island, most passengers felt seasick. | 島へ渡る荒れた航海の間、乗客のほとんどが船酔いした。 | Few early explorers survived a {{crossing}} of the desert without local guides. | 初期の探検家で、地元の案内人なしに砂漠の横断を生き延びた者はほとんどいなかった。
+
+@ crossroads
+- An old stone statue stands at the {{crossroads}} in the center of the village. | 村の中心の十字路には古い石像が立っている。 | When you reach the second {{crossroads}}, look for the sign to the castle. | 2 つ目の交差点に着いたら、城への案内標識を探してください。
+- Many experts believe the world now stands at a {{crossroads}} on climate policy. | 多くの専門家は、世界が今、気候政策において岐路に立っていると考えている。 | Choosing between science and literature, I found myself at a {{crossroads}} in my final year. | 理系か文系かを選ぶことになり、最終学年で私は岐路に立たされた。
+
+@ cruel
+- Children can be surprisingly {{cruel}} to classmates who seem different. | 子どもは、自分たちと違って見える同級生に対して驚くほど残酷になることがある。 | Life in the factories of the nineteenth century was harsh and often {{cruel}}. | 19 世紀の工場での暮らしは過酷で、しばしばむごいものだった。
+
+@ crush
+- Did you ever have a {{crush}} on one of your teachers? | 先生の誰かに熱を上げたことはありますか。 | Her teenage {{crush}} on the singer lasted only a few months. | 彼女の十代のころのその歌手への熱は数か月しか続かなかった。
+- Every morning I have to push through the {{crush}} of commuters at Shinjuku Station. | 毎朝、新宿駅で通勤客の雑踏をかき分けて進まなければならない。 | To avoid a dangerous {{crush}}, the festival limited the number of visitors. | 危険な押し合いを避けるため、その祭りは来場者数を制限した。
+- Several cars were {{crushed}} when the old wall collapsed in the storm. | 嵐で古い塀が崩れ、何台かの車が押しつぶされた。 | Losing the final match {{crushed}} the team's hopes of going to the national tournament. | 決勝戦に敗れたことで、全国大会に出場するというチームの望みは打ち砕かれた。
+
+@ cultivate
+- Rice has been {{cultivated}} in Japan for well over two thousand years. | 日本では 2000 年をはるかに超える昔から米が栽培されてきた。 | Before machines, it took a whole family to {{cultivate}} even a small field. | 機械が登場する前は、小さな畑を耕すのにさえ家族総出の労力が必要だった。
+- Good managers try to {{cultivate}} trust among the members of their team. | 優れた管理職は、チームのメンバー同士の信頼関係を育もうとする。 | Through years of practice, the musician {{cultivated}} a deep sensitivity to sound. | 長年の練習を通じて、その音楽家は音に対する深い感性を養った。
+
+@ cultural
+- Kyoto is often described as the {{cultural}} heart of Japan. | 京都はしばしば日本の文化の中心地と言われる。 | Should the government spend more money on protecting {{cultural}} heritage? | 政府は文化遺産の保護にもっとお金を使うべきだろうか。
+
+@ cure
+- Unfortunately, there is no simple {{cure}} for loneliness in a big city. | あいにく、大都会での孤独に簡単な解決策はない。 | The discovery of a {{cure}} for the disease saved millions of lives. | その病気の治療薬が発見されたことで、何百万人もの命が救われた。
+- Doctors once believed that sea air could {{cure}} almost any illness. | かつて医師たちは、海の空気でほとんどどんな病気も治せると信じていた。 | Is it possible to {{cure}} a child of a fear of the dark? | 子どもの暗闇への恐怖を治すことはできるだろうか。
+
+@ curious
+- I was {{curious}} to know why the shop had suddenly closed. | なぜその店が突然閉店したのか、私は知りたくてたまらなかった。 | Scientists must stay {{curious}} even when experiments fail again and again. | 科学者は、実験が何度失敗しても好奇心を失ってはならない。
+- It is {{curious}} that such an important event was not mentioned in any newspaper. | それほど重要な出来事がどの新聞にも載らなかったのは奇妙だ。 | The old house was full of {{curious}} objects collected from around the world. | その古い家は世界中から集めた珍しい品々でいっぱいだった。
+
+@ curiously
+- Several tourists stopped and looked {{curiously}} at the strange sculpture. | 何人かの観光客が立ち止まり、その奇妙な彫刻を物珍しそうに見つめた。 | "What's inside?" the boy asked, peering {{curiously}} into the box. | 「中に何が入ってるの」と少年は箱の中を興味津々でのぞき込みながら尋ねた。
+- The house, {{curiously}}, had no windows facing the sea. | 奇妙なことに、その家には海に面した窓が一つもなかった。 | Although the island is small, it has, {{curiously}}, three different dialects. | その島は小さいが、奇妙なことに 3 つの異なる方言がある。
+
+@ currency
+- The euro is now the official {{currency}} of most countries in the European Union. | ユーロは今では欧州連合の大半の国の公式通貨だ。 | When a country's {{currency}} becomes weak, imported goods grow more expensive. | 国の通貨が弱くなると、輸入品は値上がりする。
+
+@ currently
+- About eight hundred students are {{currently}} enrolled at the school. | その学校には現在約 800 人の生徒が在籍している。 | {{Currently}}, there is no evidence that the drug works on humans. | 目下のところ、その薬が人間に効くという証拠はない。
+
+@ curriculum
+- Should financial education be part of the high school {{curriculum}}? | 金融教育は高校の教育課程に含めるべきだろうか。 | Ancient Chinese poetry is still on the {{curriculum}} at most Japanese high schools. | 漢詩は今でも日本のたいていの高校でカリキュラムに入っている。
+
+@ curve
+- The graph shows a steep upward {{curve}} in temperatures after 1950. | そのグラフは 1950 年以降の気温が急な上昇曲線を描いていることを示している。 | Following the {{curve}} of the bay, the path leads to a quiet beach. | 湾の曲線に沿って進むと、その小道は静かな浜辺に通じている。
+
+@ customs
+- All bags are checked by {{customs}} officers when you enter the country. | 入国の際には、すべてのかばんが税関職員によって検査される。 | Once you have passed through {{customs}}, you cannot go back to the gate. | いったん税関を通過すると、搭乗口へは戻れない。
+
+@ cycle
+- Rain, rivers and the sea are all part of the water {{cycle}}. | 雨も川も海も、すべて水の循環の一部だ。 | Some economists argue that booms and recessions follow a regular {{cycle}}. | 好況と不況は一定の周期で繰り返すと主張する経済学者もいる。
+- Because the town is flat, many students {{cycle}} to school even in winter. | 町が平坦なので、冬でも多くの生徒が自転車で通学する。 | Last summer we {{cycled}} all the way along the coast of Shikoku. | 去年の夏、私たちは四国の海岸沿いをずっと自転車で走った。
+
+@ damage
+- Smoking does serious {{damage}} to the lungs over many years. | 喫煙は長年のうちに肺に深刻な害を与える。 | Fortunately, the fire caused little {{damage}} to the temple's main hall. | 幸い、その火事で寺の本堂はほとんど被害を受けなかった。
+- One careless comment can {{damage}} a friendship that took years to build. | 不用意な一言が、何年もかけて築いた友情を傷つけることがある。 | The bridge was badly {{damaged}} in the earthquake and had to be closed. | その橋は地震でひどく損傷し、通行止めにしなければならなかった。
+
+@ damaged
+- Water from the burst pipe left the floor badly {{damaged}}. | 破裂した水道管から漏れた水で、床はひどく傷んだ。 | Doctors are developing new ways to repair {{damaged}} nerves. | 医師たちは損傷した神経を修復する新しい方法を開発している。
+
+@ damp
+- Don't put on that shirt while it is still {{damp}}. | まだ湿っているうちにそのシャツを着てはいけない。 | During the rainy season, everything in the house starts to feel {{damp}}. | 梅雨の間は、家の中のあらゆるものがじめじめしてくる。
+
+@ dangerously
+- Temperatures in the city rose {{dangerously}} high during the heat wave. | 熱波の間、市内の気温は危険なほど上昇した。 | Some climbers stood {{dangerously}} close to the edge of the cliff to take photos. | 写真を撮るために、崖のふちに危ないほど近づいて立つ登山者もいた。
+
+@ dare
+- How {{dare}} you read my diary without asking! | よくも断りもなく私の日記を読んだわね。 | I wanted to ask her out, but I didn't {{dare}}. | 彼女をデートに誘いたかったが、その勇気がなかった。
+- Some of the older boys {{dared}} him to climb the school roof. | 年上の少年の何人かが、校舎の屋根に登れるものなら登ってみろと彼をけしかけた。 | "I {{dare}} you to eat the whole chili," said my friend with a grin. | 「その唐辛子を丸ごと食べられるものなら食べてみろよ」と友人はにやりとして言った。
+
+@ darkness
+- Owls are able to hunt in almost complete {{darkness}}. | フクロウはほとんど真っ暗やみの中でも狩りができる。 | As {{darkness}} fell, the hikers realized they had lost the trail. | 暗くなってきたころ、ハイカーたちは道に迷ったことに気づいた。
+
+@ dating
+- Many young people feel that {{dating}} apps make it harder to form serious relationships. | 多くの若者は、デートアプリのせいで真剣な関係を築くのが難しくなっていると感じている。 | Her parents did not allow {{dating}} until she finished high school. | 彼女の両親は、高校を卒業するまで男性との交際を許さなかった。
+- Using tree-ring {{dating}}, researchers found that the temple was built in 607. | 年輪による年代測定を用いて、研究者たちはその寺が 607 年に建てられたことを突き止めた。 | Without accurate {{dating}}, historians could not tell which tools were older. | 正確な年代測定がなければ、歴史家はどの道具のほうが古いのか判断できなかった。
+
+@ daze
+- Still in a {{daze}} after the long flight, I could not remember my hotel's name. | 長時間のフライトの後でまだぼんやりしていて、ホテルの名前が思い出せなかった。 | The survivors wandered through the ruins in a {{daze}}. | 生存者たちはぼう然として廃墟の中をさまよった。
+
+@ dazzle
+- Wearing sunglasses on snowy slopes protects your eyes from the {{dazzle}}. | 雪の斜面でサングラスをかけると、まぶしさから目を守れる。 | In the {{dazzle}} of the afternoon sun, I could hardly read the sign. | 午後の日差しのまぶしさで、私は看板がほとんど読めなかった。
+- Visitors are often {{dazzled}} by the golden walls of the pavilion. | 訪れた人々は、その楼閣の金色の壁に目を奪われることが多い。 | With its bright lights and tall towers, the city {{dazzles}} first-time visitors. | 明るい照明と高い塔で、その都市は初めて訪れる人の目をくらませる。
+
+@ deadline
+- If we work through the weekend, we might just meet the {{deadline}}. | 週末も働けば、何とか締め切りに間に合うかもしれない。 | The {{deadline}} for university applications has been moved forward to January. | 大学の出願締め切りが 1 月に早められた。
+
+@ deadly
+- Only a few kinds of mushrooms are {{deadly}}, but it is hard to tell them apart. | 命取りになるキノコはわずか数種類だが、見分けるのは難しい。 | In 1918, a {{deadly}} form of influenza spread around the world. | 1918 年、致死性の高いインフルエンザが世界中に広がった。
+- I'm {{deadly}} serious: if you're late again, you won't play on Saturday. | 私は本気だよ。また遅刻したら、土曜の試合には出さないからね。 | The meeting was {{deadly}} dull, and several people fell asleep. | 会議はひどく退屈で、何人かが居眠りした。
+
+@ deaf
+- Sign language allows {{deaf}} people to communicate as fully as anyone else. | 手話を使えば、耳の聞こえない人もほかの人とまったく同じように意思疎通ができる。 | Years of working beside loud machines left him partly {{deaf}}. | 長年うるさい機械のそばで働いたせいで、彼は耳が少し聞こえなくなった。
+- Why are some leaders {{deaf}} to the warnings of scientists? | なぜ一部の指導者は科学者の警告に耳を貸さないのだろうか。 | She begged him to stay, but he was {{deaf}} to her pleas. | 彼女は残ってほしいと懇願したが、彼は耳を貸さなかった。
+
+@ dealer
+- Before buying a used car, compare prices at several {{dealers}}. | 中古車を買う前に、何社かの販売店で値段を比べなさい。 | An antique {{dealer}} offered my grandmother a high price for her old clock. | ある骨董商が祖母に、古い時計を高値で買い取ろうと申し出た。
+
+@ debris
+- After the storm, the beach was covered in plastic and other {{debris}}. | 嵐の後、浜辺はプラスチックやその他の漂着物で覆われた。 | Space {{debris}} from old satellites poses a growing danger to astronauts. | 古い人工衛星から出た宇宙ごみは、宇宙飛行士にとってますます大きな危険となっている。
+
+@ debt
+- Many students graduate deeply in {{debt}} because of high tuition fees. | 学費が高いため、多くの学生が多額の借金を抱えて卒業する。 | When the company could no longer pay its {{debts}}, it went bankrupt. | その会社は負債を返済できなくなり、倒産した。
+- We owe a {{debt}} of gratitude to the doctors who worked through the pandemic. | 感染症の大流行の間働き続けた医師たちには、感謝してもしきれない恩がある。 | Modern science is in the {{debt}} of countless unknown researchers. | 現代科学は数え切れないほどの無名の研究者たちに恩を負っている。
+
+@ decision
+- After much thought, she made the {{decision}} to study abroad. | 熟慮の末、彼女は留学することを決断した。 | Was it the right {{decision}} to close the factory? | その工場を閉鎖したのは正しい決定だったのだろうか。
+
+@ declaration
+- Adopted in 1948, the Universal {{Declaration}} of Human Rights has been translated into over 500 languages. | 1948 年に採択された世界人権宣言は、500 以上の言語に翻訳されている。 | At the summit, leaders signed a {{declaration}} promising to protect the oceans. | 首脳会議で、指導者たちは海洋の保護を約束する宣言に署名した。
+- Anyone who makes a false {{declaration}} at the border may be fined. | 国境で虚偽の申告をした者は罰金を科されることがある。 | Every year, self-employed workers must submit a tax {{declaration}} by March. | 自営業者は毎年 3 月までに確定申告書を提出しなければならない。
+
+@ declare
+- After examining him, the doctor {{declared}} that he was well enough to go home. | 診察の後、医師は彼が退院できるほど回復したと告げた。 | Studying the photo carefully, the judges {{declared}} the Kenyan runner the winner. | 写真を慎重に検討した上で、審判団はケニアの選手を勝者と宣言した。
+- "Do you have anything to {{declare}}?" asked the customs officer at the gate. | 「何か申告するものはありますか」とゲートの税関職員が尋ねた。 | Not all income from part-time jobs has to be {{declared}} to the tax office. | アルバイトの収入をすべて税務署に申告しなければならないわけではない。
+
+@ decrease
+- Is the {{decrease}} in birth rates a problem that money alone can solve? | 出生率の低下は、お金だけで解決できる問題だろうか。 | After the new law, there was a steady {{decrease}} in smoking among teenagers. | 新しい法律の後、十代の喫煙は着実に減少した。
+- As you climb higher, the air pressure {{decreases}}. | 高く登るにつれて気圧は下がる。 | To {{decrease}} waste, the cafeteria stopped using plastic spoons. | ごみを減らすために、食堂はプラスチックのスプーンの使用をやめた。
+
+@ dedicate
+- The team is {{dedicated}} to finding new ways to recycle plastic. | そのチームはプラスチックを再利用する新しい方法の開発に専念している。 | Every Sunday, my father {{dedicates}} a few hours to his garden. | 毎週日曜日、父は数時間を庭いじりにあてる。
+- This song is {{dedicated}} to everyone who helped rebuild the town. | この歌は、町の再建に力を貸してくれたすべての人に捧げられている。 | Beethoven originally planned to {{dedicate}} the symphony to Napoleon. | ベートーベンは当初その交響曲をナポレオンに献呈するつもりだった。
+
+@ deed
+- The old samurai was remembered for his brave {{deeds}} in battle. | その老武士は戦場での勇敢な行いで記憶されている。 | Words are easy, but people judge us by our {{deeds}}. | 言葉は簡単だが、人は私たちを行いで判断する。
+
+@ defeat
+- Napoleon's army was finally {{defeated}} at Waterloo in 1815. | ナポレオン軍は 1815 年にワーテルローでついに打ち破られた。 | It took scientists decades to {{defeat}} smallpox completely. | 科学者たちが天然痘を完全に打ち負かすのに数十年かかった。
+- Even after a painful {{defeat}}, the coach praised his players' effort. | つらい敗北の後でも、監督は選手たちの努力をたたえた。 | How should we learn from {{defeat}} rather than simply feel bad about it? | 敗北をただ嘆くのではなく、そこから学ぶにはどうすればよいのだろうか。
+
+@ defend
+- Your immune system {{defends}} your body from bacteria and viruses. | 免疫系は細菌やウイルスから体を守る。 | When the goalkeeper was injured, a younger player had to {{defend}} the goal. | ゴールキーパーがけがをしたので、若手選手がゴールを守らなければならなかった。
+- Not one of his friends {{defended}} him when he was accused of cheating. | 不正をしたと責められたとき、彼をかばう友人は一人もいなかった。 | It is a lawyer's job to {{defend}} clients, even unpopular ones. | たとえ評判の悪い依頼人であっても弁護するのが弁護士の仕事だ。
+
+@ defender
+- Throughout history, {{defenders}} of human rights have often faced prison. | 歴史を通じて、人権の擁護者はしばしば投獄されてきた。 | The professor became a passionate {{defender}} of the small local library. | その教授は小さな地元の図書館の熱心な擁護者になった。
+- Our team needs a tall {{defender}} who can win the ball in the air. | わがチームには、空中戦でボールを奪える長身のディフェンダーが必要だ。 | Playing as a {{defender}}, she rarely scores but often stops the other team's attacks. | ディフェンダーとしてプレーする彼女は、めったに得点しないが相手の攻撃をよく止める。
+
+@ defense
+- The castle walls were the town's main {{defense}} against invaders. | 城壁はその町の侵略者に対する主な防御だった。 | Many countries increased their {{defense}} budgets after the war began. | 戦争が始まってから、多くの国が防衛予算を増やした。
+- She wrote a letter to the newspaper in {{defense}} of the young teacher. | 彼女はその若い教師を擁護する投書を新聞に送った。 | What can be said in {{defense}} of a law that nobody follows? | 誰も守らない法律を弁護して何が言えるだろうか。
+
+@ deficiency
+- Sailors on long voyages often died of a {{deficiency}} in vitamin C. | 長い航海に出た船乗りは、ビタミン C の欠乏でしばしば命を落とした。 | In northern countries, where winters are dark, vitamin D {{deficiency}} is common. | 冬に日照の少ない北の国々では、ビタミン D 不足がよく見られる。
+- Despite its {{deficiencies}}, the old system worked reasonably well for decades. | 不備はあったものの、その古い制度は何十年もの間それなりにうまく機能した。 | Whatever {{deficiencies}} the plan has, we can fix them later. | その計画にどんな欠陥があろうと、後で直せばよい。
+
+@ definite
+- Has the school set a {{definite}} date for the sports festival yet? | 学校はもう体育祭の日程をはっきり決めましたか。 | There has been a {{definite}} improvement in her English since she went to Canada. | カナダに行ってから、彼女の英語は明らかに上達した。
+
+@ definite article
+- Unlike English, Japanese has no {{definite article}}, so learners often forget to use one. | 英語と違って日本語には定冠詞がないので、学習者はよく使い忘れる。 | Why do we use the {{definite article}} before the names of rivers but not lakes? | なぜ川の名前の前には定冠詞を付けるのに、湖の名前には付けないのだろうか。
+
+@ definitely
+- "Are you coming to the party?" "{{Definitely}}! I wouldn't miss it." | 「パーティーに来る？」「もちろん！絶対に行くよ」 | Studying abroad was {{definitely}} the best decision I ever made. | 留学は間違いなく私がこれまでに下した最良の決断だった。
+
+@ definition
+- A desert, by {{definition}}, is a place that receives very little rain. | 砂漠とは、定義上、ほとんど雨の降らない場所のことだ。 | Scientists still disagree about the exact {{definition}} of "life." | 「生命」の厳密な定義については、科学者の間で今も意見が分かれている。
+- Thanks to high-{{definition}} cameras, doctors can see tiny details inside the body. | 高精細カメラのおかげで、医師は体内の細かな部分まで見ることができる。 | When the photo is enlarged, it loses its {{definition}} and becomes blurry. | その写真は拡大すると鮮明さが失われてぼやける。
+
+@ delete
+- Before giving away your old phone, {{delete}} all your personal data. | 古い携帯電話を人に譲る前に、個人データをすべて削除しなさい。 | Several unnecessary words were {{deleted}} from the final version of the speech. | 演説の最終版では、いくつかの不要な語句が削除された。
+
+@ delicate
+- Coral reefs are {{delicate}} ecosystems that can be destroyed by a slight rise in temperature. | サンゴ礁は、わずかな水温の上昇で破壊されかねない繊細な生態系だ。 | Handle the old letters carefully; the paper is extremely {{delicate}}. | 古い手紙は慎重に扱ってください。紙がとても傷みやすいのです。
+- How to tell a friend about her bad breath is a {{delicate}} matter. | 友達に口臭のことをどう伝えるかは、扱いの難しい問題だ。 | The two countries are in the middle of {{delicate}} negotiations over the border. | 両国は国境をめぐって微妙な交渉の最中にある。
+
+@ delight
+- My grandmother takes great {{delight}} in growing vegetables on her balcony. | 祖母はベランダで野菜を育てることに大きな喜びを感じている。 | Much to the fans' {{delight}}, the band played one more song. | ファンが大喜びしたことに、バンドはもう 1 曲演奏した。
+- What {{delights}} visitors most about Nara is the friendly deer. | 奈良を訪れる人たちを最も喜ばせるのは人懐っこいシカだ。 | We were {{delighted}} by the news that our teacher had recovered. | 先生が回復したという知らせに私たちは大喜びした。
+
+@ delighted
+- My parents were {{delighted}} with the results of my exams. | 両親は私の試験結果にとても喜んだ。 | "I'd be {{delighted}}," she said when we asked her to give a speech. | 私たちがスピーチを頼むと、彼女は「喜んで」と答えた。
+
+@ delightful
+- The book is a {{delightful}} mix of history and humor. | その本は歴史とユーモアが楽しく混ざり合っている。 | Our host family turned out to be {{delightful}} people. | 私たちのホストファミリーはとても感じのよい人たちだった。
+
+@ delivery
+- Because of the snow, all {{deliveries}} in the area were delayed by two days. | 雪のため、その地域の配達はすべて 2 日遅れた。 | Who signed for the {{delivery}} that arrived this morning? | 今朝届いた配達物の受け取りにサインしたのは誰ですか。
+- In the past, many women died in childbirth because of difficult {{deliveries}}. | かつては難産のために出産で命を落とす女性が多かった。 | Her husband was allowed to stay in the room during the {{delivery}}. | 彼女の夫は分娩の間、部屋にいることを許された。
+
+@ demand
+- For weeks, the government refused to meet the protesters' {{demands}}. | 何週間も、政府は抗議する人々の要求に応じることを拒否した。 | Is a {{demand}} for higher pay always reasonable when prices rise? | 物価が上がったとき、賃上げの要求は常に妥当だろうか。
+- Nurses are in great {{demand}} as the population grows older. | 人口の高齢化に伴い、看護師の需要が非常に高まっている。 | When supply cannot keep up with {{demand}}, prices usually go up. | 供給が需要に追いつかないと、たいてい価格は上がる。
+- Angry parents {{demanded}} that the school explain what had happened. | 怒った保護者たちは、何が起きたのか説明するよう学校に要求した。 | Climbing this mountain {{demands}} careful planning and good equipment. | この山に登るには周到な計画とよい装備が必要だ。
+
+@ democratic
+- After decades of military rule, the country held its first {{democratic}} elections. | 数十年に及ぶ軍事政権の後、その国は初めて民主的な選挙を行った。 | Decisions in our club are made in a {{democratic}} way, by a show of hands. | 私たちの部では、挙手による民主的な方法で物事を決める。
+
+@ demonstration
+- Police closed the main street as the {{demonstration}} moved toward the parliament. | デモ隊が国会に向かって進む中、警察は大通りを封鎖した。 | Every year, workers hold a {{demonstration}} to call for higher wages. | 毎年、労働者たちは賃上げを求めてデモを行う。
+- At the science fair, a student gave a {{demonstration}} of a homemade robot. | 科学展で、ある生徒が手作りのロボットを実演して見せた。 | After a short {{demonstration}} by the instructor, we tried the dance ourselves. | 講師による短い実演の後、私たちは自分でそのダンスをやってみた。
+- Is a high price always a {{demonstration}} of high quality? | 高い値段は必ずしも高い品質の証だろうか。 | The huge crowd at the funeral was a {{demonstration}} of how much people loved him. | 葬儀に集まった大勢の人は、彼がどれほど人々に愛されていたかを示していた。
+
+@ depart
+- On weekdays, flights to Seoul {{depart}} from Kansai Airport every two hours. | 平日は、ソウル行きの便が 2 時間おきに関西空港から出発する。 | Having {{departed}} from Yokohama in May, the ship reached San Francisco in June. | 5 月に横浜を出港したその船は、6 月にサンフランシスコに到着した。
+- Why did the company suddenly {{depart}} from its usual policy? | なぜその会社は突然いつもの方針から外れたのだろうか。 | In this year's ceremony, the school {{departed}} from tradition by letting students speak. | 今年の式典で、学校は生徒にスピーチさせるという、伝統から外れた試みを行った。
+
+@ department
+- Which {{department}} do you want to apply to, economics or law? | 経済学部と法学部、どちらの学部に出願したいのですか。 | Complaints should be sent to the customer service {{department}}. | 苦情はお客様相談部にお送りください。
+- In the United States, the State {{Department}} handles relations with other countries. | アメリカでは国務省が他国との関係を担当している。 | A report by the {{Department}} of Health warned about rising obesity. | 保健省の報告書は肥満の増加について警告した。
+
+@ departure
+- Our {{departure}} was delayed for three hours because of fog. | 霧のため、私たちの出発は 3 時間遅れた。 | Make sure you know the {{departure}} time before you go to the station. | 駅に行く前に出発時刻を必ず確認しなさい。
+- For a writer known for comedy, this dark novel is quite a {{departure}}. | 喜劇で知られる作家にしては、この暗い小説はかなり新しい試みだ。 | Isn't a four-day school week a dangerous {{departure}} from tradition? | 週 4 日制の学校は、伝統からの危険な逸脱ではないだろうか。
+
+@ dependent
+- Young birds remain {{dependent}} on their parents for several weeks. | ひな鳥は数週間、親鳥に頼って生きる。 | Becoming too {{dependent}} on smartphones may weaken our memory. | スマートフォンに頼りすぎると、記憶力が衰えるかもしれない。
+- Whether the trip goes ahead is {{dependent}} on the number of applicants. | 旅行が実施されるかどうかは申込者の数次第だ。 | In many sports, success is {{dependent}} on both talent and practice. | 多くのスポーツでは、成功は才能と練習の両方にかかっている。
+
+@ deposit
+- If you cancel the trip, you will lose your {{deposit}}. | 旅行を取り消すと、手付金は戻らない。 | A {{deposit}} of ten percent is required to reserve the hall. | ホールを予約するには 1 割の保証金が必要だ。
+- With interest rates so low, bank {{deposits}} earn almost nothing. | 金利がこれほど低いので、銀行預金にはほとんど利子がつかない。 | Every month, my salary goes straight into my account as a direct {{deposit}}. | 毎月、私の給料は口座に直接振り込まれる。
+- The river leaves rich {{deposits}} of soil on the fields when it floods. | その川は氾濫すると、畑に肥えた土を堆積させる。 | Gold {{deposits}} were found in the hills in 1848, starting a gold rush. | 1848 年に丘陵地帯で金の鉱床が発見され、ゴールドラッシュが始まった。
+
+@ depressed
+- Feeling {{depressed}} during long, dark winters is more common than you might think. | 長く暗い冬の間に気分が落ち込むのは、思っている以上によくあることだ。 | Is it normal to get {{depressed}} after finishing a big project? | 大きな仕事を終えた後に気分が沈むのは普通のことだろうか。
+- Since the mine closed, the town has remained economically {{depressed}}. | 鉱山が閉鎖されて以来、その町は経済的に低迷したままだ。 | The government offers tax breaks to companies that move to {{depressed}} areas. | 政府は不況地域に移転する企業に税の優遇措置を与えている。
+
+@ depressing
+- It is {{depressing}} to think how much food is thrown away every day. | 毎日どれだけの食べ物が捨てられているかを考えると気が滅入る。 | The ending of the film was so {{depressing}} that nobody spoke afterwards. | その映画の結末はあまりに暗かったので、見終わった後誰も口をきかなかった。
+
+@ depression
+- Many people with {{depression}} do not seek help because of the stigma. | うつ病を抱える人の多くは、偏見を恐れて助けを求めない。 | After the war, the writer fell into a deep {{depression}} that lasted for years. | 戦後、その作家は何年も続く深い意気消沈状態に陥った。
+- Can governments prevent an economic {{depression}} by spending more money? | 政府は支出を増やすことで経済不況を防げるだろうか。 | During the {{depression}}, many factories in the area closed down. | 不況の間、その地域の多くの工場が閉鎖した。
+
+@ depth
+- What is the {{depth}} of the lake at its deepest point? | その湖の最も深い地点の深さはどれくらいですか。 | Sunlight cannot reach the ocean floor at such great {{depths}}. | それほどの深さになると、日光は海底まで届かない。
+- Readers were moved by the {{depth}} of feeling in her poems. | 読者は彼女の詩に込められた感情の深みに心を動かされた。 | Before discussing the issue in {{depth}}, let's look at some basic facts. | その問題を掘り下げて論じる前に、いくつか基本的な事実を見てみよう。
+
+@ deserve
+- Does anyone really {{deserve}} to be punished for telling the truth? | 本当のことを言って罰せられて当然の人など本当にいるだろうか。 | The firefighters {{deserved}} all the praise they received. | 消防士たちは受けた称賛すべてに値する働きをした。
+
+@ desire
+- Her {{desire}} for independence led her to leave home at eighteen. | 自立したいという願望から、彼女は 18 歳で家を出た。 | Is the {{desire}} to be popular stronger among teenagers than adults? | 人気者になりたいという欲求は、大人より十代のほうが強いのだろうか。
+- Few people {{desire}} fame as much as they think they do. | 自分で思っているほど名声を強く望んでいる人は少ない。 | If {{desired}}, the dish can be served with rice instead of bread. | ご希望であれば、その料理はパンの代わりにご飯を添えてお出しできます。
+
+@ despair
+- To his parents' {{despair}}, he dropped out of university in his final year. | 両親が絶望したことに、彼は最終学年で大学を中退した。 | Even in times of {{despair}}, music gave the prisoners some hope. | 絶望のときでさえ、音楽は囚人たちにいくらかの希望を与えた。
+
+@ desperate
+- I was so {{desperate}} to pass the exam that I studied until dawn every night. | 試験に受かりたくて必死だったので、毎晩明け方まで勉強した。 | Stranded on the roof, the family waved in a {{desperate}} attempt to attract helicopters. | 屋根の上で孤立した一家は、ヘリコプターに気づいてもらおうと必死に手を振った。
+- After the war, the country was in a {{desperate}} situation, with little food or fuel. | 戦後、その国は食料も燃料もほとんどない絶望的な状況にあった。 | Is the situation really as {{desperate}} as the newspapers say? | 状況は本当に新聞が言うほど深刻なのだろうか。
+
+@ despite
+- She went to school {{despite}} having a high fever. | 高熱があったにもかかわらず、彼女は登校した。 | The team lost, {{despite}} the fact that they had more chances to score. | 得点の機会は多かったにもかかわらず、そのチームは負けた。
+
+@ destination
+- Mars could become a {{destination}} for space tourists within this century. | 今世紀中に火星は宇宙旅行者の行き先になるかもしれない。 | After a twelve-hour journey, we finally reached our {{destination}}. | 12 時間の旅の末、私たちはついに目的地に着いた。
+
+@ destruction
+- Few buildings in the city escaped {{destruction}} during the air raids. | 空襲の間、その都市で破壊を免れた建物はほとんどなかった。 | Is war the only cause of the {{destruction}} of ancient monuments? | 戦争だけが古代の遺跡の破壊の原因なのだろうか。
+
+@ destructive
+- Locusts are among the most {{destructive}} insects in the world. | イナゴは世界で最も被害をもたらす昆虫の一つだ。 | The {{destructive}} power of the tsunami shocked even experienced scientists. | 津波の破壊力は経験豊かな科学者たちさえも驚かせた。
+
+@ detective
+- Sherlock Holmes is probably the most famous fictional {{detective}}. | シャーロック・ホームズはおそらく最も有名な架空の探偵だ。 | My father loves reading {{detective}} stories before he goes to bed. | 父は寝る前に推理小説を読むのが大好きだ。
+
+@ determination
+- With hard work and {{determination}}, the small company grew into a global brand. | 努力と強い決意によって、その小さな会社は世界的なブランドに成長した。 | Nothing could shake the climbers' {{determination}} to reach the summit. | 頂上に到達するという登山者たちの決意は何ものにも揺るがなかった。
+- Accurate {{determination}} of a planet's age depends on studying its rocks. | 惑星の年齢を正確に測定できるかどうかは、その岩石の研究にかかっている。 | Final {{determination}} of the prize winners will be made next month. | 受賞者の最終決定は来月行われる。
+
+@ determine
+- The amount of rain in spring {{determines}} the size of the harvest. | 春の降雨量が収穫の規模を左右する。 | Should a single exam {{determine}} a student's whole future? | たった一度の試験で生徒の将来がすべて決まってよいのだろうか。
+- Using DNA, scientists {{determined}} where the ancient people had come from. | DNA を用いて、科学者たちはその古代人がどこから来たのかを突き止めた。 | The exact age of the painting has not yet been {{determined}}. | その絵の正確な制作年代はまだ特定されていない。
+- Why are some people so {{determined}} to climb Everest despite the danger? | なぜ一部の人々は危険を承知でエベレストに登ろうと固く決心するのだろうか。 | {{Determined}} to improve his English, he listened to the radio every morning. | 英語を上達させようと固く決心して、彼は毎朝ラジオを聞いた。
+
+@ devastate
+- In 1923, a great earthquake and fires {{devastated}} Tokyo and Yokohama. | 1923 年、大地震と火災が東京と横浜を壊滅させた。 | Whole forests have been {{devastated}} by illegal logging. | 違法伐採によって森林がまるごと荒廃させられてきた。
+- The news that the factory would close {{devastated}} the whole town. | 工場閉鎖の知らせは町全体を打ちのめした。 | Although he was {{devastated}} by the loss, he played again the next week. | その敗戦にひどく打ちのめされたが、彼は翌週再び試合に出た。
+
+@ devastating
+- In 2011, a {{devastating}} tsunami struck the northeast coast of Japan. | 2011 年、壊滅的な津波が日本の東北沿岸を襲った。 | Fires in dry forests can be {{devastating}} if they are not stopped quickly. | 乾いた森林での火事はすぐに消し止めないと甚大な被害をもたらしうる。
+- Being rejected by every university she applied to was {{devastating}}. | 出願したすべての大学に不合格になったのは、ひどく衝撃的だった。 | What made the critic's review so {{devastating}} was its cold, calm tone. | その批評家の評がそれほど痛烈だったのは、冷たく淡々とした調子のせいだった。
+
+@ development
+- Rapid economic {{development}} has changed the lives of millions in Asia. | 急速な経済発展はアジアの何百万もの人々の暮らしを変えた。 | At what age does language {{development}} begin in babies? | 赤ちゃんの言語の発達は何歳で始まるのだろうか。
+- Local people protested against the {{development}} of a golf course in the forest. | 地元の人々は森の中のゴルフ場開発に抗議した。 | Huge sums are spent every year on the {{development}} of new drugs. | 新薬の開発には毎年莫大な額が費やされている。
+- In an unexpected {{development}}, the suspect turned himself in to the police. | 予想外の展開で、容疑者は警察に自首した。 | Has there been any {{development}} in the talks since yesterday? | 昨日から交渉に何か進展はありましたか。
+
+@ device
+- This small {{device}} can measure your heart rate while you sleep. | この小さな装置で、眠っている間の心拍数を測ることができる。 | Many homes now have {{devices}} that turn on lights by voice command. | 今では多くの家庭に、声の指示で明かりをつける機器がある。
+- The author uses flashbacks as a {{device}} to reveal the hero's past. | 作者は主人公の過去を明かす手法として回想場面を用いている。 | Is humor an effective {{device}} for keeping students' attention? | ユーモアは生徒の注意をひきつけておくのに効果的な手段だろうか。
+
+@ devotion
+- Her {{devotion}} to her sick mother meant she gave up her own career. | 病気の母親に献身的に尽くしたため、彼女は自分の仕事をあきらめた。 | Dogs are famous for their {{devotion}} to their owners. | 犬は飼い主への深い愛情で知られている。
+
+@ diagram
+- Draw a simple {{diagram}} to show how the parts fit together. | 部品がどう組み合わさるかを示す簡単な図を描きなさい。 | According to this {{diagram}}, the emergency exit is behind the stage. | この図によると、非常口は舞台の裏にある。
+
+@ dial
+- She {{dialed}} her mother's number, but nobody answered. | 彼女は母親の番号に電話をかけたが、誰も出なかった。 | Is it possible to {{dial}} abroad directly from a hotel room? | ホテルの部屋から直接海外に電話をかけることはできますか。
+- Turning the {{dial}}, she lowered the heat under the soup. | つまみを回して、彼女はスープの火を弱めた。 | My grandfather's watch has a white {{dial}} with Roman numerals. | 祖父の腕時計の文字盤は白く、ローマ数字が入っている。
+
+@ dialog
+- Open {{dialog}} between teachers and parents helps solve problems early. | 教師と保護者の率直な話し合いは、問題の早期解決に役立つ。 | Is {{dialog}} still possible when both sides refuse to listen? | 双方が聞く耳を持たないとき、対話はまだ可能だろうか。
+- Students practiced reading the {{dialog}} aloud in pairs. | 生徒たちはペアになって会話文の音読練習をした。 | Much of the novel's humor comes from its sharp {{dialog}}. | その小説のユーモアの多くは切れ味のよい会話部分から生まれている。
+
+@ diameter
+- What is the {{diameter}} of the Earth at the equator? | 赤道における地球の直径はどれくらいですか。 | Some of these old trees have trunks over three meters in {{diameter}}. | これらの古木の中には、幹の直径が 3 メートルを超えるものもある。
+
+@ differ
+- How does a crocodile {{differ}} from an alligator? | クロコダイルとアリゲーターはどう違うのだろうか。 | Although the twins look alike, they {{differ}} greatly in personality. | 双子は外見こそ似ているが、性格は大きく異なる。
+- On this point, I'm afraid I {{differ}} with you. | この点については、残念ながらあなたとは意見が違います。 | Historians have long {{differed}} about the real reasons for the war. | その戦争の本当の原因について、歴史家たちは長い間意見を異にしてきた。
+
+@ diligence
+- {{Diligence}} alone will not make you a great artist, but it certainly helps. | 勤勉さだけで偉大な芸術家になれるわけではないが、確かに助けにはなる。 | The teacher praised the students for their {{diligence}} during the summer course. | 先生は夏期講習中の生徒たちの熱心さをほめた。
+
+@ diligent
+- Thanks to {{diligent}} research, the cause of the disease was finally found. | 熱心な研究のおかげで、その病気の原因がついに突き止められた。 | My brother is {{diligent}} about practicing the piano every morning. | 弟は毎朝欠かさずピアノの練習に励んでいる。
+
+@ dioxide
+- Burning coal releases large amounts of carbon {{dioxide}} into the atmosphere. | 石炭を燃やすと大量の二酸化炭素が大気中に放出される。 | Sulfur {{dioxide}} from factories was once a major cause of acid rain. | 工場から出る二酸化硫黄は、かつて酸性雨の主な原因だった。
+
+@ directly
+- If you have a problem, why not talk to the teacher {{directly}}? | 問題があるなら、先生に直接話してみたらどうですか。 | Rising sea levels {{directly}} threaten many small island nations. | 海面上昇は多くの小さな島国を直接脅かしている。
+- Never look {{directly}} at the sun, even during an eclipse. | 日食のときでも、決して太陽を直接見てはいけない。 | When the bell rings, go {{directly}} to the gym. | ベルが鳴ったら、まっすぐ体育館に行きなさい。
+
+@ dirt
+- How do you get {{dirt}} out of a white shirt? | 白いシャツの汚れはどうやって落とすのですか。 | The windows were covered with years of {{dirt}} and dust. | 窓は何年分もの汚れとほこりで覆われていた。
+- A narrow {{dirt}} road leads up to the farm. | 細い未舗装の道が農場まで続いている。 | Seeds need warm {{dirt}} and water to start growing. | 種が芽を出すには温かい土と水が必要だ。
+
+@ disability
+- Despite her {{disability}}, she won three medals at the Paralympics. | 障害があるにもかかわらず、彼女はパラリンピックで 3 つのメダルを獲得した。 | Is our city really easy to move around for people with {{disabilities}}? | 私たちの町は、障害のある人にとって本当に移動しやすいだろうか。
+
+@ disable
+- Hackers managed to {{disable}} the bank's security system for an hour. | ハッカーは銀行の警備システムを 1 時間作動しなくすることに成功した。 | Before the test begins, all phone alarms must be {{disabled}}. | 試験開始前に、携帯電話のアラームはすべて解除しておかなければならない。
+- Thousands of soldiers were {{disabled}} by wounds they received in the war. | 何千人もの兵士が、戦争で受けた傷によって障害を負った。 | A disease that {{disables}} its victims can be as costly to society as one that kills. | 患者に障害を残す病気は、命を奪う病気と同じくらい社会に負担をかけうる。
+
+@ disabled
+- Many {{disabled}} people want to work but face barriers in finding jobs. | 障害のある人の多くは働きたいと思っているが、仕事探しで壁に直面している。 | Is the new library fully accessible to the {{disabled}}? | 新しい図書館は障害のある人が十分利用しやすくなっているだろうか。
+
+@ disagreement
+- A small {{disagreement}} over money turned into a serious quarrel between the brothers. | お金をめぐるささいな意見の食い違いが、兄弟の深刻な口論に発展した。 | Whenever there is {{disagreement}} in the class, we try to discuss it openly. | クラスで意見の不一致があるときは、いつも率直に話し合うようにしている。
+
+@ disappoint
+- The new smartphone {{disappointed}} many fans because its battery life was short. | 新しいスマートフォンは電池のもちが悪く、多くのファンを失望させた。 | Not wanting to {{disappoint}} her parents, she kept practicing the violin. | 両親をがっかりさせたくなくて、彼女はバイオリンの練習を続けた。
+
+@ disappointment
+- Despite his {{disappointment}}, he congratulated the winner warmly. | 落胆していたにもかかわらず、彼は勝者を温かく祝福した。 | Much to the farmers' {{disappointment}}, the rain did not come. | 農家にとってひどく残念なことに、雨は降らなかった。
+- After all the advertising, the new theme park was a big {{disappointment}}. | あれだけ宣伝したのに、新しいテーマパークはひどく期待外れだった。 | Was I a {{disappointment}} to my father because I didn't become a doctor? | 医者にならなかったので、私は父にとって期待外れの息子だったのだろうか。
+
+@ disaster
+- Thanks to early warnings, the {{disaster}} caused fewer deaths than feared. | 早期警報のおかげで、その災害の死者は懸念されたより少なかった。 | The nuclear accident was one of the worst {{disasters}} of the twentieth century. | その原発事故は 20 世紀最悪の大惨事の一つだった。
+- My first attempt at baking bread was a {{disaster}}. | 初めてのパン作りは大失敗だった。 | Without proper planning, the school trip could end in {{disaster}}. | 適切な計画がなければ、修学旅行は大失敗に終わりかねない。
+
+@ disastrous
+- For the country's economy, the long war proved {{disastrous}}. | その国の経済にとって、長引いた戦争は壊滅的な結果となった。 | After a {{disastrous}} first half, the team scored three goals in the second. | 散々な前半の後、チームは後半に 3 得点を挙げた。
+
+@ discomfort
+- Wearing new shoes on a long walk can cause {{discomfort}}. | 新しい靴を履いて長距離を歩くと、足が痛くなることがある。 | If the {{discomfort}} in your chest continues, see a doctor at once. | 胸の不快感が続くなら、すぐに医者に診てもらいなさい。
+- There was an awkward silence, and {{discomfort}} showed on everyone's faces. | 気まずい沈黙が流れ、皆の顔に居心地の悪さが表れた。 | To avoid causing {{discomfort}}, she did not mention his divorce. | 気まずい思いをさせないように、彼女は彼の離婚には触れなかった。
+
+@ discount
+- Is it worth buying things just because they are sold at a {{discount}}? | 割引で売られているというだけで物を買う価値があるだろうか。 | The shop gives a {{discount}} to customers who bring their own bags. | その店はマイバッグを持参した客に値引きをしている。
+- Although many experts {{discounted}} his theory, it later proved correct. | 多くの専門家は彼の理論を取り合わなかったが、後にそれは正しいとわかった。 | The opinions of young people should not be {{discounted}} simply because of their age. | 若者の意見を、年齢だけを理由に軽視するべきではない。
+
+@ discourage
+- The long queue {{discouraged}} many visitors, who went home without seeing the exhibit. | 長い行列にうんざりして、多くの来場者が展示を見ずに帰った。 | She was {{discouraged}} by the lack of response to her letters. | 手紙への反応がないことに彼女は落胆した。
+- Should schools {{discourage}} students from using AI to write essays? | 学校は生徒が AI を使って作文を書くのをやめさせるべきだろうか。 | Bright lights are used to {{discourage}} crime in parks at night. | 夜の公園では犯罪を抑止するために明るい照明が使われている。
+
+@ discovery
+- In 1922, archaeologists made an amazing {{discovery}} in a tomb in Egypt. | 1922 年、考古学者たちはエジプトの墓で驚くべき発見をした。 | Who would have guessed that such an important {{discovery}} began with a mistake? | それほど重要な発見がひとつの失敗から始まったとは、誰が想像しただろうか。
+
+@ disease
+- Mosquitoes spread {{diseases}} such as malaria to millions of people every year. | 蚊は毎年何百万もの人々にマラリアなどの病気を広めている。 | If the {{disease}} is found early, it can usually be treated with medicine. | その病気は早期に発見されれば、たいてい薬で治療できる。
+
+@ disgusting
+- I find it {{disgusting}} when people spit chewing gum onto the pavement. | 人が歩道にガムを吐き捨てるのは実に不快だと思う。 | Was the hospital food really as {{disgusting}} as everyone said? | 病院の食事は本当にみんなが言うほどひどかったのですか。
+
+@ dissolve
+- Salt {{dissolves}} more easily in hot water than in cold water. | 塩は冷たい水より熱い水のほうが溶けやすい。 | {{Dissolve}} one tablet in a glass of water and drink it after meals. | 錠剤 1 錠をコップ 1 杯の水に溶かし、食後に飲んでください。
+- After years of disagreement, the two partners {{dissolved}} their business. | 何年も意見が対立した末、2 人の共同経営者は事業を解消した。 | When the club's members graduated, the club was quietly {{dissolved}}. | 部員たちが卒業すると、その部はひっそりと解散した。
+
+@ distance
+- What is the {{distance}} between the Earth and the Moon? | 地球と月の間の距離はどれくらいですか。 | Seen from a {{distance}}, the island looks like a sleeping cat. | 遠くから見ると、その島は眠っている猫のように見える。
+- As they grew older, a {{distance}} developed between the two brothers. | 年を取るにつれて、2 人の兄弟の間には隔たりが生まれた。 | Teachers should be friendly but keep a certain {{distance}} from their students. | 教師は親しみやすくあるべきだが、生徒とは一定の距離を保つべきだ。
+
+@ distant
+- Do you think humans will travel to {{distant}} stars someday? | 人類はいつか遠い星へ旅するようになると思いますか。 | Dinosaurs lived on Earth in the {{distant}} past. | 恐竜は遠い昔に地球上に住んでいた。
+- At the funeral I met many {{distant}} cousins for the first time. | 葬儀で私は多くの遠縁のいとこたちに初めて会った。 | Although only {{distant}} relatives, the two families have stayed close for generations. | 遠縁にすぎないが、両家は何世代にもわたって親しくしてきた。
+- She gave me a {{distant}} smile and went back to her book. | 彼女はよそよそしくほほえむと、また本に目を戻した。 | Why does he always look so {{distant}} during family dinners? | 家族で食事をするとき、なぜ彼はいつもあんなにうわの空なのだろうか。
+
+@ distinction
+- Young children often find it hard to make a {{distinction}} between dreams and reality. | 幼い子どもは夢と現実を区別するのが難しいことが多い。 | Is there any real {{distinction}} between these two words? | この 2 つの単語に本当に違いはあるのだろうか。
+- He served in the army with {{distinction}} for twenty years. | 彼は 20 年間、軍で立派な功績を挙げて務めた。 | Kyoto has the {{distinction}} of having been Japan's capital for over a thousand years. | 京都は 1000 年以上にわたって日本の都であったという栄誉を持つ。
+
+@ distinctly
+- Even from the back row, the speaker's voice could be heard {{distinctly}}. | 後ろの列からでも、話し手の声ははっきりと聞こえた。 | The air in the mountains felt {{distinctly}} colder than in the valley. | 山の空気は谷間よりも明らかに冷たく感じられた。
+
+@ distribute
+- Leaflets about the festival were {{distributed}} to every house in the town. | 祭りのちらしが町のすべての家に配られた。 | How should the profits be {{distributed}} among the members? | 利益はメンバーの間でどのように分配されるべきだろうか。
+
+@ distribution
+- Without good roads, the {{distribution}} of goods to rural areas is difficult. | よい道路がなければ、農村地域への物資の流通は難しい。 | Who is responsible for the {{distribution}} of textbooks to schools? | 学校への教科書の配布は誰の責任ですか。
+- Scientists are studying how climate change affects the {{distribution}} of plants. | 科学者たちは気候変動が植物の分布にどう影響するかを研究している。 | Japan's population {{distribution}} is very uneven, with most people living in cities. | 日本の人口分布は非常に偏っており、大半の人が都市に住んでいる。
+
+@ district
+- Our school is in a quiet residential {{district}} north of the station. | 私たちの学校は駅の北の静かな住宅地区にある。 | Which {{district}} of Tokyo has the most universities? | 東京のどの地域に大学が一番多いですか。
+
+@ disturbance
+- Several fans were arrested for causing a {{disturbance}} after the match. | 試合後に騒ぎを起こしたとして、ファン数人が逮捕された。 | Without any warning, a {{disturbance}} broke out in the crowded market. | 何の前触れもなく、混雑した市場で騒動が起きた。
+- Please work quietly to avoid any {{disturbance}} to the students in the next room. | 隣の部屋の生徒の迷惑にならないよう、静かに作業してください。 | Even a small {{disturbance}} in the river can affect the fish that live there. | 川のわずかな乱れでも、そこにすむ魚に影響しうる。
+
+@ dive
+- Whales can {{dive}} to depths of more than a thousand meters. | クジラは 1000 メートルを超える深さまで潜ることができる。 | As soon as the bell rang, the swimmers {{dove}} into the water. | 合図が鳴るやいなや、泳者たちは水に飛び込んだ。
+- After the scandal, the singer's popularity took a sudden {{dive}}. | スキャンダルの後、その歌手の人気は急落した。 | Why did oil prices take such a {{dive}} last spring? | なぜ昨春、石油価格はあれほど急落したのだろうか。
+
+@ divine
+- Many people believed the storm that saved Japan from invasion in 1281 was a {{divine}} wind. | 1281 年に日本を侵略から救った嵐は神風だと、多くの人々が信じた。 | In Greek myths, heroes are often punished for ignoring {{divine}} warnings. | ギリシャ神話では、英雄が神のお告げを無視して罰を受けることが多い。
+
+@ divorced
+- Is it harder for children when their parents get {{divorced}} or when they stay together unhappily? | 子どもにとってつらいのは、両親が離婚することだろうか、それとも不仲のまま一緒にいることだろうか。 | Since becoming {{divorced}}, he has raised his two sons alone. | 離婚して以来、彼は 2 人の息子を一人で育ててきた。
+- Some argue that school education is too {{divorced}} from everyday life. | 学校教育は日常生活からあまりにかけ離れていると主張する人もいる。 | Can art ever be completely {{divorced}} from politics? | 芸術が政治から完全に切り離されることなどありうるだろうか。
+
+@ document
+- Important {{documents}} were lost when the office caught fire. | 事務所が火事になったとき、重要書類が失われた。 | Before traveling abroad, check that all your travel {{documents}} are valid. | 海外旅行の前に、渡航書類がすべて有効か確認しなさい。
+- Early explorers carefully {{documented}} the plants and animals they found. | 初期の探検家たちは、見つけた動植物を丹念に記録した。 | Cases of bullying should be {{documented}} so that teachers can act. | 教師が対応できるよう、いじめの事例は記録しておくべきだ。
+
+@ documentary
+- Have you seen the new {{documentary}} on the history of Kyoto? | 京都の歴史を扱った新しいドキュメンタリーを見ましたか。 | Filmed over five years, the {{documentary}} follows a family of wild bears. | 5 年がかりで撮影されたそのドキュメンタリーは、野生のクマの一家を追っている。
+
+@ downward
+- A {{downward}} slope makes cycling home much easier than cycling to school. | 下り坂なので、自転車で帰るのは学校に行くよりずっと楽だ。 | Is there any way to stop the {{downward}} spiral of the local economy? | 地域経済の悪循環による落ち込みを止める方法はあるのだろうか。
+
+@ doze
+- After a short {{doze}} on the train, I felt ready to study again. | 電車で少しうたた寝したら、また勉強する気になった。 | Nothing feels better than a {{doze}} in the sun on a spring afternoon. | 春の午後に日なたでうたた寝するほど気持ちのいいものはない。
+
+@ dozen
+- In the United States, eggs are usually sold by the {{dozen}}. | アメリカでは、卵はふつうダース単位で売られている。 | Could you buy two {{dozen}} roses for the ceremony? | 式典用にバラを 24 本買ってきてもらえますか。
+- The scientist has written {{dozens}} of books on the brain. | その科学者は脳に関する本を何十冊も書いている。 | Every summer, {{dozens}} of new species of insects are discovered in the rainforest. | 毎年夏、熱帯雨林で何十もの昆虫の新種が発見される。
+
+@ drag
+- Two men were needed to {{drag}} the fallen tree off the road. | 倒れた木を道路から引きずり出すのに男性 2 人が必要だった。 | My little brother {{drags}} his blanket around the house all day. | 弟は一日中毛布を引きずって家の中を歩き回っている。
+- Why do negotiations between countries often {{drag}} on for years? | なぜ国家間の交渉はしばしば何年もだらだらと長引くのだろうか。 | As the war {{dragged}} on, food became scarce in the cities. | 戦争が長引くにつれて、都市では食料が不足した。
+
+@ dramatic
+- Within weeks, the patient showed a {{dramatic}} improvement. | 数週間のうちに、その患者は劇的に回復した。 | Climate change could bring {{dramatic}} changes to the way we live. | 気候変動は私たちの暮らし方に劇的な変化をもたらすかもしれない。
+- Her early {{dramatic}} works were performed only in small theaters. | 彼女の初期の戯曲は小さな劇場でしか上演されなかった。 | Besides music, the university offers courses in the {{dramatic}} arts. | その大学は音楽のほかに演劇の講座も開いている。
+
+@ drown
+- Many sailors {{drowned}} when the ship sank in the storm. | 嵐で船が沈んだとき、多くの船員がおぼれ死んだ。 | Can a person {{drown}} in water only a few centimeters deep? | 人は深さ数センチの水でもおぼれ死ぬことがあるのだろうか。
+- Her voice was {{drowned}} out by the sound of the trains. | 彼女の声は電車の音にかき消された。 | To {{drown}} out the noise from the street, I listen to music while I study. | 通りの騒音をかき消すために、私は勉強中に音楽を聞いている。
+
+@ drunk
+- On New Year's Eve, my uncle got {{drunk}} and sang all night. | 大みそかに叔父は酔っ払って一晩中歌っていた。 | Why do some people become angry when they are {{drunk}}? | なぜ酒に酔うと怒りっぽくなる人がいるのだろうか。
+
+@ dull
+- Life in a small town can seem {{dull}} to young people. | 小さな町の暮らしは若者には退屈に思えることがある。 | How can teachers make grammar lessons less {{dull}}? | どうすれば教師は文法の授業を退屈でないものにできるだろうか。
+- Old paintings often look {{dull}} until they are cleaned. | 古い絵画は洗浄されるまでくすんで見えることが多い。 | Under the {{dull}} winter sky, the sea looked almost black. | どんよりした冬空の下で、海はほとんど黒く見えた。
+- Cooking with a {{dull}} knife is more dangerous than cooking with a sharp one. | 切れない包丁で料理するほうが、よく切れる包丁で料理するより危険だ。 | When the medicine wore off, the sharp pain became a {{dull}} ache. | 薬が切れると、鋭い痛みは鈍い痛みに変わった。
+
+@ dump
+- Please don't {{dump}} your bags in the hall; take them to your room. | 玄関にかばんをどさっと置かないで、部屋に持って行きなさい。 | Tons of waste are {{dumped}} illegally in the mountains every year. | 毎年何トンものごみが山中に不法投棄されている。
+- Seagulls gather in huge numbers at the city {{dump}}. | 市のごみ捨て場には大量のカモメが集まる。 | Living near a {{dump}} can be bad for people's health. | ごみ処分場の近くに住むことは健康に悪いことがある。
+
+@ dusty
+- The road to the village was hot and {{dusty}}. | 村へ向かう道は暑くてほこりっぽかった。 | Inside the old shop, {{dusty}} books were piled up to the ceiling. | その古い店の中には、ほこりをかぶった本が天井まで積み上げられていた。
+
+@ duty
+- In a democracy, is it really every citizen's {{duty}} to vote? | 民主主義において、投票は本当にすべての市民の義務なのだろうか。 | Doctors feel a strong sense of {{duty}} to help anyone who is sick. | 医師は病気の人なら誰でも助けるという強い義務感を持っている。
+- Police officers who are off {{duty}} still sometimes help people in trouble. | 非番の警察官でも、困っている人を助けることがある。 | His {{duties}} as class leader include taking attendance every morning. | 学級委員としての彼の仕事には、毎朝出欠をとることが含まれる。
+- Visitors can bring a small amount of alcohol without paying {{duty}}. | 旅行者は少量の酒であれば関税を払わずに持ち込める。 | Because of high import {{duties}}, foreign cars are very expensive there. | 輸入関税が高いため、そこでは外国車がとても高価だ。
+
+@ duty-free
+- Nearly every international airport now has a row of {{duty-free}} shops. | 今ではほぼすべての国際空港に免税店が並んでいる。 | Are goods bought {{duty-free}} really cheaper than in ordinary stores? | 免税で買った品物は本当に普通の店より安いのだろうか。
+
+@ dynasty
+- During the Tang {{dynasty}}, many Japanese monks went to China to study. | 唐の時代には、多くの日本の僧が学ぶために中国へ渡った。 | Under the new {{dynasty}}, trade with foreign countries grew rapidly. | 新しい王朝のもとで、外国との貿易が急速に拡大した。
+
+@ eager
+- After the long winter, farmers were {{eager}} for spring to arrive. | 長い冬の後、農家は春の訪れを待ちわびていた。 | Why are so many companies {{eager}} to hire young engineers? | なぜこれほど多くの企業が若い技術者をしきりに採用したがるのだろうか。
+
+@ eagerness
+- The puppy's {{eagerness}} to play made everyone in the family smile. | 子犬が遊びたくてたまらない様子に、家族みんなが笑顔になった。 | Sometimes {{eagerness}} to succeed can lead people to take dangerous risks. | 成功したいという熱意が、人に危険な賭けをさせることもある。
+
+@ earnest
+- Work on the new stadium began in {{earnest}} last spring. | 新しい競技場の工事は昨年の春に本格的に始まった。 | Despite her {{earnest}} efforts, she could not persuade her parents. | 真剣に努力したにもかかわらず、彼女は両親を説得できなかった。
+
+@ eastern
+- Hokkaido's {{eastern}} coast is famous for its fresh seafood. | 北海道の東海岸は新鮮な海産物で有名だ。 | Interest in {{Eastern}} philosophy grew in Europe during the nineteenth century. | 19 世紀のヨーロッパで東洋哲学への関心が高まった。
+
+@ easygoing
+- Our new homeroom teacher seems {{easygoing}}, but she is strict about homework. | 新しい担任の先生はおおらかに見えるが、宿題には厳しい。 | Living in such an {{easygoing}} town, I never worried about time. | あんなにのんびりした町に住んでいたので、私は時間を気にしたことがなかった。
+
+@ ecological
+- Is it possible to have economic growth without causing {{ecological}} damage? | 生態系に害を与えずに経済成長を遂げることは可能だろうか。 | Our research group studies the {{ecological}} effects of building roads through forests. | 私たちの研究グループは、森林を通る道路の建設が生態系に及ぼす影響を研究している。
+
+@ ecology
+- She decided to study {{ecology}} because she loved observing insects. | 昆虫観察が大好きだったので、彼女は生態学を学ぶことにした。 | When wolves returned to the park, its whole {{ecology}} changed. | オオカミが公園に戻ってくると、その生態系全体が変化した。
+
+@ economic
+- Many people fear that the {{economic}} situation will get worse next year. | 来年は経済状況が悪化するのではないかと多くの人が恐れている。 | For {{economic}} reasons, many young people put off getting married. | 経済的な理由で、多くの若者が結婚を先延ばしにしている。
+
+@ economics
+- {{Economics}} helps us understand why prices rise and fall. | 経済学は物価が上下する理由を理解するのに役立つ。 | Is {{economics}} really a science, like physics or biology? | 経済学は物理学や生物学のように本当に科学なのだろうか。
+
+@ economy
+- When the {{economy}} is strong, it is easier for graduates to find jobs. | 経済が好調なときは、卒業生は就職しやすい。 | Japan's {{economy}} grew rapidly after the Second World War. | 日本の経済は第二次世界大戦後に急成長した。
+- Buying vegetables in bulk is a false {{economy}} if half of them go bad. | 半分が傷んでしまうなら、野菜をまとめ買いするのはかえって節約にならない。 | She wrote with great {{economy}}, never using two words where one would do. | 彼女は言葉を非常に切り詰めて書き、1 語で済むところに 2 語使うことは決してなかった。
+
+@ ecosystem
+- Forests, lakes and coral reefs are all examples of {{ecosystems}}. | 森林、湖、サンゴ礁はいずれも生態系の例だ。 | When a new species is introduced, the local {{ecosystem}} can be badly damaged. | 新しい生物種が持ち込まれると、その土地の生態系が大きく損なわれることがある。
+
+@ ecstasy
+- Winning the gold medal, she jumped up and down in {{ecstasy}}. | 金メダルを取って、彼女は有頂天になって飛び跳ねた。 | Is the {{ecstasy}} of falling in love bound to fade over time? | 恋に落ちたときの有頂天な気持ちは、時がたてば必ず薄れるのだろうか。
+
+@ edge
+- Don't put your glass so close to the {{edge}} of the table. | コップをテーブルの端にそんなに近づけて置いてはいけない。 | Standing on the {{edge}} of the cliff, we looked down at the waves. | 崖のふちに立って、私たちは下の波を見下ろした。
+- With a better design, the company gained an {{edge}} over its rivals. | より優れたデザインで、その会社は競合他社より優位に立った。 | Playing at home usually gives a team a slight {{edge}}. | ホームで試合をすると、たいていそのチームはわずかに有利になる。
+- My mother has been on {{edge}} all day, waiting for news from the hospital. | 母は病院からの知らせを待って、一日中ぴりぴりしている。 | Why do loud noises put some dogs so much on {{edge}}? | なぜ大きな音で一部の犬はあれほど神経質になるのだろうか。
+
+@ edition
+- The latest {{edition}} of the dictionary includes many new words from the internet. | その辞書の最新版にはインターネット発の新語が多く収録されている。 | Is the paperback {{edition}} different from the original hardcover? | ペーパーバック版は元のハードカバー版と内容が違うのですか。
+
+@ educate
+- Children should be {{educated}} about the risks of sharing information online. | 子どもはネット上で情報を共有する危険性について教わるべきだ。 | Museums can {{educate}} visitors about history in ways that textbooks cannot. | 博物館は教科書にはできない方法で来館者に歴史を教えることができる。
+
+@ effective
+- Is punishment really an {{effective}} way to change children's behavior? | 罰は本当に子どもの行動を変える効果的な方法だろうか。 | The new vaccine proved highly {{effective}} against the virus. | 新しいワクチンはそのウイルスに非常に有効であることがわかった。
+- According to the announcement, the tax increase becomes {{effective}} next January. | 発表によると、増税は来年 1 月から実施される。 | {{Effective}} immediately, all students must wear their ID cards on campus. | 即日発効で、全学生は構内で学生証を身につけなければならない。
+
+@ efficiency
+- Improving the energy {{efficiency}} of homes can greatly reduce heating costs. | 住宅のエネルギー効率を高めれば、暖房費を大幅に減らせる。 | Is {{efficiency}} always more important than quality in business? | ビジネスでは効率がいつも品質より重要なのだろうか。
+
+@ election
+- Which party do you think will win the {{election}}? | どの党が選挙に勝つと思いますか。 | Since 2016, eighteen-year-olds in Japan have been able to vote in {{elections}}. | 2016 年以降、日本では 18 歳から選挙で投票できるようになった。
+
+@ electrical
+- You should never touch {{electrical}} appliances with wet hands. | ぬれた手で電化製品に触れてはいけない。 | After the storm, an {{electrical}} engineer came to check the power lines. | 嵐の後、電気技師が電線の点検に来た。
+
+@ electron
+- Electric current is simply a flow of {{electrons}} through a wire. | 電流とは、要するに導線の中を電子が流れることだ。 | Using an {{electron}} microscope, researchers can see objects smaller than a virus. | 電子顕微鏡を使えば、研究者はウイルスより小さなものまで見ることができる。
+
+@ electronic
+- Most tickets are now sold in {{electronic}} form rather than on paper. | 今ではほとんどのチケットが紙ではなく電子形式で販売されている。 | Do {{electronic}} devices in the bedroom really affect the quality of sleep? | 寝室の電子機器は本当に睡眠の質に影響するのだろうか。
+
+@ element
+- In many sports, luck is an important {{element}} of winning. | 多くのスポーツでは、運が勝利の重要な要素だ。 | What {{elements}} make a story memorable for young readers? | どんな要素があると物語は若い読者の記憶に残るのだろうか。
+- Water is made up of two {{elements}}, hydrogen and oxygen. | 水は水素と酸素という 2 つの元素からできている。 | In 2016, a new {{element}} discovered in Japan was named nihonium. | 2016 年、日本で発見された新しい元素がニホニウムと命名された。
+- Every good joke contains an {{element}} of surprise. | よい冗談にはどれも驚きの要素が少し含まれている。 | Isn't there an {{element}} of risk in any new business? | どんな新しい事業にもいくらかの危険は伴うのではないか。
+
+@ embarrass
+- Would it {{embarrass}} you if I sang at your birthday party? | 誕生日パーティーで私が歌ったら、恥ずかしいですか。 | The minister's foolish remarks {{embarrassed}} the whole government. | 大臣の愚かな発言は政府全体を困惑させた。
+
+@ embarrassed
+- Don't be {{embarrassed}} about asking questions in class. | 授業中に質問するのを恥ずかしがってはいけない。 | Too {{embarrassed}} to admit his mistake, he blamed his classmate. | 自分の間違いを認めるのがきまり悪くて、彼は同級生のせいにした。
+
+@ embarrassment
+- To my great {{embarrassment}}, I called my teacher "Mom" in front of the class. | とても恥ずかしいことに、私はクラスのみんなの前で先生を「お母さん」と呼んでしまった。 | Trying to hide his {{embarrassment}}, he laughed loudly at his own mistake. | きまり悪さを隠そうとして、彼は自分の失敗を大声で笑った。
+- Half-empty seats at the opening match were an {{embarrassment}} for the organizers. | 開幕戦の空席の目立つ客席は、主催者にとって恥となった。 | Why do some parents see their children's failures as an {{embarrassment}}? | なぜ子どもの失敗を自分の恥だと考える親がいるのだろうか。
+
+@ emotional
+- Some people become very {{emotional}} when they talk about politics. | 政治の話になると非常に感情的になる人もいる。 | Losing a pet can cause great {{emotional}} pain. | ペットを失うと大きな心の痛みを感じることがある。
+- The film's final scene is so {{emotional}} that many viewers cry. | その映画の最後の場面はとても感動的で、多くの観客が涙を流す。 | At the graduation ceremony, our teacher gave an {{emotional}} farewell speech. | 卒業式で、担任の先生は感動的な別れのスピーチをした。
+
+@ emotionally
+- Many young people feel {{emotionally}} closer to online friends than to classmates. | 多くの若者は、同級生よりもネット上の友人に精神的な近さを感じている。 | Instead of reacting {{emotionally}}, try to think calmly about the problem. | 感情的に反応するのではなく、その問題を冷静に考えてみなさい。
+
+@ emperor
+- In the early years of Meiji, the {{Emperor}} moved from Kyoto to Tokyo. | 明治の初め、天皇は京都から東京に移った。 | Napoleon crowned himself {{emperor}} of France in 1804. | ナポレオンは 1804 年に自らフランス皇帝の位に就いた。
+
+@ emphasis
+- In this course, the {{emphasis}} is on speaking rather than grammar. | この講座では、文法よりも話すことに重点が置かれている。 | Should schools place more {{emphasis}} on creativity than on memorization? | 学校は暗記よりも創造性をもっと重視すべきだろうか。
+
+@ empire
+- When and why did the Roman {{Empire}} finally collapse? | ローマ帝国は最終的にいつ、なぜ滅亡したのですか。 | Mongol armies created the largest land {{empire}} in history. | モンゴル軍は史上最大の陸上帝国を築いた。
+- After his death, the media {{empire}} he had built was split among his children. | 彼の死後、彼が築いたメディア帝国は子どもたちの間で分割された。 | Starting with one noodle shop, she now runs a restaurant {{empire}} across Asia. | 1 軒のラーメン店から始めて、彼女は今やアジア全域にわたるレストラン帝国を経営している。
+
+@ employment
+- After graduating, she found {{employment}} as a translator in Osaka. | 卒業後、彼女は大阪で翻訳者として職を得た。 | Is full {{employment}} a realistic goal for any modern economy? | 完全雇用は現代のどんな経済にとっても現実的な目標だろうか。
+
+@ enclose
+- {{Enclosed}} with the letter was a photo of the whole family. | 手紙には家族全員の写真が同封されていた。 | Did you remember to {{enclose}} a stamped envelope for the reply? | 返信用の切手を貼った封筒を同封するのを忘れませんでしたか。
+- Traditional Japanese houses are often {{enclosed}} by hedges or bamboo fences. | 日本の伝統的な家屋は、生け垣や竹垣で囲まれていることが多い。 | Even today, the ancient town is {{enclosed}} within its medieval walls. | 今日でも、その古い町は中世の城壁に囲まれている。
+
+@ encouragement
+- A few words of {{encouragement}} can make a big difference to a nervous student. | わずかな励ましの言葉が、緊張している生徒には大きな違いを生むことがある。 | Do young children need praise and {{encouragement}} more than correction? | 幼い子どもには、間違いを正されるよりもほめられ励まされることのほうが必要なのだろうか。
+
+@ encouraging
+- It is {{encouraging}} to see so many young people volunteering after the disaster. | 災害の後、これほど多くの若者がボランティアをしているのを見るのは心強い。 | Despite some {{encouraging}} signs, the economy has not fully recovered. | いくつか明るい兆しはあるものの、経済はまだ完全には回復していない。
+
+@ encyclopedia
+- My grandfather has a complete set of the {{encyclopedia}} from the 1970s. | 祖父は 1970 年代の百科事典を全巻そろえて持っている。 | If you need basic facts about a country, an {{encyclopedia}} is a good place to start. | ある国についての基本的な事実が必要なら、百科事典から調べ始めるとよい。
+
+@ endanger
+- Pollution in the bay has {{endangered}} several kinds of fish. | 湾の汚染によって、何種類かの魚が危険にさらされている。 | The giant panda is no longer listed as an {{endangered}} species. | ジャイアントパンダはもはや絶滅危惧種に指定されていない。
+
+@ endless
+- From the top of the hill, the wheat fields seemed {{endless}}. | 丘の上から見ると、小麦畑は果てしなく続いているようだった。 | Why do meetings at my company feel like an {{endless}} waste of time? | なぜ私の会社の会議は終わりのない時間の無駄に感じられるのだろうか。
+
+@ enemy
+- During the war, the two countries were bitter {{enemies}}. | 戦争中、両国は激しく敵対していた。 | Is fear the greatest {{enemy}} of learning a new language? | 恐れこそが新しい言語を学ぶうえで最大の敵なのだろうか。
+
+@ engaged
+- Are your sister and her boyfriend officially {{engaged}} now? | あなたのお姉さんと彼氏はもう正式に婚約しているのですか。 | Having been {{engaged}} for two years, they finally married last spring. | 2 年間婚約していた 2 人は、昨年の春ついに結婚した。
+- Scientists around the world are {{engaged}} in the search for new energy sources. | 世界中の科学者が新しいエネルギー源の探求に携わっている。 | While {{engaged}} in research abroad, she also taught Japanese to local students. | 海外で研究に従事している間、彼女は地元の学生に日本語も教えていた。
+- Every time I called the office, the number was {{engaged}}. | 事務所に電話するたびに話し中だった。 | Sorry, both toilets on this floor are {{engaged}} at the moment. | すみません、この階のトイレは今 2 つとも使用中です。
+
+@ engineering
+- Building bridges across the sea is a great feat of civil {{engineering}}. | 海を越える橋を架けることは、土木工学の偉業だ。 | Why do so few women choose to study {{engineering}} at university? | なぜ大学で工学を学ぶことを選ぶ女性はこれほど少ないのだろうか。
+
+@ enjoyable
+- Learning a language becomes more {{enjoyable}} when you use it with friends. | 言語の学習は、友達と使うとより楽しくなる。 | Was the school trip as {{enjoyable}} as you had hoped? | 修学旅行は期待していたとおり楽しかったですか。
+
+@ enjoyment
+- My grandmother gets great {{enjoyment}} from watching birds in the garden. | 祖母は庭の鳥を眺めることに大きな喜びを感じている。 | For many people, reading is simply for {{enjoyment}}, not for study. | 多くの人にとって、読書は勉強のためではなく単に楽しみのためのものだ。
+
+@ enrich
+- Immigrants have greatly {{enriched}} the culture of many cities. | 移民は多くの都市の文化を大いに豊かにしてきた。 | Adding compost {{enriches}} the soil and helps vegetables grow. | 堆肥を加えると土が肥えて野菜がよく育つ。
+
+@ entertain
+- How can teachers {{entertain}} students and still teach them something useful? | どうすれば教師は生徒を楽しませながら、なおかつ役に立つことを教えられるだろうか。 | Street musicians were {{entertaining}} the crowds outside the station. | 駅前では路上の音楽家たちが人々を楽しませていた。
+- Japanese companies used to spend large amounts on {{entertaining}} clients. | 日本の企業はかつて取引先の接待に多額のお金を使っていた。 | When we visited, our host {{entertained}} us with a wonderful dinner. | 訪ねて行くと、主人はすばらしい夕食で私たちをもてなしてくれた。
+- No serious scientist would {{entertain}} such a strange theory. | まともな科学者なら、そんな奇妙な説を考えてみることすらないだろう。 | She had long {{entertained}} hopes of becoming a professional dancer. | 彼女はずっと前からプロのダンサーになりたいという望みを抱いていた。
+
+@ entertainer
+- Before becoming a politician, he was a popular TV {{entertainer}}. | 政治家になる前、彼は人気のテレビタレントだった。 | Charlie Chaplin was one of the greatest {{entertainers}} of the twentieth century. | チャーリー・チャップリンは 20 世紀で最も偉大な芸人の一人だった。
+
+@ enthusiasm
+- She spoke with such {{enthusiasm}} that everyone wanted to join her club. | 彼女があまりに熱を込めて話したので、誰もが彼女の部に入りたくなった。 | My {{enthusiasm}} for jogging disappeared when winter came. | 冬が来ると、私のジョギング熱は消え失せた。
+
+@ enthusiast
+- A keen jazz {{enthusiast}}, my uncle owns more than two thousand records. | 熱心なジャズファンの叔父は 2000 枚以上のレコードを持っている。 | Every spring, bird-watching {{enthusiasts}} gather at the lake. | 毎年春になると、バードウォッチングの愛好家たちがその湖に集まる。
+
+@ enthusiastic
+- Not all the members were {{enthusiastic}} about the idea of a summer camp. | 部員全員が夏合宿の案に乗り気だったわけではない。 | Why are Japanese high school baseball fans so {{enthusiastic}} every summer? | なぜ日本の高校野球ファンは毎年夏にあれほど熱狂するのだろうか。
+
+@ entire
+- I spent the {{entire}} weekend writing my history report. | 週末をまるごと歴史のレポートを書くのに費やした。 | Did you really read the {{entire}} book in one night? | 本当にその本を一晩で全部読んだのですか。
+
+@ entirely
+- The accident was {{entirely}} my fault, not his. | その事故は彼ではなく、まったく私の過失だった。 | Japan's food supply does not depend {{entirely}} on imports. | 日本の食料供給は輸入に完全に頼っているわけではない。
+
+@ entry
+- {{Entry}} to the museum is free for students under eighteen. | その博物館への入場は 18 歳未満の生徒は無料だ。 | Japan's {{entry}} into the United Nations came in 1956. | 日本の国連加盟は 1956 年に実現した。
+- This year's winning {{entry}} was a short story written by a fifteen-year-old girl. | 最優秀作品は 15 歳の少女が書いた短編小説だった。 | Have you sent in your {{entry}} for the speech contest yet? | スピーチコンテストへの応募はもう済ませましたか。
+- Dictionary {{entries}} usually begin with the pronunciation of the word. | 辞書の項目はふつうその語の発音から始まる。 | Looking through old blog {{entries}}, I was surprised at how much I had changed. | 昔のブログの記事を見返して、自分がいかに変わったかに驚いた。
+
+@ environmental
+- Should companies pay for the {{environmental}} damage they cause? | 企業は自らが引き起こした環境被害の費用を支払うべきだろうか。 | Growing {{environmental}} awareness has led many people to give up plastic bags. | 環境意識の高まりから、多くの人がレジ袋を使わなくなった。
+
+@ environmentalist
+- Rachel Carson is often called the first modern {{environmentalist}}. | レイチェル・カーソンはしばしば最初の現代的な環境保護主義者と呼ばれる。 | Some {{environmentalists}} argue that nuclear power is necessary to fight climate change. | 気候変動と戦うには原子力発電が必要だと主張する環境保護論者もいる。
+
+@ equal
+- One kilometer is {{equal}} to about 0.62 miles. | 1 キロメートルは約 0.62 マイルに等しい。 | Should all students be given an {{equal}} chance to study abroad? | すべての生徒に留学の機会が平等に与えられるべきだろうか。
+- When the crisis came, the young captain proved {{equal}} to the challenge. | 危機が訪れたとき、その若い主将は困難に立ち向かう力があることを示した。 | Few translators are {{equal}} to the job of translating such difficult poetry. | これほど難しい詩を翻訳する力のある翻訳者はほとんどいない。
+
+@ equally
+- Sunlight does not fall {{equally}} on all parts of the Earth. | 日光は地球のすべての場所に等しく降り注ぐわけではない。 | Should housework be shared {{equally}} between husband and wife? | 家事は夫婦で平等に分担すべきだろうか。
+- Practice is necessary; {{equally}}, rest is necessary to avoid injury. | 練習は必要だ。同様に、けがを防ぐには休息も必要だ。 | Speaking is important, and listening is {{equally}} important. | 話すことは大切であり、聞くことも同じくらい大切だ。
+
+@ equipment
+- Climbing Mount Fuji in winter requires special {{equipment}}. | 冬の富士山に登るには特別な装備が必要だ。 | Each piece of {{equipment}} in the lab must be cleaned after use. | 実験室の機器はどれも使用後に掃除しなければならない。
+
+@ era
+- During the Heian {{era}}, Japan saw the birth of great works of literature such as "The Tale of Genji." | 平安時代には『源氏物語』のような偉大な文学作品が生まれた。 | We are living in an {{era}} when almost everyone carries a computer in their pocket. | 私たちはほとんど誰もがポケットにコンピューターを入れて持ち歩く時代に生きている。
+
+@ essence
+- In {{essence}}, the new law gives workers more freedom to choose their hours. | 要するに、新しい法律は労働者に勤務時間を選ぶ自由をより多く与えるものだ。 | What is the {{essence}} of Japanese culture, if there is one? | もしあるとすれば、日本文化の本質とは何だろうか。
+
+@ establishment
+- Since its {{establishment}} in 1950, the company has grown into a global firm. | 1950 年の設立以来、その会社は世界的企業に成長した。 | It took many decades for the {{establishment}} of democracy in the country. | その国で民主主義が確立されるまでには何十年もかかった。
+- Smoking is now banned in all eating {{establishments}} in the city. | 今では市内のすべての飲食店で喫煙が禁止されている。 | Is this {{establishment}} open to the public, or only to members? | この施設は一般に開放されていますか、それとも会員専用ですか。
+- Punk music was a loud protest against the {{Establishment}}. | パンク音楽は体制に対する騒々しい抗議だった。 | Despite attacking the {{Establishment}}, the writer later became part of it. | 体制を攻撃していたにもかかわらず、その作家は後に自らその一員となった。
+
+@ eternal
+- Is {{eternal}} youth something anyone should really want? | 永遠の若さは本当に誰もが望むべきものだろうか。 | Shakespeare's plays deal with {{eternal}} themes such as love and jealousy. | シェイクスピアの劇は愛や嫉妬のような普遍のテーマを扱っている。
+
+@ eternity
+- Waiting for the exam results felt like an {{eternity}}. | 試験の結果を待つ時間は永遠のように長く感じられた。 | Some ancient people believed the soul would live on for all {{eternity}}. | 古代の人々の中には、魂は永遠に生き続けると信じる者もいた。
+
+@ evenly
+- The work was not divided {{evenly}}, so some members had to do much more. | 仕事が均等に分けられなかったので、一部のメンバーがずっと多くこなさなければならなかった。 | Rain fell {{evenly}} across the region throughout the month. | その月は地域全体にむらなく雨が降った。
+
+@ exact
+- Can you tell me the {{exact}} time the train arrives? | 電車が着く正確な時刻を教えてもらえますか。 | My best friend and I bought the {{exact}} same shoes without knowing it. | 親友と私は知らずにまったく同じ靴を買っていた。
+
+@ examination
+- How many hours did you study for the entrance {{examination}}? | 入学試験のために何時間勉強しましたか。 | Candidates who fail the {{examination}} may take it again the following year. | その試験に落ちた受験者は翌年に再受験できる。
+- Everyone over forty should have a medical {{examination}} once a year. | 40 歳を超えたら誰もが年に 1 回健康診断を受けるべきだ。 | After careful {{examination}} of the evidence, the court found him not guilty. | 証拠を慎重に検討した結果、裁判所は彼を無罪とした。
+
+@ examine
+- Scientists {{examined}} the rock samples brought back from the moon. | 科学者たちは月から持ち帰った岩石の試料を調べた。 | In this essay, I will {{examine}} why young people are leaving rural areas. | この小論で、私は若者が農村部を離れる理由を検討する。
+- Every patient is {{examined}} by a nurse before seeing the doctor. | どの患者も医者に診てもらう前に看護師の診察を受ける。 | Should a doctor {{examine}} a child without a parent present? | 医師は親が立ち会っていない状態で子どもを診察してよいのだろうか。
+
+@ examiner
+- During the speaking test, the {{examiners}} took notes on our pronunciation. | スピーキングテストの間、試験官たちは私たちの発音についてメモを取っていた。 | Make your handwriting clear so that the {{examiner}} can read your answers easily. | 採点者が答えを読みやすいように、字ははっきり書きなさい。
+
+@ excellence
+- Every year, an award recognizes {{excellence}} in teaching at the university. | 毎年、その大学での優れた教育をたたえる賞が贈られる。 | Is {{excellence}} the result of talent or of years of practice? | 卓越した能力は才能の産物なのか、それとも長年の鍛錬の産物なのか。
+
+@ excess
+- Doctors warn that an {{excess}} of salt can raise blood pressure. | 医師は塩分のとりすぎが血圧を上げると警告している。 | Temperatures in {{excess}} of 40 degrees were recorded in many cities. | 多くの都市で 40 度を超える気温が記録された。
+- Cut off any {{excess}} fat from the meat before cooking it. | 調理する前に、肉の余分な脂身を切り取りなさい。 | Is there any way to store {{excess}} electricity from solar panels? | 太陽光パネルの余剰電力をためておく方法はあるのだろうか。
+
+@ exchange rate
+- Changes in the {{exchange rate}} can quickly affect the price of imported food. | 為替レートの変化は、輸入食品の価格にすぐに影響しうる。 | Before you change money, compare the {{exchange rates}} at different banks. | 両替をする前に、いくつかの銀行の為替レートを比べなさい。
+
+@ excitedly
+- "We won!" she shouted {{excitedly}} as she ran into the house. | 「勝ったよ！」と彼女は興奮して叫びながら家に駆け込んできた。 | Fans waited {{excitedly}} outside the hotel for a glimpse of the star. | ファンたちはそのスターを一目見ようと、ホテルの外でわくわくしながら待った。
+
+@ excitement
+- The {{excitement}} of moving to a new city soon turned into homesickness. | 新しい町に引っ越すわくわく感は、やがてホームシックに変わった。 | Unable to hide his {{excitement}}, the boy opened the present at once. | わくわくする気持ちを抑えきれず、少年はすぐにプレゼントを開けた。
+
+@ exclusive
+- Only the very rich can afford to live in such an {{exclusive}} neighborhood. | そのような高級住宅街に住めるのは、ごく一部の大金持ちだけだ。 | Why do some clubs remain so {{exclusive}}, refusing new members? | なぜ一部のクラブは新しい会員を拒んで、あれほど閉鎖的なままなのだろうか。
+- One TV channel won {{exclusive}} rights to broadcast the Olympics. | あるテレビ局がオリンピックの独占放送権を獲得した。 | This room is for the {{exclusive}} use of hotel guests. | この部屋はホテルの宿泊客専用だ。
+- The two options are {{exclusive}}: choosing one means giving up the other. | その 2 つの選択肢は両立しない。一方を選べばもう一方をあきらめることになる。 | Being popular and being kind are not mutually {{exclusive}}. | 人気者であることと親切であることは両立しないわけではない。
+
+@ exhausted
+- Running a marathon left him {{exhausted}} but happy. | マラソンを走り終えて、彼は疲れ果てたが幸せだった。 | Why do I always feel {{exhausted}} on Monday mornings? | なぜ月曜の朝はいつもくたくたに疲れているのだろうか。
+- By the third week of the siege, the city's food supply was {{exhausted}}. | 包囲の 3 週目までに、その都市の食料の蓄えは底をついた。 | When the soil becomes {{exhausted}}, farmers must let the land rest. | 土地がやせてしまったら、農家はその土地を休ませなければならない。
+
+@ exit
+- Where is the nearest {{exit}} to the subway? | 地下鉄へ出る一番近い出口はどこですか。 | Keep the emergency {{exits}} clear at all times. | 非常口は常にふさがないようにしておきなさい。
+- After his embarrassing speech, he made a quick {{exit}}. | 恥ずかしいスピーチの後、彼はそそくさと退出した。 | The company's {{exit}} from the Chinese market surprised many investors. | その会社の中国市場からの撤退は多くの投資家を驚かせた。
+
+@ expense
+- Living alone in Tokyo means high {{expenses}} for rent and food. | 東京で一人暮らしをすると、家賃と食費が高くつく。 | Students were sent abroad at the government's {{expense}}. | 学生たちは政府の費用で海外に派遣された。
+- Is economic growth worth it if it comes at the {{expense}} of the environment? | 環境を犠牲にしてまで経済成長する価値はあるのだろうか。 | Some players score goals at the {{expense}} of teamwork. | チームワークを犠牲にして得点しようとする選手もいる。
+
+@ experienced
+- Even {{experienced}} drivers can make mistakes when they are tired. | 経験豊かな運転手でも、疲れているとミスをすることがある。 | We are looking for a teacher who is {{experienced}} in working with small children. | 私たちは幼い子どもと接する経験が豊富な先生を探している。
+
+@ experiment
+- Is it right to use animals in medical {{experiments}}? | 医学の実験に動物を使うのは正しいことだろうか。 | In a famous {{experiment}}, children were given one marshmallow and told to wait. | 有名なある実験で、子どもたちはマシュマロを 1 つ与えられ、待つように言われた。
+- Many teenagers {{experiment}} with different styles before finding their own. | 多くの十代の若者は、自分のスタイルを見つける前にいろいろなスタイルを試してみる。 | For years, the company {{experimented}} with a four-day working week. | 何年もの間、その会社は週 4 日勤務を試験的に行った。
+
+@ exploration
+- The {{exploration}} of the deep sea is more difficult than the exploration of space. | 深海の探査は宇宙の探査よりも難しい。 | Spanish {{exploration}} of the Americas began in the late fifteenth century. | スペインによる南北アメリカの探検は 15 世紀後半に始まった。
+
+@ explosion
+- Windows were broken by a gas {{explosion}} in the apartment building. | マンションでのガス爆発で窓ガラスが割れた。 | After the {{explosion}}, black smoke rose high into the sky. | 爆発の後、黒い煙が空高く立ちのぼった。
+- Over the past century, Africa has experienced a population {{explosion}}. | 過去 1 世紀の間に、アフリカでは人口が爆発的に増加した。 | Why was there such an {{explosion}} in the number of convenience stores in the 1980s? | なぜ 1980 年代にコンビニエンスストアの数があれほど急増したのだろうか。
+
+@ extend
+- We decided to {{extend}} our stay in Kyoto by two more days. | 私たちは京都での滞在をもう 2 日延ばすことにした。 | Plans to {{extend}} the subway line to the airport were approved. | 地下鉄の路線を空港まで延長する計画が承認された。
+- Japan's territory {{extends}} from the tropics to the cold north. | 日本の領土は熱帯から寒冷な北方にまで及ぶ。 | Does the right to free speech {{extend}} to spreading lies? | 言論の自由の権利は、うそを広めることにまで及ぶのだろうか。
+- On behalf of the school, I {{extend}} our thanks to all the volunteers. | 学校を代表して、ボランティアの皆さんに感謝を申し上げます。 | The president {{extended}} an invitation to the foreign leader to visit Tokyo. | 大統領はその外国首脳に東京訪問の招待を伝えた。
+
+@ extensively
+- The topic has been studied {{extensively}} in both Japan and the United States. | そのテーマは日本とアメリカの両方で幅広く研究されている。 | Damaged {{extensively}} by fire, the old temple had to be rebuilt. | 火災で広範囲に損傷したため、その古い寺は再建されなければならなかった。
+
+@ extent
+- Many parents wonder to what {{extent}} they should control their children's smartphone use. | 多くの親は、子どものスマートフォンの使用をどの程度まで管理すべきか悩んでいる。 | His success was due to a large {{extent}} to his mother's support. | 彼の成功は大部分が母親の支えのおかげだった。
+- Satellite photos show the huge {{extent}} of the forest fires. | 衛星写真は森林火災の規模の大きさを示している。 | Only after the war did people learn the full {{extent}} of the destruction. | 戦後になって初めて、人々は破壊の全容を知った。
+
+@ extinct
+- Dinosaurs became {{extinct}} about 66 million years ago. | 恐竜は約 6600 万年前に絶滅した。 | Is it possible to bring an {{extinct}} animal back to life using its DNA? | DNA を使って絶滅した動物をよみがえらせることは可能だろうか。
+- Mount Fuji is not an {{extinct}} volcano; it could erupt again. | 富士山は死火山ではなく、再び噴火する可能性がある。 | Scientists once believed this volcano was {{extinct}}, until it suddenly erupted last year. | 科学者たちはかつて、この火山は活動を停止したと考えていたが、昨年突然噴火した。
+
+@ extraordinary
+- It is {{extraordinary}} that a fifteen-year-old wrote such a mature novel. | 15 歳の子がそんなに成熟した小説を書いたとは驚くべきことだ。 | The scientist made an {{extraordinary}} discovery in his own kitchen. | その科学者は自宅の台所で驚くべき発見をした。
+- Because of the scandal, the company held an {{extraordinary}} general meeting. | スキャンダルを受けて、その会社は臨時株主総会を開いた。 | {{Extraordinary}} measures were taken to protect the city from the flood. | 洪水から町を守るため、特別な措置が講じられた。
+
+@ extreme
+- Is it {{extreme}} to ban cars completely from the city center? | 都心から車を完全に締め出すのは極端だろうか。 | The party lost support because of its {{extreme}} ideas about immigration. | その政党は移民に関する過激な考え方のせいで支持を失った。
+- Penguins can survive {{extreme}} cold in the Antarctic. | ペンギンは南極の極度の寒さでも生きのびることができる。 | The patient was in {{extreme}} pain until the medicine began to work. | 薬が効き始めるまで、患者はひどい痛みに苦しんでいた。
+- The weather here swings between {{extremes}}, from heavy snow to burning heat. | ここの天候は大雪から猛暑まで、両極端の間を揺れ動く。 | Why do some fans go to such {{extremes}} to meet their favorite stars? | なぜ好きなスターに会うためにそこまで極端なことをするファンがいるのだろうか。
+
+@ eyesight
+- My grandmother's {{eyesight}} is so poor that she can no longer read the newspaper. | 祖母は視力がひどく衰えて、もう新聞が読めない。 | Does staring at screens all day really harm children's {{eyesight}}? | 一日中画面を見つめていると、本当に子どもの視力に害があるのだろうか。
+
+@ face to face
+- After years of emails, the two pen pals finally met {{face to face}}. | 何年もメールをやり取りした後、2 人の文通相手はついに直接会った。 | Hiking alone in the woods, she suddenly came {{face to face}} with a bear. | 一人で森を歩いていると、彼女は突然クマと鉢合わせした。
+
+@ face-to-face
+- Some business deals still require a {{face-to-face}} meeting to build trust. | 信頼を築くために、今でも直接顔を合わせての話し合いが必要な商談もある。 | Is {{face-to-face}} communication becoming rarer among teenagers who grew up with smartphones? | スマートフォンとともに育った十代の若者の間で、対面でのコミュニケーションは減ってきているのだろうか。
+
+@ facility
+- Does your school have good {{facilities}} for students with disabilities? | あなたの学校には障害のある生徒のためのよい設備がありますか。 | A new medical {{facility}} is being built near the station. | 駅の近くに新しい医療施設が建設中だ。
+- Most online dictionaries now include a {{facility}} for hearing the pronunciation. | 今ではほとんどのオンライン辞書に発音を聞く機能がついている。 | Using the search {{facility}}, you can find any message in seconds. | 検索機能を使えば、どのメッセージでも数秒で見つけられる。
+
+@ fade
+- Over time, the ink on the old letters has {{faded}} to a pale brown. | 時がたつにつれて、古い手紙のインクは薄い茶色にあせてしまった。 | As the sun set, the light slowly {{faded}} from the sky. | 日が沈むにつれて、空からゆっくりと光が消えていった。
+- Will the popularity of the new game {{fade}} away within a year? | その新しいゲームの人気は 1 年以内に衰えていくだろうか。 | Hopes of finding more survivors are {{fading}} with each passing day. | 日がたつごとに、さらに生存者を見つけられるという希望は薄れつつある。
+
+@ failure
+- Edison is said to have seen each {{failure}} as a step toward success. | エジソンは失敗の一つ一つを成功への一歩とみなしていたと言われる。 | Do you consider yourself a {{failure}} just because you didn't pass one exam? | 試験に一度落ちただけで、自分を失敗者だと思うのですか。
+- {{Failure}} to pay the fee by Friday will mean losing your place on the course. | 金曜日までに料金を支払わない場合は、講座の受講資格を失います。 | The government was criticized for its {{failure}} to act quickly after the earthquake. | 政府は地震の後すぐに行動しなかったことで批判された。
+- A power {{failure}} left the whole city in darkness for three hours. | 停電で市全体が 3 時間暗やみに包まれた。 | Because of an engine {{failure}}, the plane had to return to the airport. | エンジンの故障のため、その飛行機は空港に引き返さなければならなかった。
+
+@ faint
+- Far out at sea, we could see the {{faint}} lights of a fishing boat. | はるか沖合に、漁船のかすかな明かりが見えた。 | I have only a {{faint}} memory of my grandfather, who died when I was three. | 3 歳のときに亡くなった祖父のことは、ぼんやりとしか覚えていない。
+- If you begin to feel {{faint}}, sit down and put your head between your knees. | めまいがし始めたら、座って頭をひざの間に入れなさい。 | Hungry and {{faint}} from the heat, the hikers stopped to rest in the shade. | 空腹と暑さで気が遠くなりそうになり、ハイカーたちは日陰で休んだ。
+- Some people {{faint}} at the sight of blood. | 血を見ると気絶する人もいる。 | When the singer appeared on stage, a girl in the front row {{fainted}}. | その歌手がステージに現れると、最前列の少女が気を失った。
+
+@ faithful
+- Through all the hard times, his wife remained {{faithful}} to him. | 苦しい時期を通じて、彼の妻は彼に誠実であり続けた。 | {{Faithful}} fans have supported the team for more than fifty years. | 忠実なファンが 50 年以上もそのチームを応援し続けてきた。
+- Is it possible for a translation to be both beautiful and {{faithful}}? | 翻訳が美しく、かつ原文に忠実であることは可能だろうか。 | Every detail of the old castle was reproduced in a {{faithful}} copy. | 古い城の細部はすべて忠実な複製で再現された。
+
+@ fake
+- How can we tell {{fake}} news from real news on social media? | ソーシャルメディア上で、偽のニュースと本物のニュースをどう見分ければよいのだろうか。 | The diamond in her ring turned out to be {{fake}}. | 彼女の指輪のダイヤモンドは偽物だとわかった。
+
+@ fallen
+- In autumn, the paths in the park are covered with {{fallen}} leaves. | 秋になると、公園の小道は落ち葉で覆われる。 | Every year the nation remembers its {{fallen}} soldiers on this day. | 毎年この日に、国民は戦死した兵士たちを追悼する。
+
+@ fantasy
+- Living on a tropical island is just a {{fantasy}} for most office workers. | 南の島で暮らすことは、ほとんどの会社員にとって空想にすぎない。 | Is it healthy for teenagers to escape into a world of {{fantasy}}? | 十代の若者が空想の世界に逃げ込むのは健全なことだろうか。
+- "The Lord of the Rings" is one of the best-known works of {{fantasy}}. | 『指輪物語』は最もよく知られたファンタジー作品の一つだ。 | Why are {{fantasy}} films with wizards and monsters so popular worldwide? | なぜ魔法使いや怪物が登場するファンタジー映画は世界中でこれほど人気があるのだろうか。
+
+@ faraway
+- Letters from {{faraway}} friends always make my grandmother happy. | 遠く離れた友人からの手紙は、いつも祖母を喜ばせる。 | Is it really true that light from {{faraway}} stars left them millions of years ago? | 遠い星の光が何百万年も前にそこを出たというのは本当だろうか。
+- Staring out of the train window, the boy had a {{faraway}} expression. | 電車の窓の外を見つめながら、少年はうつろな表情をしていた。 | When I spoke to him, he looked up with {{faraway}} eyes, as if just waking up. | 話しかけると、彼はまるで目が覚めたばかりのような夢見るような目で顔を上げた。
+
+@ farewell
+- At the station, the soldiers said {{farewell}} to their families. | 駅で、兵士たちは家族に別れを告げた。 | In his {{farewell}} speech, the retiring principal thanked every student by name. | 退職する校長は別れのスピーチで、生徒一人一人の名前を挙げて感謝した。
+
+@ farming
+- Organic {{farming}} uses no chemical fertilizers or pesticides. | 有機農業では化学肥料も農薬も使わない。 | Is {{farming}} becoming more attractive to young people who leave the city? | 都会を離れる若者にとって、農業はより魅力的なものになってきているのだろうか。
+
+@ farmland
+- Every year, more {{farmland}} is left unused as farmers grow older. | 農家の高齢化に伴い、毎年より多くの農地が使われないまま放置されている。 | From the plane, we could see green {{farmland}} stretching to the horizon. | 飛行機から、緑の農地が地平線まで広がっているのが見えた。
+
+@ farther
+- How much {{farther}} is it to the top of the mountain? | 山頂まではあとどのくらい遠いのですか。 | The {{farther}} you go from the city, the darker the night sky becomes. | 都会から遠く離れるほど、夜空は暗くなる。
+
+@ farthest
+- Which planet in our solar system lies {{farthest}} from the sun? | 太陽系の惑星で、太陽から最も遠くにあるのはどれですか。 | In the contest, the paper plane that flew {{farthest}} won a prize. | コンテストでは、最も遠くまで飛んだ紙飛行機が賞を取った。
+
+@ fascinate
+- As a child, I was {{fascinated}} by the trains that passed our house. | 子どものころ、私は家の前を通る電車に心を奪われていた。 | What is it about dinosaurs that {{fascinates}} children so much? | 恐竜の何がそれほど子どもたちを魅了するのだろうか。
+
+@ fashionable
+- Short skirts first became {{fashionable}} in London in the 1960s. | 短いスカートは 1960 年代のロンドンで初めて流行した。 | Why do {{fashionable}} clothes go out of style so quickly? | なぜ流行の服はすぐに時代遅れになるのだろうか。
+
+@ fasten
+- Make sure your bicycle is {{fastened}} securely before you leave it at the station. | 駅に自転車を置いていく前に、しっかり固定されているか確かめなさい。 | Because the baby kept opening her coat, her mother {{fastened}} it with a pin. | 赤ちゃんがコートの前をすぐ開けてしまうので、母親はピンで留めた。
+
+@ favorable
+- My first impression of the town was very {{favorable}}. | その町に対する私の第一印象はとても良かった。 | Most voters reacted in a {{favorable}} way to the plan for free school lunches. | 大半の有権者は給食無償化の計画に好意的な反応を示した。
+- Is a weak yen {{favorable}} for Japanese exporters? | 円安は日本の輸出企業にとって有利なのだろうか。 | The rocket launch was delayed until conditions were more {{favorable}}. | ロケットの打ち上げは、条件がより良くなるまで延期された。
+
+@ feast
+- For New Year, my grandmother prepares a {{feast}} of traditional dishes. | 正月には、祖母が伝統料理のごちそうを用意してくれる。 | In ancient times, kings held a {{feast}} to celebrate a victory in battle. | 古代には、王は戦いの勝利を祝って祝宴を開いた。
+- With its colorful costumes, the festival is a {{feast}} for the eyes. | 色鮮やかな衣装で、その祭りは目を楽しませてくれる。 | For music lovers, the summer festival offers a {{feast}} of jazz and classical concerts. | 音楽好きにとって、その夏の音楽祭はジャズとクラシックの演奏会を存分に楽しませてくれる。
+
+@ fellow
+- A friendly old {{fellow}} at the station showed us the way to the temple. | 駅にいた人のよさそうな年配の男性が寺への道を教えてくれた。 | Poor {{fellow}}! He missed the last train and had to walk home. | かわいそうなやつだ！終電を逃して歩いて帰らなければならなかった。
+- As a doctor, she felt a duty to help her {{fellow}} citizens. | 医師として、彼女は同胞の市民を助ける義務を感じていた。 | Talking with {{fellow}} students can help you understand difficult lessons. | 同級生と話すことで、難しい授業の理解が深まることがある。
+
+@ festive
+- With lanterns hanging everywhere, the town looked bright and {{festive}}. | いたるところにちょうちんがつるされ、町は明るく祭りらしい雰囲気だった。 | Many shops stay open late during the {{festive}} season. | 年末年始の祝祭シーズンには、多くの店が遅くまで営業している。
+
+@ fetch
+- Every morning our dog {{fetches}} the newspaper from the gate. | 毎朝、うちの犬は門から新聞を取って来る。 | Would you mind {{fetching}} the children from school today? | 今日、子どもたちを学校まで迎えに行ってもらえませんか。
+- How much do you think this old guitar would {{fetch}} at a second-hand shop? | この古いギターは中古品店でいくらで売れると思いますか。 | Rare stamps can {{fetch}} surprisingly high prices from collectors. | 珍しい切手は収集家に驚くほどの高値で売れることがある。
+
+@ feverishly
+- The night before the deadline, she worked {{feverishly}} on her report. | 締め切りの前夜、彼女は猛烈にレポートに取り組んだ。 | {{Feverishly}} searching through his bag, he realized he had lost his passport. | 必死にかばんの中を探して、彼はパスポートをなくしたことに気づいた。
+
+@ fifth
+- Nearly a {{fifth}} of Japan's population lives in the Tokyo area. | 日本の人口の 5 分の 1 近くが東京圏に住んでいる。 | If one {{fifth}} of the money is spent on rent, how much remains? | そのお金の 5 分の 1 を家賃に使うと、いくら残りますか。
+
+@ film-maker
+- Kurosawa Akira is one of the most influential {{film-makers}} in history. | 黒澤明は史上最も影響力のある映画監督の一人だ。 | Can a {{film-maker}} today make a successful movie with just a smartphone? | 今日の映画製作者は、スマートフォンだけでヒット作を作ることができるだろうか。
+
+@ finance
+- How do small towns {{finance}} the building of new schools? | 小さな町は新しい学校の建設にどうやって資金を工面しているのだろうか。 | Part of the research was {{financed}} by a private company. | その研究の一部は民間企業から資金提供を受けていた。
+- She worked in {{finance}} for ten years before starting her own business. | 彼女は自分の事業を始める前、10 年間金融業界で働いた。 | Is the country's {{finance}} minister responsible for the rise in prices? | その国の財務大臣は物価上昇に責任があるのだろうか。
+
+@ financial
+- Tokyo is one of the world's major {{financial}} centers. | 東京は世界の主要な金融センターの一つだ。 | Because of {{financial}} problems, the family had to sell their house. | 経済的な問題のために、その家族は家を売らなければならなかった。
+
+@ finding
+- According to recent {{findings}}, children who read for pleasure do better at school. | 最近の研究結果によれば、楽しみで読書をする子どもは学校の成績がよい。 | Before publishing their {{findings}}, the researchers repeated the experiment three times. | 研究結果を発表する前に、研究者たちは実験を 3 回繰り返した。
+
+@ firmly
+- Make sure the lid is {{firmly}} closed before you shake the bottle. | びんを振る前に、ふたがしっかり閉まっていることを確かめなさい。 | The old tree is {{firmly}} rooted in the rocky soil. | その老木は岩だらけの土にしっかりと根を張っている。
+- When the boy asked for more money, his father {{firmly}} said no. | 少年がもっとお金をほしがると、父親はきっぱりと断った。 | Is the government {{firmly}} committed to cutting carbon emissions? | 政府は炭素排出の削減に断固として取り組むつもりなのだろうか。
+
+@ first floor
+- Our classroom is on the {{first floor}}, so it is easy to get outside quickly. | 私たちの教室は 1 階にあるので、すぐに外に出られる。 | Visitors from Japan are often confused when a London hotel puts them on the {{first floor}}. | 日本からの訪問客は、ロンドンのホテルで first floor の部屋をあてがわれるとよく戸惑う。
+
+@ first-floor
+- From our {{first-floor}} window in London, we could watch people walking below. | ロンドンで泊まった 2 階の窓から、下を歩く人々を眺めることができた。 | Is a {{first-floor}} room safer than one higher up during a fire? | 火事の際、1 階の部屋は上の階の部屋より安全だろうか。
+
+@ fitness
+- Many office workers join gyms to improve their {{fitness}}. | 多くの会社員は体力を高めるためにジムに通う。 | How can schools encourage {{fitness}} among students who dislike sports? | スポーツが嫌いな生徒の健康づくりを学校はどう促せばよいのだろうか。
+- Before the trip, the club checked each member's {{fitness}} for mountain climbing. | 合宿の前に、部はメンバー一人一人が登山に適しているかを確認した。 | Doubts about the minister's {{fitness}} for office grew after the scandal. | スキャンダルの後、その大臣が職務にふさわしいかどうかへの疑念が強まった。
+
+@ flavor
+- Which ice cream {{flavor}} do you like best, vanilla or green tea? | アイスクリームはどの味が一番好きですか、バニラですか抹茶ですか。 | Cooking vegetables for too long destroys their natural {{flavor}}. | 野菜を長く加熱しすぎると、本来の風味が失われる。
+- Her short stories give a real {{flavor}} of life in postwar Tokyo. | 彼女の短編小説は戦後の東京の暮らしの雰囲気をよく伝えている。 | With its brick buildings and stone streets, the district has a European {{flavor}}. | れんが造りの建物と石畳の通りが並ぶその地区には、ヨーロッパ風の趣がある。
+
+@ flock
+- On the hillside, a shepherd was watching over his {{flock}}. | 丘の斜面で、羊飼いが自分の羊の群れの番をしていた。 | Why do birds fly in {{flocks}} instead of alone? | なぜ鳥は単独ではなく群れで飛ぶのだろうか。
+- Thousands of people {{flocked}} to the stadium to see the famous band. | 有名なバンドを見ようと、何千人もの人が競技場に押し寄せた。 | When cherry blossoms bloom, crowds {{flock}} to parks all over Japan. | 桜が咲くと、日本中の公園に人々が群がる。
+
+@ flow
+- Doctors measured the {{flow}} of blood to the patient's brain. | 医師たちは患者の脳への血流を測定した。 | Is it possible to control the {{flow}} of information on the internet? | インターネット上の情報の流れを制御することは可能だろうか。
+- Tears {{flowed}} down her cheeks as she read the letter. | 手紙を読みながら、彼女のほおを涙が流れた。 | When the snow melts, water {{flowing}} from the mountains fills the rice fields. | 雪が解けると、山から流れてくる水が田んぼを満たす。
+
+@ fluent
+- How long does it take to become {{fluent}} in a foreign language? | 外国語が流ちょうに話せるようになるにはどのくらいかかるのだろうか。 | She gave a {{fluent}} speech in English without looking at her notes. | 彼女はメモを見ずに英語で流ちょうなスピーチをした。
+
+@ fluently
+- Is it necessary to speak English {{fluently}} to work for an international company? | 国際的な企業で働くには、英語を流ちょうに話す必要があるのだろうか。 | Raised in Brazil, my cousin can switch {{fluently}} between Portuguese and Japanese. | ブラジルで育ったいとこは、ポルトガル語と日本語をよどみなく切り替えて話せる。
+
+@ flunk
+- If you don't study, you'll {{flunk}} math again this term. | 勉強しないと、今学期もまた数学を落とすよ。 | Nobody in our class {{flunked}} the final exam this year. | 今年は私たちのクラスで期末試験に落ちた人はいなかった。
+
+@ fold
+- Can you {{fold}} a paper crane without looking at the instructions? | 説明書を見ずに折り鶴を折れますか。 | This bicycle {{folds}} up small enough to carry onto a train. | この自転車は電車に持ち込めるほど小さく折りたためる。
+- {{Folding}} her hands in her lap, the old woman listened quietly. | 両手をひざの上で組んで、その老婦人は静かに耳を傾けた。 | Why do people often {{fold}} their arms when they feel defensive? | 人は身構えているとき、なぜよく腕を組むのだろうか。
+- Many small shops have {{folded}} since the large supermarket opened. | 大型スーパーが開店して以来、多くの小さな店がつぶれた。 | Without new investors, the company could {{fold}} within months. | 新たな出資者がいなければ、その会社は数か月以内に倒産するかもしれない。
+
+@ folk
+- City {{folk}} often don't realize how hard farm work really is. | 都会の人々は農作業が実際どれほど大変か気づかないことが多い。 | In those days, ordinary {{folk}} could not afford to travel. | 当時、庶民には旅行をする余裕などなかった。
+- {{Folk}} songs were passed down by word of mouth for centuries. | 民謡は何世紀にもわたって口伝えで受け継がれてきた。 | The museum has a large collection of Japanese {{folk}} art. | その博物館は日本の民芸品を数多く所蔵している。
+
+@ fond
+- Are you {{fond}} of spicy food, or do you prefer milder dishes? | 辛い食べ物は好きですか、それとも辛くない料理のほうがいいですか。 | Over the years, the teacher grew very {{fond}} of her quiet student. | 年月を経て、その先生は物静かな生徒のことがとても好きになった。
+- She waved a {{fond}} goodbye to her host family at the airport. | 彼女は空港でホストファミリーに愛情を込めて別れの手を振った。 | Looking at old photos brings back {{fond}} memories of my school days. | 古い写真を見ると、学生時代の懐かしい思い出がよみがえる。
+
+@ fondness
+- My grandfather's {{fondness}} for sweets worried his doctor. | 祖父の甘いもの好きは主治医を心配させた。 | Why do so many Japanese people have a {{fondness}} for cats? | なぜこれほど多くの日本人が猫を好むのだろうか。
+
+@ foolish
+- Don't be {{foolish}}; you can't swim across the lake in winter. | ばかなことを言うな。冬に湖を泳いで渡れるはずがない。 | Looking back, I feel {{foolish}} for believing such an obvious lie. | 振り返ると、あんな見え透いたうそを信じた自分が愚かに思える。
+
+@ foot
+- My {{feet}} were sore after walking all day around Kyoto. | 一日中京都を歩き回って、足が痛くなった。 | Is it faster to go by bus or on {{foot}} during rush hour? | ラッシュアワーには、バスで行くのと歩いて行くのとどちらが速いだろうか。
+- Write your name at the {{foot}} of each page. | 各ページの下部に名前を書きなさい。 | From the {{foot}} of the hill, the path climbs steeply to the shrine. | 丘のふもとから、道は神社まで急な上り坂になっている。
+- Planes usually fly at a height of about 35,000 {{feet}}. | 飛行機はふつう高度約 3 万 5000 フィートで飛ぶ。 | In American schools, students often use rulers that are one {{foot}} long. | アメリカの学校では、生徒は長さ 1 フィートの定規をよく使う。
+
+@ forbidden
+- In this hall, using phones during the test is {{forbidden}}. | この会場では、試験中に携帯電話を使うことは禁じられている。 | Why are {{forbidden}} things often the most attractive to young people? | なぜ禁じられたものほど若者にとって魅力的に思えるのだろうか。
+
+@ forecast
+- According to the {{forecast}}, a typhoon will approach Kyushu this weekend. | 予報によると、今週末に台風が九州に接近する。 | Population {{forecasts}} suggest that Japan will have fewer than 100 million people by 2060. | 人口予測によれば、日本の人口は 2060 年までに 1 億人を下回る。
+- Heavy snow is {{forecast}} for the Japan Sea coast tonight. | 今夜は日本海側で大雪が予報されている。 | Can scientists {{forecast}} earthquakes as accurately as they forecast the weather? | 科学者は天気を予報するのと同じくらい正確に地震を予測できるのだろうか。
+
+@ forgive
+- Can you {{forgive}} me for breaking your favorite cup? | お気に入りのカップを割ってしまったことを許してくれますか。 | Some crimes are so terrible that the victims' families can never {{forgive}} them. | 犯罪の中には、被害者の家族が決して許せないほどむごいものもある。
+
+@ formal
+- Japan made a {{formal}} protest to the government of its neighbor. | 日本は隣国の政府に正式に抗議した。 | Has your school received a {{formal}} invitation to the event? | あなたの学校はそのイベントへの正式な招待を受けましたか。
+- In {{formal}} letters, it is better not to use short forms like "don't." | 改まった手紙では、don't のような短縮形は使わないほうがよい。 | Why do some companies still require such {{formal}} clothing in summer? | なぜ一部の会社は夏でもあれほど堅苦しい服装を求めるのだろうか。
+- Children in some countries receive only a few years of {{formal}} schooling. | 国によっては、子どもが学校での教育を数年しか受けられないこともある。 | Is {{formal}} education the only path to a successful career? | 学校での正規の教育だけが職業上の成功への道なのだろうか。
+
+@ formally
+- Has the company {{formally}} apologized to the victims yet? | その会社はもう被害者に正式に謝罪したのですか。 | In 2013, Tokyo was {{formally}} chosen to host the 2020 Olympics. | 2013 年、東京は 2020 年オリンピックの開催地に正式に選ばれた。
+- Why do people speak more {{formally}} on the phone than in person? | なぜ人は対面よりも電話のほうが改まった話し方をするのだろうか。 | Dressed {{formally}} in black suits, the students lined up for the ceremony. | 黒いスーツで正装した学生たちが式典のために整列した。
+
+@ format
+- Many newspapers now publish in both paper and digital {{formats}}. | 今では多くの新聞が紙とデジタルの両方の形式で発行されている。 | Is this file in a {{format}} that my computer can open? | このファイルは私のコンピューターで開ける形式ですか。
+- Before using the new memory card, you have to {{format}} it. | 新しいメモリーカードを使う前に、初期化しなければならない。 | When the document was {{formatted}} again, all the tables moved out of place. | その文書の体裁を整え直したら、表がすべてずれてしまった。
+
+@ former
+- My {{former}} teacher now runs a small café in Kobe. | 私のかつての先生は今、神戸で小さな喫茶店を営んでいる。 | Is it fair for a {{former}} athlete to criticize today's players so harshly? | 元選手が今の選手をあれほど厳しく批判するのは公平だろうか。
+- Between living in the city and the country, most young people choose the {{former}}. | 都会暮らしと田舎暮らしのうち、たいていの若者は前者を選ぶ。 | Both cats and dogs make good pets, but the {{former}} need less attention. | 猫も犬もよいペットになるが、前者のほうが手がかからない。
+
+@ formula
+- Can you remember the {{formula}} for the area of a circle? | 円の面積を求める公式を覚えていますか。 | Using a simple {{formula}}, you can convert Fahrenheit to Celsius. | 簡単な式を使えば、華氏を摂氏に換算できる。
+- Is there a {{formula}} for writing a best-selling novel? | ベストセラー小説を書くための方式などあるのだろうか。 | Hard work and good luck: that was his {{formula}} for success. | 努力と幸運、それが彼の成功の秘訣だった。
+
+@ forth
+- Children were running back and {{forth}} between the classrooms. | 子どもたちは教室と教室の間を行ったり来たりして走っていた。 | Emails went back and {{forth}} for weeks before they agreed on a date. | 日程が決まるまで、何週間もメールのやり取りが続いた。
+- In spring, the old tree brings {{forth}} beautiful white flowers. | 春になると、その老木は美しい白い花を咲かせる。 | Columbus set {{forth}} from Spain in 1492 with three ships. | コロンブスは 1492 年に 3 隻の船でスペインから出発した。
+
+@ fortnight
+- Exams start in a {{fortnight}}, so I need to begin revising now. | 試験は 2 週間後に始まるので、今から復習を始めなければならない。 | Is a {{fortnight}} long enough to see the main sights of Britain? | 英国の主な名所を見るのに 2 週間で十分だろうか。
+
+@ fortunate
+- It was {{fortunate}} that nobody was in the building when it collapsed. | 建物が倒壊したときに誰もいなかったのは幸運だった。 | Not everyone is as {{fortunate}} as you are to have such supportive parents. | 誰もがあなたのように、それほど支えてくれる両親に恵まれているわけではない。
+
+@ foundation
+- Cracks appeared in the {{foundations}} of the house after the earthquake. | 地震の後、その家の土台にひびが入った。 | Is there any scientific {{foundation}} for the idea that blood type affects personality? | 血液型が性格に影響するという考えに、科学的な根拠はあるのだろうか。
+- Many universities receive money from private {{foundations}} for research. | 多くの大学は研究のために民間の財団から資金を受けている。 | After his death, his fortune was used to set up a {{foundation}} for cancer research. | 彼の死後、その財産はがん研究のための基金の設立にあてられた。
+- Since the {{foundation}} of the school in 1875, it has educated over 50,000 students. | 1875 年の創立以来、その学校は 5 万人以上の生徒を教育してきた。 | Historians disagree about the exact date of Rome's {{foundation}}. | ローマ建国の正確な年については歴史家の間で意見が分かれている。
+
+@ fountain
+- Tourists throw coins into the famous {{fountain}} in Rome and make a wish. | 観光客はローマの有名な噴水に硬貨を投げ入れて願い事をする。 | On hot days, a drinking {{fountain}} in the park is a welcome sight. | 暑い日には、公園の水飲み場がありがたい。
+
+@ fragment
+- Only a {{fragment}} of the ancient poem has survived. | その古代の詩は断片しか残っていない。 | Stepping on a {{fragment}} of broken glass, she cut her foot. | 割れたガラスの破片を踏んで、彼女は足を切った。
+
+@ freely
+- Birds fly {{freely}} in and out of the open barn. | 鳥たちは開け放しの納屋を自由に出入りしている。 | Is information on the internet really {{freely}} available to everyone? | インターネット上の情報は本当に誰でも自由に手に入れられるのだろうか。
+- Even the scientists {{freely}} admit that they do not fully understand the results. | 科学者たち自身でさえ、その結果を完全には理解していないと率直に認めている。 | I'll {{freely}} confess that I was wrong about her. | 彼女のことを誤解していたと、私は率直に認めます。
+
+@ freezing
+- Why is the classroom always {{freezing}} in the morning? | なぜ朝の教室はいつも凍えるほど寒いのだろうか。 | Swimming in the {{freezing}} water of the lake, he soon lost feeling in his legs. | 湖の凍るように冷たい水の中を泳いでいるうちに、彼はすぐに脚の感覚がなくなった。
+
+@ frequency
+- The {{frequency}} of earthquakes in the area has increased since last year. | 昨年以来、その地域の地震の頻度は増加している。 | How does the {{frequency}} of exercise affect our health? | 運動の頻度は私たちの健康にどう影響するのだろうか。
+- Each radio station broadcasts on a different {{frequency}}. | ラジオ局はそれぞれ異なる周波数で放送している。 | Eastern and western Japan use electricity at different {{frequencies}}. | 東日本と西日本では電気の周波数が異なる。
+
+@ frequent
+- My grandfather is a {{frequent}} visitor to the local library. | 祖父は地元の図書館によく通っている。 | Why are there such {{frequent}} power cuts in the region this summer? | なぜこの夏、その地域ではこれほど頻繁に停電が起きるのだろうか。
+
+@ frequently
+- {{Frequently}} asked questions are listed on the school's website. | よくある質問は学校のウェブサイトに掲載されている。 | How {{frequently}} do you check your phone during the day? | 日中どれくらい頻繁に携帯電話を確認しますか。
+
+@ freshman
+- Most {{freshmen}} feel a little lost during their first week of college. | 大学 1 年生の大半は最初の週、少し途方に暮れる。 | When my sister was a high school {{freshman}}, she joined the drama club. | 姉は高校 1 年生のとき演劇部に入った。
+
+@ friendliness
+- What I remember most about Okinawa is the {{friendliness}} of its people. | 沖縄で一番印象に残っているのは、そこに住む人々の親しみやすさだ。 | Despite his {{friendliness}}, many students found the new teacher hard to talk to. | 新しい先生は感じがよかったが、多くの生徒は話しかけにくいと感じた。
+
+@ fright
+- The horse took {{fright}} at the loud noise and ran away. | 大きな音に驚いて、馬は逃げ出した。 | Shaking with {{fright}}, the little boy hid under the table during the storm. | 嵐の間、その幼い少年は恐怖に震えながらテーブルの下に隠れた。
+
+@ frost
+- Cover the young plants at night to protect them from {{frost}}. | 霜から守るために、夜は苗に覆いをかけなさい。 | When I woke up, the car windows were white with {{frost}}. | 目が覚めると、車の窓が霜で真っ白になっていた。
+
+@ frozen
+- How long can {{frozen}} food be kept safely in the freezer? | 冷凍食品は冷凍庫でどれくらいの間安全に保存できるのだろうか。 | Because the pipes were {{frozen}}, we had no water all morning. | 水道管が凍ってしまったので、午前中ずっと水が出なかった。
+- When the teacher called her name, she was {{frozen}} and could not speak. | 先生に名前を呼ばれたとき、彼女は固まって声が出なかった。 | Why do some animals stay {{frozen}} when they sense danger? | なぜ一部の動物は危険を察知すると身動きせずにじっとしているのだろうか。
+
+@ frustrated
+- Feeling {{frustrated}}, he deleted the whole essay and started again. | いらいらして、彼は作文を全部消して書き直した。 | Why do young voters often feel {{frustrated}} with politics? | なぜ若い有権者はしばしば政治に不満を感じるのだろうか。
+
+@ frustration
+- Learning a new language involves a lot of {{frustration}} at first. | 新しい言語を学ぶとき、最初は多くのもどかしさを伴う。 | Public {{frustration}} with the slow recovery grew month by month. | 復興の遅れに対する国民のいらだちは月を追って高まった。
+
+@ fuel
+- The car ran out of {{fuel}} on the mountain road. | 山道で車の燃料が切れた。 | Is hydrogen really the clean {{fuel}} of the future? | 水素は本当に未来のクリーンな燃料なのだろうか。
+- Social media can {{fuel}} rumors faster than ever before. | ソーシャルメディアはかつてないほど速くうわさを広める。 | {{Fueled}} by cheap loans, house prices rose sharply. | 安い融資にあおられて、住宅価格は急騰した。
+
+@ full-time
+- Is it possible to be a {{full-time}} student and work part-time as well? | 全日制の学生でありながらアルバイトもすることは可能だろうか。 | Raising three children is a {{full-time}} job in itself. | 3 人の子どもを育てること自体が常勤の仕事のようなものだ。
+
+@ fund
+- This year our club is short of {{funds}} for new equipment. | 今年、私たちの部は新しい用具を買う資金が不足している。 | A special {{fund}} was set up to help families who lost their homes in the flood. | 洪水で家を失った家族を支援するために特別基金が設けられた。
+- Should the government {{fund}} research that has no obvious practical use? | 政府は明らかな実用性のない研究に資金を出すべきだろうか。 | Many local festivals are {{funded}} partly by donations from shops. | 多くの地元の祭りは、商店からの寄付で一部の資金がまかなわれている。
+
+@ funeral
+- In Japan, guests usually wear black to a {{funeral}}. | 日本では、葬儀の参列者はふつう黒い服を着る。 | Why are {{funerals}} becoming smaller and simpler these days? | なぜ近ごろ葬儀は小規模で簡素なものになってきているのだろうか。
+
+@ fur
+- Arctic foxes have thick white {{fur}} that keeps them warm in winter. | ホッキョクギツネは冬に体を温かく保つ厚い白い毛に覆われている。 | Is wearing {{fur}} ever acceptable in the twenty-first century? | 21 世紀に毛皮を身につけることが許される場合などあるのだろうか。
+
+@ furnish
+- How much would it cost to {{furnish}} a small apartment from scratch? | 小さなアパートに一から家具をそろえるといくらかかるだろうか。 | Many students prefer {{furnished}} rooms because they don't have to buy beds. | 多くの学生は、ベッドを買わなくて済むので家具付きの部屋を好む。
+- All applicants must {{furnish}} proof of their current address. | 応募者は全員、現住所を証明するものを提出しなければならない。 | Can you {{furnish}} us with any evidence that the product is safe? | その製品が安全だという証拠を何か提示してもらえますか。
+
+@ furthermore
+- Building the new road will reduce traffic jams; {{furthermore}}, it will create jobs. | 新しい道路を建設すれば渋滞が減るだろう。さらに、雇用も生まれるだろう。 | Our hotel was far from the station and, {{furthermore}}, very expensive. | 私たちのホテルは駅から遠く、その上とても高かった。
+
+@ furthest
+- Of all the early explorers, he traveled {{furthest}} into the Arctic. | 初期の探検家の中で、彼が北極圏の最も奥深くまで旅した。 | Who can throw the ball {{furthest}}, you or your brother? | ボールを一番遠くまで投げられるのは、あなたとお兄さんのどちらですか。
+
+@ fuss
+- Why do people make such a {{fuss}} about celebrities' private lives? | なぜ人々は有名人の私生活についてあれほど大騒ぎするのだろうか。 | Despite all the {{fuss}}, the new phone was not very different from the old one. | 大騒ぎされたわりに、その新しい携帯電話は旧機種とあまり変わらなかった。
+
+@ gain
+- After years of struggle, India {{gained}} independence from Britain in 1947. | 長年の闘争の末、インドは 1947 年にイギリスから独立を勝ち取った。 | What exactly do we {{gain}} by studying ancient history? | 古代史を学ぶことで、私たちはいったい何を得るのだろうか。
+- As the train {{gained}} speed, the houses outside became a blur. | 列車が速度を上げると、外の家々がぼやけて見えた。 | Is it true that people tend to {{gain}} weight in winter? | 人は冬に体重が増えがちだというのは本当だろうか。
+- Weight {{gain}} is a common side effect of this medicine. | 体重増加はこの薬のよくある副作用だ。 | Any short-term {{gain}} from the policy will be outweighed by long-term costs. | その政策から短期的に得られる利益は、長期的な損失によって打ち消されるだろう。
+
+@ gall
+- Can you believe she had the {{gall}} to blame me for her own mistake? | 彼女が自分の失敗を私のせいにするなんて、そのずうずうしさが信じられますか。 | Only a politician with real {{gall}} would promise lower taxes and more spending at once. | 減税と歳出拡大を同時に約束するなんて、よほど厚かましい政治家でなければできない。
+
+@ gap
+- Sunlight came in through a {{gap}} in the curtains. | カーテンのすき間から日の光が差し込んだ。 | Mind the {{gap}} between the train and the platform. | 電車とホームの間のすき間にご注意ください。
+- Is the {{gap}} between the generations growing wider in the digital age? | デジタル時代に世代間の隔たりは広がっているのだろうか。 | Women still earn less than men, although the pay {{gap}} is slowly closing. | 女性は今も男性より収入が少ないが、賃金格差は徐々に縮まっている。
+- After a {{gap}} of ten years, she returned to teaching. | 10 年の空白期間を経て、彼女は教職に復帰した。 | The new museum fills a {{gap}} in the city's cultural life. | 新しい博物館は市の文化生活に欠けていたものを補っている。
+
+@ garment
+- Ancient Romans wore a loose {{garment}} called a toga. | 古代ローマ人はトーガと呼ばれるゆったりした衣服を身につけていた。 | Many workers in the {{garment}} industry earn very low wages. | 衣料産業の労働者の多くは非常に低い賃金しか得ていない。
+
+@ gay
+- In 2001, the Netherlands became the first country to allow {{gay}} couples to marry. | 2001 年、オランダは同性カップルの結婚を認めた最初の国となった。 | Should {{gay}} people have exactly the same legal rights as everyone else? | 同性愛者はほかの誰ともまったく同じ法的権利を持つべきだろうか。
+- In old novels, young ladies often wore {{gay}} dresses to the dance. | 昔の小説では、若い女性たちがよく華やかなドレスを着て舞踏会に出かける。 | Despite her troubles, she sang a {{gay}} little tune as she worked. | 悩みを抱えていたが、彼女は働きながら陽気な小唄を口ずさんだ。
+
+@ general
+- In {{general}}, people in this region are friendly to visitors. | 一般に、この地方の人々は訪問者に親切だ。 | There is {{general}} agreement that the old bridge must be replaced. | 古い橋を架け替えなければならないことは大方の意見が一致している。
+- Before reading in detail, try to get a {{general}} picture of the text. | 詳しく読む前に、文章の大まかな全体像をつかむようにしなさい。 | Speaking in {{general}} terms, the plan seems reasonable. | 大まかに言えば、その計画は妥当に思える。
+- Napoleon was one of the greatest {{generals}} in history. | ナポレオンは史上最も偉大な将軍の一人だった。 | After the war, the {{general}} became president of the country. | 戦後、その将軍はその国の大統領になった。
+
+@ generally
+- Women {{generally}} live longer than men in Japan. | 日本では一般に女性は男性より長生きする。 | His novels are {{generally}} regarded as the best of his generation. | 彼の小説は同世代の作品で最高のものと広く見なされている。
+- On weekdays the train is {{generally}} crowded until about nine. | 平日は、その電車はたいてい 9 時ごろまで混んでいる。 | {{Generally}}, I finish my homework before dinner on school days. | 学校のある日は、普段夕食前に宿題を終わらせる。
+
+@ generous
+- My grandparents are always {{generous}} with their time and money. | 祖父母はいつも時間もお金も惜しまず与えてくれる。 | Thanks to a {{generous}} donation, the library was able to buy new computers. | 気前のよい寄付のおかげで、図書館は新しいコンピューターを購入できた。
+- Students are given a {{generous}} amount of time to finish the test. | 生徒にはテストを終えるのに十分な時間が与えられる。 | Each dish comes with a {{generous}} helping of fresh vegetables. | どの料理にも新鮮な野菜がたっぷり添えられている。
+
+@ genetic
+- Scientists have found a {{genetic}} link between the two diseases. | 科学者たちは 2 つの病気の間に遺伝的なつながりを見つけた。 | Is it right to use {{genetic}} information to choose a baby's features? | 赤ちゃんの特徴を選ぶのに遺伝情報を使うのは正しいことだろうか。
+
+@ genetically
+- Brothers and sisters are {{genetically}} more similar than cousins. | きょうだいはいとこ同士よりも遺伝的に似ている。 | {{Genetically}}, humans and chimpanzees are surprisingly close to each other. | 遺伝子的には、人間とチンパンジーは互いに驚くほど近い。
+
+@ genetics
+- My sister wants to study {{genetics}} at university and become a researcher. | 姉は大学で遺伝学を学んで研究者になりたいと思っている。 | Is height decided mainly by {{genetics}} or by diet? | 身長は主に遺伝で決まるのか、それとも食生活で決まるのか。
+
+@ geographical
+- Because of {{geographical}} barriers, the two villages developed very different dialects. | 地理的な障壁のために、その 2 つの村ではまったく異なる方言が発達した。 | Is {{geographical}} knowledge still useful when everyone has maps on their phones? | 誰もが携帯電話に地図を持っている今でも、地理の知識は役に立つのだろうか。
+
+@ geography
+- In {{geography}} class, we learned how rivers shape the land. | 地理の授業で、川がどのように土地を形づくるかを学んだ。 | Why did the {{geography}} of Japan lead to so many small local cultures? | なぜ日本の地勢は、これほど多くの小さな地域文化を生んだのだろうか。
+
+@ geology
+- The {{geology}} of the area makes it rich in hot springs. | その地域の地質のおかげで、そこには温泉が豊富にある。 | Why should students of {{geology}} study ancient volcanoes? | なぜ地質学を学ぶ学生は古代の火山を研究すべきなのだろうか。
+
+@ gesture
+- Unable to speak the language, he used {{gestures}} to ask for directions. | その言葉が話せなかったので、彼は身ぶりで道を尋ねた。 | With a wave of her hand, a simple {{gesture}}, she told us to sit down. | 手を振るという単純な身ぶりで、彼女は私たちに座るよう促した。
+- Sending flowers to the hospital was a kind {{gesture}}. | 病院に花を贈ったのは心のこもった気遣いだった。 | Is returning stolen art a meaningful {{gesture}} of friendship between nations? | 盗まれた美術品を返還することは、国家間の友好の意味のあるしるしなのだろうか。
+
+@ giant
+- Have you ever seen the {{giant}} statue of Buddha in Nara? | 奈良の巨大な大仏を見たことがありますか。 | Scientists discovered a {{giant}} squid more than ten meters long. | 科学者たちは体長 10 メートルを超える巨大なイカを発見した。
+- Is it fair that internet {{giants}} pay so little tax? | インターネットの巨大企業がほとんど税金を払わないのは公平だろうか。 | Shakespeare is widely regarded as a {{giant}} of English literature. | シェイクスピアは英文学の巨人と広く見なされている。
+
+@ gifted
+- Even {{gifted}} musicians need hours of practice every day. | 才能のある音楽家でも毎日何時間もの練習が必要だ。 | Is it better for a {{gifted}} child to skip a grade at school? | 才能のある子どもは飛び級したほうがよいのだろうか。
+
+@ giggle
+- When the girls got the {{giggles}}, they couldn't stop laughing. | 少女たちはくすくす笑い出すと、笑いが止まらなくなった。 | With a nervous {{giggle}}, she admitted that she had forgotten his name. | 照れたようにくすくす笑いながら、彼女は彼の名前を忘れたことを認めた。
+
+@ glance
+- Why do people {{glance}} at their phones so often during conversations? | なぜ人は会話中にあれほど頻繁に携帯電話にちらっと目をやるのだろうか。 | {{Glancing}} over his shoulder, he saw that someone was following him. | 肩越しにちらりと振り返ると、誰かが後をつけてくるのが見えた。
+- One {{glance}} at the sky told us that it was going to rain. | 空をちらっと見ただけで雨になりそうだとわかった。 | The chart shows at a {{glance}} how the population has changed. | そのグラフを見れば人口の変化が一目でわかる。
+
+@ glide
+- With one smooth {{glide}}, the skater crossed the whole rink. | ひと滑りで、そのスケーターはリンク全体を横切った。 | Thanks to its gentle {{glide}}, the paper plane flew right across the classroom. | ゆるやかに滑空して、その紙飛行機は教室の端から端まで飛んだ。
+- How do flying squirrels {{glide}} from tree to tree? | モモンガはどうやって木から木へと滑空するのだろうか。 | The dancers seemed to {{glide}} across the stage without touching the floor. | ダンサーたちは床に触れずに舞台の上を滑るように動いているように見えた。
+
+@ glimpse
+- Crowds waited for hours to catch a {{glimpse}} of the new princess. | 新しい王女を一目見ようと、群衆は何時間も待った。 | Through the trees, I had a brief {{glimpse}} of the lake. | 木々の間から、湖がちらりと見えた。
+- Living with a host family gave me a {{glimpse}} into everyday life in Canada. | ホームステイをして、カナダの日常生活を垣間見ることができた。 | Is the exhibition a {{glimpse}} of what cities will look like in the future? | その展示は未来の都市の姿の一端を見せてくれるものなのだろうか。
+
+@ glint
+- I saw the {{glint}} of a knife in the darkness. | 暗やみの中でナイフがきらりと光るのが見えた。 | When she talked about her new project, a {{glint}} appeared in her eyes. | 新しい計画について話すとき、彼女の目は輝いた。
+
+@ glorious
+- Is it right to describe the country's colonial history as {{glorious}}? | その国の植民地の歴史を輝かしいものと表現するのは正しいだろうか。 | Fans still talk about the team's {{glorious}} victory in 1985. | ファンは今でも 1985 年のチームの栄光ある勝利を語り草にしている。
+- From the top of the mountain, the view was simply {{glorious}}. | 山頂からの眺めはただただすばらしかった。 | What a {{glorious}} morning for a walk by the sea! | 海辺を散歩するにはなんとすばらしい朝だろう。
+
+@ glory
+- Is sport about personal {{glory}} or about the team? | スポーツは個人の栄光のためのものなのか、それともチームのためのものなのか。 | In his final match, the old champion had one last moment of {{glory}}. | 最後の試合で、その老チャンピオンは最後の栄光の瞬間を味わった。
+- Visitors come from all over the world to see the cherry blossoms in their full {{glory}}. | 満開の桜の美しさを見ようと、世界中から観光客がやって来る。 | Restored to its former {{glory}}, the old theater opened again last year. | かつての壮麗さを取り戻したその古い劇場は、昨年再開した。
+
+@ goddess
+- For the ancient Greeks, Athena was the {{goddess}} of wisdom. | 古代ギリシャ人にとって、アテナは知恵をつかさどる女神だった。 | Why were so many ancient {{goddesses}} linked with farming and harvests? | なぜ古代の女神の多くが農業や収穫と結びついていたのだろうか。
+
+@ goods
+- Most of the {{goods}} sold in this market are made locally. | この市場で売られている品物のほとんどは地元で作られたものだ。 | Should a tax be placed on imported {{goods}} to protect local farmers? | 地元の農家を守るために、輸入品に税を課すべきだろうか。
+
+@ gorgeous
+- What a {{gorgeous}} dress! Where did you buy it? | なんて素敵なドレスなの！どこで買ったの？ | Thanks to the {{gorgeous}} weather, the festival drew a record crowd. | 見事な好天のおかげで、祭りには過去最多の人が集まった。
+
+@ gossip
+- Is it possible to stop {{gossip}} from spreading in a small town? | 小さな町でうわさ話が広まるのを止めることはできるだろうか。 | According to office {{gossip}}, the manager is going to quit. | 社内のうわさによれば、部長が辞めるらしい。
+- Neighbors {{gossiped}} about the strange man who lived alone in the big house. | 近所の人たちは、大きな家に一人で住む風変わりな男のうわさをした。 | Why do people enjoy {{gossiping}} about celebrities they have never met? | なぜ人は会ったこともない有名人のうわさ話を楽しむのだろうか。
+
+@ govern
+- How should a country with so many languages be {{governed}}? | これほど多くの言語がある国はどのように統治されるべきだろうか。 | For centuries, the Tokugawa family {{governed}} Japan from Edo. | 何世紀にもわたり、徳川家は江戸から日本を治めた。
+- Strict rules {{govern}} what can be said in advertisements for medicine. | 医薬品の広告で言ってよいことは厳しい規則によって定められている。 | Should our choices be {{governed}} by reason or by emotion? | 私たちの選択は理性によって決められるべきか、それとも感情によって決められるべきか。
+
+@ governor
+- Each American state is led by an elected {{governor}}. | アメリカの各州は選挙で選ばれた知事によって率いられている。 | In 1997, the last British {{governor}} of Hong Kong left the city. | 1997 年、イギリス最後の香港総督がその地を去った。
+
+@ grab
+- {{Grabbing}} the rope, the boy pulled himself out of the water. | ロープをつかんで、少年は水の中から体を引き上げた。 | Why do young children {{grab}} toys from each other? | なぜ幼い子どもはお互いのおもちゃを奪い合うのだろうか。
+- I'll {{grab}} a few hours of sleep before my night shift. | 夜勤の前に数時間眠っておこう。 | When the chance to study in London came, she {{grabbed}} it. | ロンドンで学ぶ機会が来ると、彼女はそれに飛びついた。
+- Bright colors are used on packages to {{grab}} shoppers' attention. | 買い物客の注意を引くために、商品の包装には鮮やかな色が使われている。 | Did anything in the news {{grab}} your interest this week? | 今週のニュースで何か興味を引かれたものはありましたか。
