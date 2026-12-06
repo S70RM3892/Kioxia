@@ -1765,3 +1765,74 @@ h3 {
   width: 15px;
   height: 15px;
 }
+
+/* ---- 仕上げ 2: 回答方式・テスト・編集・取込 ---- */
+/* 自己判定: 答えたあとは無効になったボタンを畳み、詳細に場所を譲る */
+.self-buttons:has(.btn:disabled) {
+  display: none;
+}
+.self-forgot {
+  border-color: var(--border-strong);
+}
+/* 編集画面の保存バー: タブバーに接して置き、下から本文が透けないようにする */
+.sticky-actions {
+  bottom: calc(60px + env(safe-area-inset-bottom));
+  margin-inline: -1rem;
+  padding: 0.6rem 1rem;
+  border-top: 1px solid var(--border);
+  z-index: 5;
+}
+.sense-form {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 0.7rem 0.9rem 0.9rem;
+}
+.sense-form .input {
+  background: var(--bg);
+}
+/* テストの入口 */
+.test-home {
+  gap: 1rem;
+}
+.test-kind {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem;
+  gap: 0.5rem;
+}
+.test-kind p {
+  margin: 0;
+}
+.test-result .stat-num {
+  font-size: 3rem;
+}
+/* 取込 */
+.file-btn {
+  border-style: dashed;
+  border-color: var(--border-strong);
+  min-height: 56px;
+}
+textarea.input.mono {
+  min-height: 9rem;
+  line-height: 1.5;
+}
+.preview-list > li {
+  padding: 0.6rem 0;
+}
+/* はじめに */
+.onboarding-body ul,
+.onboarding-body ol {
+  padding-left: 1.2rem;
+  line-height: 1.7;
+}
+.onboarding-body li::marker {
+  color: var(--accent);
+}
+/* 仕分け */
+.triage-card .prompt-word {
+  font-size: 2.6rem;
+}
+.tabbar {
+  background: color-mix(in srgb, var(--bg) 95%, transparent);
+}
