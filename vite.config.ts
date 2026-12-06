@@ -8,7 +8,7 @@ const BASE = '/Kioxia/';
 export default defineConfig({
   base: BASE,
   // 組み込み単語データのチャンク（遅延読み込み・初回投入時だけ使う）は大きいので警告の閾値を上げる
-  build: { chunkSizeWarningLimit: 4000 },
+  build: { chunkSizeWarningLimit: 6000 },
   plugins: [
     react(),
     VitePWA({

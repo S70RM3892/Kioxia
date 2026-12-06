@@ -220,6 +220,13 @@ export const IRREGULAR: Record<string, string[]> = {
   foot: ['feet'],
   housewife: ['housewives'],
   phenomenon: ['phenomena'],
+  criterion: ['criteria'],
+  analysis: ['analyses'],
+  calf: ['calves'],
+  nucleus: ['nuclei'],
+  craftsman: ['craftsmen'],
+  // 「used to」の疑問・否定（Did you use to ...?）
+  used: ['use'],
   freshman: ['freshmen'],
   loaf: ['loaves'],
   dive: ['dove', 'dived'],
