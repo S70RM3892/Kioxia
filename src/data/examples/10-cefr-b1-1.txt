@@ -166,7 +166,7 @@
 
 @ aim
 - She moved to Tokyo with the {{aim}} of becoming a professional dancer. | プロのダンサーになることを目指して、彼女は東京に移った。 | Our {{aim}} is not to win every game but to enjoy playing together. | 私たちの目的は、すべての試合に勝つことではなく、一緒にプレーを楽しむことだ。
-- Japan {{aims}} to cut its carbon emissions by half by 2030. | 日本は 2030 年までに二酸化炭素の排出量を半減させることを目指している。 | He {{aimed}} the camera at the bird and waited for it to take off. | 彼は鳥にカメラを向け、飛び立つのを待った。
+- Japan {{aims}} to cut its greenhouse gas emissions by 46 percent from 2013 levels by 2030. | 日本は 2030 年までに温室効果ガスの排出量を 2013 年比で 46％減らすことを目指している。 | He {{aimed}} the camera at the bird and waited for it to take off. | 彼は鳥にカメラを向け、飛び立つのを待った。
 
 @ air force
 - The country's {{air force}} was sent to drop supplies to the stranded villagers. | 孤立した村人たちに物資を投下するため、その国の空軍が派遣された。 | Did your grandfather really fly fighter jets in the {{air force}}? | おじいさんは本当に空軍で戦闘機を操縦していたの？

@@ -699,7 +699,7 @@
 
 @ transmission
 - Mosquitoes play a key role in the {{transmission}} of malaria. | 蚊はマラリアの感染において重要な役割を果たしている。 | Is there any risk of {{transmission}} from mother to baby during pregnancy? | 妊娠中に母親から赤ちゃんへ感染する危険はありますか。
-- Japan's first television {{transmission}} took place in 1953. | 日本で初めてのテレビ放送は 1953 年に行われた。 | Data {{transmission}} via optical fiber is extremely fast. | 光ファイバーを使ったデータ送信は非常に速い。
+- Regular television {{transmission}} began in Japan in February 1953. | 日本でテレビの本放送が始まったのは 1953 年 2 月である。 | Data {{transmission}} via optical fiber is extremely fast. | 光ファイバーを使ったデータ送信は非常に速い。
 
 @ transparent
 - Food in {{transparent}} containers is easier to find in the fridge. | 透明な容器に入った食べ物は、冷蔵庫の中で見つけやすい。 | Light passes easily through {{transparent}} materials such as glass and water. | 光は、ガラスや水のような透明な物質を容易に通り抜ける。
