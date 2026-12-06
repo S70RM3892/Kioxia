@@ -5,7 +5,16 @@
  */
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { hasStoredSession, requestSync } from '../sync/controller';
-import { rankRows, RANKING_KEYS, type RankedRow, type RankingKey, type RankingRow } from '../lib/ranking';
+import {
+  hasRetentionColumns,
+  rankingKeysFor,
+  rankRows,
+  RETENTION_MIN_REVIEWS,
+  usableKey,
+  type RankedRow,
+  type RankingKey,
+  type RankingRow,
+} from '../lib/ranking';
 
 type Loaded = { rows: RankingRow[]; own: RankingRow | null; ownId: string; at: number };
 
@@ -14,17 +23,27 @@ function hm(t: number): string {
   return `${d.getHours()}:${String(d.getMinutes()).padStart(2, '0')}`;
 }
 
-function pct(r: RankedRow): string {
-  return r.accuracy === null ? '–' : `${Math.round(r.accuracy * 100)}%`;
+function pct(v: number | null): string {
+  return v === null ? '–' : `${Math.round(v * 100)}%`;
 }
 
-function Row({ r, own }: { r: RankedRow; own: boolean }) {
+/** retention: 定着率の列があるサーバー（正答率の代わりに正解数と定着率を出す） */
+function Row({ r, own, retention }: { r: RankedRow; own: boolean; retention: boolean }) {
   return (
     <tr className={own ? 'own' : undefined} aria-current={own ? 'true' : undefined}>
       <td className="num">{r.rank ?? '–'}</td>
       <td>{r.name}</td>
       <td className="num">{r.answers}</td>
-      <td className="num">{pct(r)}</td>
+      {retention ? (
+        <>
+          <td className="num">{r.correct}</td>
+          <td className="num" title={`復習 ${r.review_answers ?? 0} 問`}>
+            {pct(r.retention)}
+          </td>
+        </>
+      ) : (
+        <td className="num">{pct(r.accuracy)}</td>
+      )}
       <td className="num">{r.answers_today}</td>
       <td className="num">{r.active_days}/7</td>
     </tr>
@@ -72,7 +91,11 @@ export default function Ranking({ onOpenSync }: { onOpenSync: () => void }) {
     void load();
   }, [load]);
 
-  const ranked = useMemo(() => (data ? rankRows(data.rows, key, data.ownId, data.own) : null), [data, key]);
+  // 定着率の列が無い（マイグレーション前の）サーバーなら従来の並べ方・列に落とす
+  const hasRetention = useMemo(() => (data ? hasRetentionColumns(data.own ? [...data.rows, data.own] : data.rows) : true), [data]);
+  const keys = rankingKeysFor(hasRetention);
+  const sortKey = usableKey(key, hasRetention);
+  const ranked = useMemo(() => (data ? rankRows(data.rows, sortKey, data.ownId, data.own) : null), [data, sortKey]);
 
   if (state === 'signed-out') {
     return (
@@ -91,13 +114,18 @@ export default function Ranking({ onOpenSync }: { onOpenSync: () => void }) {
     <div className="screen ranking">
       <h2>ランキング</h2>
       <div className="segmented" role="radiogroup" aria-label="並べ方">
-        {RANKING_KEYS.map((k) => (
-          <button key={k.key} role="radio" aria-checked={key === k.key} className={key === k.key ? 'seg on' : 'seg'} onClick={() => setKey(k.key)}>
+        {keys.map((k) => (
+          <button key={k.key} role="radio" aria-checked={sortKey === k.key} className={sortKey === k.key ? 'seg on' : 'seg'} onClick={() => setKey(k.key)}>
             {k.label}
           </button>
         ))}
       </div>
       <p className="muted small">直近 7 日（日本時間、今日を含む）。数は同期した解答から数えるので、同期のあとに更新されます。</p>
+      {hasRetention && (
+        <p className="muted small">
+          定着率: 復習（2 回目以降の出題）での正答率。覚えた語を覚えているかの目安です。今週の復習が {RETENTION_MIN_REVIEWS} 問以上の人だけ順位が付きます。
+        </p>
+      )}
 
       {state === 'error' && (
         <div className="group" role="alert">
@@ -113,7 +141,7 @@ export default function Ranking({ onOpenSync }: { onOpenSync: () => void }) {
       {ranked && (
         <>
           {ranked.list.length === 0 ? (
-            <p className="muted">まだ誰もいません。</p>
+            <p className="muted">{sortKey === 'retention' || sortKey === 'accuracy' ? '順位が付く人はまだいません。' : 'まだ誰もいません。'}</p>
           ) : (
             <table className="data-table ranking-table">
               <thead>
@@ -121,25 +149,37 @@ export default function Ranking({ onOpenSync }: { onOpenSync: () => void }) {
                   <th className="num">順位</th>
                   <th>名前</th>
                   <th className="num">今週</th>
-                  <th className="num">正答率</th>
+                  {hasRetention ? (
+                    <>
+                      <th className="num">正解</th>
+                      <th className="num">定着率</th>
+                    </>
+                  ) : (
+                    <th className="num">正答率</th>
+                  )}
                   <th className="num">今日</th>
                   <th className="num">日数</th>
                 </tr>
               </thead>
               <tbody>
                 {ranked.list.map((r) => (
-                  <Row key={r.user_id} r={r} own={r.user_id === data!.ownId} />
+                  <Row key={r.user_id} r={r} own={r.user_id === data!.ownId} retention={hasRetention} />
                 ))}
               </tbody>
               {ranked.pinned && (
                 <tfoot className="ranking-own">
-                  <Row r={ranked.pinned} own />
+                  <Row r={ranked.pinned} own retention={hasRetention} />
                 </tfoot>
               )}
             </table>
           )}
-          {key === 'accuracy' && ranked.pinned && ranked.pinned.rank === null && (
+          {sortKey === 'accuracy' && ranked.pinned && ranked.pinned.rank === null && (
             <p className="muted small">今週 30 問以上で正答率の順位が付きます。</p>
+          )}
+          {sortKey === 'retention' && ranked.pinned && ranked.pinned.rank === null && (
+            <p className="muted small">
+              今週の復習が {RETENTION_MIN_REVIEWS} 問以上で定着率の順位が付きます（いま {ranked.pinned.review_answers ?? 0} 問）。
+            </p>
           )}
         </>
       )}

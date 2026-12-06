@@ -1,6 +1,7 @@
-import { lazy, Suspense, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { ALL_STYLES, STYLE_LABELS, type AnswerStyle, type Settings, LAYOUT_LABELS, SKIN_HELP, SKIN_LABELS, skinOf, type ChoiceLayout, type Skin } from '../db/types';
-import { exportAll, importAll } from '../db/repo';
+import { exportAll, getPaceInputs, importAll, type PaceInputs } from '../db/repo';
+import { PHASE_LABELS, suggestPace, FINISH_BEFORE_DAYS } from '../lib/pace';
 import { speak, speechSupported } from '../lib/speech';
 
 const SyncPanel = lazy(() => import('./SyncPanel'));
@@ -26,6 +27,23 @@ export default function SettingsScreen({
 }) {
   const styles = settings.answerStyles ?? ['ja4'];
   const [msg, setMsg] = useState<string | null>(null);
+  // 入試日からの提案に使う数（未学習の語義・復習の量）。入試日を決めているときだけ読む
+  const [pace, setPace] = useState<PaceInputs | null>(null);
+  const examDate = settings.examDate ?? '';
+  useEffect(() => {
+    if (!examDate) {
+      setPace(null);
+      return;
+    }
+    let alive = true;
+    getPaceInputs(settings.stage).then((p) => alive && setPace(p));
+    return () => {
+      alive = false;
+    };
+  }, [examDate, settings.stage]);
+  const suggestion = pace && examDate ? suggestPace({ examDate, ...pace, now: Date.now() }) : null;
+  const suggestionApplied =
+    !!suggestion && suggestion.dailyNew === settings.dailyNewLimit && Math.abs(suggestion.retention - settings.desiredRetention) < 0.005;
 
   const doExport = async () => {
     const data = await exportAll();
@@ -95,6 +113,47 @@ export default function SettingsScreen({
       <h3>学習量</h3>
 
       <label className="field">
+        <span>入試日（任意）</span>
+        <input
+          className="input"
+          type="date"
+          value={examDate}
+          onChange={(e) => onChange({ examDate: e.target.value })}
+        />
+        <span className="muted small">決めると、ホームに残り日数を出し、1 日の量と目標正答率を提案します</span>
+      </label>
+      {examDate && (
+        <div className="field" aria-live="polite">
+          {!pace ? (
+            <span className="muted small">計算中…</span>
+          ) : !suggestion ? (
+            <span className="muted small">入試日が過ぎているか、日付を読めません。</span>
+          ) : (
+            <>
+              <span>
+                提案（{PHASE_LABELS[suggestion.phase]}・あと {suggestion.daysLeft} 日）: 新しい語義 <strong>{suggestion.dailyNew}</strong> / 日・目標正答率{' '}
+                <strong>{Math.round(suggestion.retention * 100)}%</strong>
+              </span>
+              <span className="muted small">
+                {suggestion.phase === 'final'
+                  ? `入試まで ${FINISH_BEFORE_DAYS} 日を切ったので、新しい語義は止めて復習に絞り、目標を高めにします。`
+                  : `未学習の語義 ${pace.unlearned}（いまの範囲）を、入試の ${FINISH_BEFORE_DAYS} 日前まで（あと ${suggestion.daysToFinish} 日）に終える量です。`}
+                {` 1 日の解答の見込み: 約 ${suggestion.estimatedAnswers} 問（いまの復習 約 ${Math.round(pace.reviewsPerDay)} 問/日を含む）。`}
+                {suggestion.heavy && '量が多いので、目標正答率を少し下げて復習を減らしています。'}
+              </span>
+              <button
+                className="btn"
+                disabled={suggestionApplied}
+                onClick={() => onChange({ dailyNewLimit: suggestion.dailyNew, desiredRetention: suggestion.retention })}
+              >
+                {suggestionApplied ? '提案どおりです' : 'この提案にする'}
+              </button>
+            </>
+          )}
+        </div>
+      )}
+
+      <label className="field">
         <span>
           目標正答率（定着率）: <strong>{Math.round(settings.desiredRetention * 100)}%</strong>
         </span>
@@ -122,7 +181,7 @@ export default function SettingsScreen({
             onChange({ dailyNewLimit: n });
           }}
         />
-        <span className="muted small">目安です。この数で学習は止まりません（超えたときに学習画面で一度だけ知らせます）</span>
+        <span className="muted small">目安です。この数で学習は止まりません（超えたときに学習画面で一度だけ知らせます）。0 にすると復習だけになります</span>
       </label>
 
       <label className="field">

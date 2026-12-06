@@ -4,7 +4,7 @@
 import { createClient, type SupabaseClient, type User } from '@supabase/supabase-js';
 import { AUTH_STORAGE_KEY, SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from './config';
 import { authErrorMessage, MSG_SIGNUP_UNAVAILABLE, nameToEmail } from './account';
-import { normalizeRow, RANKING_LIMIT, type RankingRow } from '../lib/ranking';
+import { isMissingColumnError, normalizeRow, RANKING_LIMIT, type RankingRow } from '../lib/ranking';
 import { syncOnce, resetSyncState, type PageKey, type RemoteRow, type SyncResult, type Transport } from './engine';
 
 let client: SupabaseClient | null = null;
@@ -111,16 +111,20 @@ export async function fetchRanking(): Promise<{ rows: RankingRow[]; own: Ranking
   const user = await currentUser();
   if (!user) return null;
   const sb = getClient();
-  const cols = 'user_id,name,answers,correct,answers_today,active_days';
-  const [top, mine] = await Promise.all([
-    sb.from('ranking_7d').select(cols).order('answers', { ascending: false }).limit(RANKING_LIMIT),
-    sb.from('ranking_7d').select(cols).eq('user_id', user.id).maybeSingle(),
-  ]);
+  const base = 'user_id,name,answers,correct,answers_today,active_days';
+  const read = (cols: string) =>
+    Promise.all([
+      sb.from('ranking_7d').select(cols).order('answers', { ascending: false }).limit(RANKING_LIMIT),
+      sb.from('ranking_7d').select(cols).eq('user_id', user.id).maybeSingle(),
+    ]);
+  let [top, mine] = await read(`${base},review_answers,review_correct`);
+  // 定着率の列が無い（マイグレーション前の）サーバーでは従来の列だけ読む → 画面は従来表示になる
+  if (isMissingColumnError(top.error) || isMissingColumnError(mine.error)) [top, mine] = await read(base);
   fail('ランキングの取得', top.error);
   fail('ランキングの取得', mine.error);
   return {
-    rows: (top.data ?? []).map((r) => normalizeRow(r as Record<string, unknown>)),
-    own: mine.data ? normalizeRow(mine.data as Record<string, unknown>) : null,
+    rows: (top.data ?? []).map((r) => normalizeRow(r as unknown as Record<string, unknown>)),
+    own: mine.data ? normalizeRow(mine.data as unknown as Record<string, unknown>) : null,
     ownId: user.id,
   };
 }

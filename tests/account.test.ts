@@ -12,7 +12,17 @@ import {
   passphraseProblem,
 } from '../src/sync/account';
 import { NAME_EMAIL_DOMAIN } from '../src/sync/config';
-import { rankRows, type RankingRow } from '../src/lib/ranking';
+import {
+  hasRetentionColumns,
+  isMissingColumnError,
+  normalizeRow,
+  rankingKeysFor,
+  rankRows,
+  retentionOf,
+  RETENTION_MIN_REVIEWS,
+  usableKey,
+  type RankingRow,
+} from '../src/lib/ranking';
 
 describe('name → synthetic e-mail', () => {
   it('normalizes with trim, NFKC and lower case', async () => {
@@ -106,5 +116,71 @@ describe('ranking sort and filter', () => {
     expect(list).toHaveLength(100);
     expect(list.some((r) => r.user_id === 'me')).toBe(false);
     expect(pinned).toMatchObject({ user_id: 'me', rank: 101 });
+  });
+});
+
+describe('ranking by correct answers and retention', () => {
+  const row = (id: string, answers: number, correct: number, reviews?: number, reviewCorrect?: number): RankingRow => ({
+    user_id: id,
+    name: id,
+    answers,
+    correct,
+    answers_today: 0,
+    active_days: 1,
+    ...(reviews === undefined ? {} : { review_answers: reviews, review_correct: reviewCorrect ?? 0 }),
+  });
+  // spam: 解答数は多いが、復習の正答率は低い
+  const rows = [row('spam', 500, 200, 100, 40), row('steady', 120, 100, 80, 76), row('fresh', 60, 55, 10, 10), row('mid', 200, 150, 50, 45)];
+
+  it('correct answers: descending', () => {
+    expect(rankRows(rows, 'correct', null).list.map((r) => r.user_id)).toEqual(['spam', 'mid', 'steady', 'fresh']);
+  });
+
+  it(`retention: review accuracy, only users with at least ${RETENTION_MIN_REVIEWS} reviews; the rest are pinned unranked`, () => {
+    const { list, pinned } = rankRows(rows, 'retention', 'fresh');
+    expect(list.map((r) => [r.user_id, r.rank])).toEqual([
+      ['steady', 1],
+      ['mid', 2],
+      ['spam', 3],
+    ]);
+    expect(list[0].retention).toBeCloseTo(0.95);
+    expect(pinned).toMatchObject({ user_id: 'fresh', rank: null, retention: 1 });
+  });
+
+  it('retention ties: more reviews first, sharing the rank', () => {
+    const tied = [row('a', 10, 10, 20, 18), row('b', 10, 10, 40, 36)];
+    expect(rankRows(tied, 'retention', null).list.map((r) => [r.user_id, r.rank])).toEqual([
+      ['b', 1],
+      ['a', 1],
+    ]);
+  });
+
+  it('retentionOf handles missing or zero reviews', () => {
+    expect(retentionOf({})).toBeNull();
+    expect(retentionOf({ review_answers: 0, review_correct: 0 })).toBeNull();
+    expect(retentionOf({ review_answers: 4, review_correct: 3 })).toBe(0.75);
+  });
+
+  it('old server without the review columns falls back to the previous keys and columns', () => {
+    const old = [normalizeRow({ user_id: 'x', name: 'x', answers: '40', correct: '30', answers_today: 1, active_days: 2 })];
+    expect(old[0].review_answers).toBeUndefined();
+    expect(hasRetentionColumns(old)).toBe(false);
+    expect(rankingKeysFor(false).map((k) => k.key)).toEqual(['week', 'today', 'accuracy']);
+    expect(usableKey('retention', false)).toBe('week');
+    expect(usableKey('accuracy', false)).toBe('accuracy');
+    expect(rankRows(old, 'week', 'x').list[0]).toMatchObject({ rank: 1, retention: null, accuracy: 0.75 });
+
+    const fresh = [normalizeRow({ user_id: 'y', name: 'y', answers: 1, correct: 1, answers_today: 1, active_days: 1, review_answers: '0', review_correct: null })];
+    expect(fresh[0]).toMatchObject({ review_answers: 0, review_correct: 0 });
+    expect(hasRetentionColumns(fresh)).toBe(true);
+    expect(rankingKeysFor(true).map((k) => k.key)).toEqual(['week', 'today', 'correct', 'retention']);
+    expect(usableKey('accuracy', true)).toBe('week');
+  });
+
+  it('detects the missing-column error from PostgREST', () => {
+    expect(isMissingColumnError({ code: '42703', message: 'column ranking_7d.review_answers does not exist' })).toBe(true);
+    expect(isMissingColumnError({ message: 'column ranking_7d.review_answers does not exist' })).toBe(true);
+    expect(isMissingColumnError({ code: '42501', message: 'permission denied for view ranking_7d' })).toBe(false);
+    expect(isMissingColumnError(null)).toBe(false);
   });
 });

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { STAGE_LABELS, type Sense, type Settings, type Stage, type Word } from '../db/types';
-import { getHomeStats, listWords, liveSenses, type HomeStats } from '../db/repo';
+import { getHomeStats, isReviewsOnlyLimit, listWords, liveSenses, type HomeStats } from '../db/repo';
+import { daysUntilExam } from '../lib/pace';
 import { isPastNightCutoff, liveStarIds, pendingVerificationCount, type SessionPlan } from '../db/extras';
 import { speechSupported } from '../lib/speech';
 import { searchWords } from '../lib/search';
@@ -104,6 +105,9 @@ export default function Home({
   }, []);
 
   const guide = settings.dailyNewLimit;
+  // 1 日の目安 0 ＝復習だけ
+  const reviewsOnly = night || isReviewsOnlyLimit(settings);
+  const examDays = daysUntilExam(settings.examDate, Date.now());
   const stage = settings.stage ?? 'all';
 
   const count = useCountUp(stats ? stats.answeredToday : null);
@@ -202,14 +206,19 @@ export default function Home({
 
       {stats && (
         <p className="muted center small home-note">
-          登録語数 {stats.words}・1 日の目安: 新しい語義 {settings.dailyNewLimit}・新形式 {settings.dailyUnlockLimit}
+          {/* 入試日を決めていれば残り日数を先頭に（過ぎたら出さない） */}
+          {examDays !== null && examDays >= 0 && <strong>{examDays === 0 ? '今日が入試・' : `入試まであと ${examDays} 日・`}</strong>}
+          登録語数 {stats.words}・1 日の目安:{' '}
+          {isReviewsOnlyLimit(settings)
+            ? '復習だけ'
+            : `新しい語義 ${settings.dailyNewLimit}・新形式 ${settings.dailyUnlockLimit}`}
         </p>
       )}
 
       <div className="home-actions">
         <div className="cta-row">
           <button className="btn primary cta" onClick={() => onStart({ kind: 'normal' })} disabled={!stats || !stats.canStudy}>
-            <span className="cta-label">{stats && !stats.canStudy ? 'いま出せる問題はありません' : night ? '復習だけする' : '学習をはじめる'}</span>
+            <span className="cta-label">{stats && !stats.canStudy ? 'いま出せる問題はありません' : reviewsOnly ? '復習だけする' : '学習をはじめる'}</span>
             {stats && stats.canStudy && stats.due > 0 && <span className="cta-sub">復習 {stats.due}</span>}
           </button>
         </div>

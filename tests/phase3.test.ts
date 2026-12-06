@@ -1,7 +1,7 @@
 import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { AppDB, getDb, setDb } from '../src/db/db';
-import { ensureSeed, getSettings, loadStudyData, recordReview, refreshStudyData, STREAM_BATCH, type SeedFile, type StudyData } from '../src/db/repo';
+import { ensureSeed, getHomeStats, getSettings, isReviewsOnlyLimit, loadStudyData, recordReview, refreshStudyData, STREAM_BATCH, type SeedFile, type StudyData } from '../src/db/repo';
 import {
   isPastNightCutoff,
   personalBest,
@@ -54,8 +54,9 @@ describe('triage (swipe sort)', () => {
     // 仕分け済みは候補から消える
     expect((await triageCandidates(5)).map((c) => c.headword)).not.toContain('word00');
 
-    // 目安 0 でも止まらない（目安は止めない）。確認問題が新しい語義より先、確認する語の新しい語義は重ねない
-    const settings: Settings = { ...(await getSettings()), dailyNewLimit: 0 };
+    // 目安 1 でも 1 回の補充分が出る（目安は止めない）。確認問題が新しい語義より先、確認する語の新しい語義は重ねない
+    // （目安 0 は「復習だけ」の意味なので別のテスト）
+    const settings: Settings = { ...(await getSettings()), dailyNewLimit: 1 };
     const data = await loadStudyData(t0);
     const q = await planQueue({ kind: 'normal' }, data, settings, { allowListen: true, now: t0 });
     expect(q.slice(0, 2).map((c) => c.id).sort()).toEqual([en2ja(0), en2ja(1)].sort());
@@ -87,6 +88,32 @@ describe('triage (swipe sort)', () => {
     expect(q.map((c) => c.id)).toContain(en2ja(20)); // 頻度順では 10 番目に入らない語
     // 目安（3）ではなく、1 回の補充分が出る
     expect(q).toHaveLength(STREAM_BATCH);
+  });
+});
+
+describe('daily new limit 0 = reviews only', () => {
+  it('stops new senses and new formats but keeps due reviews; any other limit gives a full batch', async () => {
+    await ensureSeed(SEED, 0);
+    for (let i = 0; i < 3; i++) await answer(en2ja(i), true, DAY);
+    const later = 40 * DAY;
+    const data = await loadStudyData(later);
+    const base = await getSettings();
+    const zero = await planQueue({ kind: 'normal' }, data, { ...base, dailyNewLimit: 0 }, { allowListen: true, now: later });
+    expect(zero.length).toBeGreaterThan(0);
+    expect(zero.every((c) => c.state !== 0)).toBe(true);
+    expect(zero.map((c) => c.id).sort()).toEqual([en2ja(0), en2ja(1), en2ja(2)].sort());
+    expect(isReviewsOnlyLimit({ dailyNewLimit: 0 })).toBe(true);
+    expect(isReviewsOnlyLimit({ dailyNewLimit: 1 })).toBe(false);
+
+    const one = await planQueue({ kind: 'normal' }, data, { ...base, dailyNewLimit: 1 }, { allowListen: true, now: later });
+    expect(one.filter((c) => c.state === 0 && c.mode === 'en2ja')).toHaveLength(STREAM_BATCH);
+  });
+
+  it('nothing to study when there are no due reviews (home shows no study button)', async () => {
+    await ensureSeed(SEED, 0);
+    const settings: Settings = { ...(await getSettings()), dailyNewLimit: 0 };
+    expect((await getHomeStats(settings, DAY)).canStudy).toBe(false);
+    expect((await getHomeStats({ ...settings, dailyNewLimit: 5 }, DAY)).canStudy).toBe(true);
   });
 });
 

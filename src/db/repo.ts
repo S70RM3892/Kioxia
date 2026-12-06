@@ -576,6 +576,11 @@ export function stageFilter(data: StudyData, stage: Stage | undefined): ((c: Car
 /** 学習の流れで、1 回の補充で出す新しい語義・新しい出題形式の枚数 */
 export const STREAM_BATCH = 10;
 
+/** 1 日の目安を 0 にした＝復習だけ */
+export function isReviewsOnlyLimit(settings: Pick<Settings, 'dailyNewLimit'>): boolean {
+  return settings.dailyNewLimit <= 0;
+}
+
 export interface StreamOptions {
   /** 音声合成が使えてリスニング問題を出せるか（既定 true） */
   allowListen?: boolean;
@@ -588,13 +593,14 @@ export interface StreamOptions {
 /**
  * 学習の流れの次のまとまり: 期日の来た復習カード（すべて）→ 新しい語義・新しい出題形式（各 STREAM_BATCH 枚まで）。
  * 1 日の目安（dailyNewLimit など）では止めない。止まるのは出せるカードが本当になくなったときだけ。
+ * ただし dailyNewLimit が 0 なら「復習だけ」（夜の区切り後と同じ: 新しい語義・新しい出題形式を出さない）。
  * 解放の規則（1 単語 1 日 1 語義、日→英・穴埋めは翌日以降）はそのまま。
  */
 export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.now(), opts: StreamOptions = {}): Card[] {
   const queued = new Set((opts.queued ?? []).map((c) => c.id));
   const introduced = new Set(data.today.introducedWords);
   for (const c of opts.queued ?? []) if (c.state === 0 && c.mode === 'en2ja') introduced.add(c.wordId);
-  const batch = opts.reviewsOnly ? 0 : STREAM_BATCH;
+  const batch = opts.reviewsOnly || isReviewsOnlyLimit(settings) ? 0 : STREAM_BATCH;
   return buildQueue({
     cards: queued.size ? data.cards.filter((c) => !queued.has(c.id)) : data.cards,
     firstCorrect: data.firstCorrect,
@@ -765,6 +771,36 @@ export async function getHomeStats(settings: Settings, now = Date.now(), opts: S
     words: data.words.size,
     answeredToday: data.today.answers,
   };
+}
+
+export interface PaceInputs {
+  /** 未学習の語義（いまの学習段階の新しい英→日カード）の数 */
+  unlearned: number;
+  /** 直近 7 日（今日を除く）の 1 日あたりの復習の解答数 */
+  reviewsPerDay: number;
+}
+
+/** 入試日からのペース提案（lib/pace.ts）に渡す数を読む */
+export async function getPaceInputs(stage: Stage | undefined, now = Date.now()): Promise<PaceInputs> {
+  const db = getDb();
+  const start = dayStart(now);
+  const days = 7;
+  const [fresh, words, logs] = await Promise.all([
+    db.cards.where('[state+mode]').equals([0, 'en2ja']).toArray(),
+    listWords(),
+    db.reviewLogs.where('reviewedAt').between(start - days * 86_400_000, start, true, false).toArray(),
+  ]);
+  const levels = STAGE_LEVELS[stage ?? 'all'];
+  const levelOf = new Map(words.map((w) => [w.id, w.level]));
+  const unlearned = fresh.filter((c) => {
+    if (c.deleted || !levelOf.has(c.wordId)) return false; // 削除済みの語は数えない
+    const lv = levelOf.get(c.wordId);
+    // 自分で追加した語（レベルなし）はいつも含む（stageFilter と同じ）
+    return !levels || !lv || levels.includes(lv);
+  }).length;
+  // 付け直しの行（supersedes）は同じ解答なので数えない
+  const reviews = logs.filter((l) => !l.wasNew && !l.supersedes).length;
+  return { unlearned, reviewsPerDay: reviews / days };
 }
 
 // ---------------- エクスポート / インポート ----------------
