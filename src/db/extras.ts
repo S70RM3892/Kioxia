@@ -3,8 +3,8 @@
  * 中断したセッションの再開、テストモード、夜の区切り。
  */
 import { getDb } from './db';
-import type { Card, Settings, Star, TestKind, TestRun } from './types';
-import { buildTodayQueue, cardInfoFor, loadStudyData, type StudyData } from './repo';
+import type { Card, Settings, Stage, Star, TestKind, TestRun } from './types';
+import { buildTodayQueue, cardInfoFor, loadStudyData, stageFilter, type StudyData } from './repo';
 import { dayStart, isNewCardUnlocked, spreadByWord } from '../lib/session';
 import { newId } from '../lib/ids';
 
@@ -164,6 +164,7 @@ export interface TriageItem {
   card: Card;
   headword: string;
   pos: string;
+  level?: string;
   pronunciation?: string;
 }
 
@@ -171,21 +172,28 @@ export interface TriageItem {
  * 仕分けの候補: まだ学習していない単語の先頭の語義（新規 en2ja、仕分け前）。頻度順。
  * 新しい単語だけが対象（学習中の語は出さない）。
  */
-export async function triageCandidates(limit = 30, data?: StudyData): Promise<TriageItem[]> {
+export async function triageCandidates(limit = 30, stage?: Stage, data?: StudyData): Promise<TriageItem[]> {
   const d = data ?? (await loadStudyData());
+  const inStage = stageFilter(d, stage);
   const studiedWords = new Set<string>();
   for (const sid of d.firstCorrect.keys()) {
     const s = d.senses.get(sid);
     if (s) studiedWords.add(s.wordId);
   }
   const out: TriageItem[] = [];
+  const info = cardInfoFor(d);
   const cands = d.cards
     .filter((c) => c.mode === 'en2ja' && c.state === 0 && !c.triage && !studiedWords.has(c.wordId))
+    .filter((c) => !inStage || inStage(c))
     .filter((c) => (d.sensesByWord.get(c.wordId) ?? []).find((s) => !s.basic)?.id === c.senseId)
-    .sort((a, b) => (d.words.get(a.wordId)?.rank ?? 0) - (d.words.get(b.wordId)?.rank ?? 0));
+    .sort((a, b) => {
+      const ia = info(a);
+      const ib = info(b);
+      return (ia.level ?? -1) - (ib.level ?? -1) || ia.rank - ib.rank;
+    });
   for (const c of cands) {
     const w = d.words.get(c.wordId)!;
-    out.push({ card: c, headword: w.headword, pos: w.pos, pronunciation: w.pronunciation });
+    out.push({ card: c, headword: w.headword, pos: w.pos, level: w.level, pronunciation: w.pronunciation });
     if (out.length >= limit) break;
   }
   return out;

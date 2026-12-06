@@ -23,6 +23,7 @@ export function searchWords(query: string, words: Word[], sensesByWord: Map<stri
     const senses = sensesByWord.get(w.id) ?? [];
     let score = -1;
     if (head === q) score = 100;
+    else if (head.startsWith(q + ' ')) score = 85; // 熟語（account → account for）
     else if (head.startsWith(q)) score = 80 - Math.min(20, head.length - q.length);
     else if (head.split(/[\s-]/).some((t) => t.startsWith(q))) score = 50;
     else if (head.includes(q)) score = 40;

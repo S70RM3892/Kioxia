@@ -1,15 +1,18 @@
 import { lazy, Suspense, useState } from 'react';
 import type { Settings } from '../db/types';
 import { exportAll, importAll } from '../db/repo';
+import { speak, speechSupported } from '../lib/speech';
 
 const SyncPanel = lazy(() => import('./SyncPanel'));
 
 export default function SettingsScreen({
   settings,
   onChange,
+  onShowOnboarding,
 }: {
   settings: Settings;
   onChange: (patch: Partial<Settings>) => void;
+  onShowOnboarding: () => void;
 }) {
   const [msg, setMsg] = useState<string | null>(null);
 
@@ -97,6 +100,75 @@ export default function SettingsScreen({
         </span>
       </label>
 
+      <h3>音声</h3>
+      {speechSupported() ? (
+        <>
+          <label className="toggle">
+            <input type="checkbox" checked={settings.autoPlay} onChange={(e) => onChange({ autoPlay: e.target.checked })} />
+            <span>
+              自動で読み上げる
+              <span className="muted small block">英→日は出題時に、ほかの形式は解答後に見出し語を読み上げます</span>
+            </span>
+          </label>
+          <label className="field">
+            <span>
+              読み上げの速さ: <strong>{settings.speechRate.toFixed(1)}</strong>
+            </span>
+            <input
+              type="range"
+              min={0.6}
+              max={1.4}
+              step={0.1}
+              value={settings.speechRate}
+              onChange={(e) => onChange({ speechRate: Number(e.target.value) })}
+            />
+          </label>
+          <div className="row gap">
+            <button className="btn" onClick={() => speak('The quick brown fox jumps over the lazy dog.', settings.speechRate)}>
+              試しに聞く
+            </button>
+          </div>
+        </>
+      ) : (
+        <p className="muted small">この端末・ブラウザでは読み上げが使えません（リスニング問題は出ません）。</p>
+      )}
+
+      <h3>操作</h3>
+      <label className="field">
+        <span>正解したら自動で次へ</span>
+        <select
+          className="input"
+          value={settings.autoAdvanceMs}
+          onChange={(e) => onChange({ autoAdvanceMs: Number(e.target.value) })}
+        >
+          <option value={0}>しない</option>
+          <option value={600}>0.6 秒後</option>
+          <option value={900}>0.9 秒後</option>
+          <option value={1500}>1.5 秒後</option>
+          <option value={2500}>2.5 秒後</option>
+        </select>
+        <span className="muted small">画面に触れると止まり、「難しかった」「簡単」を選べます</span>
+      </label>
+
+      <h3>夜</h3>
+      <label className="field">
+        <span>夜の区切り</span>
+        <input
+          className="input"
+          type="time"
+          value={settings.nightCutoff}
+          onChange={(e) => onChange({ nightCutoff: e.target.value })}
+        />
+        <span className="muted small">
+          この時刻を過ぎたら、ホームは新しい語を勧めず「今日はここまで」と表示します（復習はできます）。空欄で無効。
+        </span>
+      </label>
+      {settings.nightCutoff && (
+        <button className="btn ghost small" onClick={() => onChange({ nightCutoff: '' })}>
+          夜の区切りを無効にする
+        </button>
+      )}
+
       <label className="toggle">
         <input
           type="checkbox"
@@ -105,6 +177,10 @@ export default function SettingsScreen({
         />
         <span>ライトテーマ</span>
       </label>
+
+      <button className="btn ghost small" onClick={onShowOnboarding}>
+        はじめにの案内をもう一度見る
+      </button>
 
       <h3>同期</h3>
       <Suspense fallback={<p className="muted small">読み込み中…</p>}>
