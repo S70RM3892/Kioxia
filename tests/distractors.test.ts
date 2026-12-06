@@ -1,3 +1,7 @@
+import { selectContextDistractors } from '../src/lib/distractors';
+import { isContextVariant, CONTEXT_MIN_CORRECT } from '../src/lib/question';
+import { newCard } from '../src/lib/scheduler';
+import type { Sense } from '../src/db/types';
 import { describe, expect, it } from 'vitest';
 import {
   buildChoices,
@@ -6,7 +10,7 @@ import {
   selectDistractors,
   type Candidate,
 } from '../src/lib/distractors';
-import seed from '../src/data/seed.json';
+import seed from '../src/data/builtin.json';
 import type { PartOfSpeech } from '../src/db/types';
 
 function cand(
@@ -166,5 +170,64 @@ describe('buildChoices', () => {
     const choices = buildChoices(address1, d, seeded(9));
     expect(choices).toHaveLength(4);
     expect(choices.filter((c) => c === address1)).toHaveLength(1);
+  });
+});
+
+
+describe('context variant (choose the sense that fits the sentence)', () => {
+  const term = [
+    cand('term', 'term', 'noun', 800, '用語、専門語', 't0'),
+    cand('term', 'term', 'noun', 800, '期間、任期、学期', 't1'),
+    cand('term', 'term', 'noun', 800, '（複数形で）間柄、関係', 't2'),
+  ];
+  const content = [cand('content', 'content', 'noun', 2000, '中身、内容', 'c0'), cand('content', 'content', 'adjective', 2000, '満足している', 'c1')];
+  const fullPool = [...pool, ...term, ...content];
+
+  it('uses the other senses of the same word as distractors', () => {
+    for (let s = 1; s < 20; s++) {
+      const d = selectContextDistractors({
+        answer: term[1],
+        siblings: term,
+        answerWordMeanings: term.map((t) => t.meaning),
+        pool: fullPool,
+        rng: seeded(s),
+      });
+      expect(d).toHaveLength(3);
+      expect(d.filter((c) => c.wordId === 'term').map((c) => c.senseId).sort()).toEqual(['t0', 't2']);
+      expect(d.some((c) => c.senseId === 't1')).toBe(false);
+      // 補充は通常の誤答（別の単語、正解語の語義と重ならない）
+      const pad = d.filter((c) => c.wordId !== 'term');
+      expect(pad).toHaveLength(1);
+    }
+  });
+
+  it('pads up to 3 with ordinary distractors when the word has only 2 senses', () => {
+    const d = selectContextDistractors({
+      answer: content[0],
+      siblings: content,
+      answerWordMeanings: content.map((c) => c.meaning),
+      pool: fullPool,
+      rng: seeded(4),
+    });
+    expect(d).toHaveLength(3);
+    expect(d.filter((c) => c.wordId === 'content').map((c) => c.senseId)).toEqual(['c1']);
+    expect(new Set(d.map((c) => c.meaning)).size).toBe(3);
+  });
+
+  it('caps sibling distractors at 3 for words with many senses', () => {
+    const many = [0, 1, 2, 3, 4].map((i) => cand('run', 'run', 'verb', 300, `意味${i}`, `r${i}`));
+    const d = selectContextDistractors({ answer: many[0], siblings: many, answerWordMeanings: many.map((m) => m.meaning), pool, rng: seeded(2) });
+    expect(d).toHaveLength(3);
+    expect(d.every((c) => c.wordId === 'run' && c.senseId !== 'r0')).toBe(true);
+  });
+
+  it('is used only for en2ja of a polysemous word with an example, after 2 correct answers', () => {
+    const sense = { id: 's', wordId: 'w', order: 0, meaning: 'm', exampleEn: 'a {{word}} b', updatedAt: 0, deleted: 0 } as Sense;
+    const c = { ...newCard('s', 'w', 'en2ja', 0), correctCount: CONTEXT_MIN_CORRECT };
+    expect(isContextVariant(c, sense, 2)).toBe(true);
+    expect(isContextVariant({ ...c, correctCount: 1 }, sense, 2)).toBe(false);
+    expect(isContextVariant(c, sense, 1)).toBe(false);
+    expect(isContextVariant({ ...c, mode: 'ja2en' }, sense, 2)).toBe(false);
+    expect(isContextVariant(c, { ...sense, exampleEn: undefined }, 2)).toBe(false);
   });
 });

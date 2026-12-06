@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { Settings } from './db/types';
-import { ensureSeed, getSettings, saveSettings, type SeedFile } from './db/repo';
-import seed from './data/seed.json';
+import { ensureSeedIfNeeded, getSettings, saveSettings } from './db/repo';
 import Home from './screens/Home';
 import Study from './screens/Study';
 import Words from './screens/Words';
@@ -25,7 +24,7 @@ export default function App() {
   useEffect(() => {
     (async () => {
       try {
-        await ensureSeed(seed as SeedFile);
+        await ensureSeedIfNeeded();
         setSettings(await getSettings());
       } catch (e) {
         setError(String(e));

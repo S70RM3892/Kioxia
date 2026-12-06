@@ -9,7 +9,7 @@ export default function Home({ settings, onStart }: { settings: Settings; onStar
     getHomeStats(settings).then(setStats);
   }, [settings]);
 
-  const total = stats ? stats.due + stats.newCount : 0;
+  const total = stats ? stats.due + stats.newCount + stats.unlockCount : 0;
 
   return (
     <div className="screen home">
@@ -21,7 +21,8 @@ export default function Home({ settings, onStart }: { settings: Settings; onStar
         </div>
         <div className="stat">
           <div className="stat-num">{stats?.newCount ?? '–'}</div>
-          <div className="stat-label">新規</div>
+          <div className="stat-label">新しい語義</div>
+          {stats && stats.unlockCount > 0 && <div className="stat-sub">＋新形式 {stats.unlockCount}</div>}
         </div>
         <div className="stat">
           <div className="stat-num">{stats?.streak ?? '–'}</div>
@@ -33,7 +34,7 @@ export default function Home({ settings, onStart }: { settings: Settings; onStar
       </button>
       {stats && (
         <p className="muted center small">
-          登録語数 {stats.words}・今日の解答 {stats.reviewedToday} 回・新規上限 {settings.dailyNewLimit}/日
+          登録語数 {stats.words}・今日の解答 {stats.reviewedToday} 回・新しい語義 {settings.dailyNewLimit}/日・新形式 {settings.dailyUnlockLimit}/日
         </p>
       )}
     </div>

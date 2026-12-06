@@ -1,11 +1,16 @@
 import 'fake-indexeddb/auto';
+import Dexie from 'dexie';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { AppDB, getDb, setDb } from '../src/db/db';
 import {
+  amendReview,
+  buildTodayQueue,
   computeStreak,
   deleteWord,
   ensureSeed,
   exportAll,
+  getHomeStats,
+  getSettings,
   importAll,
   importCsvWords,
   loadStudyData,
@@ -14,13 +19,17 @@ import {
   type SeedFile,
 } from '../src/db/repo';
 import { parseWordCsv } from '../src/lib/csv';
-import { builtinWordId } from '../src/lib/ids';
-import seed from '../src/data/seed.json';
+import { builtinSenseId, builtinWordId, cardId } from '../src/lib/ids';
+import { effectiveLogs } from '../src/lib/logs';
+import seedV1 from './fixtures/seed-v1.json';
+import builtin from '../src/data/builtin.json';
 
 let n = 0;
 beforeEach(() => {
   setDb(new AppDB(`test-${n++}`));
 });
+
+const DAY = 24 * 3600 * 1000;
 
 describe('saveWord card sync', () => {
   it('creates en2ja/ja2en for every sense and cloze only when the example is marked', async () => {
@@ -30,6 +39,7 @@ describe('saveWord card sync', () => {
     ]);
     const cards = await getDb().cards.where('wordId').equals(id).toArray();
     expect(cards.map((c) => c.mode).sort()).toEqual(['cloze', 'en2ja', 'en2ja', 'ja2en', 'ja2en']);
+    expect(cards.every((c) => c.deleted === 0 && c.correctCount === 0)).toBe(true);
   });
 
   it('tombstones removed senses and their cards instead of deleting', async () => {
@@ -39,8 +49,8 @@ describe('saveWord card sync', () => {
     await saveWord({ id, headword: 'yield', pos: 'verb' }, [{ id: keep.id, meaning: '生む' }]);
     const senses = await getDb().senses.where('wordId').equals(id).toArray();
     expect(senses).toHaveLength(2);
-    expect(senses.filter((s) => s.deleted)).toHaveLength(1);
-    const live = (await getDb().cards.where('wordId').equals(id).toArray()).filter((c) => !c.deleted);
+    expect(senses.filter((s) => s.deleted === 1)).toHaveLength(1);
+    const live = await getDb().cards.where('deleted').equals(0).toArray();
     expect(live).toHaveLength(2);
     await deleteWord(id);
     expect((await loadStudyData()).cards).toHaveLength(0);
@@ -50,14 +60,88 @@ describe('saveWord card sync', () => {
 
 describe('seed', () => {
   it('loads seed with deterministic ids and does not duplicate or resurrect on re-run', async () => {
-    const added = await ensureSeed(seed as SeedFile);
-    expect(added).toBe((seed as SeedFile).words.length);
+    const r = await ensureSeed(seedV1 as SeedFile);
+    expect(r.added).toBe((seedV1 as SeedFile).words.length);
     const w = await getDb().words.get(builtinWordId('address'));
     expect(w?.headword).toBe('address');
     await deleteWord(w!.id);
     await getDb().meta.clear();
-    expect(await ensureSeed(seed as SeedFile)).toBe(0);
-    expect((await getDb().words.get(w!.id))?.deleted).toBe(true);
+    expect((await ensureSeed(seedV1 as SeedFile)).added).toBe(0);
+    expect((await getDb().words.get(w!.id))?.deleted).toBe(1);
+  });
+
+  it('an existing user gets the new built-in words on update without losing progress', async () => {
+    await ensureSeed(seedV1 as SeedFile);
+    // v1 の単語で学習する
+    const addressSense0 = builtinSenseId(builtinWordId('address'), 0);
+    const card = (await getDb().cards.get(cardId(addressSense0, 'en2ja')))!;
+    const r = await recordReview({ card, correct: true, chosen: 'x', responseMs: 1, desiredRetention: 0.9 });
+    // ユーザーが編集した組み込み語
+    const subject = builtinWordId('subject');
+    await saveWord({ id: subject, headword: 'subject', pos: 'noun' }, [{ id: builtinSenseId(subject, 0), meaning: '自分で書いた意味' }], { userEdited: true });
+    const before = await getDb().words.count();
+
+    const v2 = builtin as SeedFile;
+    expect(v2.version).toBeGreaterThan((seedV1 as SeedFile).version);
+    const res = await ensureSeed(v2);
+    expect(res.added).toBe(v2.words.length - (seedV1 as SeedFile).words.length);
+    expect(await getDb().words.count()).toBe(before + res.added);
+
+    // 進み具合はそのまま
+    const after = (await getDb().cards.get(card.id))!;
+    expect(after.reps).toBe(1);
+    expect(after.firstCorrectAt).toBe(r.card.firstCorrectAt);
+    expect(after.due).toBe(r.card.due);
+    // 同じ ID の語義は同じ意味のまま（語義の順番を変えていない）
+    const sense = (await getDb().senses.get(addressSense0))!;
+    expect(sense.meaning).toBe((seedV1 as SeedFile).words.find((w) => w.headword === 'address')!.senses[0].meaning);
+    // 編集した組み込み語は上書きしない
+    expect((await getDb().senses.get(builtinSenseId(subject, 0)))?.meaning).toBe('自分で書いた意味');
+    // もう一度走らせても何もしない
+    expect(await ensureSeed(v2)).toEqual({ added: 0, updated: 0 });
+  });
+});
+
+describe('Dexie v1 → v2 migration', () => {
+  it('converts boolean tombstones to 0/1, rebuilds correctCount, and keeps data', async () => {
+    const name = `migrate-${n++}`;
+    const old = new Dexie(name);
+    old.version(1).stores({
+      words: 'id, headword, updatedAt',
+      senses: 'id, wordId, updatedAt',
+      cards: 'id, senseId, wordId, due, updatedAt',
+      reviewLogs: 'id, cardId, reviewedAt, updatedAt',
+      settings: 'id, updatedAt',
+      meta: 'key',
+    });
+    await old.open();
+    await old.table('words').bulkPut([
+      { id: 'w1', headword: 'a', pos: 'noun', rank: 1, tags: [], source: 'user', createdAt: 1, updatedAt: 1, deleted: false },
+      { id: 'w2', headword: 'b', pos: 'noun', rank: 1, tags: [], source: 'user', createdAt: 1, updatedAt: 1, deleted: true },
+    ]);
+    await old.table('cards').put({ id: 'c1', senseId: 's1', wordId: 'w1', mode: 'en2ja', due: 5, state: 2, stability: 1, difficulty: 5, elapsedDays: 0, scheduledDays: 1, learningSteps: 0, reps: 3, lapses: 0, lastReview: 1, firstCorrectAt: 1, updatedAt: 1, deleted: false });
+    await old.table('reviewLogs').bulkPut([
+      { id: 'l1', cardId: 'c1', reviewedAt: 1, correct: true, updatedAt: 1, deleted: false },
+      { id: 'l2', cardId: 'c1', reviewedAt: 2, correct: false, updatedAt: 2, deleted: false },
+      { id: 'l3', cardId: 'c1', reviewedAt: 3, correct: true, updatedAt: 3, deleted: false },
+    ]);
+    await old.table('settings').put({ id: 'settings', desiredRetention: 0.85, dailyNewLimit: 10, recallFirst: false, theme: 'light', updatedAt: 1, deleted: false });
+    old.close();
+
+    const db = new AppDB(name);
+    setDb(db);
+    await db.open();
+    expect(db.verno).toBe(2);
+    expect((await db.words.get('w1'))?.deleted).toBe(0);
+    expect((await db.words.get('w2'))?.deleted).toBe(1);
+    expect(await db.words.where('deleted').equals(0).count()).toBe(1);
+    const c = (await db.cards.get('c1'))!;
+    expect(c.correctCount).toBe(2);
+    expect(c.reps).toBe(3);
+    expect(await db.cards.where('[state+due]').between([2, Dexie.minKey], [2, 10]).count()).toBe(1);
+    expect((await db.reviewLogs.get('l1'))?.variant).toBe('standard');
+    const s = await getSettings();
+    expect(s).toMatchObject({ desiredRetention: 0.85, dailyNewLimit: 10, dailyUnlockLimit: 20, deleted: 0 });
   });
 });
 
@@ -73,27 +157,87 @@ describe('CSV import', () => {
   });
 });
 
-describe('reviews and export/import', () => {
-  it('appends review logs and round-trips data with LWW merge', async () => {
+describe('reviews: save on answer, amend, export/import', () => {
+  it('saves at the moment of answering and an amendment supersedes without double counting', async () => {
     await saveWord({ headword: 'alter', pos: 'verb' }, [{ meaning: '変える' }]);
     const data = await loadStudyData();
     const en = data.cards.find((c) => c.mode === 'en2ja')!;
-    const updated = await recordReview({ card: en, correct: true, chosen: '変える', responseMs: 1234, desiredRetention: 0.9 });
-    expect(updated.firstCorrectAt).not.toBeNull();
-    const logs = await getDb().reviewLogs.toArray();
-    expect(logs).toHaveLength(1);
-    expect(logs[0]).toMatchObject({ correct: true, rating: 3, wasNew: true, mode: 'en2ja', responseMs: 1234 });
+    const t = Date.now();
+    const r = await recordReview({ card: en, correct: true, chosen: '変える', responseMs: 1234, desiredRetention: 0.9, now: t });
+    expect(r.log).toMatchObject({ correct: true, rating: 3, wasNew: true, mode: 'en2ja', responseMs: 1234, variant: 'standard' });
+    expect((await getDb().cards.get(en.id))?.reps).toBe(1);
 
+    const easy = await amendReview(r, 'easy', 0.9, t + 5000);
+    expect(easy.log.supersedes).toBe(r.log.id);
+    expect(easy.log.rating).toBe(4);
+    const stored = (await getDb().cards.get(en.id))!;
+    expect(stored.reps).toBe(1); // 2 回分にならない
+    expect(stored.correctCount).toBe(1);
+    expect(stored.due).toBeGreaterThanOrEqual(r.card.due);
+    const logs = await getDb().reviewLogs.toArray();
+    expect(logs).toHaveLength(2); // 元の行は残る（追記のみ）
+    expect(effectiveLogs(logs).map((l) => l.id)).toEqual([easy.log.id]);
+    const stats = await getHomeStats(await getSettings(), t + 6000);
+    expect(stats.reviewedToday).toBe(1);
+
+    // 不正解は訂正できない
+    const card2 = (await getDb().cards.get(en.id))!;
+    const wrong = await recordReview({ card: card2, correct: false, chosen: 'x', responseMs: 1, desiredRetention: 0.9 });
+    expect(await amendReview(wrong, 'easy', 0.9)).toBe(wrong);
+  });
+
+  it('round-trips data with LWW merge', async () => {
+    await saveWord({ headword: 'alter', pos: 'verb' }, [{ meaning: '変える' }]);
+    const en = (await loadStudyData()).cards.find((c) => c.mode === 'en2ja')!;
+    await recordReview({ card: en, correct: true, chosen: '変える', responseMs: 1, desiredRetention: 0.9 });
     const file = await exportAll();
     setDb(new AppDB(`test-${n++}`));
     await importAll(file);
     expect(await getDb().reviewLogs.count()).toBe(1);
     expect((await getDb().cards.get(en.id))?.reps).toBe(1);
-    // 古いデータで上書きしない
     const stale = JSON.parse(JSON.stringify(file));
     stale.data.cards = stale.data.cards.map((c: { updatedAt: number }) => ({ ...c, reps: 99, updatedAt: 1 }));
     await importAll(stale);
     expect((await getDb().cards.get(en.id))?.reps).toBe(1);
+  });
+});
+
+describe('session through the repository', () => {
+  it('next day: unlocks ja2en/cloze and the next sense of the word, one new sense per word per day', async () => {
+    await ensureSeed(seedV1 as SeedFile);
+    const s = await getSettings();
+    const t0 = new Date(2026, 11, 6, 21).getTime();
+    let data = await loadStudyData(t0);
+    const q0 = buildTodayQueue(data, s, t0);
+    expect(q0.every((c) => c.mode === 'en2ja')).toBe(true);
+    expect(new Set(q0.map((c) => c.wordId)).size).toBe(q0.length); // 1 単語 1 語義
+    expect(q0).toHaveLength(20);
+    const first = q0[0];
+    await recordReview({ card: first, correct: true, chosen: 'x', responseMs: 1, desiredRetention: 0.9, now: t0 });
+
+    data = await loadStudyData(t0 + 60_000);
+    expect(data.today.newSenses).toBe(1);
+    const sameDay = buildTodayQueue(data, s, t0 + 60_000);
+    expect(sameDay.some((c) => c.wordId === first.wordId && c.state === 0)).toBe(false);
+    expect(sameDay.filter((c) => c.state === 0)).toHaveLength(19);
+
+    const t1 = t0 + DAY;
+    data = await loadStudyData(t1);
+    const nextDay = buildTodayQueue(data, s, t1);
+    const mine = nextDay.filter((c) => c.wordId === first.wordId);
+    const sense1 = data.sensesByWord.get(first.wordId)![1];
+    expect(mine.map((c) => `${c.senseId === first.senseId ? 's0' : c.senseId === sense1?.id ? 's1' : '?'}:${c.mode}`).sort()).toEqual(
+      // s0:en2ja は復習（学習中カードの期日）、s0 の ja2en / cloze と s1 の en2ja が新規
+      ['s0:cloze', 's0:en2ja', 's0:ja2en', 's1:en2ja'].filter((x) => sense1 || !x.startsWith('s1')),
+    );
+  });
+
+  it('loads only due and candidate cards, not the whole table', async () => {
+    await ensureSeed(seedV1 as SeedFile);
+    const all = await getDb().cards.count();
+    const data = await loadStudyData();
+    expect(data.cards.length).toBeLessThan(all);
+    expect(data.cards.every((c) => c.mode === 'en2ja' && c.state === 0)).toBe(true);
   });
 });
 
@@ -104,29 +248,7 @@ describe('computeStreak', () => {
     expect(computeStreak([d(6), d(5), d(4)], now)).toBe(3);
     expect(computeStreak([d(5), d(4)], now)).toBe(2);
     expect(computeStreak([d(6), d(4)], now)).toBe(1);
-    expect(computeStreak([d(7, 2), d(6)], new Date(2026, 11, 7, 3).getTime())).toBe(1); // 深夜 2 時は前日扱い
+    expect(computeStreak([d(7, 2), d(6)], new Date(2026, 11, 7, 3).getTime())).toBe(1);
     expect(computeStreak([], now)).toBe(0);
-  });
-});
-
-describe('next-day unlock through the repository', () => {
-  it('queues ja2en/cloze for a sense whose en2ja was answered correctly the previous day', async () => {
-    await ensureSeed(seed as SeedFile);
-    const { buildTodayQueue, getSettings } = await import('../src/db/repo');
-    const s = await getSettings();
-    const t0 = new Date(2026, 11, 6, 21).getTime();
-    let data = await loadStudyData();
-    const first = (await buildTodayQueue(data, s, t0))[0];
-    expect(first.mode).toBe('en2ja');
-    await recordReview({ card: first, correct: true, chosen: 'x', responseMs: 1, desiredRetention: 0.9, now: t0 });
-    // 同じ日には解放されない
-    data = await loadStudyData();
-    const sameDay = await buildTodayQueue(data, s, t0 + 60_000);
-    expect(sameDay.some((c) => c.senseId === first.senseId && c.mode !== 'en2ja')).toBe(false);
-    // 翌日は解放される
-    const nextDay = await buildTodayQueue(data, s, t0 + 30 * 3600_000);
-    const modes = nextDay.filter((c) => c.senseId === first.senseId).map((c) => c.mode);
-    expect(modes).toContain('ja2en');
-    expect(modes).toContain('cloze');
   });
 });

@@ -25,51 +25,87 @@ export interface CardInfo {
   rank: number;
   /** 単語内での語義の順番 */
   senseOrder: number;
+  /** 同じ単語で 1 つ前の（生きている）語義の id。先頭の語義なら null */
+  prevSenseId: string | null;
 }
 
 const MODE_ORDER: Record<CardMode, number> = { en2ja: 0, ja2en: 1, cloze: 2 };
 
 export interface QueueInput {
-  /** 対象カード（削除済み・対象外デッキは呼び出し側で除外しておく） */
+  /**
+   * 候補カード: 期日の来た復習カードと新規カード（削除済みは呼び出し側で除外）。
+   * 期日前の復習カードが混ざっていても除外される。
+   */
   cards: Card[];
+  /** 語義 id → その語義の en2ja カードに初めて正解した時刻（未正解なら無し） */
+  firstCorrect: Map<string, number>;
   info: (card: Card) => CardInfo;
   now: number;
-  /** 今日まだ導入できる新規カード枚数 */
+  /** 今日まだ導入できる新しい語義（新規 en2ja）の枚数 */
   newRemaining: number;
+  /** 今日まだ解放できる新規 ja2en / cloze の枚数 */
+  unlockRemaining: number;
+  /** 今日すでに新しい語義を導入した単語 */
+  introducedWordsToday?: Set<string>;
 }
 
-/** 新規カードが今導入できるか（解放ルール） */
-export function isNewCardUnlocked(card: Card, en2jaBySense: Map<string, Card>, now: number): boolean {
-  if (card.mode === 'en2ja') return true;
-  const base = en2jaBySense.get(card.senseId);
-  if (!base || base.firstCorrectAt == null) return false;
-  return base.firstCorrectAt < dayStart(now);
+function correctBeforeToday(firstCorrect: Map<string, number>, senseId: string, now: number): boolean {
+  const t = firstCorrect.get(senseId);
+  return t !== undefined && t < dayStart(now);
+}
+
+/**
+ * 新規カードが今導入できるか（解放ルール）。
+ * - en2ja: その単語の 1 つ前の語義の en2ja に前日以前に正解していること（先頭の語義は常に可）。
+ *   これで 1 単語につき 1 日 1 語義までになる。
+ * - ja2en / cloze: その語義の en2ja に前日以前に正解していること。
+ */
+export function isNewCardUnlocked(
+  card: Card,
+  firstCorrect: Map<string, number>,
+  info: CardInfo,
+  now: number,
+): boolean {
+  if (card.mode === 'en2ja') {
+    return info.prevSenseId === null || correctBeforeToday(firstCorrect, info.prevSenseId, now);
+  }
+  return correctBeforeToday(firstCorrect, card.senseId, now);
 }
 
 export function buildQueue(input: QueueInput): Card[] {
-  const { cards, info, now } = input;
-  const en2jaBySense = new Map<string, Card>();
-  for (const c of cards) if (c.mode === 'en2ja') en2jaBySense.set(c.senseId, c);
+  const { cards, info, now, firstCorrect } = input;
+  const introduced = input.introducedWordsToday ?? new Set<string>();
 
   const due = cards
     .filter((c) => c.state !== 0 && c.due <= now)
     .sort((a, b) => a.due - b.due || a.id.localeCompare(b.id));
 
-  const fresh = cards
-    .filter((c) => c.state === 0 && isNewCardUnlocked(c, en2jaBySense, now))
-    .sort((a, b) => {
-      const ia = info(a);
-      const ib = info(b);
-      return (
-        ia.rank - ib.rank ||
-        a.wordId.localeCompare(b.wordId) ||
-        ia.senseOrder - ib.senseOrder ||
-        MODE_ORDER[a.mode] - MODE_ORDER[b.mode]
-      );
-    })
-    .slice(0, Math.max(0, input.newRemaining));
+  const byRank = (a: Card, b: Card) => {
+    const ia = info(a);
+    const ib = info(b);
+    return (
+      ia.rank - ib.rank ||
+      a.wordId.localeCompare(b.wordId) ||
+      ia.senseOrder - ib.senseOrder ||
+      MODE_ORDER[a.mode] - MODE_ORDER[b.mode]
+    );
+  };
+  const fresh = cards.filter((c) => c.state === 0 && isNewCardUnlocked(c, firstCorrect, info(c), now)).sort(byRank);
 
-  return spreadByWord([...due, ...fresh]);
+  // 新しい語義: 1 単語 1 日 1 語義まで
+  const newSenses: Card[] = [];
+  const wordsTaken = new Set(introduced);
+  for (const c of fresh) {
+    if (c.mode !== 'en2ja') continue;
+    if (newSenses.length >= input.newRemaining) break;
+    if (wordsTaken.has(c.wordId)) continue;
+    wordsTaken.add(c.wordId);
+    newSenses.push(c);
+  }
+  // 新しい出題形式（別枠）
+  const unlocked = fresh.filter((c) => c.mode !== 'en2ja').slice(0, Math.max(0, input.unlockRemaining));
+
+  return spreadByWord([...due, ...[...newSenses, ...unlocked].sort(byRank)]);
 }
 
 /** 同じ単語のカードの間に最低何枚はさむか（可能な範囲で） */

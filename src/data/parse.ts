@@ -1,0 +1,247 @@
+/**
+ * 組み込み単語データ（src/data/words/*.txt）の読み込みと検証。
+ * Node（型の除去で直接実行）と Vitest の両方から使うので、値の import は拡張子付きで書く。
+ *
+ * 書式:
+ *   # コメント
+ *   @ 見出し | 品詞 | 頻度順位 | タグ(カンマ区切り・任意) | 発音(任意)
+ *   - 品詞(単語と同じなら空) | 意味 | 語法(任意) | 英語例文({{ }} で対象を囲む) | 例文の訳
+ */
+import type { PartOfSpeech } from '../db/types';
+import { meaningsOverlap } from '../lib/distractors.ts';
+
+export interface DataSense {
+  pos?: PartOfSpeech;
+  meaning: string;
+  usage?: string;
+  exampleEn: string;
+  exampleJa: string;
+}
+
+export interface DataWord {
+  headword: string;
+  pos: PartOfSpeech;
+  rank: number;
+  tags?: string[];
+  pronunciation?: string;
+  senses: DataSense[];
+}
+
+export interface DataError {
+  file: string;
+  line: number;
+  message: string;
+}
+
+const POS: PartOfSpeech[] = ['noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction', 'phrase', 'other'];
+
+export interface ParsedWord extends DataWord {
+  file: string;
+  line: number;
+  senseLines: number[];
+}
+
+export function parseDataFile(file: string, text: string, errors: DataError[]): ParsedWord[] {
+  const words: ParsedWord[] = [];
+  let cur: ParsedWord | null = null;
+  text.split(/\r?\n/).forEach((raw, i) => {
+    const line = i + 1;
+    const t = raw.trim();
+    if (!t || t.startsWith('#')) return;
+    const err = (message: string) => errors.push({ file, line, message });
+    if (t.startsWith('@')) {
+      const [headword = '', pos = '', rank = '', tags = '', pron = ''] = t
+        .slice(1)
+        .split('|')
+        .map((x) => x.trim());
+      if (!POS.includes(pos as PartOfSpeech)) err(`品詞が不正: ${pos}`);
+      if (!/^\d+$/.test(rank)) err(`頻度順位が不正: ${rank}`);
+      cur = {
+        headword,
+        pos: pos as PartOfSpeech,
+        rank: Number(rank),
+        tags: tags ? tags.split(',').map((x) => x.trim()).filter(Boolean) : undefined,
+        pronunciation: pron || undefined,
+        senses: [],
+        file,
+        line,
+        senseLines: [],
+      };
+      if (!headword) err('見出しが空');
+      words.push(cur);
+      return;
+    }
+    if (t.startsWith('-')) {
+      if (!cur) return err('見出しより前に語義がある');
+      const parts = t.slice(1).split('|').map((x) => x.trim());
+      if (parts.length !== 5) return err(`語義の列数が 5 ではない (${parts.length})`);
+      const [pos, meaning, usage, exampleEn, exampleJa] = parts;
+      if (pos && !POS.includes(pos as PartOfSpeech)) err(`品詞が不正: ${pos}`);
+      cur.senses.push({
+        pos: pos && pos !== cur.pos ? (pos as PartOfSpeech) : undefined,
+        meaning,
+        usage: usage || undefined,
+        exampleEn,
+        exampleJa,
+      });
+      cur.senseLines.push(line);
+      return;
+    }
+    err(`解釈できない行: ${t.slice(0, 40)}`);
+  });
+  return words;
+}
+
+/** 不規則変化（例文の対象範囲が見出し語の活用形かを判定するため） */
+export const IRREGULAR: Record<string, string[]> = {
+  be: ['am', 'is', 'are', 'was', 'were', 'been', 'being'],
+  bear: ['bore', 'borne', 'born'],
+  become: ['became'],
+  begin: ['began', 'begun'],
+  bring: ['brought'],
+  build: ['built'],
+  buy: ['bought'],
+  catch: ['caught'],
+  choose: ['chose', 'chosen'],
+  come: ['came'],
+  deal: ['dealt'],
+  do: ['did', 'done', 'does'],
+  draw: ['drew', 'drawn'],
+  drive: ['drove', 'driven'],
+  fall: ['fell', 'fallen'],
+  feel: ['felt'],
+  find: ['found'],
+  forgive: ['forgave', 'forgiven'],
+  get: ['got', 'gotten'],
+  give: ['gave', 'given'],
+  go: ['went', 'gone', 'goes'],
+  grow: ['grew', 'grown'],
+  hang: ['hung'],
+  have: ['had', 'has'],
+  hold: ['held'],
+  keep: ['kept'],
+  lay: ['laid'],
+  lead: ['led'],
+  leave: ['left'],
+  lend: ['lent'],
+  lie: ['lay', 'lain', 'lying'],
+  lose: ['lost'],
+  make: ['made'],
+  mean: ['meant'],
+  meet: ['met'],
+  overcome: ['overcame'],
+  pay: ['paid'],
+  ring: ['rang', 'rung'],
+  rise: ['rose', 'risen'],
+  run: ['ran'],
+  say: ['said'],
+  see: ['saw', 'seen'],
+  seek: ['sought'],
+  sell: ['sold'],
+  send: ['sent'],
+  shake: ['shook', 'shaken'],
+  shed: ['shed'],
+  shoot: ['shot'],
+  sit: ['sat'],
+  speak: ['spoke', 'spoken'],
+  spend: ['spent'],
+  stand: ['stood'],
+  strike: ['struck'],
+  take: ['took', 'taken'],
+  teach: ['taught'],
+  tell: ['told'],
+  think: ['thought'],
+  throw: ['threw', 'thrown'],
+  understand: ['understood'],
+  undergo: ['underwent', 'undergone'],
+  wear: ['wore', 'worn'],
+  win: ['won'],
+  withdraw: ['withdrew', 'withdrawn'],
+  write: ['wrote', 'written'],
+};
+
+/** 見出しの中で、例文に現れなくてよいプレースホルダ */
+const PLACEHOLDERS = new Set(['a', 'b', "one's", 'oneself', '~', '～', 'do', 'doing', 'sb', 'sth', '...', '…']);
+
+export function headwordTokens(headword: string): string[] {
+  return headword
+    .toLowerCase()
+    .replace(/[()（）]/g, ' ')
+    .split(/\s+/)
+    .filter((t) => t && !PLACEHOLDERS.has(t));
+}
+
+function tokenForms(token: string): (w: string) => boolean {
+  const irregular = IRREGULAR[token] ?? [];
+  let stem = token;
+  if (stem.length > 3 && /[ey]$/.test(stem)) stem = stem.slice(0, -1);
+  // 子音字の重複（plan → planned, refer → referred）
+  return (w: string) =>
+    w === token ||
+    irregular.includes(w) ||
+    (stem.length >= 3 && w.startsWith(stem) && w.length - stem.length <= 5) ||
+    (token.length >= 3 && w.startsWith(token + token.slice(-1)));
+}
+
+/** 例文の {{ }} の範囲に見出し語（の活用形）が含まれるか。熟語は全構成語が順に含まれること。 */
+export function spanHasHeadword(span: string, headword: string): boolean {
+  const words = span
+    .toLowerCase()
+    .replace(/[^a-z'\s-]/g, ' ')
+    .split(/[\s-]+/)
+    .filter(Boolean);
+  const tokens = headwordTokens(headword);
+  if (tokens.length === 0) return false;
+  let from = 0;
+  for (const t of tokens) {
+    const match = tokenForms(t);
+    const idx = words.findIndex((w, i) => i >= from && match(w));
+    if (idx < 0) return false;
+    from = idx + 1;
+  }
+  return true;
+}
+
+const MARK = /\{\{(.+?)\}\}/g;
+
+export function validateWords(words: ParsedWord[]): DataError[] {
+  const errors: DataError[] = [];
+  const seen = new Map<string, ParsedWord>();
+  for (const w of words) {
+    const key = w.headword.toLowerCase();
+    const dup = seen.get(key);
+    if (dup) errors.push({ file: w.file, line: w.line, message: `見出しの重複: ${w.headword}（${dup.file}:${dup.line}）` });
+    seen.set(key, w);
+    if (w.senses.length === 0) errors.push({ file: w.file, line: w.line, message: `${w.headword}: 語義がない` });
+    w.senses.forEach((s, i) => {
+      const line = w.senseLines[i];
+      const err = (message: string) => errors.push({ file: w.file, line, message: `${w.headword}: ${message}` });
+      if (!s.meaning) err('意味が空');
+      if (!s.exampleJa) err('訳が空');
+      const marks = [...s.exampleEn.matchAll(MARK)];
+      if (marks.length !== 1) err(`例文の {{ }} が ${marks.length} 個`);
+      else if (!spanHasHeadword(marks[0][1], w.headword)) err(`{{${marks[0][1]}}} に見出し語の形が含まれない`);
+      if (/[{}]/.test(s.exampleEn.replace(MARK, ''))) err('例文の括弧 { } が不正');
+      if (/[a-zA-Z]{4,}/.test(s.meaning) && !/[（(]/.test(s.meaning)) err('意味に英語が混ざっている');
+      for (let j = 0; j < i; j++) {
+        if (meaningsOverlap(s.meaning, w.senses[j].meaning)) err(`語義 ${j + 1} と ${i + 1} の意味が重なる`);
+      }
+    });
+  }
+  return errors;
+}
+
+export function toSeedWords(words: ParsedWord[]): DataWord[] {
+  return words.map(({ file: _f, line: _l, senseLines: _s, ...w }) => {
+    const out: DataWord = { headword: w.headword, pos: w.pos, rank: w.rank, senses: w.senses };
+    if (w.tags?.length) out.tags = w.tags;
+    if (w.pronunciation) out.pronunciation = w.pronunciation;
+    out.senses = w.senses.map((s) => {
+      const o: DataSense = { meaning: s.meaning, exampleEn: s.exampleEn, exampleJa: s.exampleJa };
+      if (s.pos) o.pos = s.pos;
+      if (s.usage) o.usage = s.usage;
+      return o;
+    });
+    return out;
+  });
+}

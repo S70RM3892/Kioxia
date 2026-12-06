@@ -1,6 +1,7 @@
 /**
- * データ操作。すべての書き込みは updatedAt を更新し、削除は墓石（deleted=true）で行う。
+ * データ操作。すべての書き込みは updatedAt を更新し、削除は墓石（deleted=1）で行う。
  */
+import Dexie from 'dexie';
 import { getDb, SYNC_TABLES, type SyncTable } from './db';
 import {
   ALL_MODES,
@@ -9,7 +10,7 @@ import {
   type Card,
   type CardMode,
   type PartOfSpeech,
-  type RatingValue,
+  type QuestionVariant,
   type ReviewLog,
   type Sense,
   type Settings,
@@ -19,7 +20,9 @@ import { newId, builtinSenseId, builtinWordId, cardId } from '../lib/ids';
 import { hasMark } from '../lib/example';
 import { applyReview, newCard, outcomeToRating, type RatingOverride } from '../lib/scheduler';
 import { buildQueue, dayStart } from '../lib/session';
+import { countToday, effectiveLogs, type TodayCounts } from '../lib/logs';
 import type { CsvWord } from '../lib/csv';
+import { BUILTIN_DATA_VERSION } from '../data/version';
 
 export const DEFAULT_USER_RANK = 5000;
 
@@ -72,17 +75,19 @@ function clean(s: string | undefined): string | undefined {
  * 単語と語義をまとめて保存し、カードを同期する。
  * senses に含まれない既存語義は墓石化、不要になったカードも墓石化する。
  * カードの ID は (senseId, mode) から決定的に作るので、再作成しても FSRS 状態は引き継がれる。
+ * userEdited: 画面から編集した場合 true（組み込み語なら、以後の組み込みデータ更新で上書きしない）。
  */
 export async function saveWord(
   draft: WordDraft,
   senses: SenseDraft[],
-  opts: { senseIds?: (index: number, wordId: string) => string } = {},
+  opts: { userEdited?: boolean } = {},
 ): Promise<string> {
   const db = getDb();
   const now = Date.now();
   return db.transaction('rw', db.words, db.senses, db.cards, async () => {
     const wordId = draft.id ?? newId();
     const existing = await db.words.get(wordId);
+    const source = draft.source ?? existing?.source ?? 'user';
     const word: Word = {
       id: wordId,
       headword: draft.headword.trim(),
@@ -90,11 +95,12 @@ export async function saveWord(
       pronunciation: clean(draft.pronunciation),
       rank: draft.rank ?? existing?.rank ?? DEFAULT_USER_RANK,
       tags: draft.tags ?? existing?.tags ?? [],
-      source: draft.source ?? existing?.source ?? 'user',
+      source,
       createdAt: existing?.createdAt ?? now,
       updatedAt: now,
-      deleted: false,
+      deleted: 0,
     };
+    if (existing?.userEdited || (opts.userEdited && source === 'builtin')) word.userEdited = 1;
     await db.words.put(word);
 
     const oldSenses = await db.senses.where('wordId').equals(wordId).toArray();
@@ -104,7 +110,7 @@ export async function saveWord(
 
     for (let i = 0; i < senses.length; i++) {
       const d = senses[i];
-      const id = d.id ?? opts.senseIds?.(i, wordId) ?? newId();
+      const id = d.id ?? newId();
       keepSenseIds.add(id);
       const sense: Sense = {
         id,
@@ -116,7 +122,7 @@ export async function saveWord(
         exampleEn: clean(d.exampleEn),
         exampleJa: clean(d.exampleJa),
         updatedAt: now,
-        deleted: false,
+        deleted: 0,
       };
       await db.senses.put(sense);
       for (const mode of modesForSense(sense)) {
@@ -126,18 +132,18 @@ export async function saveWord(
         if (!old) {
           await db.cards.put(newCard(id, wordId, mode, now));
         } else if (old.deleted) {
-          await db.cards.put({ ...old, deleted: false, updatedAt: now });
+          await db.cards.put({ ...old, deleted: 0, updatedAt: now });
         }
       }
     }
     for (const s of oldSenses) {
       if (!keepSenseIds.has(s.id) && !s.deleted) {
-        await db.senses.put({ ...s, deleted: true, updatedAt: now });
+        await db.senses.put({ ...s, deleted: 1, updatedAt: now });
       }
     }
     for (const c of oldCards) {
       if (!wantCardIds.has(c.id) && !c.deleted) {
-        await db.cards.put({ ...c, deleted: true, updatedAt: now });
+        await db.cards.put({ ...c, deleted: 1, updatedAt: now });
       }
     }
     return wordId;
@@ -149,27 +155,30 @@ export async function deleteWord(wordId: string): Promise<void> {
   const now = Date.now();
   await db.transaction('rw', db.words, db.senses, db.cards, async () => {
     const w = await db.words.get(wordId);
-    if (w) await db.words.put({ ...w, deleted: true, updatedAt: now });
+    if (w) await db.words.put({ ...w, deleted: 1, updatedAt: now });
     await db.senses
       .where('wordId')
       .equals(wordId)
       .modify((s) => {
-        s.deleted = true;
+        s.deleted = 1;
         s.updatedAt = now;
       });
     await db.cards
       .where('wordId')
       .equals(wordId)
       .modify((c) => {
-        c.deleted = true;
+        c.deleted = 1;
         c.updatedAt = now;
       });
   });
 }
 
 export async function listWords(): Promise<Word[]> {
-  const all = await getDb().words.toArray();
-  return all.filter((w) => !w.deleted);
+  return getDb().words.where('deleted').equals(0).toArray();
+}
+
+export async function liveSenses(): Promise<Sense[]> {
+  return getDb().senses.where('deleted').equals(0).toArray();
 }
 
 export async function getWordWithSenses(wordId: string): Promise<{ word: Word; senses: Sense[] } | null> {
@@ -180,10 +189,6 @@ export async function getWordWithSenses(wordId: string): Promise<{ word: Word; s
     .filter((s) => !s.deleted)
     .sort((a, b) => a.order - b.order);
   return { word, senses };
-}
-
-export async function liveSenses(): Promise<Sense[]> {
-  return (await getDb().senses.toArray()).filter((s) => !s.deleted);
 }
 
 // ---------------- CSV 取込 ----------------
@@ -216,7 +221,7 @@ export async function importCsvWords(words: CsvWord[]): Promise<ImportSummary> {
         added++;
       }
       if (added > 0) {
-        await saveWord({ ...cur.word }, drafts);
+        await saveWord({ ...cur.word }, drafts, { userEdited: true });
         summary.mergedWords++;
         summary.addedSenses += added;
       }
@@ -246,27 +251,148 @@ export interface SeedFile {
   words: SeedWord[];
 }
 
+/** 組み込みデータが古ければ（初回・アプリ更新後）投入・更新する */
+export async function ensureSeedIfNeeded(): Promise<void> {
+  const done = (await getDb().meta.get('seedVersion'))?.value as number | undefined;
+  if (done !== undefined && done >= BUILTIN_DATA_VERSION) return;
+  await ensureSeed(await loadBuiltinSeed());
+}
+
+/** 組み込みデータを読み込む（別チャンクなので必要なときだけ取得される） */
+export async function loadBuiltinSeed(): Promise<SeedFile> {
+  const mod = await import('../data/builtin.json');
+  return (mod.default ?? mod) as SeedFile;
+}
+
+function sameSense(a: Sense, b: Sense): boolean {
+  return (
+    a.order === b.order &&
+    a.pos === b.pos &&
+    a.meaning === b.meaning &&
+    a.usage === b.usage &&
+    a.exampleEn === b.exampleEn &&
+    a.exampleJa === b.exampleJa &&
+    !a.deleted
+  );
+}
+
+function sameWord(a: Word, b: Word): boolean {
+  return (
+    a.headword === b.headword &&
+    a.pos === b.pos &&
+    a.pronunciation === b.pronunciation &&
+    a.rank === b.rank &&
+    a.tags.join(',') === b.tags.join(',') &&
+    !a.deleted
+  );
+}
+
 /**
- * 組み込みデータを投入する。ID は見出しから決定的に作るので、複数端末で投入しても同じ ID になる。
- * すでに存在する（ユーザーが編集・削除したものを含む）単語は上書きしない。
+ * 組み込みデータを投入・更新する（seed.version が上がったときだけ動く）。
+ * - ID は見出し・語義の位置から決定的に作るので、複数端末で投入しても同じ ID になり、
+ *   既存のカード（学習の進み具合）はそのまま引き継がれる。
+ * - ユーザーが削除した組み込み語、編集した組み込み語（userEdited）は触らない。
+ * - 内容が変わった行だけ書き込む（同期の無駄な差分を出さない）。
+ * - データから消えた語義は墓石化する。語義の順番は変えない前提（変えると進み具合が別の語義に付く）。
  */
-export async function ensureSeed(seed: SeedFile): Promise<number> {
+export async function ensureSeed(seed: SeedFile, now = Date.now()): Promise<{ added: number; updated: number }> {
   const db = getDb();
   const done = (await db.meta.get('seedVersion'))?.value as number | undefined;
-  if (done !== undefined && done >= seed.version) return 0;
+  if (done !== undefined && done >= seed.version) return { added: 0, updated: 0 };
   let added = 0;
-  for (const w of seed.words) {
-    const id = builtinWordId(w.headword);
-    if (await db.words.get(id)) continue;
-    await saveWord(
-      { ...w, id, source: 'builtin' },
-      w.senses,
-      { senseIds: (i, wordId) => builtinSenseId(wordId, i) },
-    );
-    added++;
-  }
-  await db.meta.put({ key: 'seedVersion', value: seed.version });
-  return added;
+  let updated = 0;
+  await db.transaction('rw', [db.words, db.senses, db.cards, db.meta], async () => {
+    const wordIds = seed.words.map((w) => builtinWordId(w.headword));
+    const existingWords = await db.words.bulkGet(wordIds);
+    const putWords: Word[] = [];
+    const putSenses: Sense[] = [];
+    const wantCards: Card[] = [];
+    const tombstoneCardIds: string[] = [];
+    const senseIds: string[] = [];
+    const seedSenses: Sense[] = [];
+
+    seed.words.forEach((w, wi) => {
+      const id = wordIds[wi];
+      const ex = existingWords[wi];
+      if (ex && (ex.deleted || ex.userEdited)) return;
+      const word: Word = {
+        id,
+        headword: w.headword,
+        pos: w.pos,
+        pronunciation: clean(w.pronunciation),
+        rank: w.rank,
+        tags: w.tags ?? [],
+        source: 'builtin',
+        createdAt: ex?.createdAt ?? now,
+        updatedAt: now,
+        deleted: 0,
+      };
+      if (!ex) {
+        putWords.push(word);
+        added++;
+      } else if (!sameWord(ex, word)) {
+        putWords.push(word);
+        updated++;
+      }
+      w.senses.forEach((s, si) => {
+        const sid = builtinSenseId(id, si);
+        senseIds.push(sid);
+        seedSenses.push({
+          id: sid,
+          wordId: id,
+          order: si,
+          pos: s.pos && s.pos !== w.pos ? s.pos : undefined,
+          meaning: s.meaning.trim(),
+          usage: clean(s.usage),
+          exampleEn: clean(s.exampleEn),
+          exampleJa: clean(s.exampleJa),
+          updatedAt: now,
+          deleted: 0,
+        });
+      });
+    });
+
+    const existingSenses = await db.senses.bulkGet(senseIds);
+    seedSenses.forEach((s, i) => {
+      const ex = existingSenses[i];
+      if (!ex || !sameSense(ex, s)) putSenses.push(s);
+      for (const mode of ALL_MODES) {
+        const want = modesForSense(s).includes(mode);
+        if (want) wantCards.push(newCard(s.id, s.wordId, mode, now));
+        else tombstoneCardIds.push(cardId(s.id, mode));
+      }
+    });
+
+    // 既存の組み込み語で、データから消えた語義を墓石化
+    const seedSenseIds = new Set(senseIds);
+    const touchedWordIds = wordIds.filter((_, i) => existingWords[i] && !existingWords[i]!.deleted && !existingWords[i]!.userEdited);
+    if (touchedWordIds.length) {
+      const old = await db.senses.where('wordId').anyOf(touchedWordIds).toArray();
+      for (const s of old) {
+        if (!seedSenseIds.has(s.id) && !s.deleted) {
+          putSenses.push({ ...s, deleted: 1, updatedAt: now });
+          for (const m of ALL_MODES) tombstoneCardIds.push(cardId(s.id, m));
+        }
+      }
+    }
+
+    // カード: 無ければ作る、墓石なら戻す、既存の進み具合は保持
+    const existingCards = await db.cards.bulkGet(wantCards.map((c) => c.id));
+    const putCards: Card[] = [];
+    wantCards.forEach((c, i) => {
+      const ex = existingCards[i];
+      if (!ex) putCards.push(c);
+      else if (ex.deleted) putCards.push({ ...ex, deleted: 0, updatedAt: now });
+    });
+    const toTomb = await db.cards.bulkGet(tombstoneCardIds);
+    for (const c of toTomb) if (c && !c.deleted) putCards.push({ ...c, deleted: 1, updatedAt: now });
+
+    await db.words.bulkPut(putWords);
+    await db.senses.bulkPut(putSenses);
+    await db.cards.bulkPut(putCards);
+    await db.meta.put({ key: 'seedVersion', value: seed.version });
+  });
+  return { added, updated };
 }
 
 // ---------------- 学習 ----------------
@@ -276,14 +402,27 @@ export interface StudyData {
   senses: Map<string, Sense>;
   /** 単語ごとの語義（order 順） */
   sensesByWord: Map<string, Sense[]>;
+  /** セッション候補: 期日の来た復習カード ＋ 新規カード候補 */
   cards: Card[];
+  /** 語義 id → en2ja に初めて正解した時刻 */
+  firstCorrect: Map<string, number>;
+  today: TodayCounts;
 }
 
-export async function loadStudyData(): Promise<StudyData> {
+async function todayLogs(now: number): Promise<ReviewLog[]> {
+  return getDb().reviewLogs.where('reviewedAt').aboveOrEqual(dayStart(now)).toArray();
+}
+
+/**
+ * セッションに必要なデータだけを索引で読む。
+ * カード全件は読まない: 期日の来た復習カード（[state+due]）、新規 en2ja（[state+mode]）、
+ * 解放済み語義の ja2en / cloze（決定的 ID で直接取得）のみ。
+ */
+export async function loadStudyData(now = Date.now()): Promise<StudyData> {
   const db = getDb();
-  const [words, senses, cards] = await Promise.all([db.words.toArray(), db.senses.toArray(), db.cards.toArray()]);
-  const wordMap = new Map(words.filter((w) => !w.deleted).map((w) => [w.id, w]));
-  const senseMap = new Map(senses.filter((s) => !s.deleted && wordMap.has(s.wordId)).map((s) => [s.id, s]));
+  const [words, senses] = await Promise.all([listWords(), liveSenses()]);
+  const wordMap = new Map(words.map((w) => [w.id, w]));
+  const senseMap = new Map(senses.filter((s) => wordMap.has(s.wordId)).map((s) => [s.id, s]));
   const sensesByWord = new Map<string, Sense[]>();
   for (const s of senseMap.values()) {
     const arr = sensesByWord.get(s.wordId) ?? [];
@@ -291,35 +430,80 @@ export async function loadStudyData(): Promise<StudyData> {
     sensesByWord.set(s.wordId, arr);
   }
   for (const arr of sensesByWord.values()) arr.sort((a, b) => a.order - b.order);
+
+  const [dueCards, newEn2ja, studied] = await Promise.all([
+    Promise.all(
+      [1, 2, 3].map((st) =>
+        db.cards.where('[state+due]').between([st, Dexie.minKey], [st, now], true, true).toArray(),
+      ),
+    ).then((xs) => xs.flat()),
+    db.cards.where('[state+mode]').equals([0, 'en2ja']).toArray(),
+    db.cards.where('firstCorrectAt').above(0).toArray(),
+  ]);
+  const firstCorrect = new Map<string, number>();
+  for (const c of studied) {
+    if (c.mode === 'en2ja' && !c.deleted && c.firstCorrectAt != null) firstCorrect.set(c.senseId, c.firstCorrectAt);
+  }
+  const start = dayStart(now);
+  const unlockIds: string[] = [];
+  for (const [sid, t] of firstCorrect) {
+    if (t < start) unlockIds.push(cardId(sid, 'ja2en'), cardId(sid, 'cloze'));
+  }
+  const unlockCards = (await db.cards.bulkGet(unlockIds)).filter((c): c is Card => !!c && c.state === 0);
+
+  const cards = [...dueCards, ...newEn2ja, ...unlockCards].filter((c) => !c.deleted && senseMap.has(c.senseId));
   return {
     words: wordMap,
     senses: senseMap,
     sensesByWord,
-    cards: cards.filter((c) => !c.deleted && senseMap.has(c.senseId)),
+    cards,
+    firstCorrect,
+    today: countToday(await todayLogs(now)),
   };
 }
 
-export async function newIntroducedToday(now = Date.now()): Promise<number> {
-  const start = dayStart(now);
-  return getDb()
-    .reviewLogs.where('reviewedAt')
-    .aboveOrEqual(start)
-    .filter((l) => l.wasNew)
-    .count();
+/** 今日のセッションのキューを作る（期日カード → 新しい語義・新しい出題形式） */
+export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.now()): Card[] {
+  return buildQueue({
+    cards: data.cards,
+    firstCorrect: data.firstCorrect,
+    info: (c) => {
+      const sense = data.senses.get(c.senseId);
+      const siblings = data.sensesByWord.get(c.wordId) ?? [];
+      const idx = siblings.findIndex((s) => s.id === c.senseId);
+      return {
+        rank: data.words.get(c.wordId)?.rank ?? DEFAULT_USER_RANK,
+        senseOrder: sense?.order ?? 0,
+        prevSenseId: idx > 0 ? siblings[idx - 1].id : null,
+      };
+    },
+    now,
+    newRemaining: settings.dailyNewLimit - data.today.newSenses,
+    unlockRemaining: (settings.dailyUnlockLimit ?? DEFAULT_SETTINGS.dailyUnlockLimit) - data.today.unlocked,
+    introducedWordsToday: data.today.introducedWords,
+  });
 }
 
+export interface RecordedReview {
+  card: Card;
+  log: ReviewLog;
+  /** レビュー前のカード（評価の訂正に使う） */
+  before: Card;
+}
+
+/** 解答した時点で保存する（不正解 → Again、正解 → Good） */
 export async function recordReview(params: {
   card: Card;
   correct: boolean;
-  override?: RatingOverride;
   chosen: string;
   responseMs: number;
   desiredRetention: number;
+  variant?: QuestionVariant;
   now?: number;
-}): Promise<Card> {
+}): Promise<RecordedReview> {
   const db = getDb();
   const now = params.now ?? Date.now();
-  const rating: RatingValue = outcomeToRating(params.correct, params.override);
+  const rating = outcomeToRating(params.correct);
   const res = applyReview(params.card, rating, now, params.desiredRetention, params.correct);
   const log: ReviewLog = {
     id: newId(),
@@ -333,18 +517,53 @@ export async function recordReview(params: {
     chosen: params.chosen,
     correct: params.correct,
     wasNew: params.card.state === 0,
+    variant: params.variant ?? 'standard',
     stateBefore: res.stateBefore,
     stabilityAfter: res.card.stability,
     difficultyAfter: res.card.difficulty,
     scheduledDays: res.scheduledDays,
     updatedAt: now,
-    deleted: false,
+    deleted: 0,
   };
   await db.transaction('rw', db.cards, db.reviewLogs, async () => {
     await db.cards.put(res.card);
     await db.reviewLogs.add(log);
   });
-  return res.card;
+  return { card: res.card, log, before: params.card };
+}
+
+/**
+ * 正解した直後に「難しかった」「簡単」で評価を変える。
+ * レビュー前のカードから同じ時刻で計算し直し、元のログを置き換える行（supersedes）を追加する。
+ */
+export async function amendReview(
+  prev: RecordedReview,
+  override: RatingOverride,
+  desiredRetention: number,
+  now = Date.now(),
+): Promise<RecordedReview> {
+  if (!prev.log.correct) return prev; // 不正解は Again のまま
+  const db = getDb();
+  const rating = outcomeToRating(true, override);
+  if (rating === prev.log.rating) return prev;
+  const at = prev.log.reviewedAt;
+  const res = applyReview(prev.before, rating, at, desiredRetention, true);
+  const card = { ...res.card, updatedAt: now };
+  const log: ReviewLog = {
+    ...prev.log,
+    id: newId(),
+    rating,
+    supersedes: prev.log.id,
+    stabilityAfter: res.card.stability,
+    difficultyAfter: res.card.difficulty,
+    scheduledDays: res.scheduledDays,
+    updatedAt: now,
+  };
+  await db.transaction('rw', db.cards, db.reviewLogs, async () => {
+    await db.cards.put(card);
+    await db.reviewLogs.add(log);
+  });
+  return { card, log, before: prev.before };
 }
 
 /** 連続学習日数（午前 4 時区切り）。今日まだなら昨日までの連続を数える。 */
@@ -354,7 +573,6 @@ export function computeStreak(reviewTimes: number[], now = Date.now()): number {
   let cursor = dayStart(now);
   if (!days.has(cursor)) cursor = dayStart(cursor - DAY / 2);
   let streak = 0;
-  // DST をまたいでも dayStart で丸め直す
   while (days.has(cursor)) {
     streak++;
     cursor = dayStart(cursor - DAY / 2);
@@ -366,16 +584,38 @@ export async function getStreak(now = Date.now()): Promise<number> {
   const since = dayStart(now) - 400 * 24 * 3600 * 1000;
   const logs = await getDb().reviewLogs.where('reviewedAt').aboveOrEqual(since).toArray();
   return computeStreak(
-    logs.map((l) => l.reviewedAt),
+    effectiveLogs(logs).map((l) => l.reviewedAt),
     now,
   );
+}
+
+export interface HomeStats {
+  due: number;
+  newCount: number;
+  unlockCount: number;
+  streak: number;
+  words: number;
+  reviewedToday: number;
+}
+
+export async function getHomeStats(settings: Settings, now = Date.now()): Promise<HomeStats> {
+  const data = await loadStudyData(now);
+  const queue = buildTodayQueue(data, settings, now);
+  return {
+    due: queue.filter((c) => c.state !== 0).length,
+    newCount: queue.filter((c) => c.state === 0 && c.mode === 'en2ja').length,
+    unlockCount: queue.filter((c) => c.state === 0 && c.mode !== 'en2ja').length,
+    streak: await getStreak(now),
+    words: data.words.size,
+    reviewedToday: data.today.answers,
+  };
 }
 
 // ---------------- エクスポート / インポート ----------------
 
 export interface ExportFile {
   app: 'tango-dojo';
-  schema: 1;
+  schema: 1 | 2;
   exportedAt: number;
   data: Record<SyncTable, unknown[]>;
 }
@@ -384,12 +624,12 @@ export async function exportAll(): Promise<ExportFile> {
   const db = getDb();
   const data = {} as Record<SyncTable, unknown[]>;
   for (const t of SYNC_TABLES) data[t] = await db.table(t).toArray();
-  return { app: 'tango-dojo', schema: 1, exportedAt: Date.now(), data };
+  return { app: 'tango-dojo', schema: 2, exportedAt: Date.now(), data };
 }
 
 /**
  * インポートは同期と同じ規則でマージする: 同じ id は updatedAt が新しい方を採用（LWW）。
- * ReviewLog は追記専用なので、無い id だけ追加する。
+ * ReviewLog は追記専用なので、無い id だけ追加する。schema 1（deleted が boolean）も受け付ける。
  */
 export async function importAll(file: ExportFile): Promise<{ upserted: number }> {
   if (file?.app !== 'tango-dojo' || !file.data) throw new Error('単語道場のバックアップファイルではありません');
@@ -397,12 +637,15 @@ export async function importAll(file: ExportFile): Promise<{ upserted: number }>
   let upserted = 0;
   await db.transaction('rw', SYNC_TABLES.map((t) => db.table(t)), async () => {
     for (const t of SYNC_TABLES) {
-      const rows = (file.data[t] ?? []) as { id: string; updatedAt: number }[];
+      const rows = (file.data[t] ?? []) as { id: string; updatedAt: number; deleted?: unknown }[];
       const table = db.table(t);
-      for (const r of rows) {
-        if (!r || typeof r.id !== 'string') continue;
-        const cur = (await table.get(r.id)) as { updatedAt: number } | undefined;
-        if (t === 'reviewLogs' ? !cur : !cur || (r.updatedAt ?? 0) > (cur.updatedAt ?? 0)) {
+      for (const raw of rows) {
+        if (!raw || typeof raw.id !== 'string') continue;
+        const r: Record<string, unknown> = { ...raw, deleted: raw.deleted ? 1 : 0 };
+        if (t === 'cards' && typeof r.correctCount !== 'number') r.correctCount = 0;
+        if (t === 'reviewLogs' && !r.variant) r.variant = 'standard';
+        const cur = (await table.get(raw.id)) as { updatedAt: number } | undefined;
+        if (t === 'reviewLogs' ? !cur : !cur || (raw.updatedAt ?? 0) > (cur.updatedAt ?? 0)) {
           await table.put(r);
           upserted++;
         }
@@ -410,42 +653,4 @@ export async function importAll(file: ExportFile): Promise<{ upserted: number }>
     }
   });
   return { upserted };
-}
-
-// ---------------- セッション組み立て ----------------
-
-/** 今日のセッションのキューを作る（期日カード → 新規カード） */
-export async function buildTodayQueue(
-  data: StudyData,
-  settings: Settings,
-  now = Date.now(),
-): Promise<Card[]> {
-  const introduced = await newIntroducedToday(now);
-  return buildQueue({
-    cards: data.cards,
-    info: (c) => ({ rank: data.words.get(c.wordId)?.rank ?? DEFAULT_USER_RANK, senseOrder: data.senses.get(c.senseId)?.order ?? 0 }),
-    now,
-    newRemaining: settings.dailyNewLimit - introduced,
-  });
-}
-
-export interface HomeStats {
-  due: number;
-  newCount: number;
-  streak: number;
-  words: number;
-  reviewedToday: number;
-}
-
-export async function getHomeStats(settings: Settings, now = Date.now()): Promise<HomeStats> {
-  const data = await loadStudyData();
-  const queue = await buildTodayQueue(data, settings, now);
-  const reviewedToday = await getDb().reviewLogs.where('reviewedAt').aboveOrEqual(dayStart(now)).count();
-  return {
-    due: queue.filter((c) => c.state !== 0).length,
-    newCount: queue.filter((c) => c.state === 0).length,
-    streak: await getStreak(now),
-    words: data.words.size,
-    reviewedToday,
-  };
 }

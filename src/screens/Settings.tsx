@@ -53,7 +53,7 @@ export default function SettingsScreen({
       </label>
 
       <label className="field">
-        <span>1 日の新規カード上限</span>
+        <span>1 日の新しい語義の上限（英→日の新規カード）</span>
         <input
           className="input"
           type="number"
@@ -65,6 +65,22 @@ export default function SettingsScreen({
             onChange({ dailyNewLimit: n });
           }}
         />
+      </label>
+
+      <label className="field">
+        <span>1 日の新しい出題形式の上限（日→英・穴埋めの新規カード）</span>
+        <input
+          className="input"
+          type="number"
+          min={0}
+          max={200}
+          value={settings.dailyUnlockLimit}
+          onChange={(e) => {
+            const n = Math.max(0, Math.min(200, Math.floor(Number(e.target.value) || 0)));
+            onChange({ dailyUnlockLimit: n });
+          }}
+        />
+        <span className="muted small">英→日に正解した語義は、翌日以降に日→英・穴埋めでも出ます。この枠は新しい語義の枠とは別です</span>
       </label>
 
       <label className="toggle">
@@ -100,6 +116,17 @@ export default function SettingsScreen({
       </div>
       <p className="muted small">読み込みは更新日時の新しい方を残してマージします（上書き消去はしません）。</p>
       {msg && <p className="ok">{msg}</p>}
+
+      <h3>クレジット</h3>
+      <dl className="credits">
+        <dt>組み込み単語データ</dt>
+        <dd>
+          見出し語の選定、日本語の意味・語法・例文・訳は、すべてこのアプリのために書き下ろしたものです。
+          市販の単語集・辞書・公開語彙リストからの転載はありません。頻度順位はおおよその目安です。
+        </dd>
+        <dt>ソフトウェア</dt>
+        <dd>React（MIT）、Dexie.js（Apache-2.0）、ts-fsrs（MIT）、Vite・vite-plugin-pwa（MIT）、Workbox（MIT）</dd>
+      </dl>
     </div>
   );
 }

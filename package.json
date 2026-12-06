@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "data": "node scripts/build-data.ts",
+    "prebuild": "node scripts/build-data.ts --check",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "test": "vitest run",
@@ -17,6 +19,7 @@
     "ts-fsrs": "^5.4.2"
   },
   "devDependencies": {
+    "@types/node": "^22.20.7",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",

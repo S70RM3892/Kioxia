@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Card, Settings } from '../db/types';
 import { MODE_LABELS, POS_LABELS } from '../db/types';
-import { buildTodayQueue, loadStudyData, recordReview, type StudyData } from '../db/repo';
+import { amendReview, buildTodayQueue, loadStudyData, recordReview, type RecordedReview, type StudyData } from '../db/repo';
 import { advanceSession, startSession, type SessionState } from '../lib/session';
 import { buildCandidatePool, buildQuestion, type Question } from '../lib/question';
 import type { RatingOverride } from '../lib/scheduler';
@@ -18,6 +18,8 @@ export default function Study({ settings, onExit }: { settings: Settings; onExit
   const [phase, setPhase] = useState<Phase>('prompt');
   const [chosen, setChosen] = useState<number | null>(null);
   const [saving, setSaving] = useState(false);
+  /** 解答時に保存したレビュー（評価の訂正用） */
+  const recorded = useRef<RecordedReview | null>(null);
   const shownAt = useRef(0);
   const answerMs = useRef(0);
 
@@ -25,7 +27,7 @@ export default function Study({ settings, onExit }: { settings: Settings; onExit
   useEffect(() => {
     (async () => {
       const d = await loadStudyData();
-      const queue = await buildTodayQueue(d, settings);
+      const queue = buildTodayQueue(d, settings);
       cardsRef.current = new Map(d.cards.map((c) => [c.id, c]));
       setData(d);
       setSession(startSession(queue));
@@ -52,35 +54,50 @@ export default function Study({ settings, onExit }: { settings: Settings; onExit
     // 同じカードが続けて出たとき（残り 1 枚で不正解）も作り直すため answered を依存に含める
   }, [data, pool, currentId, session?.answered, settings.recallFirst]);
 
+  // 選んだ瞬間に保存する（不正解 → Again、正解 → Good）。途中で閉じても失われない。
   const choose = useCallback(
-    (i: number) => {
-      if (phase !== 'choices' || !question) return;
+    async (i: number) => {
+      if (phase !== 'choices' || !question || saving) return;
       answerMs.current = performance.now() - shownAt.current;
       setChosen(i);
       setPhase('answered');
-    },
-    [phase, question],
-  );
-
-  const next = useCallback(
-    async (override?: RatingOverride) => {
-      if (phase !== 'answered' || !question || chosen === null || !session || saving) return;
-      const correct = chosen === question.answerIndex;
       setSaving(true);
       try {
-        const updated = await recordReview({
+        const correct = i === question.answerIndex;
+        const r = await recordReview({
           card: question.card,
           correct,
-          override: correct ? override : undefined,
-          chosen: question.choices[chosen],
+          chosen: question.choices[i],
           responseMs: answerMs.current,
           desiredRetention: settings.desiredRetention,
+          variant: question.variant,
         });
-        cardsRef.current.set(updated.id, updated);
-        setSession(advanceSession(session, correct, (id) => cardsRef.current.get(id)?.wordId ?? ''));
+        recorded.current = r;
+        cardsRef.current.set(r.card.id, r.card);
       } finally {
         setSaving(false);
       }
+    },
+    [phase, question, saving, settings.desiredRetention],
+  );
+
+  // 次へ。「難しかった」「簡単」なら保存済みのレビューの評価を訂正してから進む。
+  const next = useCallback(
+    async (override?: RatingOverride) => {
+      const r = recorded.current;
+      if (phase !== 'answered' || !question || chosen === null || !session || saving || !r) return;
+      const correct = r.log.correct;
+      if (correct && override) {
+        setSaving(true);
+        try {
+          const amended = await amendReview(r, override, settings.desiredRetention);
+          cardsRef.current.set(amended.card.id, amended.card);
+        } finally {
+          setSaving(false);
+        }
+      }
+      recorded.current = null;
+      setSession(advanceSession(session, correct, (id) => cardsRef.current.get(id)?.wordId ?? ''));
     },
     [phase, question, chosen, session, saving, settings.desiredRetention],
   );
@@ -132,7 +149,7 @@ export default function Study({ settings, onExit }: { settings: Settings; onExit
         <button className="btn ghost" onClick={onExit} aria-label="学習をやめる">
           ✕
         </button>
-        <span className="mode-chip">{MODE_LABELS[card.mode]}</span>
+        <span className="mode-chip">{question.variant === 'context' ? '文脈で選ぶ' : MODE_LABELS[card.mode]}</span>
         <span className="muted small">残り {remaining}</span>
       </header>
 
@@ -141,7 +158,8 @@ export default function Study({ settings, onExit }: { settings: Settings; onExit
           <>
             <div className="prompt-word">{word.headword}</div>
             <div className="muted">{POS_LABELS[sense.pos ?? word.pos]}</div>
-            {question.showExample && sense.exampleEn && (
+            {question.variant === 'context' && <div className="muted small">この文での意味は？</div>}
+            {(question.showExample || question.variant === 'context') && sense.exampleEn && (
               <p className="prompt-example">
                 <ExampleText text={sense.exampleEn} />
               </p>

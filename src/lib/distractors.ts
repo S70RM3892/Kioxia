@@ -148,3 +148,46 @@ export function buildChoices(
   }
   return all;
 }
+
+export interface ContextInput {
+  /** 正解の語義 */
+  answer: Candidate;
+  /** 同じ単語の他の語義 */
+  siblings: Candidate[];
+  /** 正解の単語の全語義の意味 */
+  answerWordMeanings: string[];
+  pool: Candidate[];
+  count?: number;
+  rng?: () => number;
+}
+
+/**
+ * 「文脈で選ぶ」問題の誤答。同じ単語の他の語義を誤答にし（最大 count 個）、
+ * 足りない分は通常の誤答で補う。正解と意味が重なる語義は使わない。
+ */
+export function selectContextDistractors(input: ContextInput): Candidate[] {
+  const count = input.count ?? 3;
+  const rng = input.rng ?? Math.random;
+  const sibs = input.siblings.filter(
+    (s) => s.senseId !== input.answer.senseId && !meaningsOverlap(s.meaning, input.answer.meaning),
+  );
+  // シャッフルして count 個まで
+  for (let i = sibs.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [sibs[i], sibs[j]] = [sibs[j], sibs[i]];
+  }
+  const chosen = sibs.slice(0, count);
+  if (chosen.length < count) {
+    chosen.push(
+      ...selectDistractors({
+        answer: input.answer,
+        answerWordMeanings: input.answerWordMeanings,
+        pool: input.pool,
+        mode: 'en2ja',
+        count: count - chosen.length,
+        rng,
+      }),
+    );
+  }
+  return chosen;
+}

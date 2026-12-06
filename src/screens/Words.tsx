@@ -152,6 +152,7 @@ function WordEditor({ wordId, onDone }: { wordId: string | null; onDone: () => v
         pos: s.pos ?? pos,
         exampleEn: s.exampleEn ? autoMark(s.exampleEn, hw) : s.exampleEn,
       })),
+      { userEdited: true },
     );
     onDone();
   };

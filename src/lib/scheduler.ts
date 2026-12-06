@@ -38,8 +38,9 @@ export function newCard(senseId: string, wordId: string, mode: CardMode, now: nu
     state: c.state as FsrsState,
     lastReview: null,
     firstCorrectAt: null,
+    correctCount: 0,
     updatedAt: now,
-    deleted: false,
+    deleted: 0,
   };
 }
 
@@ -89,6 +90,7 @@ export function applyReview(
       state: next.state as FsrsState,
       lastReview: next.last_review ? next.last_review.getTime() : now,
       firstCorrectAt: card.firstCorrectAt ?? (correct ? now : null),
+      correctCount: (card.correctCount ?? 0) + (correct ? 1 : 0),
       updatedAt: now,
     },
   };

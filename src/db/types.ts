@@ -31,10 +31,13 @@ export const POS_LABELS: Record<PartOfSpeech, string> = {
 
 export const ALL_POS = Object.keys(POS_LABELS) as PartOfSpeech[];
 
+/** 論理削除フラグ。IndexedDB は boolean を索引できないので 0/1 で持つ（v2 から）。 */
+export type Tombstone = 0 | 1;
+
 export interface SyncFields {
   id: string;
   updatedAt: number;
-  deleted: boolean;
+  deleted: Tombstone;
 }
 
 export interface Word extends SyncFields {
@@ -47,6 +50,8 @@ export interface Word extends SyncFields {
   rank: number;
   tags: string[];
   source: 'builtin' | 'user';
+  /** 組み込み語をユーザーが編集したら 1。組み込みデータ更新時に上書きしない。 */
+  userEdited?: 1;
   createdAt: number;
 }
 
@@ -94,14 +99,28 @@ export interface Card extends SyncFields {
   lapses: number;
   state: FsrsState;
   lastReview: number | null;
-  /** 初めて正解した時刻。en2ja のこれが ja2en / cloze の解放条件になる。 */
+  /** 初めて正解した時刻。en2ja のこれが ja2en / cloze と次の語義の解放条件になる。 */
   firstCorrectAt: number | null;
+  /** 正解回数（文脈で選ぶ問題の出題条件に使う） */
+  correctCount: number;
 }
 
 /** 1=Again 2=Hard 3=Good 4=Easy（ts-fsrs の Rating と同じ値） */
 export type RatingValue = 1 | 2 | 3 | 4;
 
-/** 追記専用。updatedAt は reviewedAt と同じ、deleted は常に false。 */
+/**
+ * 出題の種類。
+ * - standard: 通常の 4 択
+ * - context: 多義語の en2ja で、例文を見せ、同じ単語の他の語義を誤答に混ぜる「文脈で選ぶ」問題
+ */
+export type QuestionVariant = 'standard' | 'context';
+
+/**
+ * 追記専用。deleted は常に 0。
+ * 解答直後に保存し、「難しかった」「簡単」で評価を変えたときは
+ * supersedes に元の行の id を持つ新しい行を追加する（元の行は残す）。
+ * 集計では supersedes で参照された行を除外する（effectiveLogs）。
+ */
 export interface ReviewLog extends SyncFields {
   cardId: string;
   senseId: string;
@@ -115,6 +134,9 @@ export interface ReviewLog extends SyncFields {
   correct: boolean;
   /** このレビューの時点でカードが New だったか（1 日の新規枚数カウント用） */
   wasNew: boolean;
+  variant: QuestionVariant;
+  /** この行が置き換える（訂正する）行の id */
+  supersedes?: string;
   // FSRS ログのスナップショット（将来のパラメータ最適化・統計用）
   stateBefore: FsrsState;
   stabilityAfter: number;
@@ -127,7 +149,10 @@ export type Theme = 'dark' | 'light';
 /** 設定はシングルトン（id 固定）。同期対象。 */
 export interface Settings extends SyncFields {
   desiredRetention: number;
+  /** 1 日に導入する新しい語義（新規 en2ja カード）の上限 */
   dailyNewLimit: number;
+  /** 1 日に解放する新しい出題形式（ja2en / cloze の新規カード）の上限 */
+  dailyUnlockLimit: number;
   recallFirst: boolean;
   theme: Theme;
 }
@@ -136,9 +161,10 @@ export const SETTINGS_ID = 'settings';
 
 export const DEFAULT_SETTINGS: Omit<Settings, 'updatedAt'> = {
   id: SETTINGS_ID,
-  deleted: false,
+  deleted: 0,
   desiredRetention: 0.9,
   dailyNewLimit: 20,
+  dailyUnlockLimit: 20,
   recallFirst: true,
   theme: 'dark',
 };

@@ -22,7 +22,26 @@ function review(word: string, sense: string, mode: CardMode, due: number, patch:
 }
 
 const ranks: Record<string, number> = { a: 100, b: 200, c: 300, d: 400, e: 500 };
-const info = (c: Card) => ({ rank: ranks[c.wordId] ?? 1000, senseOrder: Number(c.senseId.split('/')[1]) });
+/** senseId は "word/order"。1 つ前の語義は "word/(order-1)" */
+const info = (c: Card) => {
+  const [w, o] = c.senseId.split('/');
+  const order = Number(o);
+  return { rank: ranks[c.wordId] ?? 1000, senseOrder: order, prevSenseId: order > 0 ? `${w}/${order - 1}` : null };
+};
+const YESTERDAY = dayStart(NOW) - 1000;
+const TODAY = dayStart(NOW) + 1000;
+
+function q(cards: Card[], opts: Partial<{ firstCorrect: Map<string, number>; newRemaining: number; unlockRemaining: number; introduced: Set<string> }> = {}) {
+  return buildQueue({
+    cards,
+    info,
+    now: NOW,
+    firstCorrect: opts.firstCorrect ?? new Map(),
+    newRemaining: opts.newRemaining ?? 20,
+    unlockRemaining: opts.unlockRemaining ?? 20,
+    introducedWordsToday: opts.introduced,
+  });
+}
 
 describe('dayStart', () => {
   it('uses a 4am day boundary', () => {
@@ -40,45 +59,69 @@ describe('buildQueue', () => {
       review('c', '0', 'en2ja', NOW - 5000),
       review('d', '0', 'en2ja', NOW + DAY), // まだ期日でない
     ];
-    const q = buildQueue({ cards, info, now: NOW, newRemaining: 20 });
-    expect(q.map((c) => c.wordId)).toEqual(['c', 'b', 'a']);
+    expect(q(cards).map((c) => c.wordId)).toEqual(['c', 'b', 'a']);
   });
 
-  it('limits new cards to the remaining daily allowance, by frequency rank', () => {
+  it('limits new senses to the remaining daily allowance, by frequency rank', () => {
     const cards = ['e', 'd', 'c', 'b', 'a'].map((w) => card(w, '0', 'en2ja'));
-    const q = buildQueue({ cards, info, now: NOW, newRemaining: 2 });
-    expect(q.map((c) => c.wordId)).toEqual(['a', 'b']);
-    expect(buildQueue({ cards, info, now: NOW, newRemaining: 0 })).toHaveLength(0);
+    expect(q(cards, { newRemaining: 2 }).map((c) => c.wordId)).toEqual(['a', 'b']);
+    expect(q(cards, { newRemaining: 0 })).toHaveLength(0);
   });
 
   it('only introduces en2ja for a fresh sense; ja2en/cloze stay locked', () => {
     const cards = [card('a', '0', 'en2ja'), card('a', '0', 'ja2en'), card('a', '0', 'cloze')];
-    const q = buildQueue({ cards, info, now: NOW, newRemaining: 20 });
-    expect(q.map((c) => c.mode)).toEqual(['en2ja']);
+    expect(q(cards).map((c) => c.mode)).toEqual(['en2ja']);
   });
 
   it('unlocks ja2en/cloze only after en2ja was answered correctly on an earlier day', () => {
-    const today = dayStart(NOW);
-    const en2jaToday = card('a', '0', 'en2ja', { state: 1, due: NOW + DAY, firstCorrectAt: today + 1000 });
-    const lockedToday = [en2jaToday, card('a', '0', 'ja2en'), card('a', '0', 'cloze')];
-    expect(buildQueue({ cards: lockedToday, info, now: NOW, newRemaining: 20 })).toHaveLength(0);
-
-    const en2jaYesterday = { ...en2jaToday, firstCorrectAt: today - 1000 };
-    const unlocked = [en2jaYesterday, card('a', '0', 'ja2en'), card('a', '0', 'cloze')];
-    expect(buildQueue({ cards: unlocked, info, now: NOW, newRemaining: 20 }).map((c) => c.mode)).toEqual([
-      'ja2en',
-      'cloze',
-    ]);
-
-    // 不正解だけ（firstCorrectAt なし）なら解放されない
-    const wrongOnly = [{ ...en2jaYesterday, firstCorrectAt: null }, card('a', '0', 'ja2en')];
-    expect(buildQueue({ cards: wrongOnly, info, now: NOW, newRemaining: 20 })).toHaveLength(0);
+    const cards = [card('a', '0', 'ja2en'), card('a', '0', 'cloze')];
+    expect(q(cards, { firstCorrect: new Map([['a/0', TODAY]]) })).toHaveLength(0);
+    expect(q(cards, { firstCorrect: new Map([['a/0', YESTERDAY]]) }).map((c) => c.mode)).toEqual(['ja2en', 'cloze']);
+    expect(q(cards)).toHaveLength(0);
   });
 
-  it('unlock is per sense, not per word', () => {
-    const en = new Map([['a/0', review('a', '0', 'en2ja', NOW + DAY)]]);
-    expect(isNewCardUnlocked(card('a', '0', 'ja2en'), en, NOW)).toBe(true);
-    expect(isNewCardUnlocked(card('a', '1', 'ja2en'), en, NOW)).toBe(false);
+  it('isNewCardUnlocked is per sense', () => {
+    const fc = new Map([['a/0', YESTERDAY]]);
+    const c0 = card('a', '0', 'ja2en');
+    const c1 = card('a', '1', 'ja2en');
+    expect(isNewCardUnlocked(c0, fc, info(c0), NOW)).toBe(true);
+    expect(isNewCardUnlocked(c1, fc, info(c1), NOW)).toBe(false);
+  });
+
+  it('introduces at most one new sense per word per day; the next sense waits for a correct answer on an earlier day', () => {
+    const senses = [card('a', '0', 'en2ja'), card('a', '1', 'en2ja'), card('a', '2', 'en2ja')];
+    // 何も学んでいない: 先頭の語義だけ
+    expect(q(senses).map((c) => c.senseId)).toEqual(['a/0']);
+    // 語義 0 に今日正解: 語義 1 はまだ
+    const rest = senses.slice(1);
+    expect(q(rest, { firstCorrect: new Map([['a/0', TODAY]]) })).toHaveLength(0);
+    // 語義 0 に昨日正解: 語義 1 だけ（語義 2 は語義 1 待ち）
+    expect(q(rest, { firstCorrect: new Map([['a/0', YESTERDAY]]) }).map((c) => c.senseId)).toEqual(['a/1']);
+    // 今日すでにこの単語の新しい語義を導入済みなら出さない
+    expect(q(rest, { firstCorrect: new Map([['a/0', YESTERDAY]]), introduced: new Set(['a']) })).toHaveLength(0);
+  });
+
+  it('even with inconsistent data, never queues two new senses of one word', () => {
+    // 前の語義の条件を満たした語義が 2 つある（語義の削除などで起こりうる）
+    const fc = new Map([['a/0', YESTERDAY], ['a/1', YESTERDAY]]);
+    const out = q([card('a', '1', 'en2ja'), card('a', '2', 'en2ja')], { firstCorrect: fc });
+    expect(out).toHaveLength(1);
+  });
+
+  it('uses separate budgets for new senses and newly unlocked modes', () => {
+    const fc = new Map(['b', 'c', 'd'].map((w) => [`${w}/0`, YESTERDAY] as [string, number]));
+    const cards = [
+      card('a', '0', 'en2ja'),
+      card('e', '0', 'en2ja'),
+      ...['b', 'c', 'd'].flatMap((w) => [card(w, '0', 'ja2en'), card(w, '0', 'cloze')]),
+    ];
+    const out = q(cards, { firstCorrect: fc, newRemaining: 1, unlockRemaining: 2 });
+    expect(out.filter((c) => c.mode === 'en2ja').map((c) => c.wordId)).toEqual(['a']);
+    expect(out.filter((c) => c.mode !== 'en2ja')).toHaveLength(2);
+    // 解放枠が大きくても新しい語義の枠は食わない
+    const out2 = q(cards, { firstCorrect: fc, newRemaining: 2, unlockRemaining: 100 });
+    expect(out2.filter((c) => c.mode === 'en2ja')).toHaveLength(2);
+    expect(out2.filter((c) => c.mode !== 'en2ja')).toHaveLength(6);
   });
 
   it('never places two cards of the same word back to back when avoidable', () => {
@@ -89,9 +132,9 @@ describe('buildQueue', () => {
       review('b', '0', 'en2ja', NOW - 900),
       review('c', '0', 'en2ja', NOW - 800),
     ];
-    const q = buildQueue({ cards, info, now: NOW, newRemaining: 0 });
-    expect(q).toHaveLength(5);
-    for (let i = 1; i < q.length; i++) expect(q[i].wordId).not.toBe(q[i - 1].wordId);
+    const out = q(cards, { newRemaining: 0 });
+    expect(out).toHaveLength(5);
+    for (let i = 1; i < out.length; i++) expect(out[i].wordId).not.toBe(out[i - 1].wordId);
   });
 });
 
