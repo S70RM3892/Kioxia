@@ -1,0 +1,173 @@
+@ matter
+- Choosing a university is a serious {{matter}} that deserves careful thought. | 大学選びは慎重に考えるべき重大な事柄だ。 | The principal refused to comment on personal {{matters}}. | 校長は個人的な事柄についてはコメントを拒んだ。
+- Fallen leaves add organic {{matter}} to the soil as they decay. | 落ち葉は腐るにつれて土に有機物を加える。 | Scientists believe that most of the {{matter}} in the universe cannot be seen. | 科学者たちは、宇宙にある物質の大部分は目に見えないと考えている。
+- What really {{matters}} is how you treat other people. | 本当に大切なのは、他人をどう扱うかだ。 | Does it {{matter}} which pen I use for the exam? | 試験でどのペンを使うかは問題になりますか。
+
+@ shape
+-
+- For a man of eighty, my grandfather is in remarkably good {{shape}}. | 80 歳にしては、祖父は驚くほど体の調子がよい。 | After the long recession, the economy was in poor {{shape}}. | 長い不況を経て、経済はひどい状態にあった。
+- The river has {{shaped}} the history of the city for centuries. | その川は何世紀にもわたって街の歴史に大きな影響を与えてきた。 | Public opinion is increasingly {{shaped}} by what people see on social media. | 世論は、人々がソーシャルメディアで目にするものによってますます形作られている。
+
+@ character
+- Hardship often reveals a person's true {{character}} more clearly than success. | 苦難は成功よりもはっきりと人の本当の人柄を明らかにすることが多い。 | Although the twins look alike, they are completely different in {{character}}. | その双子は見た目はそっくりだが、性格はまったく違う。
+-
+- Passwords must contain at least eight {{characters}}, including one number. | パスワードは数字を一つ含む 8 文字以上でなければならない。 | How many Chinese {{characters}} do Japanese students learn in elementary school? | 日本の児童は小学校で何字の漢字を習うのだろうか。
+
+@ present
+- Small amounts of gold are {{present}} in seawater. | 海水には少量の金が含まれている。 | Was anyone else {{present}} when the accident happened? | 事故が起きたとき、ほかに誰かその場にいましたか。
+- Under {{present}} conditions, the project cannot be finished on time. | 現在の状況では、その計画を期限内に終えることはできない。 | My {{present}} job is less exciting than my last one, but it pays better. | 今の仕事は前の仕事ほど刺激的ではないが、給料はいい。
+- At the ceremony, the mayor {{presented}} the winner with a medal and flowers. | 式典で、市長は優勝者にメダルと花束を贈呈した。 | New evidence was {{presented}} to the court on the second day of the trial. | 裁判の 2 日目に、新たな証拠が法廷に提出された。
+
+@ due
+- Many of the delays were {{due}} to a shortage of staff. | 遅れの多くは人手不足が原因だった。 | {{Due}} to the typhoon, all flights to Okinawa have been cancelled. | 台風のため、沖縄行きの便はすべて欠航となった。
+- Our next train is {{due}} to arrive in five minutes. | 私たちの乗る次の電車は 5 分後に到着する予定だ。 | Rent for the apartment is {{due}} on the first day of every month. | アパートの家賃は毎月 1 日が支払期限だ。
+- With all {{due}} respect, I think your figures are wrong. | 失礼ながら、あなたの数字は間違っていると思います。 | Volunteers rarely receive {{due}} credit for their hard work. | ボランティアは、その努力に対してしかるべき評価を受けることがめったにない。
+
+@ otherwise
+- We must act now; {{otherwise}}, it may be too late to save the forest. | 今すぐ行動しなければならない。さもないと、森を救うには手遅れになるかもしれない。 | I'm glad you reminded me; {{otherwise}} I would have forgotten her birthday. | 思い出させてくれてよかった。さもなければ、彼女の誕生日を忘れるところだった。
+- Although a bit far from the station, the hotel was {{otherwise}} perfect. | 駅から少し遠かったものの、そのホテルはそれ以外は申し分なかった。 | An {{otherwise}} quiet morning was broken by the sound of a fire engine. | それ以外は静かな朝だったが、消防車の音がその静けさを破った。
+- Unless you are told {{otherwise}}, please arrive at eight o'clock. | 別の指示がない限り、8 時に来てください。 | He claims he is innocent, but the evidence suggests {{otherwise}}. | 彼は無実を主張しているが、証拠はそうではないことを示している。
+
+@ order
+- Please line up in {{order}} of height, from shortest to tallest. | 背の低い人から順に、身長順に並んでください。 | Changing the {{order}} of the words can change the meaning of a sentence. | 単語の順序を変えると、文の意味が変わることがある。
+- Teachers struggled to keep {{order}} in the crowded hall. | 教師たちは混雑したホールで秩序を保つのに苦労した。 | After the war, establishing law and {{order}} was the government's first task. | 戦後、法と秩序を確立することが政府の最初の課題だった。
+-
+
+@ means
+- For many people, the internet is now the main {{means}} of getting news. | 多くの人にとって、今ではインターネットがニュースを得る主な手段だ。 | Data for the study was collected by {{means}} of an online survey. | その研究のデータはオンライン調査によって集められた。
+- Many young people live beyond their {{means}} and get into debt. | 多くの若者が収入以上の暮らしをして借金を抱える。 | In those days, only a family of {{means}} could afford to send a child abroad. | 当時、子どもを留学させる余裕があるのは資産のある家庭だけだった。
+
+@ interest
+-
+- Credit cards often charge high {{interest}} on unpaid balances. | クレジットカードは未払いの残高に高い利息がかかることが多い。 | How much {{interest}} will I earn if I leave the money in the account for a year? | そのお金を 1 年間口座に預けておいたら、利子はいくらつきますか。
+- A good lawyer always acts in the best {{interests}} of the client. | 優れた弁護士は常に依頼人の最大の利益のために行動する。 | Some politicians seem to care more about their own {{interests}} than about the public. | 国民のことより自分の利益を気にかけているように見える政治家もいる。
+
+@ capital
+-
+- Foreign {{capital}} poured into the country after the economy opened up. | 経済が開放されると、その国に外国資本がどっと流れ込んだ。 | Starting a business requires not only {{capital}} but also good ideas. | 事業を始めるには、資金だけでなく良いアイデアも必要だ。
+- A sentence in English always begins with a {{capital}} letter. | 英語の文は必ず大文字で始まる。 | Why are some words on the sign written entirely in {{capitals}}? | 看板のいくつかの単語は、なぜすべて大文字で書かれているのだろうか。
+
+@ company
+-
+- My grandmother lives alone, so I often visit to keep her {{company}}. | 祖母は一人暮らしなので、私はよく訪ねて話し相手になっている。 | In the {{company}} of strangers, the shy boy hardly said a word. | 知らない人と一緒にいると、その内気な少年はほとんど口をきかなかった。
+- Sorry, I can't talk now because I have {{company}}. | ごめん、今は話せないんだ。お客さんが来ているから。 | You are known by the {{company}} you keep. | 付き合う仲間を見れば、その人の人柄が分かる。
+
+@ party
+-
+- Which political {{party}} do young voters support most? | 若い有権者が最も支持しているのはどの政党だろうか。 | Members of the ruling {{party}} disagreed over the new tax. | 与党の議員たちは新しい税をめぐって意見が分かれた。
+- Neither {{party}} was willing to give way during the negotiations. | 交渉の間、どちらの当事者も譲ろうとしなかった。 | In a car accident, the {{party}} at fault must pay for repairs. | 自動車事故では、過失のある当事者が修理費を払わなければならない。
+
+@ sentence
+-
+- That man is currently serving a life {{sentence}} for murder. | その男は現在、殺人罪で終身刑に服している。 | Many people felt the {{sentence}} was too light for such a serious crime. | あれほど重大な犯罪にしてはその刑は軽すぎると、多くの人が感じた。
+
+@ fire
+-
+- After the scandal, the company {{fired}} three of its managers. | その不祥事の後、会社は管理職 3 人を解雇した。 | You can't {{fire}} someone just because they disagree with you. | 意見が合わないというだけで人を解雇することはできない。
+
+@ book
+-
+- The hotel is fully {{booked}} during the festival. | 祭りの期間中、そのホテルは予約でいっぱいだ。 | It's cheaper to {{book}} train tickets online than at the station. | 列車の切符は、駅で買うよりネットで予約するほうが安い。
+
+@ right
+- Freedom of speech is a basic human {{right}}. | 言論の自由は人間の基本的な権利だ。 | Do you think animals should have {{rights}} similar to ours? | 動物にも私たちと同じような権利があるべきだと思いますか。
+-
+-
+
+@ still
+-
+- The surface of the lake was so {{still}} that it looked like glass. | 湖面はとても静かで、ガラスのように見えた。 | Frightened by the noise, the deer stood {{still}} for a moment and then ran into the woods. | 物音に驚いて、鹿は一瞬じっと立ち止まり、それから森の中へ走り去った。
+- Prices rose sharply last year and are expected to rise {{still}} further. | 物価は昨年急騰したが、今後さらに上がると予想されている。 | This route is long, but the other one is {{still}} longer. | この道は長いが、もう一方の道はさらに長い。
+
+@ even
+-
+- Cut the cake into eight {{even}} pieces so that everyone gets the same. | 全員が同じ量をもらえるよう、ケーキを均等に 8 つに切りなさい。 | It is hard to keep an {{even}} pace during a long race. | 長いレースで一定のペースを保つのは難しい。
+- Is zero an {{even}} number or an odd number? | 0 は偶数だろうか、それとも奇数だろうか。 | Players with {{even}} numbers on their shirts will be on the red team. | 背番号が偶数の選手は赤組になる。
+
+@ state
+- Doctors described the patient's mental {{state}} as calm and stable. | 医師たちは、その患者の精神状態は落ち着いていて安定していると説明した。 | Water exists in three {{states}}: solid, liquid and gas. | 水は固体、液体、気体の三つの状態で存在する。
+- In a modern {{state}}, power is divided among several institutions. | 近代国家では、権力はいくつかの機関に分けられている。 | Religion and the {{state}} are kept separate in many countries. | 多くの国では宗教と国家は分離されている。
+- Please {{state}} your name and the purpose of your visit. | お名前とご訪問の目的をお述べください。 | As {{stated}} above, the survey was carried out in 2020. | 上で述べたように、その調査は 2020 年に実施された。
+
+@ challenge
+- Climate change is one of the greatest {{challenges}} of our time. | 気候変動は現代の最大の難題の一つだ。 | My new job is hard, but I enjoy the {{challenge}}. | 新しい仕事は大変だが、そのやりがいを楽しんでいる。
+- Few people dared to {{challenge}} the king's authority. | 王の権威に異議を唱えようとする者はほとんどいなかった。 | The election results are being {{challenged}} in court. | 選挙結果は法廷で争われている。
+
+@ close
+- She and her sister have always been very {{close}}. | 彼女と妹はずっととても仲が良い。 | As the exam date drew {{closer}}, I began to feel nervous. | 試験の日が近づくにつれて、緊張してきた。
+- On {{closer}} inspection, the painting turned out to be a copy. | よく調べてみると、その絵は複製だと分かった。 | The patient will be kept under {{close}} observation for a few days. | その患者は数日間、注意深く経過を観察される。
+-
+
+@ degree
+- To what {{degree}} do our genes decide our personality? | 遺伝子は私たちの性格をどの程度決めるのだろうか。 | The two languages share a high {{degree}} of similarity. | その二つの言語はかなりの程度似通っている。
+- More and more adults are going back to university to earn a {{degree}}. | 学位を取るために大学に戻る大人がますます増えている。 | Without a medical {{degree}}, you cannot work as a doctor. | 医学の学位がなければ、医師として働くことはできない。
+-
+
+@ firm
+- Small {{firms}} were hit hardest by the rise in energy prices. | エネルギー価格の上昇で最も大きな打撃を受けたのは小さな会社だった。 | After graduating, she joined an architectural {{firm}} in Osaka. | 卒業後、彼女は大阪の建築事務所に入った。
+- Choose a pillow that is {{firm}} enough to support your neck. | 首を支えられるだけの硬さのある枕を選びなさい。 | It is my {{firm}} belief that every child can learn. | すべての子どもは学ぶことができるというのが私の固い信念だ。
+
+@ long
+-
+- Stuck in a hospital bed, the boy {{longed}} to play outside with his friends. | 病院のベッドから出られず、少年は友達と外で遊びたくてたまらなかった。 | Many people who move to big cities {{long}} for the quiet of the countryside. | 大都市に移り住んだ人の多くは、田舎の静けさを切に求める。
+
+@ novel
+-
+- Using drones to deliver medicine to remote islands is a {{novel}} idea. | ドローンを使って離島に薬を届けるのは斬新な発想だ。 | At first, the idea of working from home seemed {{novel}} to most companies. | 当初、在宅勤務という考えは、ほとんどの企業にとって目新しいものに思えた。
+
+@ odd
+- My neighbor has the {{odd}} habit of talking to his plants. | 隣の人には植物に話しかけるという変わった癖がある。 | Something about his story seemed a little {{odd}} to me. | 彼の話にはどこか少し妙なところがあるように思えた。
+- If you divide an {{odd}} number by two, you always get a remainder. | 奇数を 2 で割ると、必ず余りが出る。 | Students with {{odd}} numbers will answer the first question. | 出席番号が奇数の生徒が最初の問題に答えてください。
+
+@ plain
+- She made it {{plain}} that she did not want to discuss the matter. | 彼女はその件について話し合いたくないことをはっきりさせた。 | Why he was so angry was {{plain}} to see. | 彼がなぜあんなに怒っているのかは一目瞭然だった。
+- We had a {{plain}} meal of rice, miso soup and pickles. | 私たちはご飯とみそ汁と漬物という質素な食事をとった。 | The walls of the tea room were left {{plain}} on purpose. | 茶室の壁はわざと飾り気のないままにされていた。
+- The city was built on a flat coastal {{plain}}. | その都市は平らな海岸平野の上に築かれた。 | Rice has been grown on the Kanto {{Plain}} for many centuries. | 関東平野では何世紀も前から米が作られてきた。
+
+@ grave
+- The poet was buried in a simple {{grave}} near the sea. | その詩人は海の近くの質素な墓に葬られた。 | Visiting the {{graves}} of family members is an important custom in many cultures. | 家族の墓に参ることは、多くの文化で大切な習慣だ。
+- Doctors expressed {{grave}} concern about the spread of the disease. | 医師たちはその病気の広がりに重大な懸念を示した。 | Leaving a child alone in a hot car is a {{grave}} mistake. | 暑い車内に子どもを一人で残すのは重大な過ちだ。
+
+@ bound
+- Sooner or later, the truth is {{bound}} to come out. | 遅かれ早かれ、真実はきっと明らかになる。 | With so many people involved, mistakes were {{bound}} to happen. | これほど多くの人が関わっていれば、間違いが起きるのは避けられなかった。
+- Passengers {{bound}} for Narita Airport should change trains at the next station. | 成田空港へ向かうお客様は次の駅でお乗り換えください。 | The ship was {{bound}} for Hawaii when it disappeared in a storm. | その船はハワイへ向かう途中、嵐の中で消息を絶った。
+- Doctors are {{bound}} by law to keep patients' information private. | 医師は法律によって患者の情報を秘密にする義務を負っている。 | Feeling {{bound}} by tradition, the young chef was afraid to try new dishes. | 伝統に縛られていると感じ、その若い料理人は新しい料理に挑戦するのを恐れていた。
+
+@ tip
+- The southern {{tip}} of the island is famous for its lighthouse. | その島の南端は灯台で有名だ。 | Her name is on the {{tip}} of my tongue, but I can't remember it. | 彼女の名前がのどまで出かかっているのに思い出せない。
+- Here are a few {{tips}} for staying cool in summer. | 夏を涼しく過ごすためのヒントをいくつか紹介します。 | Could you give me a {{tip}} on how to improve my pronunciation? | 発音を良くするための助言をもらえませんか。
+- How much of a {{tip}} should I leave in an American restaurant? | アメリカのレストランではチップをどれくらい置くべきですか。 | The waiter thanked us for the generous {{tip}}. | ウェイターは気前のいいチップにお礼を言った。
+
+@ vessel
+- The coast guard rescued the crew of a {{vessel}} that had caught fire. | 海上保安庁は、火災を起こした船の乗組員を救助した。 | Large cargo {{vessels}} pass through the canal every day. | 大型の貨物船が毎日その運河を通過する。
+- When we are cold, the blood {{vessels}} in our skin become narrower. | 寒いとき、皮膚の血管は細くなる。 | Plants carry water through tiny {{vessels}} in their stems. | 植物は茎の中の細い管を通して水を運ぶ。
+
+@ article
+- Have you read the {{article}} on climate change in this week's magazine? | 今週の雑誌に載っている気候変動についての記事を読んだ？ | Several {{articles}} criticizing the plan appeared in local newspapers. | その計画を批判する記事がいくつか地元の新聞に載った。
+- Each passenger may bring two {{articles}} of hand luggage on board. | 乗客は一人につき手荷物を 2 個まで機内に持ち込める。 | Everyday {{articles}} used by farmers a century ago are on display in the museum. | 100 年前に農民が使っていた日用品がその博物館に展示されている。
+- According to {{Article}} 25 of the Constitution, everyone has the right to a minimum standard of living. | 憲法第 25 条によれば、すべての国民は最低限度の生活を営む権利を有する。 | Both countries agreed to change several {{articles}} of the treaty. | 両国は条約のいくつかの条項を改めることで合意した。
+
+@ minute
+-
+- Even {{minute}} amounts of the poison can be deadly. | その毒はごく微量でも命にかかわることがある。 | This report describes the accident in {{minute}} detail. | この報告書はその事故を細部にわたって記述している。
+
+@ patient
+- Hospitals are struggling to find enough beds for elderly {{patients}}. | 病院は高齢の患者のために十分な病床を確保するのに苦労している。 | Every {{patient}} has the right to know about their own illness. | すべての患者には自分の病気について知る権利がある。
+- Fishing teaches children to be {{patient}} and to enjoy quiet moments. | 釣りは子どもに、辛抱強くあることと静かな時間を楽しむことを教えてくれる。 | My piano teacher was always {{patient}} with me, even when I made the same mistake. | ピアノの先生は、私が同じ間違いをしたときでさえ、いつも辛抱強く接してくれた。
+
+@ scale
+- Rice is grown on a large {{scale}} in the northern part of the country. | その国の北部では米が大規模に栽培されている。 | Nobody realized the full {{scale}} of the problem until it was too late. | 手遅れになるまで、誰もその問題の規模の大きさに気づかなかった。
+- Pain is often measured on a {{scale}} of one to ten. | 痛みはしばしば 1 から 10 までの尺度で測られる。 | Read the {{scale}} on the side of the beaker carefully. | ビーカーの側面の目盛りを注意深く読みなさい。
+
+@ trial
+- Next month, the former minister will go on {{trial}} for taking bribes. | 来月、その元大臣は収賄の罪で裁判にかけられる。 | Several witnesses gave evidence against him during the {{trial}}. | 裁判の間、何人かの証人が彼に不利な証言をした。
+- Clinical {{trials}} of the new drug will begin next spring. | 新薬の臨床試験は来年の春に始まる。 | You can use the software free for a thirty-day {{trial}} period. | そのソフトウェアは 30 日間の試用期間中、無料で使える。
+
+@ fair
+- Everyone deserves a {{fair}} chance to show what they can do. | 誰もが自分の力を示す公平な機会を与えられるべきだ。 | To be {{fair}}, he did apologize for his mistake. | 公平に言えば、彼は自分の誤りについてちゃんと謝った。
+- The village is a {{fair}} distance from the nearest hospital. | その村は最寄りの病院からかなり離れている。 | A {{fair}} number of students chose to study abroad this year. | 今年はかなりの数の生徒が留学を選んだ。
+- The city holds a book {{fair}} every autumn. | その市は毎年秋に本の見本市を開く。 | Millions of visitors came to the world's {{fair}} in Osaka in 1970. | 1970 年の大阪万博には何百万人もの来場者が訪れた。
+
+@ ground
+-
+- There are no {{grounds}} for believing that the medicine is dangerous. | その薬が危険だと考える根拠はない。 | On what {{grounds}} did the court reject his appeal? | 裁判所はどんな理由で彼の上訴を退けたのか。

@@ -1,0 +1,149 @@
+@ deal
+- Under the new trade {{deal}}, taxes on imported cars will be cut. | 新しい貿易協定のもとで、輸入車にかかる税金が引き下げられる。 | After hours of talks, the union and the company finally reached a {{deal}}. | 何時間もの話し合いの末、組合と会社はついに合意に達した。
+- How do you {{deal}} with stress before an important exam? | 大事な試験の前のストレスにどう対処していますか。 | This book {{deals}} with the history of women's education in Japan. | この本は日本の女子教育の歴史を扱っている。
+- The storm caused a great {{deal}} of damage to the rice fields. | その嵐は田んぼに多大な被害をもたらした。 | My grandmother knows a great {{deal}} about wild plants. | 祖母は野生の植物についてとても多くのことを知っている。
+
+@ end
+-
+- To this {{end}}, the city plans to plant ten thousand trees. | この目的のために、市は 1 万本の木を植える計画だ。 | Some people will use any method to achieve their {{ends}}. | 目的を達成するためなら、どんな手段でも使う人がいる。
+
+@ point
+- Please get to the {{point}}; we don't have much time. | 要点を言ってください。あまり時間がないので。 | That's a good {{point}}, but have you thought about the cost? | それはいい指摘だけど、費用のことは考えた？
+- There comes a {{point}} in every race when you want to give up. | どんなレースにも、あきらめたくなる時点がやってくる。 | This tower is the highest {{point}} in the city. | この塔は市内で最も高い地点だ。
+- Critics were quick to {{point}} out that the plan would be very expensive. | 批評家たちはすぐに、その計画には莫大な費用がかかると指摘した。 | As one scientist has {{pointed}} out, the data covers only a single year. | ある科学者が指摘しているように、そのデータは 1 年分しかない。
+
+@ free
+-
+-
+- Nobody is completely {{free}} of prejudice, however hard they try. | どれほど努力しても、偏見から完全に自由な人はいない。 | Finally {{free}} from pain after the operation, he could sleep well again. | 手術を受けてようやく痛みがなくなり、彼はまたよく眠れるようになった。
+
+@ hard
+-
+-
+-
+
+@ fit
+- The jacket {{fit}} him perfectly, so he bought it at once. | そのジャケットは彼にぴったり合ったので、彼はすぐに買った。 | Will all this luggage {{fit}} in the back of the car? | この荷物が全部、車の後ろに収まるだろうか。
+- To stay {{fit}}, the old actor swims for an hour every morning. | 健康を保つため、その年配の俳優は毎朝 1 時間泳いでいる。 | Firefighters must be physically {{fit}} and mentally strong. | 消防士は体が健康で、精神的にも強くなければならない。
+- After the flood, many houses were no longer {{fit}} for people to live in. | 洪水の後、多くの家は人が住むのに適さなくなった。 | The committee decided that he was not {{fit}} to be a leader. | 委員会は、彼は指導者にふさわしくないと判断した。
+
+@ appear
+-
+- It {{appears}} that the train will be delayed because of the snow. | 雪のため、電車は遅れるようだ。 | Although she {{appeared}} calm, she was actually very nervous. | 彼女は落ち着いているように見えたが、実はとても緊張していた。
+
+@ turn
+-
+- Within minutes, the sky {{turned}} dark and it began to pour. | 数分のうちに空が暗くなり、土砂降りになった。 | How does a caterpillar {{turn}} into a butterfly? | 毛虫はどうやって蝶になるのだろうか。
+- Please wait for your {{turn}} instead of pushing to the front. | 前に割り込まずに、順番を待ってください。 | The students took {{turns}} reading the poem aloud. | 生徒たちは順番にその詩を音読した。
+
+@ carry
+-
+- Most convenience stores now {{carry}} a wide range of frozen food. | 今ではたいていのコンビニがさまざまな冷凍食品を置いている。 | I'm sorry, but we no longer {{carry}} that brand of shampoo. | 申し訳ありませんが、そのブランドのシャンプーはもう扱っておりません。
+- Researchers will {{carry}} out a nationwide survey next year. | 研究者たちは来年、全国調査を実施する予定だ。 | Who is responsible for {{carrying}} out the new safety rules? | 新しい安全規則を実施する責任は誰にあるのか。
+
+@ draw
+-
+- Her strange hat {{drew}} curious looks from everyone at the party. | 彼女の奇妙な帽子は、パーティーにいた全員の好奇の目を引いた。 | This report aims to {{draw}} attention to the problem of child poverty. | この報告書は、子どもの貧困問題に注意を向けさせることを狙いとしている。
+- What lessons can we {{draw}} from this failure? | この失敗からどんな教訓を引き出せるだろうか。 | Based on the experiment, the students {{drew}} the conclusion that light affects plant growth. | 実験に基づいて、生徒たちは光が植物の成長に影響を与えるという結論を導き出した。
+
+@ drive
+-
+- The constant noise from the street is {{driving}} me mad. | 通りからの絶え間ない騒音で、気が変になりそうだ。 | What {{drives}} young people to leave their hometowns? | 何が若者を故郷から離れさせるのだろうか。
+
+@ produce
+- Bees {{produce}} honey from the nectar of flowers. | ミツバチは花のみつからはちみつを作る。 | Some of the best scientists in the country were {{produced}} by this small university. | その国で最も優れた科学者の何人かは、この小さな大学から生まれた。
+- Farmers bring their {{produce}} to the morning market by truck. | 農家はトラックで農産物を朝市に運ぶ。 | Is organic {{produce}} really healthier than ordinary vegetables? | 有機農産物は本当に普通の野菜より健康によいのだろうか。
+
+@ move
+-
+-
+- The letter from her late father {{moved}} her to tears. | 亡き父からの手紙に、彼女は感動して涙を流した。 | It is a deeply {{moving}} story about friendship and loss. | それは友情と喪失を描いた、深く心を動かす物語だ。
+
+@ touch
+-
+- In her essay, she {{touches}} on the role of social media in politics. | 彼女は小論文の中で、政治におけるソーシャルメディアの役割に触れている。 | We only had time to {{touch}} on a few of the main points. | 主な論点のいくつかに軽く触れる時間しかなかった。
+- I lost {{touch}} with most of my classmates after moving abroad. | 海外に引っ越した後、同級生の大半と連絡が途絶えた。 | If you have any questions, please get in {{touch}} with our office. | ご質問があれば、事務所までご連絡ください。
+
+@ direct
+- Please keep this medicine out of {{direct}} sunlight. | この薬は直射日光を避けて保管してください。 | Is there a {{direct}} link between screen time and poor sleep? | 画面を見る時間と睡眠不足の間に直接の関連はあるのだろうか。
+- Most of the funds were {{directed}} toward rebuilding schools. | 資金の大部分は学校の再建に向けられた。 | She {{directs}} most of her energy toward helping refugees. | 彼女は精力の大半を難民の支援に向けている。
+- Who is going to {{direct}} the school play this year? | 今年は誰が学校の劇を演出するのですか。 | A police officer was {{directing}} traffic at the busy crossing. | 混雑した交差点では警察官が交通整理をしていた。
+
+@ poor
+-
+- The soil here is too {{poor}} to grow rice. | ここの土地はやせすぎていて米が育たない。 | Many accidents are caused by {{poor}} visibility in fog. | 多くの事故は、霧による視界の悪さが原因だ。
+- {{Poor}} Ken broke his leg just before the final match. | かわいそうに、ケンは決勝戦の直前に足を骨折した。 | We felt sorry for the {{poor}} old man, who had lost his wallet. | 財布をなくしたその気の毒なおじいさんを、私たちはかわいそうに思った。
+
+@ bright
+-
+- Even the {{brightest}} students sometimes struggle with this problem. | 最も優秀な生徒でさえ、この問題には苦労することがある。 | Whose {{bright}} idea was it to hold a picnic in the rain? | 雨の中でピクニックをしようなんて、誰の名案だったの？
+
+@ sharp
+-
+- The road makes a {{sharp}} turn to the left after the bridge. | 橋を過ぎると、道は左に急カーブしている。 | Doctors have noticed a {{sharp}} increase in eye problems among children. | 医師たちは、子どもの目の不調が急増していることに気づいている。
+- Please be at the station by 6:30 {{sharp}}, or the bus will leave without you. | 6 時 30 分ちょうどまでに駅に来てください。さもないとバスは置いていきます。 | Guests were told that the ceremony would begin at noon {{sharp}}. | 招待客は、式典は正午ちょうどに始まると知らされた。
+
+@ hit
+-
+- The town was badly {{hit}} by the economic crisis. | その町は経済危機で大きな打撃を受けた。 | When the earthquake {{hit}}, most people were asleep. | 地震が襲ったとき、ほとんどの人は眠っていた。
+- The movie became an unexpected {{hit}} with teenagers. | その映画は十代の若者の間で思いがけずヒットした。 | Which of the band's {{hits}} do you like best? | そのバンドのヒット曲のどれが一番好きですか。
+
+@ position
+- Sailors once used the stars to find the ship's {{position}}. | かつて船乗りは星を使って船の位置を割り出した。 | From this {{position}}, you get the best view of the stage. | この位置からだと、舞台がいちばんよく見える。
+- Try to put yourself in my {{position}} before you criticize me. | 私を批判する前に、私の立場に身を置いて考えてみて。 | The government is now in a difficult {{position}}. | 政府は今、苦しい立場にある。
+- Women still hold few senior {{positions}} in Japanese companies. | 日本の企業では、女性が上級の役職に就いていることはまだ少ない。 | Is the {{position}} of team captain decided by a vote? | チームのキャプテンの地位は投票で決まるのですか。
+
+@ function
+- Regular exercise improves brain {{function}} in older adults. | 定期的な運動は高齢者の脳の働きを改善する。 | What is the {{function}} of this button on the remote control? | リモコンのこのボタンにはどんな機能があるのですか。
+- Without enough sleep, the brain cannot {{function}} properly. | 十分な睡眠がなければ、脳はきちんと働かない。 | In some languages, a single word can {{function}} as both a noun and a verb. | 言語によっては、一つの語が名詞としても動詞としても機能することがある。
+- Draw the graph of the {{function}} y = 2x + 1. | 関数 y = 2x + 1 のグラフをかきなさい。 | Many students find trigonometric {{functions}} harder than other topics in math. | 多くの生徒は、三角関数を数学のほかの分野より難しいと感じる。
+
+@ stage
+-
+- At this {{stage}}, nobody knows whether the treatment will work. | この段階では、その治療が効くかどうか誰にも分からない。 | Children go through several {{stages}} of development before they can speak. | 子どもは話せるようになるまでに、いくつかの発達段階を経る。
+
+@ table
+-
+- Write the results of each experiment in a {{table}}. | 各実験の結果を表に書き込みなさい。 | As {{Table}} 3 shows, the population of the town has fallen by half. | 表 3 が示すように、その町の人口は半分に減った。
+
+@ quarter
+- The train leaves at a {{quarter}} past seven. | 電車は 7 時 15 分に出発する。 | Nearly three {{quarters}} of the earth's surface is covered with water. | 地球の表面の 4 分の 3 近くが水で覆われている。
+- The French {{Quarter}} of New Orleans is famous for its jazz. | ニューオーリンズのフレンチ・クォーター地区はジャズで有名だ。 | Many artists live in the student {{quarter}} near the university. | 大学近くの学生街には多くの芸術家が住んでいる。
+
+@ second
+-
+-
+- Will anyone {{second}} the motion to extend the school day? | 授業時間を延長するという動議に賛成する人はいますか。 | Her proposal was {{seconded}} by two other members and passed easily. | 彼女の提案は他の 2 人の委員に支持され、すんなり可決された。
+
+@ field
+-
+- Few women worked in the {{field}} of physics a century ago. | 1 世紀前には、物理学の分野で働く女性はほとんどいなかった。 | Artificial intelligence is one of the fastest-growing {{fields}} of research. | 人工知能は最も急速に成長している研究分野の一つだ。
+
+@ vision
+- Eagles have far better {{vision}} than humans and can spot prey from high above. | ワシは人間よりはるかに視力がよく、高い所から獲物を見つけることができる。 | Blurred {{vision}} can be a sign of serious illness. | 目のかすみは重い病気の兆候であることがある。
+- What we need is a leader with {{vision}} and courage. | 私たちに必要なのは、先見性と勇気をもった指導者だ。 | Our company's {{vision}} is to make clean energy available to everyone. | わが社の構想は、クリーンエネルギーを誰もが利用できるようにすることだ。
+
+@ process
+- Applying for a passport is a fairly simple {{process}}. | パスポートの申請はかなり簡単な手順だ。 | We are in the {{process}} of moving to a new office. | 私たちは新しい事務所に移転している最中だ。
+- {{Processed}} foods such as ham often contain a lot of salt. | ハムのような加工食品には、塩分が多く含まれていることが多い。 | Your application will be {{processed}} within two weeks. | お申し込みは 2 週間以内に処理されます。
+
+@ material
+- Bamboo is a strong, light {{material}} used for building in Asia. | 竹はアジアで建築に使われる丈夫で軽い素材だ。 | Raw {{materials}} such as oil and iron must be imported. | 石油や鉄などの原料は輸入しなければならない。
+- Many teachers prepare their own teaching {{materials}} for each class. | 多くの教師は授業ごとに自分で教材を用意する。 | His years as a soldier gave him plenty of {{material}} for his novels. | 兵士としての年月は、彼に小説の題材を豊富に与えた。
+
+@ fortune
+- That old painting in your attic could be worth a {{fortune}}. | 屋根裏にあるあの古い絵は、ひと財産の価値があるかもしれない。 | She spent a small {{fortune}} on her daughter's wedding. | 彼女は娘の結婚式にかなりの大金を使った。
+- By a stroke of good {{fortune}}, nobody was injured in the crash. | 幸運にも、その衝突事故でけがをした人はいなかった。 | Our team's {{fortunes}} changed when the new coach arrived. | 新しい監督が来てから、私たちのチームの運が変わった。
+
+@ tongue
+-
+- The poet wrote not in English but in his native {{tongue}}. | その詩人は英語ではなく母国語で詩を書いた。 | Over a thousand different {{tongues}} are spoken across Africa. | アフリカ全体では 1000 を超える異なる言語が話されている。
+
+@ institution
+- Financial {{institutions}} such as banks were hit hard by the crisis. | 銀行などの金融機関はその危機で大きな打撃を受けた。 | Every public {{institution}} should be open about how it spends money. | すべての公的機関は、お金の使い方を公開すべきだ。
+- For many families, Sunday dinner is something of an {{institution}}. | 多くの家庭にとって、日曜日の夕食はちょっとした慣習になっている。 | The {{institution}} of slavery was abolished in the United States in 1865. | 奴隷制という制度は、アメリカでは 1865 年に廃止された。
+
+@ fix
+-
+- Have you {{fixed}} a date for the wedding yet? | 結婚式の日取りはもう決めましたか。 | Let's {{fix}} a time to meet next week. | 来週会う時間を決めよう。
+- Dad {{fixed}} us a quick breakfast before we left for school. | 父は私たちが学校に出かける前に、手早く朝食を作ってくれた。 | Shall I {{fix}} something to eat while you take a shower? | シャワーを浴びている間に、何か食べるものを作っておこうか。
