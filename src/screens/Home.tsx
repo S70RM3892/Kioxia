@@ -1,0 +1,41 @@
+import { useEffect, useState } from 'react';
+import type { Settings } from '../db/types';
+import { getHomeStats, type HomeStats } from '../db/repo';
+
+export default function Home({ settings, onStart }: { settings: Settings; onStart: () => void }) {
+  const [stats, setStats] = useState<HomeStats | null>(null);
+
+  useEffect(() => {
+    getHomeStats(settings).then(setStats);
+  }, [settings]);
+
+  const total = stats ? stats.due + stats.newCount : 0;
+
+  return (
+    <div className="screen home">
+      <h1 className="app-title">単語道場</h1>
+      <div className="stat-grid">
+        <div className="stat">
+          <div className="stat-num">{stats?.due ?? '–'}</div>
+          <div className="stat-label">復習</div>
+        </div>
+        <div className="stat">
+          <div className="stat-num">{stats?.newCount ?? '–'}</div>
+          <div className="stat-label">新規</div>
+        </div>
+        <div className="stat">
+          <div className="stat-num">{stats?.streak ?? '–'}</div>
+          <div className="stat-label">連続日数</div>
+        </div>
+      </div>
+      <button className="btn primary big" onClick={onStart} disabled={!stats || total === 0}>
+        {stats && total === 0 ? '今日の学習は完了' : '学習をはじめる'}
+      </button>
+      {stats && (
+        <p className="muted center small">
+          登録語数 {stats.words}・今日の解答 {stats.reviewedToday} 回・新規上限 {settings.dailyNewLimit}/日
+        </p>
+      )}
+    </div>
+  );
+}
