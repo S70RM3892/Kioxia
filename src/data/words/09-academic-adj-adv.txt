@@ -1,0 +1,326 @@
+# 学術・論説文の形容詞・副詞
+
+@ abstract | adjective | 3400
+- | 抽象的な | | "Freedom" is an {{abstract}} idea that is hard to define. | 「自由」は定義するのが難しい抽象的な概念だ。
+
+@ concrete | adjective | 3000 | 多義語
+- | 具体的な | | Can you give me a {{concrete}} example? | 具体例を挙げてもらえますか。
+- noun | コンクリート | | The old wooden bridge was replaced with one made of {{concrete}}. | 古い木の橋はコンクリート製の橋に架け替えられた。
+
+@ accurate | adjective | 2600
+- | 正確な、精密な | | The weather forecast was surprisingly {{accurate}}. | 天気予報は驚くほど正確だった。
+
+@ precise | adjective | 3100
+- | 正確な、（細部まで）厳密な | | Give me the {{precise}} time the accident happened. | 事故が起きた正確な時刻を教えてください。
+
+@ adequate | adjective | 3000
+- | 十分な、適切な | | Make sure you get {{adequate}} sleep before the exam. | 試験の前は十分な睡眠をとるようにしなさい。
+
+@ sufficient | adjective | 3300
+- | 十分な、足りる | sufficient for A / to do | We don't have {{sufficient}} evidence to prove it. | それを証明するのに十分な証拠がない。
+
+@ appropriate | adjective | 2200
+- | 適切な、ふさわしい | appropriate for A | Jeans are not {{appropriate}} for a job interview. | ジーンズは就職の面接にふさわしくない。
+
+@ ambiguous | adjective | 4600
+- | （2 通り以上に解釈できて）あいまいな | | The last sentence of the contract is {{ambiguous}}. | 契約書の最後の文は 2 通りに解釈できてあいまいだ。
+
+@ vague | adjective | 3900
+- | 漠然とした、あいまいな | | I have only a {{vague}} memory of my first day at school. | 入学初日のことはぼんやりとしか覚えていない。
+
+@ ancient | adjective | 2400
+- | 古代の、昔からの | | The museum has a collection of {{ancient}} Egyptian art. | その博物館には古代エジプト美術の収集品がある。
+
+@ apparent | adjective | 3200 | 多義語
+- | 明らかな | It is apparent that ... | It soon became {{apparent}} that the plan would not work. | その計画がうまくいかないことはすぐに明らかになった。
+- | 見かけ上の、うわべの | | Despite his {{apparent}} calm, he was very nervous. | 落ち着いているように見えたが、彼はとても緊張していた。
+
+@ obvious | adjective | 2100
+- | 明らかな、明白な | | It was {{obvious}} from his face that he was angry. | 彼が怒っているのは顔を見れば明らかだった。
+
+@ arbitrary | adjective | 5300
+- | 恣意的な、（根拠のない）気まぐれな | | The rules seemed {{arbitrary}} to the new students. | その規則は新入生には恣意的なものに思えた。
+
+@ artificial | adjective | 2900
+- | 人工の、人為的な | | This drink contains no {{artificial}} flavors. | この飲み物には人工香料が入っていない。
+
+@ aware | adjective | 1800
+- | （be aware of / that で）～に気づいている、～を知っている | be aware of A | Are you {{aware}} of the risks of this plan? | この計画の危険性に気づいていますか。
+
+@ capable | adjective | 2600
+- | （be capable of で）～する能力がある、有能な | be capable of A / doing | She is {{capable}} of running a large company. | 彼女には大会社を経営する能力がある。
+
+@ characteristic | adjective | 3600
+- | 特有の、特徴的な | be characteristic of A | Bright colors are {{characteristic}} of his paintings. | 鮮やかな色彩は彼の絵の特徴だ。
+
+@ cognitive | adjective | 5200
+- | 認知の、認識に関する | | Playing chess can improve {{cognitive}} skills such as memory. | チェスをすると記憶などの認知能力が向上することがある。
+
+@ complex | adjective | 2000
+- | 複雑な | | The causes of the war were {{complex}}. | その戦争の原因は複雑だった。
+
+@ elaborate | adjective | 4500
+- | 手の込んだ、精巧な | | The festival floats are decorated with {{elaborate}} carvings. | 祭りの山車は手の込んだ彫刻で飾られている。
+
+@ comprehensive | adjective | 4100
+- | 包括的な、総合的な | | The book gives a {{comprehensive}} history of Japanese cinema. | その本は日本映画の歴史を包括的に述べている。
+
+@ considerable | adjective | 2900
+- | かなりの、相当な | | The repairs took a {{considerable}} amount of time. | 修理にはかなりの時間がかかった。
+
+@ conscious | adjective | 3000
+- | （be conscious of で）～を意識している、意識のある | be conscious of A | Young people are becoming more {{conscious}} of their health. | 若者は自分の健康をより意識するようになっている。
+
+@ consistent | adjective | 3400
+- | 一貫した、（consistent with で）～と一致する | be consistent with A | Her story is not {{consistent}} with the evidence. | 彼女の話は証拠と一致しない。
+
+@ conventional | adjective | 3700
+- | 従来の、型にはまった | | {{Conventional}} methods of farming use a lot of chemicals. | 従来の農法では化学薬品を多く使う。
+
+@ crucial | adjective | 2900
+- | （決定的に）重要な | be crucial to A | The next few days are {{crucial}} for the patient. | この数日がその患者にとって山場だ。
+
+@ vital | adjective | 2500
+- | （極めて）重要な、（生命の維持に）不可欠な | be vital to / for A | Water is {{vital}} for all living things. | 水はすべての生き物にとって不可欠だ。
+
+@ essential | adjective | 2000
+- | 不可欠な、本質的な | be essential to / for A | A good dictionary is {{essential}} for learning a language. | 言語を学ぶにはよい辞書が欠かせない。
+
+@ fundamental | adjective | 2700
+- | 根本的な、基本的な | | There is a {{fundamental}} difference between the two ideas. | その 2 つの考えの間には根本的な違いがある。
+
+@ deliberate | adjective | 4200 | 多義語
+- | 故意の、意図的な | | It was not an accident; it was a {{deliberate}} attempt to cheat. | それは事故ではなく、意図的な不正の試みだった。
+- | 慎重な、落ち着いた | | He spoke in a slow and {{deliberate}} way. | 彼はゆっくりと慎重に話した。
+
+@ dense | adjective | 4000
+- | 密集した、濃い | | We got lost in the {{dense}} forest. | 私たちは深い森の中で道に迷った。
+
+@ distinct | adjective | 3200
+- | はっきりと異なる、明瞭な | be distinct from A | The two languages are closely related but {{distinct}}. | 2 つの言語は密接に関連しているが、はっきり別のものだ。
+
+@ diverse | adjective | 3300
+- | 多様な、さまざまな | | The city has a {{diverse}} population from many countries. | その都市にはさまざまな国から来た多様な住民がいる。
+
+@ domestic | adjective | 3000 | 多義語
+- | 国内の | | {{Domestic}} flights leave from Terminal 1. | 国内線は第 1 ターミナルから出発する。
+- | 家庭の、家事の | domestic work | In the past, {{domestic}} work was rarely shared by men. | かつて家事は男性によって分担されることはめったになかった。
+
+@ dominant | adjective | 3800
+- | 支配的な、優勢な | | English has become the {{dominant}} language of science. | 英語は科学の世界で支配的な言語になった。
+
+@ efficient | adjective | 2800
+- | 効率的な、有能な | | This heater is more {{efficient}} than the old one. | このヒーターは古いものより効率がよい。
+
+@ enormous | adjective | 2400
+- | 巨大な、莫大な | | The project will cost an {{enormous}} amount of money. | その計画には莫大な費用がかかるだろう。
+
+@ vast | adjective | 2900
+- | 広大な、莫大な | | A {{vast}} desert stretched as far as we could see. | 見渡す限り広大な砂漠が広がっていた。
+
+@ tremendous | adjective | 3500
+- | ものすごい、とてつもない | | The new law had a {{tremendous}} effect on small businesses. | その新法は中小企業に絶大な影響を及ぼした。
+
+@ equivalent | adjective | 4000
+- | 同等の、（～に）相当する | be equivalent to A | One mile is {{equivalent}} to about 1.6 kilometers. | 1 マイルは約 1.6 キロメートルに相当する。
+
+@ ethical | adjective | 4400
+- | 倫理的な、道徳上の | | Cloning humans raises serious {{ethical}} questions. | 人間のクローン作製は重大な倫理上の問題を提起する。
+
+@ excessive | adjective | 4300
+- | 過度の、度を越した | | {{Excessive}} use of smartphones can harm your sleep. | スマートフォンの使いすぎは睡眠に悪影響を及ぼしうる。
+
+@ explicit | adjective | 4500
+- | 明確に述べられた、露骨な | | The teacher gave {{explicit}} instructions not to use a dictionary. | 先生は辞書を使わないようにとはっきり指示した。
+
+@ extensive | adjective | 3600
+- | 広範囲にわたる、大規模な | | The storm caused {{extensive}} damage to the coast. | 嵐は海岸に広範囲にわたる被害をもたらした。
+
+@ genuine | adjective | 3400
+- | 本物の、心からの | | Is this a {{genuine}} diamond or a fake? | これは本物のダイヤモンドですか、それとも偽物ですか。
+
+@ global | adjective | 2100
+- | 世界的な、地球規模の | | Climate change is a {{global}} problem. | 気候変動は地球規模の問題だ。
+
+@ gradual | adjective | 3600
+- | 段階的な、緩やかな | | There has been a {{gradual}} increase in the number of visitors. | 訪問者の数は緩やかに増えてきている。
+
+@ harsh | adjective | 3500
+- | 厳しい、過酷な | | The plants survive in the {{harsh}} climate of the mountains. | その植物は山の厳しい気候の中で生き延びている。
+
+@ rigid | adjective | 4500
+- | 厳格な、融通のきかない、硬い | | The school's {{rigid}} rules left no room for creativity. | その学校の厳格な規則は創造性の入る余地を残さなかった。
+
+@ hostile | adjective | 4100
+- | 敵意のある、敵対的な | be hostile to A | The audience was {{hostile}} to the speaker's ideas. | 聴衆は講演者の考えに敵意を示した。
+
+@ identical | adjective | 3600
+- | まったく同じ、同一の | be identical to A | The two pictures look {{identical}}, but there are three differences. | 2 枚の絵はまったく同じに見えるが、違いが 3 つある。
+
+@ inherent | adjective | 4800
+- | 本来備わっている、固有の | be inherent in A | Some risk is {{inherent}} in any new business. | どんな新事業にもある程度の危険はつきものだ。
+
+@ innate | adjective | 5500
+- | 生まれつきの、先天的な | | Some scientists believe that the ability to learn language is {{innate}}. | 言語を習得する能力は生まれつきのものだと考える科学者もいる。
+
+@ initial | adjective | 2800
+- | 最初の、初期の | | My {{initial}} reaction was surprise. | 私の最初の反応は驚きだった。
+
+@ intense | adjective | 3200
+- | 激しい、強烈な | | The athletes trained under {{intense}} heat. | 選手たちは猛烈な暑さの中で練習した。
+
+@ legitimate | adjective | 4600
+- | 正当な、合法的な | | Asking for a refund is a {{legitimate}} request. | 返金を求めるのは正当な要求だ。
+
+@ literal | adjective | 4600
+- | 文字どおりの、逐語的な | | A {{literal}} translation often sounds unnatural. | 直訳はしばしば不自然に聞こえる。
+
+@ mature | adjective | 3700
+- | 成熟した、大人びた | | She is very {{mature}} for her age. | 彼女は年の割にとても大人びている。
+
+@ moderate | adjective | 3700
+- | 適度な、穏健な、中程度の | | {{Moderate}} exercise is good for your heart. | 適度な運動は心臓によい。
+
+@ modest | adjective | 3300 | 多義語
+- | 謙虚な、控えめな | be modest about A | Despite her success, she remained {{modest}} about her achievements. | 成功したにもかかわらず、彼女は自分の業績について謙虚なままだった。
+- | 〈量・程度が〉ささやかな、それほど大きくない | | They live in a {{modest}} house near the river. | 彼らは川の近くのこぢんまりとした家に住んでいる。
+
+@ neutral | adjective | 4000
+- | 中立の、どちらにも偏らない | | Switzerland remained {{neutral}} during the war. | スイスはその戦争の間、中立を保った。
+
+@ numerous | adjective | 3000
+- | 多数の、数多くの | | The singer has won {{numerous}} awards. | その歌手は数多くの賞を受けている。
+
+@ optimistic | adjective | 3300
+- | 楽観的な | be optimistic about A | The doctor is {{optimistic}} about her recovery. | 医者は彼女の回復について楽観的だ。
+
+@ pessimistic | adjective | 4500
+- | 悲観的な | be pessimistic about A | Many young people are {{pessimistic}} about the future of the economy. | 多くの若者が経済の将来について悲観的だ。
+
+@ plausible | adjective | 4900
+- | もっともらしい、妥当と思われる | | His explanation sounded {{plausible}}, but it was false. | 彼の説明はもっともらしく聞こえたが、うそだった。
+
+@ potential | adjective | 2200 | 多義語
+- | 潜在的な、可能性のある | | We must consider all the {{potential}} risks. | 私たちは考えられるすべての危険を検討しなければならない。
+- noun | 潜在能力、可能性 | | The coach saw great {{potential}} in the young player. | コーチはその若い選手に大きな可能性を見いだした。
+
+@ primary | adjective | 2400
+- | 主要な、第一の、初等の | | The {{primary}} purpose of the trip is to study local history. | その旅行の主な目的は地域の歴史を学ぶことだ。
+
+@ primitive | adjective | 4500
+- | 原始的な、素朴な | | {{Primitive}} tools made of stone were found in the cave. | その洞窟から石でできた原始的な道具が見つかった。
+
+@ profound | adjective | 4300
+- | 〈影響・変化などが〉深い、重大な | | The war had a {{profound}} effect on the writer. | その戦争は作家に深い影響を与えた。
+
+@ superficial | adjective | 4900
+- | 表面的な、うわべだけの | | He has only a {{superficial}} knowledge of the subject. | 彼はその分野について表面的な知識しかない。
+
+@ prominent | adjective | 3700
+- | 著名な、目立つ | | She is a {{prominent}} scientist in the field of robotics. | 彼女はロボット工学の分野で著名な科学者だ。
+
+@ rational | adjective | 4000
+- | 合理的な、理性的な | | Try to make a {{rational}} decision, not an emotional one. | 感情的ではなく合理的な判断をするよう心がけなさい。
+
+@ reasonable | adjective | 2500 | 多義語
+- | 理にかなった、もっともな | | It is {{reasonable}} to expect students to do their homework. | 生徒に宿題をやってくることを期待するのはもっともなことだ。
+- | 〈値段が〉手ごろな | | The restaurant serves good food at {{reasonable}} prices. | そのレストランはおいしい料理を手ごろな値段で出す。
+
+@ relevant | adjective | 2800
+- | 関連のある、適切な | be relevant to A | His comments were not {{relevant}} to the discussion. | 彼の発言は議論とは関係がなかった。
+
+@ reliable | adjective | 2900
+- | 信頼できる、頼りになる | | Is this website a {{reliable}} source of information? | このウェブサイトは信頼できる情報源ですか。
+
+@ remarkable | adjective | 2400
+- | 注目すべき、著しい | | The patient made a {{remarkable}} recovery. | その患者は目覚ましい回復を遂げた。
+
+@ rural | adjective | 2900
+- | 田舎の、農村の | | Many young people leave {{rural}} areas to find work in cities. | 多くの若者が仕事を求めて農村部を離れ都市へ出る。
+
+@ urban | adjective | 2800
+- | 都市の、都会の | | {{Urban}} areas often suffer from air pollution. | 都市部はしばしば大気汚染に悩まされる。
+
+@ scarce | adjective | 4200
+- | 乏しい、不足している | | Water is {{scarce}} in this part of the country. | この国のこの地域では水が乏しい。
+
+@ secure | adjective | 3000 | 多義語
+- | 安全な、不安のない | feel secure | Children need to feel {{secure}} at home. | 子どもは家で安心できると感じる必要がある。
+- verb | ～を確保する、手に入れる | | The team {{secured}} a place in the final. | そのチームは決勝進出を決めた。
+
+@ sensitive | adjective | 2700 | 多義語
+- | 敏感な、繊細な、傷つきやすい | be sensitive to A | My skin is very {{sensitive}} to the sun. | 私の肌は日光にとても敏感だ。
+- | 〈話題などが〉微妙な、取り扱いに注意を要する | | Religion can be a {{sensitive}} topic of conversation. | 宗教は会話の話題として扱いに注意を要することがある。
+
+@ vulnerable | adjective | 4400
+- | （攻撃・病気などに）弱い、傷つきやすい | be vulnerable to A | Small children are more {{vulnerable}} to infection. | 幼い子どもは感染症にかかりやすい。
+
+@ sophisticated | adjective | 4100
+- | 洗練された、高度な | | The car uses {{sophisticated}} technology to avoid accidents. | その車は事故を避けるために高度な技術を使っている。
+
+@ spontaneous | adjective | 5000
+- | 自発的な、自然に起こる | | The audience broke into {{spontaneous}} applause. | 聴衆から自然と拍手がわき起こった。
+
+@ stable | adjective | 3000
+- | 安定した | | The patient's condition is now {{stable}}. | 患者の容体は今は安定している。
+
+@ steady | adjective | 3200
+- | 着実な、一定の、安定した | | There has been a {{steady}} rise in prices this year. | 今年は物価が着実に上昇している。
+
+@ temporary | adjective | 2900
+- | 一時的な、臨時の | | She found a {{temporary}} job for the summer. | 彼女は夏の間の臨時の仕事を見つけた。
+
+@ ultimate | adjective | 3700
+- | 最終的な、究極の | | Our {{ultimate}} goal is to win the national championship. | 私たちの最終的な目標は全国優勝だ。
+
+@ universal | adjective | 3500
+- | 普遍的な、全員に共通の | | Music is often called a {{universal}} language. | 音楽はしばしば世界共通の言語と呼ばれる。
+
+@ valid | adjective | 3700 | 多義語
+- | 〈理由・議論などが〉妥当な、根拠のある | | You make a {{valid}} point about the cost. | 費用についてのあなたの指摘はもっともだ。
+- | 〈切符・契約などが〉有効な | | This ticket is {{valid}} for one month. | この切符は 1 か月有効だ。
+
+@ visible | adjective | 3100
+- | 目に見える | | The island is {{visible}} from the top of the hill on clear days. | 晴れた日には丘の頂上からその島が見える。
+
+@ widespread | adjective | 3600
+- | 広く行き渡った、広範囲の | | There is {{widespread}} concern about rising prices. | 物価の上昇について広く懸念が広がっている。
+
+@ accordingly | adverb | 4700
+- | それに応じて、適切に | | The weather may change, so plan {{accordingly}}. | 天気が変わるかもしれないので、それに応じて計画を立てなさい。
+
+@ approximately | adverb | 3100
+- | およそ、約 | | The journey takes {{approximately}} three hours. | 旅はおよそ 3 時間かかる。
+
+@ consequently | adverb | 3500
+- | その結果、したがって | | He missed the bus and {{consequently}} was late for school. | 彼はバスに乗り遅れ、その結果学校に遅刻した。
+
+@ hence | adverb | 4700
+- | それゆえ、したがって | | The town is surrounded by mountains, {{hence}} the cold winters. | その町は山に囲まれている。それゆえ冬が寒いのだ。
+
+@ eventually | adverb | 2500
+- | 最終的に、ついには | | After many failures, he {{eventually}} succeeded. | 何度も失敗した末に、彼はついに成功した。
+
+@ merely | adverb | 3400
+- | 単に、～にすぎない | | It was {{merely}} a joke; don't take it seriously. | それはただの冗談だから、真に受けないで。
+
+@ nevertheless | adverb | 3100
+- | それにもかかわらず、それでもなお | | The task was difficult; {{nevertheless}}, we finished it on time. | その作業は難しかったが、それでも私たちは期限通りに終えた。
+
+@ presumably | adverb | 4400
+- | おそらく、推定では | | The door was open, so {{presumably}} someone was at home. | ドアが開いていたので、おそらく誰かが家にいたのだろう。
+
+@ seldom | adverb | 3600
+- | めったに～ない | | My father {{seldom}} watches television. | 父はめったにテレビを見ない。
+
+@ somewhat | adverb | 3700
+- | いくぶん、やや | | I was {{somewhat}} disappointed with the ending of the film. | 私はその映画の結末にいくぶんがっかりした。
+
+@ thereby | adverb | 5000
+- | それによって | | She practiced every day, {{thereby}} improving her skills quickly. | 彼女は毎日練習し、それによって技術を急速に向上させた。
+
+@ virtually | adverb | 3400
+- | 事実上、ほとんど | | {{Virtually}} all the students passed the test. | ほぼすべての生徒がそのテストに合格した。
+
+@ whereas | conjunction | 3300
+- | ～であるのに対して、一方 | | Some people love the city, {{whereas}} others prefer the countryside. | 都会が大好きな人もいれば、一方で田舎を好む人もいる。
