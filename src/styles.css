@@ -3697,3 +3697,59 @@ h2 {
     transition: none;
   }
 }
+
+/* 長文・流し読みの仕上げ: かたまりが「いま生まれた」ように出る。出方はスキンごと。
+   いまのかたまりの後ろにカーソルを置き、次が来る位置を示す */
+.rd-chunk.now::after {
+  content: '';
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 3px;
+  vertical-align: -0.12em;
+  background: var(--accent);
+  animation: rd-caret 1s steps(2, start) infinite;
+}
+@keyframes rd-caret {
+  to {
+    visibility: hidden;
+  }
+}
+[data-skin='mono'] .rd-chunk.now {
+  animation: rd-mono-in 0.5s ease-out;
+}
+@keyframes rd-mono-in {
+  from {
+    background: var(--accent);
+    color: #000;
+  }
+  35% {
+    background: var(--accent);
+    color: #000;
+  }
+}
+[data-skin='bento'] .rd-chunk.now {
+  border-radius: 6px;
+  animation: rd-bento-in 0.6s ease-out;
+}
+@keyframes rd-bento-in {
+  from {
+    background: var(--accent-soft);
+    box-shadow: 0 0 0 4px var(--accent-soft);
+  }
+}
+[data-skin='glass'] .rd-chunk.now {
+  animation: rd-glass-in 0.4s ease-out;
+}
+@keyframes rd-glass-in {
+  from {
+    opacity: 0;
+    filter: blur(6px);
+    text-shadow: 0 0 14px var(--accent);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rd-chunk.now::after {
+    animation: none;
+  }
+}
