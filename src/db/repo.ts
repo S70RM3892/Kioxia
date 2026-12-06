@@ -490,7 +490,6 @@ async function todayLogs(now: number): Promise<ReviewLog[]> {
  * 解放済み語義の ja2en / cloze（決定的 ID で直接取得）のみ。
  */
 export async function loadStudyData(now = Date.now()): Promise<StudyData> {
-  const db = getDb();
   const [words, senses] = await Promise.all([listWords(), liveSenses()]);
   const wordMap = new Map(words.map((w) => [w.id, w]));
   const senseMap = new Map(senses.filter((s) => wordMap.has(s.wordId)).map((s) => [s.id, s]));
@@ -501,7 +500,18 @@ export async function loadStudyData(now = Date.now()): Promise<StudyData> {
     sensesByWord.set(s.wordId, arr);
   }
   for (const arr of sensesByWord.values()) arr.sort((a, b) => a.order - b.order);
+  return refreshStudyData({ words: wordMap, senses: senseMap, sensesByWord }, now);
+}
 
+/**
+ * 単語・語義はそのままで、カードの候補と今日の記録だけを読み直す（学習の流れの補充に使う。
+ * 単語・語義の読み込みは重いので、学習中は読み直さない）。
+ */
+export async function refreshStudyData(
+  base: Pick<StudyData, 'words' | 'senses' | 'sensesByWord'>,
+  now = Date.now(),
+): Promise<StudyData> {
+  const db = getDb();
   const [dueCards, newEn2ja, studied] = await Promise.all([
     Promise.all(
       [1, 2, 3].map((st) =>
@@ -522,11 +532,11 @@ export async function loadStudyData(now = Date.now()): Promise<StudyData> {
   }
   const unlockCards = (await db.cards.bulkGet(unlockIds)).filter((c): c is Card => !!c && c.state === 0);
 
-  const cards = [...dueCards, ...newEn2ja, ...unlockCards].filter((c) => !c.deleted && senseMap.has(c.senseId));
+  const cards = [...dueCards, ...newEn2ja, ...unlockCards].filter((c) => !c.deleted && base.senses.has(c.senseId));
   return {
-    words: wordMap,
-    senses: senseMap,
-    sensesByWord,
+    words: base.words,
+    senses: base.senses,
+    sensesByWord: base.sensesByWord,
     cards,
     firstCorrect,
     today: countToday(await todayLogs(now)),
@@ -563,17 +573,37 @@ export function stageFilter(data: StudyData, stage: Stage | undefined): ((c: Car
   };
 }
 
-/** 今日のセッションのキューを作る（期日カード → 新しい語義・新しい出題形式） */
-export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.now(), allowListen = true): Card[] {
+/** 学習の流れで、1 回の補充で出す新しい語義・新しい出題形式の枚数 */
+export const STREAM_BATCH = 10;
+
+export interface StreamOptions {
+  /** 音声合成が使えてリスニング問題を出せるか（既定 true） */
+  allowListen?: boolean;
+  /** 夜の区切り後: 新しい語義・新しい出題形式は出さず、復習だけ */
+  reviewsOnly?: boolean;
+  /** すでにキューにあるカード（重複させない。新規 en2ja の単語は「今日導入済み」とみなす） */
+  queued?: Card[];
+}
+
+/**
+ * 学習の流れの次のまとまり: 期日の来た復習カード（すべて）→ 新しい語義・新しい出題形式（各 STREAM_BATCH 枚まで）。
+ * 1 日の目安（dailyNewLimit など）では止めない。止まるのは出せるカードが本当になくなったときだけ。
+ * 解放の規則（1 単語 1 日 1 語義、日→英・穴埋めは翌日以降）はそのまま。
+ */
+export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.now(), opts: StreamOptions = {}): Card[] {
+  const queued = new Set((opts.queued ?? []).map((c) => c.id));
+  const introduced = new Set(data.today.introducedWords);
+  for (const c of opts.queued ?? []) if (c.state === 0 && c.mode === 'en2ja') introduced.add(c.wordId);
+  const batch = opts.reviewsOnly ? 0 : STREAM_BATCH;
   return buildQueue({
-    cards: data.cards,
+    cards: queued.size ? data.cards.filter((c) => !queued.has(c.id)) : data.cards,
     firstCorrect: data.firstCorrect,
     info: cardInfoFor(data),
     now,
-    newRemaining: settings.dailyNewLimit - data.today.newSenses,
-    unlockRemaining: (settings.dailyUnlockLimit ?? DEFAULT_SETTINGS.dailyUnlockLimit) - data.today.unlocked,
-    introducedWordsToday: data.today.introducedWords,
-    allowListen,
+    newRemaining: batch,
+    unlockRemaining: batch,
+    introducedWordsToday: introduced,
+    allowListen: opts.allowListen ?? true,
     inStage: stageFilter(data, settings.stage),
   });
 }
@@ -710,24 +740,30 @@ export async function getStreak(now = Date.now()): Promise<number> {
 }
 
 export interface HomeStats {
+  /** 期日が来ている復習カード */
   due: number;
-  newCount: number;
-  unlockCount: number;
+  /** 今日導入した新しい語義 */
+  newToday: number;
+  /** 今日解放した新しい出題形式 */
+  unlockedToday: number;
+  /** いま学習をはじめて出せるカードがあるか */
+  canStudy: boolean;
   streak: number;
   words: number;
-  reviewedToday: number;
+  answeredToday: number;
 }
 
-export async function getHomeStats(settings: Settings, now = Date.now()): Promise<HomeStats> {
+export async function getHomeStats(settings: Settings, now = Date.now(), opts: StreamOptions = {}): Promise<HomeStats> {
   const data = await loadStudyData(now);
-  const queue = buildTodayQueue(data, settings, now);
+  const allowListen = opts.allowListen ?? true;
   return {
-    due: queue.filter((c) => c.state !== 0).length,
-    newCount: queue.filter((c) => c.state === 0 && c.mode === 'en2ja').length,
-    unlockCount: queue.filter((c) => c.state === 0 && c.mode !== 'en2ja').length,
+    due: data.cards.filter((c) => c.state !== 0 && c.due <= now && (allowListen || c.mode !== 'listen')).length,
+    newToday: data.today.newSenses,
+    unlockedToday: data.today.unlocked,
+    canStudy: buildTodayQueue(data, settings, now, opts).length > 0,
     streak: await getStreak(now),
     words: data.words.size,
-    reviewedToday: data.today.answers,
+    answeredToday: data.today.answers,
   };
 }
 

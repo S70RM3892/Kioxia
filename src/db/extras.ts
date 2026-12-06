@@ -1,11 +1,11 @@
 /**
- * Phase 3 の機能のデータ操作: スター、仕分け、セッションの種類（10 問だけ・スター・苦手・単語）、
- * 中断したセッションの再開、テストモード、夜の区切り。
+ * Phase 3 の機能のデータ操作: スター、仕分け、セッションの種類（学習の流れ・スター・苦手・単語）、
+ * テストモード、夜の区切り。
  */
 import { getDb } from './db';
 import type { Card, Settings, Stage, Star, TestKind, TestRun } from './types';
 import { buildTodayQueue, cardInfoFor, loadStudyData, stageFilter, type StudyData } from './repo';
-import { dayStart, isNewCardUnlocked, spreadByWord } from '../lib/session';
+import { isNewCardUnlocked, spreadByWord } from '../lib/session';
 import { newId } from '../lib/ids';
 
 const DAY_MS = 24 * 3600 * 1000;
@@ -48,21 +48,29 @@ export function isPastNightCutoff(settings: Pick<Settings, 'nightCutoff'>, now =
 
 // ---------------- セッションの種類 ----------------
 
-export type SessionKind = 'normal' | 'quick' | 'starred' | 'weak' | 'word';
+/**
+ * normal: 終わりのない学習の流れ（足りなくなったら補充する）。
+ * starred / weak / word: 決まった一覧（補充しない）。
+ */
+export type SessionKind = 'normal' | 'starred' | 'weak' | 'word';
 
-export const QUICK_SIZE = 10;
 export const CUSTOM_LIMIT = 20;
 
 export interface SessionPlan {
   kind: SessionKind;
   wordId?: string;
-  /** 中断したセッションを再開するとき */
-  resume?: SavedSession;
+}
+
+/** 補充しながら続ける種類か */
+export function isStreamPlan(plan: SessionPlan): boolean {
+  return plan.kind === 'normal';
 }
 
 export interface QueueOptions {
   allowListen: boolean;
   now?: number;
+  /** すでにキューにあるカード（学習の流れの補充で重複させない） */
+  queued?: Card[];
 }
 
 const cardInfo = cardInfoFor;
@@ -75,26 +83,19 @@ async function liveCardsOfWords(wordIds: Iterable<string>, data: StudyData): Pro
 }
 
 /**
- * セッションのカードを決める。data.cards（今日の候補）にないカードも返すことがある（スター・苦手・単語）。
+ * セッションのカードを決める。normal は学習の流れの次のまとまり（呼び出し側が空になるたびに補充する）。
+ * data.cards（今日の候補）にないカードも返すことがある（スター・苦手・単語）。
  */
 export async function planQueue(plan: SessionPlan, data: StudyData, settings: Settings, opts: QueueOptions): Promise<Card[]> {
   const now = opts.now ?? Date.now();
-  const night = isPastNightCutoff(settings, now);
-  const eff: Settings = night ? { ...settings, dailyNewLimit: 0, dailyUnlockLimit: 0 } : settings;
+  // 夜の区切り後は復習だけ（新しい語は明日に）
+  const reviewsOnly = isPastNightCutoff(settings, now);
   const listenOk = (c: Card) => opts.allowListen || c.mode !== 'listen';
-  const today = () => buildTodayQueue(data, eff, now, opts.allowListen);
+  const today = () => buildTodayQueue(data, settings, now, { allowListen: opts.allowListen, reviewsOnly, queued: opts.queued });
 
-  if (plan.resume) {
-    const cards = (await getDb().cards.bulkGet(plan.resume.queue)).filter(
-      (c): c is Card => !!c && !c.deleted && data.senses.has(c.senseId),
-    );
-    return cards.filter(listenOk);
-  }
   switch (plan.kind) {
     case 'normal':
       return today();
-    case 'quick':
-      return today().slice(0, QUICK_SIZE);
     case 'starred': {
       const stars = await liveStarIds();
       const fromToday = today().filter((c) => stars.has(c.wordId));
@@ -143,34 +144,6 @@ export async function weakestCards(limit: number, data?: StudyData, now = Date.n
     .sort((a, b) => score(b) - score(a) || a.due - b.due)
     .slice(0, limit)
     .map((c) => ({ ...c, misses: score(c) }));
-}
-
-// ---------------- 中断したセッション ----------------
-
-export interface SavedSession {
-  kind: SessionKind;
-  wordId?: string;
-  queue: string[];
-  answered: number;
-  wrong: number;
-  savedAt: number;
-}
-
-const SAVED_KEY = 'session.current';
-
-export async function saveSessionState(s: SavedSession): Promise<void> {
-  await getDb().meta.put({ key: SAVED_KEY, value: s });
-}
-
-export async function clearSessionState(): Promise<void> {
-  await getDb().meta.delete(SAVED_KEY);
-}
-
-/** 今日（4 時区切り）中断したセッションがあれば返す */
-export async function getSavedSession(now = Date.now()): Promise<SavedSession | null> {
-  const v = (await getDb().meta.get(SAVED_KEY))?.value as SavedSession | undefined;
-  if (!v || !v.queue?.length || dayStart(v.savedAt) !== dayStart(now)) return null;
-  return v;
 }
 
 // ---------------- 仕分け（スワイプ） ----------------

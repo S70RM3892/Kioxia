@@ -110,7 +110,7 @@ export default function SettingsScreen({
       </label>
 
       <label className="field">
-        <span>1 日の新しい語義の上限（英→日の新規カード）</span>
+        <span>1 日の目安: 新しい語義（英→日の新規カード）</span>
         <input
           className="input"
           type="number"
@@ -122,10 +122,11 @@ export default function SettingsScreen({
             onChange({ dailyNewLimit: n });
           }}
         />
+        <span className="muted small">目安です。この数で学習は止まりません（超えたときに学習画面で一度だけ知らせます）</span>
       </label>
 
       <label className="field">
-        <span>1 日の新しい出題形式の上限（日→英・穴埋めの新規カード）</span>
+        <span>1 日の目安: 新しい出題形式（日→英・穴埋めの新規カード）</span>
         <input
           className="input"
           type="number"
@@ -137,7 +138,7 @@ export default function SettingsScreen({
             onChange({ dailyUnlockLimit: n });
           }}
         />
-        <span className="muted small">英→日に正解した語義は、翌日以降に日→英・穴埋めでも出ます。この枠は新しい語義の枠とは別です</span>
+        <span className="muted small">目安です。この数で学習は止まりません。英→日に正解した語義は、翌日以降に日→英・穴埋めでも出ます</span>
       </label>
 
       <label className="toggle">

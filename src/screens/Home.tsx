@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { STAGE_LABELS, type Sense, type Settings, type Stage, type Word } from '../db/types';
 import { getHomeStats, listWords, liveSenses, type HomeStats } from '../db/repo';
-import { getSavedSession, isPastNightCutoff, liveStarIds, pendingVerificationCount, type SavedSession, type SessionPlan } from '../db/extras';
+import { isPastNightCutoff, liveStarIds, pendingVerificationCount, type SessionPlan } from '../db/extras';
+import { speechSupported } from '../lib/speech';
 import { searchWords } from '../lib/search';
 import { WordEntry } from '../components/WordEntry';
 
@@ -23,7 +24,6 @@ export default function Home({
   onFeedback: () => void;
 }) {
   const [stats, setStats] = useState<HomeStats | null>(null);
-  const [saved, setSaved] = useState<SavedSession | null>(null);
   const [stars, setStars] = useState(0);
   const [verify, setVerify] = useState(0);
   const [query, setQuery] = useState('');
@@ -33,9 +33,7 @@ export default function Home({
   const night = isPastNightCutoff(settings);
 
   useEffect(() => {
-    const eff = night ? { ...settings, dailyNewLimit: 0, dailyUnlockLimit: 0 } : settings;
-    getHomeStats(eff).then(setStats);
-    getSavedSession().then(setSaved);
+    getHomeStats(settings, Date.now(), { reviewsOnly: night, allowListen: speechSupported() && !settings.audioOnly }).then(setStats);
     liveStarIds().then((s) => setStars(s.size));
     pendingVerificationCount().then(setVerify);
   }, [settings, night]);
@@ -67,7 +65,7 @@ export default function Home({
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
-  const total = stats ? stats.due + stats.newCount + stats.unlockCount : 0;
+  const guide = settings.dailyNewLimit;
   const stage = settings.stage ?? 'all';
 
   return (
@@ -118,39 +116,35 @@ export default function Home({
         </p>
       )}
 
-      {(() => {
-        const doneToday = stats?.reviewedToday ?? 0;
-        const frac = stats ? doneToday / Math.max(1, doneToday + total) : 0;
-        return (
-          <section className="hero" aria-label="今日の学習">
-            <div className="hero-main">
-              <div className="hero-label">{stats && total === 0 ? '今日は完了' : '今日の残り'}</div>
-              <div className="hero-num">{stats ? total : '–'}</div>
-              <div className="hero-bar" aria-hidden="true">
-                <b style={{ transform: `scaleX(${frac})` }} />
-              </div>
+      <section className="hero" aria-label="今日の学習">
+        <div className="hero-main">
+          <div className="hero-label">今日の解答</div>
+          <div className="hero-num">{stats ? stats.answeredToday : '–'}</div>
+          {/* 今日の新しい語義 / 1 日の目安（目安を超えても満杯で止める） */}
+          <div className="hero-bar" aria-hidden="true">
+            <b style={{ transform: `scaleX(${stats ? Math.min(1, stats.newToday / Math.max(1, guide)) : 0})` }} />
+          </div>
+        </div>
+        <dl className="hero-break">
+          <div>
+            <dt>復習</dt>
+            <dd>{stats?.due ?? '–'}</dd>
+          </div>
+          <div>
+            <dt>今日の新しい語義</dt>
+            <dd>
+              {stats ? `${stats.newToday} / ${guide}` : '–'}
+              {verify > 0 && <span className="hero-plus">＋確認 {verify}</span>}
+            </dd>
+          </div>
+          {stats && stats.streak > 0 && (
+            <div>
+              <dt>連続日数</dt>
+              <dd>{stats.streak}</dd>
             </div>
-            <dl className="hero-break">
-              <div>
-                <dt>復習</dt>
-                <dd>{stats?.due ?? '–'}</dd>
-              </div>
-              <div>
-                <dt>新しい語義</dt>
-                <dd>
-                  {stats?.newCount ?? '–'}
-                  {stats && stats.unlockCount > 0 && <span className="hero-plus">＋新形式 {stats.unlockCount}</span>}
-                  {verify > 0 && <span className="hero-plus">＋確認 {verify}</span>}
-                </dd>
-              </div>
-              <div>
-                <dt>解答済み</dt>
-                <dd>{stats?.reviewedToday ?? '–'}</dd>
-              </div>
-            </dl>
-          </section>
-        );
-      })()}
+          )}
+        </dl>
+      </section>
 
       <div className="segmented" role="radiogroup" aria-label="新しい語の範囲">
         {(Object.keys(STAGE_LABELS) as Stage[]).map((st) => (
@@ -168,24 +162,15 @@ export default function Home({
 
       {stats && (
         <p className="muted center small home-note">
-          登録語数 {stats.words}・新しい語義 {settings.dailyNewLimit}/日・新形式 {settings.dailyUnlockLimit}/日
+          登録語数 {stats.words}・1 日の目安: 新しい語義 {settings.dailyNewLimit}・新形式 {settings.dailyUnlockLimit}
         </p>
       )}
 
       <div className="home-actions">
-        {saved && (
-          <button className="btn big resume" onClick={() => onStart({ kind: saved.kind, wordId: saved.wordId, resume: saved })}>
-            続きから（残り {saved.queue.length}）
-          </button>
-        )}
         <div className="cta-row">
-          <button className="btn primary cta" onClick={() => onStart({ kind: 'normal' })} disabled={!stats || total === 0}>
-            <span className="cta-label">{stats && total === 0 ? '今日の学習は完了' : night ? '復習だけする' : '学習をはじめる'}</span>
-            {stats && total > 0 && <span className="cta-sub">{total} 問</span>}
-          </button>
-          <button className="btn quick" onClick={() => onStart({ kind: 'quick' })} disabled={!stats || total === 0}>
-            <span className="cta-label">10問</span>
-            <span className="cta-sub">だけ</span>
+          <button className="btn primary cta" onClick={() => onStart({ kind: 'normal' })} disabled={!stats || !stats.canStudy}>
+            <span className="cta-label">{stats && !stats.canStudy ? 'いま出せる問題はありません' : night ? '復習だけする' : '学習をはじめる'}</span>
+            {stats && stats.canStudy && stats.due > 0 && <span className="cta-sub">復習 {stats.due}</span>}
           </button>
         </div>
         <div className="tile-row">

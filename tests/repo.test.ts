@@ -5,6 +5,7 @@ import { AppDB, getDb, setDb } from '../src/db/db';
 import {
   amendReview,
   buildTodayQueue,
+  STREAM_BATCH,
   computeStreak,
   deleteWord,
   ensureSeed,
@@ -246,7 +247,8 @@ describe('reviews: save on answer, amend, export/import', () => {
     expect(logs).toHaveLength(2); // 元の行は残る（追記のみ）
     expect(effectiveLogs(logs).map((l) => l.id)).toEqual([easy.log.id]);
     const stats = await getHomeStats(await getSettings(), t + 6000);
-    expect(stats.reviewedToday).toBe(1);
+    expect(stats.answeredToday).toBe(1);
+    expect(stats.newToday).toBe(1);
 
     // 不正解は訂正できない
     const card2 = (await getDb().cards.get(en.id))!;
@@ -279,7 +281,7 @@ describe('session through the repository', () => {
     const q0 = buildTodayQueue(data, s, t0);
     expect(q0.every((c) => c.mode === 'en2ja')).toBe(true);
     expect(new Set(q0.map((c) => c.wordId)).size).toBe(q0.length); // 1 単語 1 語義
-    expect(q0).toHaveLength(20);
+    expect(q0).toHaveLength(STREAM_BATCH); // 1 回の補充分（1 日の目安ではない）
     const first = q0[0];
     await recordReview({ card: first, correct: true, chosen: 'x', responseMs: 1, desiredRetention: 0.9, now: t0 });
 
@@ -287,7 +289,8 @@ describe('session through the repository', () => {
     expect(data.today.newSenses).toBe(1);
     const sameDay = buildTodayQueue(data, s, t0 + 60_000);
     expect(sameDay.some((c) => c.wordId === first.wordId && c.state === 0)).toBe(false);
-    expect(sameDay.filter((c) => c.state === 0)).toHaveLength(19);
+    // 導入した分だけ減るのではなく、次のまとまりがまた満杯で出る
+    expect(sameDay.filter((c) => c.state === 0)).toHaveLength(STREAM_BATCH);
 
     const t1 = t0 + DAY;
     data = await loadStudyData(t1);

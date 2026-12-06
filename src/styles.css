@@ -1258,7 +1258,7 @@ h3 {
 }
 .cta-row {
   display: grid;
-  grid-template-columns: 1fr 5.5rem;
+  grid-template-columns: 1fr;
   gap: 0.6rem;
 }
 .cta,

@@ -230,9 +230,9 @@ export type Theme = 'dark' | 'light';
 /** 設定はシングルトン（id 固定）。同期対象。 */
 export interface Settings extends SyncFields {
   desiredRetention: number;
-  /** 1 日に導入する新しい語義（新規 en2ja カード）の上限 */
+  /** 1 日に導入する新しい語義（新規 en2ja カード）の目安。学習はこの数で止まらない */
   dailyNewLimit: number;
-  /** 1 日に解放する新しい出題形式（ja2en / cloze の新規カード）の上限 */
+  /** 1 日に解放する新しい出題形式（ja2en / cloze の新規カード）の目安。表示だけで、学習は止まらない */
   dailyUnlockLimit: number;
   recallFirst: boolean;
   theme: Theme;

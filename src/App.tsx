@@ -51,7 +51,7 @@ const TAB_SCREENS: Screen[] = ['home', 'words', 'stats', 'import', 'settings'];
 /** URL のハッシュ（#/settings など）と画面を対応させる。GitHub Pages のサブパスでも再読み込みで同じ画面に戻れる */
 function screenFromHash(): Screen {
   const h = location.hash.replace(/^#\/?/, '') as Screen;
-  // 学習・仕分け・テストの途中で再読み込みしたらホームから（中断した学習は「続きから」で再開できる）
+  // 学習・仕分け・テストの途中で再読み込みしたらホームから（学習は解いた分がすべて記録済みなので、はじめるとそのまま続きから）
   return TAB_SCREENS.includes(h) ? h : 'home';
 }
 

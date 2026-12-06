@@ -5,12 +5,15 @@
  * 操作: 選択肢をタップ（キーボード 1〜4）→ 正解なら少し待って自動で次へ（設定）。
  * 解答後は カードを左スワイプ = 難しかった、右スワイプ = 簡単、タップ = 次へ。
  * キーボード: Space/Enter = 表示・次へ、← = 難しかった、→ = 簡単、R = もう一度読み上げ。
+ *
+ * 「学習をはじめる」は終わりのない流れ: キューが残り少なくなったら次のまとまりを補充して続ける。
+ * 終わるのは出せるカードが本当になくなったときだけ（夜の区切り後は復習がなくなったとき）。
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { AnswerStyle, Card, Settings } from '../db/types';
 import { MODE_LABELS, POS_LABELS, STYLE_LABELS } from '../db/types';
-import { amendReview, loadStudyData, recordReview, type RecordedReview, type StudyData } from '../db/repo';
-import { clearSessionState, planQueue, saveSessionState, type SessionPlan } from '../db/extras';
+import { amendReview, loadStudyData, recordReview, refreshStudyData, type RecordedReview, type StudyData } from '../db/repo';
+import { isPastNightCutoff, isStreamPlan, planQueue, type SessionPlan } from '../db/extras';
 import { advanceSession, startSession, type SessionState } from '../lib/session';
 import { buildCandidatePool, buildQuestion, type Question } from '../lib/question';
 import type { RatingOverride } from '../lib/scheduler';
@@ -26,9 +29,13 @@ type Phase = 'prompt' | 'choices' | 'reveal' | 'answered';
 /** 先に思い出してから選択肢を出す方式（二択・判定はすぐ選ぶ） */
 const RECALL_STYLES: AnswerStyle[] = ['ja4', 'kanji', 'paraphrase', 'emoji'];
 
+/** キューの残りがこの枚数以下になったら次のまとまりを補充する（読み込みの間も止まらないように） */
+const REFILL_AT = 2;
+/** 1 日の目安を超えた知らせを出しておく時間 */
+const PACE_NOTE_MS = 6000;
+
 const PLAN_TITLES: Record<SessionPlan['kind'], string> = {
   normal: '',
-  quick: '10問だけ',
   starred: 'スター付き',
   weak: '苦手だけ',
   word: 'この単語',
@@ -59,38 +66,70 @@ export default function Study({
   const autoTimer = useRef<number | null>(null);
   const rate = settings.speechRate ?? 1;
   const canSpeak = speechSupported();
+  // 「発音のみ」の間は英→日がすべて音声で出るので、リスニング問題は別に出さない
+  const allowListen = canSpeak && !settings.audioOnly;
+  const stream = isStreamPlan(plan);
+  /** 今日の解答数・新しい語義の数（開始時の記録＋このセッション） */
+  const [today, setToday] = useState<{ answers: number; newSenses: number } | null>(null);
+  const [paceNote, setPaceNote] = useState(false);
+  const [refilling, setRefilling] = useState(false);
+  /** 最後に補充を試みたときの解答数（同じ時点で何度も試さない。空振りなら流れの終わり） */
+  const refillTriedAt = useRef(-1);
+  /** 補充の読み込み中に解答したカード（読み込みが保存より先なら新規に見えるので除く） */
+  const answeredDuringRefill = useRef<Set<string> | null>(null);
+  const sessionRef = useRef<SessionState | null>(null);
+  sessionRef.current = session;
 
-  // セッション開始（中断したものの再開を含む）
+  // セッション開始
   useEffect(() => {
     (async () => {
       const d = await loadStudyData();
-      // 「発音のみ」の間は英→日がすべて音声で出るので、リスニング問題は別に出さない
-      const cards = await planQueue(plan, d, settings, { allowListen: canSpeak && !settings.audioOnly });
+      const cards = await planQueue(plan, d, settings, { allowListen });
       cardsRef.current = new Map([...d.cards, ...cards].map((c) => [c.id, c]));
       setData(d);
-      const s = plan.resume
-        ? { queue: cards.map((c) => c.id), answered: plan.resume.answered, wrong: plan.resume.wrong }
-        : startSession(cards);
-      setSession(s);
+      setToday({ answers: d.today.answers, newSenses: d.today.newSenses });
+      refillTriedAt.current = 0; // 最初の読み込みも 1 回の補充とみなす
+      setSession(startSession(cards));
     })();
     return () => stopSpeaking();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // 中断に備えて進み具合を保存（終わったら消す）
+  // 学習の流れ: 残り少なくなったら次のまとまりを補充する。直前の解答の保存が終わってから読む。
   useEffect(() => {
-    if (!session) return;
-    if (session.queue.length === 0) void clearSessionState();
-    else
-      void saveSessionState({
-        kind: plan.kind,
-        wordId: plan.wordId,
-        queue: session.queue,
-        answered: session.answered,
-        wrong: session.wrong,
-        savedAt: Date.now(),
+    if (!stream || !data || !session || refilling || saving) return;
+    if (session.queue.length > REFILL_AT || refillTriedAt.current === session.answered) return;
+    refillTriedAt.current = session.answered;
+    answeredDuringRefill.current = new Set();
+    setRefilling(true);
+    (async () => {
+      const now = Date.now();
+      const fresh = await refreshStudyData(data, now);
+      const queued = (sessionRef.current?.queue ?? []).map((id) => cardsRef.current.get(id)).filter((c): c is Card => !!c);
+      const more = await planQueue(plan, fresh, settings, { allowListen, now, queued });
+      const skip = answeredDuringRefill.current ?? new Set<string>();
+      const add = more.filter((c) => !skip.has(c.id));
+      for (const c of add) cardsRef.current.set(c.id, c);
+      if (add.length) {
+        setSession((cur) => {
+          if (!cur) return cur;
+          const inQueue = new Set(cur.queue);
+          return { ...cur, queue: [...cur.queue, ...add.filter((c) => !inQueue.has(c.id)).map((c) => c.id)] };
+        });
+      }
+    })()
+      .catch((e) => console.error('次の問題を読み込めませんでした', e))
+      .finally(() => {
+        answeredDuringRefill.current = null;
+        setRefilling(false);
       });
-  }, [session, plan.kind, plan.wordId]);
+  }, [stream, data, session, refilling, saving, plan, settings, allowListen]);
+
+  useEffect(() => {
+    if (!paceNote) return;
+    const t = window.setTimeout(() => setPaceNote(false), PACE_NOTE_MS);
+    return () => window.clearTimeout(t);
+  }, [paceNote]);
 
   const pool = useMemo(() => (data ? buildCandidatePool(data.words, data.senses.values()) : []), [data]);
   const currentId = session?.queue[0];
@@ -168,6 +207,15 @@ export default function Study({
       setLastCorrect(correct);
       setPhase('answered');
       pendingNext.current = null;
+      answeredDuringRefill.current?.add(question.card.id);
+      // 新しい語義を導入した数（目安を超えたら一度だけ知らせる。止めはしない）
+      const introduces = question.card.state === 0 && question.card.mode === 'en2ja';
+      setToday((t) => {
+        if (!t) return t;
+        const newSenses = t.newSenses + (introduces ? 1 : 0);
+        if (introduces && t.newSenses <= settings.dailyNewLimit && newSenses > settings.dailyNewLimit) setPaceNote(true);
+        return { answers: t.answers + 1, newSenses };
+      });
       setSaving(true);
       try {
         const r = await recordReview({
@@ -206,7 +254,7 @@ export default function Study({
         }, settings.autoAdvanceMs);
       }
     },
-    [phase, question, saving, settings.desiredRetention, settings.autoPlay, settings.autoAdvanceMs, rate],
+    [phase, question, saving, settings.desiredRetention, settings.autoPlay, settings.autoAdvanceMs, settings.dailyNewLimit, rate],
   );
 
   useEffect(() => cancelAuto, [cancelAuto]);
@@ -250,17 +298,26 @@ export default function Study({
 
   if (!data || !session) return <div className="boot">準備中…</div>;
 
-  const remaining = session.queue.length;
+  // 補充の途中（または補充をまだ試していない）なら、終わりではなく読み込み中
+  const streamEnded = !stream || (!refilling && refillTriedAt.current === session.answered);
+  if (!currentId && !streamEnded) return <div className="boot">次の問題を準備中…</div>;
 
   if (!currentId || !question) {
+    const night = stream && isPastNightCutoff(settings);
     return (
       <div className="study">
         <div className="screen done">
-          <h2>おつかれさまでした</h2>
-          <p>
-            解答 {session.answered} 回（うち不正解 {session.wrong} 回）
-          </p>
-          {session.answered === 0 && <p className="muted">いま出せるカードはありません。</p>}
+          <h2>{session.answered === 0 ? 'いま出せる問題はありません' : 'いま出せる問題はすべて解きました'}</h2>
+          {session.answered > 0 && (
+            <p>
+              解答 {session.answered} 回（うち不正解 {session.wrong} 回）
+            </p>
+          )}
+          {stream && (
+            <p className="muted">
+              {night ? '夜の区切りを過ぎたので、新しい語は明日に。復習の期日が来たらまた出ます。' : '復習の期日が来たら、また出ます。'}
+            </p>
+          )}
           <button className="btn primary big" onClick={onExit}>
             ホームへ戻る
           </button>
@@ -292,7 +349,12 @@ export default function Study({
         {/* やさしい語の難しい語義では、語のレベル（A1 など）を出すと誤解を招くので「多義」とする */}
         {word.level && <span className="level-chip">{word.level === 'A1' || word.level === 'A2' ? '多義' : word.level}</span>}
         {PLAN_TITLES[plan.kind] && <span className="chip">{PLAN_TITLES[plan.kind]}</span>}
-        <span className="muted small">残り {remaining}</span>
+        {paceNote && (
+          <span className="chip pace-chip" role="status">
+            今日の目安 {settings.dailyNewLimit} 語を超えました
+          </span>
+        )}
+        {today && <span className="muted small today-count">今日 {today.answers}</span>}
         {onFeedback && (
           <button
             className="btn ghost flag-btn"
@@ -303,9 +365,6 @@ export default function Study({
           </button>
         )}
       </header>
-      <div className="progress" aria-hidden="true">
-        <div className="progress-bar" style={{ transform: `scaleX(${session.answered / Math.max(1, session.answered + remaining)})` }} />
-      </div>
 
       <div
         className={answered ? 'study-main swipeable' : 'study-main'}

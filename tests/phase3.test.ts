@@ -1,21 +1,17 @@
 import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { AppDB, getDb, setDb } from '../src/db/db';
-import { ensureSeed, getSettings, loadStudyData, recordReview, type SeedFile } from '../src/db/repo';
+import { ensureSeed, getSettings, loadStudyData, recordReview, refreshStudyData, STREAM_BATCH, type SeedFile, type StudyData } from '../src/db/repo';
 import {
-  clearSessionState,
-  getSavedSession,
   isPastNightCutoff,
   personalBest,
   planQueue,
-  saveSessionState,
   saveTestRun,
   setTriage,
   testHistory,
   testPool,
   toggleStar,
   triageCandidates,
-  QUICK_SIZE,
 } from '../src/db/extras';
 import { builtinSenseId, builtinWordId, cardId } from '../src/lib/ids';
 import { searchWords } from '../src/lib/search';
@@ -48,7 +44,7 @@ async function answer(id: string, correct: boolean, at: number): Promise<Card> {
 }
 
 describe('triage (swipe sort)', () => {
-  it('"知ってる" is verified next session outside the new-card limit; a correct answer graduates with Easy', async () => {
+  it('"知ってる" is verified first in the next stream, ahead of new senses; a correct answer graduates with Easy', async () => {
     await ensureSeed(SEED, 0);
     const t0 = 10 * DAY;
     const cands = await triageCandidates(5);
@@ -58,10 +54,13 @@ describe('triage (swipe sort)', () => {
     // 仕分け済みは候補から消える
     expect((await triageCandidates(5)).map((c) => c.headword)).not.toContain('word00');
 
+    // 目安 0 でも止まらない（目安は止めない）。確認問題が新しい語義より先、確認する語の新しい語義は重ねない
     const settings: Settings = { ...(await getSettings()), dailyNewLimit: 0 };
     const data = await loadStudyData(t0);
     const q = await planQueue({ kind: 'normal' }, data, settings, { allowListen: true, now: t0 });
-    expect(q.map((c) => c.id).sort()).toEqual([en2ja(0), en2ja(1)].sort());
+    expect(q.slice(0, 2).map((c) => c.id).sort()).toEqual([en2ja(0), en2ja(1)].sort());
+    expect(q.slice(2)).toHaveLength(STREAM_BATCH);
+    expect(q.slice(2).some((c) => c.wordId === wid(0) || c.wordId === wid(1))).toBe(false);
 
     const verified = await answer(en2ja(0), true, t0);
     const normal = await (async () => {
@@ -85,8 +84,9 @@ describe('triage (swipe sort)', () => {
     const settings: Settings = { ...(await getSettings()), dailyNewLimit: 3 };
     const data = await loadStudyData(DAY);
     const q = await planQueue({ kind: 'normal' }, data, settings, { allowListen: true, now: DAY });
-    expect(q.map((c) => c.id)).toContain(en2ja(20));
-    expect(q).toHaveLength(3);
+    expect(q.map((c) => c.id)).toContain(en2ja(20)); // 頻度順では 10 番目に入らない語
+    // 目安（3）ではなく、1 回の補充分が出る
+    expect(q).toHaveLength(STREAM_BATCH);
   });
 });
 
@@ -95,13 +95,16 @@ describe('session kinds', () => {
     await ensureSeed(SEED, 0);
   });
 
-  it('10問だけ takes at most 10 cards, reviews first', async () => {
+  it('the stream starts with all due reviews, then one batch of new senses', async () => {
     for (let i = 0; i < 12; i++) await answer(en2ja(i), true, DAY);
     const later = 40 * DAY;
     const data = await loadStudyData(later);
-    const q = await planQueue({ kind: 'quick' }, data, await getSettings(), { allowListen: true, now: later });
-    expect(q).toHaveLength(QUICK_SIZE);
-    expect(q.every((c) => c.state !== 0)).toBe(true);
+    const q = await planQueue({ kind: 'normal' }, data, await getSettings(), { allowListen: true, now: later });
+    // 復習が先（同じ単語が隣り合わないように並べ替える範囲で）
+    expect(q[0].state).not.toBe(0);
+    expect(q.slice(0, 10).every((c) => c.state !== 0)).toBe(true);
+    expect(q.filter((c) => c.state !== 0)).toHaveLength(12);
+    expect(q.filter((c) => c.state === 0 && c.mode === 'en2ja')).toHaveLength(STREAM_BATCH);
   });
 
   it('スター付きだけ returns only starred words, including ones not due', async () => {
@@ -158,18 +161,6 @@ describe('session kinds', () => {
     expect(without.some((c) => c.mode === 'listen')).toBe(false);
   });
 
-  it('an interrupted session can be resumed the same day only', async () => {
-    await saveSessionState({ kind: 'quick', queue: [en2ja(4), en2ja(5)], answered: 3, wrong: 1, savedAt: 5 * DAY + 6 * 3600e3 });
-    expect((await getSavedSession(5 * DAY + 8 * 3600e3))?.queue).toEqual([en2ja(4), en2ja(5)]);
-    expect(await getSavedSession(7 * DAY)).toBeNull();
-    const data = await loadStudyData(5 * DAY);
-    const saved = (await getSavedSession(5 * DAY + 8 * 3600e3))!;
-    const q = await planQueue({ kind: saved.kind, resume: saved }, data, await getSettings(), { allowListen: true });
-    expect(q.map((c) => c.id)).toEqual([en2ja(4), en2ja(5)]);
-    await clearSessionState();
-    expect(await getSavedSession(5 * DAY + 8 * 3600e3)).toBeNull();
-  });
-
   it('night cutoff: after the cutoff, no new cards are offered but reviews still are', async () => {
     await answer(en2ja(0), true, DAY);
     const late = new Date(2026, 0, 20, 23, 30).getTime();
@@ -178,6 +169,97 @@ describe('session kinds', () => {
     const q = await planQueue({ kind: 'normal' }, data, s, { allowListen: true, now: late });
     expect(q.length).toBeGreaterThan(0);
     expect(q.every((c) => c.state !== 0)).toBe(true);
+  });
+});
+
+/**
+ * 学習の流れを最後まで回す（Study 画面と同じ手順: まとまりを解き、残り少なくなったら補充）。
+ * 正解・不正解は answerOf で決める。不正解のカードはセッション内で後に出し直す。
+ */
+async function runStream(
+  settings: Settings,
+  start: number,
+  answerOf: (c: Card, k: number) => boolean,
+  maxAnswers = 500,
+): Promise<{ shown: Card[]; refills: number; end: number }> {
+  let now = start;
+  const base: StudyData = await loadStudyData(now);
+  let data = base;
+  let queue: Card[] = await planQueue({ kind: 'normal' }, data, settings, { allowListen: true, now });
+  const shown: Card[] = [];
+  let refills = 0;
+  while (shown.length < maxAnswers) {
+    if (queue.length <= 2) {
+      data = await refreshStudyData(base, now);
+      const more = await planQueue({ kind: 'normal' }, data, settings, { allowListen: true, now, queued: queue });
+      const ids = new Set(queue.map((c) => c.id));
+      expect(more.some((c) => ids.has(c.id))).toBe(false); // 重複しない
+      queue = [...queue, ...more];
+      refills++;
+      if (queue.length === 0) break; // 本当に何もない → 終わり
+    }
+    const cur = (await getDb().cards.get(queue[0].id))!;
+    const ok = answerOf(cur, shown.length);
+    shown.push(cur);
+    await answer(cur.id, ok, now);
+    queue = ok ? queue.slice(1) : [...queue.slice(1, 4), cur, ...queue.slice(4)];
+    now += 1000;
+  }
+  return { shown, refills, end: now };
+}
+
+describe('endless study stream', () => {
+  beforeEach(async () => {
+    await ensureSeed(SEED, 0);
+  });
+
+  it('keeps introducing new senses past the daily guide, one new sense per word per day, then ends when nothing is left', async () => {
+    const settings: Settings = { ...(await getSettings()), dailyNewLimit: 3 };
+    const t0 = new Date(2026, 0, 20, 10).getTime();
+    const { shown, refills } = await runStream(settings, t0, () => true);
+    const introduced = shown.filter((c) => c.state === 0 && c.mode === 'en2ja');
+    // 目安（3）で止まらず、今日導入できる 30 語すべて（1 単語 1 語義）まで続く
+    expect(introduced).toHaveLength(30);
+    expect(new Set(introduced.map((c) => c.wordId)).size).toBe(30);
+    expect(introduced.every((c) => c.senseId === builtinSenseId(c.wordId, 0))).toBe(true);
+    expect(refills).toBeGreaterThan(2);
+    // 日→英などは翌日以降なので今日は出ない
+    expect(shown.every((c) => c.mode === 'en2ja')).toBe(true);
+  });
+
+  it('wrong cards come back in the stream, and become due reviews in later refills', async () => {
+    const settings = await getSettings();
+    const t0 = new Date(2026, 0, 20, 10).getTime();
+    // 最初に出た語だけ 1 回間違える
+    let firstId: string | null = null;
+    const { shown } = await runStream(settings, t0, (c) => {
+      firstId ??= c.id;
+      return !(c.id === firstId && c.state === 0);
+    }, 60);
+    expect(shown.filter((c) => c.id === firstId).length).toBeGreaterThanOrEqual(2);
+  });
+
+  it('the next day, the second senses and the new formats join the stream', async () => {
+    const settings = await getSettings();
+    const t0 = new Date(2026, 0, 20, 10).getTime();
+    await runStream(settings, t0, () => true);
+    const t1 = new Date(2026, 0, 21, 10).getTime();
+    const { shown } = await runStream(settings, t1, () => true, 200);
+    const modes = new Set(shown.map((c) => c.mode));
+    expect(modes.has('ja2en')).toBe(true);
+    const newSecond = shown.filter((c) => c.state === 0 && c.mode === 'en2ja');
+    expect(newSecond.length).toBe(30);
+    expect(newSecond.every((c) => c.senseId === builtinSenseId(c.wordId, 1))).toBe(true);
+  });
+
+  it('after the night cutoff the stream offers reviews only and ends when they run out', async () => {
+    for (let i = 0; i < 5; i++) await answer(en2ja(i), true, DAY);
+    const late = new Date(2026, 0, 20, 23, 30).getTime();
+    const settings: Settings = { ...(await getSettings()), nightCutoff: '23:00' };
+    const { shown, refills } = await runStream(settings, late, () => true);
+    expect(shown).toHaveLength(5);
+    expect(shown.every((c) => c.state !== 0)).toBe(true);
+    expect(refills).toBeGreaterThanOrEqual(1);
   });
 });
 

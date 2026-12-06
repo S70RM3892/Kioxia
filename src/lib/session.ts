@@ -1,7 +1,7 @@
 /**
  * 学習セッションのキュー。純粋関数のみ。
  *
- * - 期日の来た復習カード（due 昇順）→ 新規カード（1 日の上限まで）の順
+ * - 期日の来た復習カード（due 昇順）→ 新規カード（newRemaining 枚まで。学習の流れでは 1 回の補充分）の順
  * - 新規カードは語義ごとに en2ja から。ja2en / cloze は、その語義の en2ja に
  *   「前日以前に」一度正解してから解放する（同じセッション内で向き同士が
  *   答えを教え合わないようにするため、解放は翌日以降）
@@ -43,9 +43,9 @@ export interface QueueInput {
   firstCorrect: Map<string, number>;
   info: (card: Card) => CardInfo;
   now: number;
-  /** 今日まだ導入できる新しい語義（新規 en2ja）の枚数 */
+  /** このまとまりで導入する新しい語義（新規 en2ja）の最大枚数 */
   newRemaining: number;
-  /** 今日まだ解放できる新規 ja2en / cloze の枚数 */
+  /** このまとまりで解放する新規 ja2en / cloze / listen の最大枚数 */
   unlockRemaining: number;
   /** 今日すでに新しい語義を導入した単語 */
   introducedWordsToday?: Set<string>;
@@ -103,7 +103,7 @@ export function buildQueue(input: QueueInput): Card[] {
     (a.triage === 'unknown' ? 0 : 1) - (b.triage === 'unknown' ? 0 : 1) || byRank(a, b);
   const fresh = cards.filter((c) => c.state === 0 && isNewCardUnlocked(c, firstCorrect, info(c), now)).sort(byTriage);
 
-  // 仕分けで「知ってる」とした語の確認問題: 新規の上限とは別に、次のセッションで必ず出す
+  // 仕分けで「知ってる」とした語の確認問題: 新規の枚数とは別に、次のまとまりで必ず出す
   const verify = fresh.filter((c) => c.mode === 'en2ja' && c.triage === 'known');
   const wordsTaken = new Set(introduced);
   for (const c of verify) wordsTaken.add(c.wordId);
