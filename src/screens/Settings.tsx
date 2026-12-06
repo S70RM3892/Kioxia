@@ -300,7 +300,7 @@ export default function SettingsScreen({
       </button>
 
       </section>
-      <section className="group">
+      <section className="group" id="sync">
       <h3>同期</h3>
       <Suspense fallback={<p className="muted small">読み込み中…</p>}>
         <SyncPanel />

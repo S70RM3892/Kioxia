@@ -1,10 +1,11 @@
 /**
- * 設定の「同期」欄。supabase-js を含むので遅延読み込みする。
+ * 設定の「同期」欄（名前 + 合言葉）。supabase-js を含むので遅延読み込みする。
  * サインインしなくてもアプリはすべて使える（データは端末内）。
  */
 import { useEffect, useState } from 'react';
 import { getSyncStatus, requestSync, setSyncAccount, subscribeSync, type SyncStatus } from '../sync/controller';
-import { currentUser, signIn, signOut, signUp } from '../sync/supabase';
+import { currentUser, displayName, signIn, signOut, signUp } from '../sync/supabase';
+import { NAME_MAX, nameProblem, passphraseProblem } from '../sync/account';
 
 function fmt(t: number | null): string {
   if (!t) return 'まだ同期していません';
@@ -16,8 +17,11 @@ function fmt(t: number | null): string {
 
 export default function SyncPanel() {
   const [status, setStatus] = useState<SyncStatus>(getSyncStatus());
-  const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
+  const [name, setName] = useState('');
+  const [passphrase, setPassphrase] = useState('');
+  const [show, setShow] = useState(false);
+  /** パスワード管理の自動入力の種類（はじめて = new-password、つづきから = current-password） */
+  const [mode, setMode] = useState<'new' | 'existing'>('existing');
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<string | null>(null);
   const [err, setErr] = useState<string | null>(null);
@@ -26,7 +30,7 @@ export default function SyncPanel() {
   useEffect(() => subscribeSync(setStatus), []);
   useEffect(() => {
     currentUser()
-      .then((u) => setUser(u?.email ?? null))
+      .then((u) => setUser(displayName(u)))
       .catch(() => setUser(null));
   }, []);
 
@@ -80,66 +84,84 @@ export default function SyncPanel() {
     );
   }
 
-  const valid = /.+@.+\..+/.test(email) && password.length >= 8;
+  const problem = nameProblem(name) ?? passphraseProblem(passphrase);
+  const touched = name !== '' || passphrase !== '';
+  const enter = (fn: (n: string, p: string) => Promise<import('@supabase/supabase-js').User>) =>
+    run(async () => {
+      const u = await fn(name, passphrase);
+      const shown = displayName(u);
+      setUser(shown);
+      setSyncAccount(shown);
+      setPassphrase('');
+      await requestSync('sign-in');
+    });
   return (
     <form className="sync-panel" onSubmit={(e) => e.preventDefault()}>
       <p className="muted small">
-        サインインすると、学習記録・自分で追加した単語・設定を複数の端末で同期します。サインインしなくても、すべての機能をこの端末だけで使えます。
+        名前と合言葉で入ると、学習記録・自分で追加した単語・設定を複数の端末で同期し、ランキングに参加できます。入らなくても、すべての機能をこの端末だけで使えます。
       </p>
       <label className="field">
-        <span>メールアドレス</span>
-        <input className="input" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
-      </label>
-      <label className="field">
-        <span>パスワード（8 文字以上）</span>
+        <span>名前（{NAME_MAX} 文字まで）</span>
         <input
           className="input"
-          type="password"
-          autoComplete="current-password"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
+          type="text"
+          name="username"
+          autoComplete="username"
+          autoCapitalize="off"
+          autoCorrect="off"
+          spellCheck={false}
+          maxLength={NAME_MAX * 2}
+          value={name}
+          onChange={(e) => setName(e.target.value)}
         />
       </label>
+      <label className="field">
+        <span>合言葉（6 文字以上）</span>
+        <span className="row gap">
+          <input
+            className="input grow"
+            type={show ? 'text' : 'password'}
+            name="password"
+            autoComplete={mode === 'new' ? 'new-password' : 'current-password'}
+            autoCapitalize="off"
+            autoCorrect="off"
+            spellCheck={false}
+            value={passphrase}
+            onChange={(e) => setPassphrase(e.target.value)}
+          />
+          <button className="btn subtle pass-toggle" type="button" aria-pressed={show} onClick={() => setShow((v) => !v)}>
+            {show ? '隠す' : '表示'}
+          </button>
+        </span>
+      </label>
+      {touched && problem && <p className="muted small">{problem}</p>}
+      <p className="muted small">
+        合言葉を忘れると元に戻せません（メールを使わないので再発行できません）。名前はランキングでほかの人に表示されます。
+      </p>
       <div className="row gap">
         <button
           className="btn primary"
-          type="submit"
-          disabled={busy || !valid}
-          onClick={() =>
-            run(async () => {
-              const u = await signIn(email.trim(), password);
-              setUser(u.email ?? email);
-              setSyncAccount(u.email ?? email);
-              setPassword('');
-              await requestSync('sign-in');
-            })
-          }
+          type="button"
+          disabled={busy || !!problem}
+          onFocus={() => setMode('new')}
+          onPointerDown={() => setMode('new')}
+          onClick={() => enter(signUp)}
         >
-          サインイン
+          はじめて（登録）
         </button>
         <button
           className="btn"
-          type="button"
-          disabled={busy || !valid}
-          onClick={() =>
-            run(async () => {
-              const r = await signUp(email.trim(), password);
-              if (r.needsConfirmation) {
-                setMsg('確認メールを送りました。メールのリンクを開いてから、ここでサインインしてください。');
-              } else {
-                const u = await currentUser();
-                setUser(u?.email ?? email);
-                setSyncAccount(u?.email ?? email);
-                await requestSync('sign-up');
-              }
-            })
-          }
+          type="submit"
+          disabled={busy || !!problem}
+          onFocus={() => setMode('existing')}
+          onPointerDown={() => setMode('existing')}
+          onClick={() => enter(signIn)}
         >
-          新規登録
+          つづきから（サインイン）
         </button>
       </div>
       {msg && <p className="ok">{msg}</p>}
-      {err && <p className="error">{err}</p>}
+      {err && <p className="error" role="alert">{err}</p>}
     </form>
   );
 }

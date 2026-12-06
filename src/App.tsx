@@ -14,18 +14,20 @@ import { FeedbackSheet } from './components/FeedbackSheet';
 import { flushFeedback } from './lib/feedback';
 import { installSyncTriggers, onSyncApplied, requestSync } from './sync/controller';
 
-// 統計とテストは開いたときに読み込む
+// 統計・テスト・ランキングは開いたときに読み込む
 const StatsScreen = lazy(() => import('./screens/Stats'));
+const RankingScreen = lazy(() => import('./screens/Ranking'));
 const TestMode = lazy(() => import('./screens/TestMode'));
 
-export type Screen = 'home' | 'study' | 'words' | 'stats' | 'import' | 'settings' | 'triage' | 'test';
+export type Screen = 'home' | 'study' | 'words' | 'stats' | 'ranking' | 'import' | 'settings' | 'triage' | 'test';
 
 /** タブのアイコン（24px の線画。色は currentColor） */
 const ICON_PATHS: Record<string, string[]> = {
   home: ['M4 11.5 12 5l8 6.5', 'M6.5 10v8.5h11V10'],
   words: ['M5 5.5h6.5a2 2 0 0 1 2 2V19a2 2 0 0 0-2-2H5z', 'M19 5.5h-3.5a2 2 0 0 0-2 2V19a2 2 0 0 1 2-2H19z'],
   stats: ['M6 19v-6', 'M12 19V6', 'M18 19v-9'],
-  import: ['M12 5v10', 'M8 11.5l4 4 4-4', 'M5.5 19h13'],
+  // 表彰台
+  ranking: ['M9 19V9.5h6V19', 'M4 19v-5.5h5', 'M15 15.5h5V19', 'M3 19h18', 'M12 4.5v2.5'],
   settings: ['M5 8h9', 'M18 8h1', 'M5 16h1', 'M10 16h9', 'M16 5.8a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4z', 'M8 13.8a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4z'],
 };
 function TabIcon({ id }: { id: string }) {
@@ -42,11 +44,14 @@ const TABS: { id: Screen; label: string }[] = [
   { id: 'home', label: 'ホーム' },
   { id: 'words', label: '単語' },
   { id: 'stats', label: '統計' },
-  { id: 'import', label: '取込' },
+  { id: 'ranking', label: 'ランキング' },
   { id: 'settings', label: '設定' },
 ];
 
-const TAB_SCREENS: Screen[] = ['home', 'words', 'stats', 'import', 'settings'];
+/** 再読み込みで戻れる画面（取込はタブにないが #/import で開ける） */
+const TAB_SCREENS: Screen[] = ['home', 'words', 'stats', 'ranking', 'import', 'settings'];
+/** タブにない画面は、どのタブの中にあるか */
+const TAB_OF: Partial<Record<Screen, Screen>> = { import: 'words' };
 
 /** URL のハッシュ（#/settings など）と画面を対応させる。GitHub Pages のサブパスでも再読み込みで同じ画面に戻れる */
 function screenFromHash(): Screen {
@@ -118,6 +123,11 @@ export default function App() {
     },
     [setScreen],
   );
+  /** 設定の「同期」欄を開く */
+  const openSync = useCallback(() => {
+    setScreen('settings');
+    requestAnimationFrame(() => document.getElementById('sync')?.scrollIntoView({ block: 'start' }));
+  }, [setScreen]);
   const backHome = useCallback(() => {
     setScreen('home');
     void requestSync('session-end');
@@ -169,10 +179,15 @@ export default function App() {
             onFeedback={() => setFeedback({ screen: 'home' })}
           />
         )}
-        {screen === 'words' && <Words />}
+        {screen === 'words' && <Words onImport={() => setScreen('import')} />}
         {screen === 'stats' && (
           <Suspense fallback={<div className="boot">読み込み中…</div>}>
             <StatsScreen onStudyWeak={() => startStudy({ kind: 'weak' })} />
+          </Suspense>
+        )}
+        {screen === 'ranking' && (
+          <Suspense fallback={<div className="boot">読み込み中…</div>}>
+            <RankingScreen onOpenSync={openSync} />
           </Suspense>
         )}
         {screen === 'import' && <Import />}
@@ -184,9 +199,9 @@ export default function App() {
         {TABS.map((t) => (
           <button
             key={t.id}
-            className={screen === t.id ? 'tab active' : 'tab'}
+            className={(TAB_OF[screen] ?? screen) === t.id ? 'tab active' : 'tab'}
             onClick={() => setScreen(t.id)}
-            aria-current={screen === t.id ? 'page' : undefined}
+            aria-current={(TAB_OF[screen] ?? screen) === t.id ? 'page' : undefined}
           >
             <span className="tab-icon">
               <TabIcon id={t.id} />

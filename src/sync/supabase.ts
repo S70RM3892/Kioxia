@@ -3,6 +3,8 @@
  */
 import { createClient, type SupabaseClient, type User } from '@supabase/supabase-js';
 import { AUTH_STORAGE_KEY, SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from './config';
+import { authErrorMessage, MSG_SIGNUP_UNAVAILABLE, nameToEmail } from './account';
+import { normalizeRow, RANKING_LIMIT, type RankingRow } from '../lib/ranking';
 import { syncOnce, resetSyncState, type PageKey, type RemoteRow, type SyncResult, type Transport } from './engine';
 
 let client: SupabaseClient | null = null;
@@ -51,20 +53,43 @@ export async function currentUser(): Promise<User | null> {
   return data.session?.user ?? null;
 }
 
-export async function signUp(email: string, password: string): Promise<{ needsConfirmation: boolean }> {
-  const { data, error } = await getClient().auth.signUp({
-    email,
-    password,
-    options: { emailRedirectTo: location.origin + location.pathname },
-  });
-  fail('登録', error);
-  return { needsConfirmation: !data.session };
+/** サインイン中の利用者の名前（登録時の user_metadata.name） */
+export function displayName(user: User | null): string | null {
+  if (!user) return null;
+  const n = (user.user_metadata as { name?: unknown } | undefined)?.name;
+  return typeof n === 'string' && n ? n : '（名前なし）';
 }
 
-export async function signIn(email: string, password: string): Promise<User> {
-  const { data, error } = await getClient().auth.signInWithPassword({ email, password });
-  fail('サインイン', error);
-  return data.user!;
+/** 認証の失敗を利用者向けの日本語で投げる */
+class AuthUiError extends Error {}
+
+/** はじめて（登録）: 名前 → 合成メール、合言葉 → パスワード。メールの確認が要る設定だとセッションが返らない */
+export async function signUp(name: string, passphrase: string): Promise<User> {
+  let res;
+  try {
+    res = await getClient().auth.signUp({
+      email: await nameToEmail(name),
+      password: passphrase,
+      options: { data: { name: name.trim() } },
+    });
+  } catch (e) {
+    throw new AuthUiError(authErrorMessage(e));
+  }
+  if (res.error) throw new AuthUiError(authErrorMessage(res.error));
+  if (!res.data.session || !res.data.user) throw new AuthUiError(MSG_SIGNUP_UNAVAILABLE);
+  return res.data.user;
+}
+
+/** つづきから（サインイン） */
+export async function signIn(name: string, passphrase: string): Promise<User> {
+  let res;
+  try {
+    res = await getClient().auth.signInWithPassword({ email: await nameToEmail(name), password: passphrase });
+  } catch (e) {
+    throw new AuthUiError(authErrorMessage(e));
+  }
+  if (res.error) throw new AuthUiError(authErrorMessage(res.error));
+  return res.data.user!;
 }
 
 export async function signOut(): Promise<void> {
@@ -76,4 +101,26 @@ export async function runSync(): Promise<SyncResult | null> {
   const user = await currentUser();
   if (!user) return null;
   return syncOnce(supabaseTransport(getClient(), user.id), user.id);
+}
+
+/**
+ * ランキング（直近 7 日）を読む: 解答数の多い順に RANKING_LIMIT 件と、自分の行（一覧の外でも固定表示するため）。
+ * サインインしていなければ null。
+ */
+export async function fetchRanking(): Promise<{ rows: RankingRow[]; own: RankingRow | null; ownId: string } | null> {
+  const user = await currentUser();
+  if (!user) return null;
+  const sb = getClient();
+  const cols = 'user_id,name,answers,correct,answers_today,active_days';
+  const [top, mine] = await Promise.all([
+    sb.from('ranking_7d').select(cols).order('answers', { ascending: false }).limit(RANKING_LIMIT),
+    sb.from('ranking_7d').select(cols).eq('user_id', user.id).maybeSingle(),
+  ]);
+  fail('ランキングの取得', top.error);
+  fail('ランキングの取得', mine.error);
+  return {
+    rows: (top.data ?? []).map((r) => normalizeRow(r as Record<string, unknown>)),
+    own: mine.data ? normalizeRow(mine.data as Record<string, unknown>) : null,
+    ownId: user.id,
+  };
 }

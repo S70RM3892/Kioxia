@@ -8,7 +8,7 @@ interface Row {
   meanings: string;
 }
 
-export default function Words() {
+export default function Words({ onImport }: { onImport?: () => void }) {
   const [rows, setRows] = useState<Row[]>([]);
   const [query, setQuery] = useState('');
   const [editing, setEditing] = useState<string | 'new' | null>(null);
@@ -56,6 +56,11 @@ export default function Words() {
     <div className="screen">
       <div className="row">
         <h2 className="grow">単語一覧</h2>
+        {onImport && (
+          <button className="btn" onClick={onImport}>
+            CSV 取込
+          </button>
+        )}
         <button className="btn primary" onClick={() => setEditing('new')}>
           ＋ 追加
         </button>

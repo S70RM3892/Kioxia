@@ -10,10 +10,11 @@ export interface SyncStatus {
   phase: SyncPhase;
   lastSyncedAt: number | null;
   error: string | null;
-  email: string | null;
+  /** サインイン中の名前 */
+  account: string | null;
 }
 
-let status: SyncStatus = { phase: 'idle', lastSyncedAt: null, error: null, email: null };
+let status: SyncStatus = { phase: 'idle', lastSyncedAt: null, error: null, account: null };
 const listeners = new Set<(s: SyncStatus) => void>();
 const appliedListeners = new Set<() => void>();
 
@@ -57,7 +58,7 @@ export async function requestSync(_reason: string): Promise<void> {
   try {
     const mod = await import('./supabase');
     const user = await mod.currentUser();
-    set({ email: user?.email ?? null });
+    set({ account: mod.displayName(user) });
     const res = await mod.runSync();
     set({ phase: 'idle', error: null, lastSyncedAt: res?.at ?? status.lastSyncedAt });
     if (res && res.applied > 0) for (const l of appliedListeners) l();
@@ -80,6 +81,6 @@ export function installSyncTriggers(): void {
   })();
 }
 
-export function setSyncAccount(email: string | null): void {
-  set({ email, error: null, phase: 'idle', ...(email ? {} : { lastSyncedAt: null }) });
+export function setSyncAccount(name: string | null): void {
+  set({ account: name, error: null, phase: 'idle', ...(name ? {} : { lastSyncedAt: null }) });
 }
