@@ -103,6 +103,12 @@ export interface Card extends SyncFields {
   firstCorrectAt: number | null;
   /** 正解回数（文脈で選ぶ問題の出題条件に使う） */
   correctCount: number;
+  /**
+   * 仕分け（スワイプ）の結果。新しい en2ja カードにだけ付く。
+   * known: 「知ってる」と申告 → 確認問題に正解するまで信用しない（正解で長めの初回間隔）
+   * unknown: 「知らない」と申告 → 通常の学習に入る（新規の中で優先）
+   */
+  triage?: 'known' | 'unknown';
 }
 
 /** 1=Again 2=Hard 3=Good 4=Easy（ts-fsrs の Rating と同じ値） */
@@ -168,6 +174,24 @@ export const DEFAULT_SETTINGS: Omit<Settings, 'updatedAt'> = {
   recallFirst: true,
   theme: 'dark',
 };
+
+/** スター（ブックマーク）。id は単語 id。外すと deleted=1。 */
+export interface Star extends SyncFields {
+  createdAt: number;
+}
+
+export type TestKind = 'sudden-death' | 'twenty';
+
+/** テストモードの結果（追記専用） */
+export interface TestRun extends SyncFields {
+  kind: TestKind;
+  startedAt: number;
+  finishedAt: number;
+  /** 正解数 */
+  score: number;
+  /** 出題数 */
+  total: number;
+}
 
 /** 端末ローカルのみのメタ情報（同期しない） */
 export interface Meta {

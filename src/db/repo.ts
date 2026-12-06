@@ -615,7 +615,7 @@ export async function getHomeStats(settings: Settings, now = Date.now()): Promis
 
 export interface ExportFile {
   app: 'tango-dojo';
-  schema: 1 | 2;
+  schema: 1 | 2 | 3;
   exportedAt: number;
   data: Record<SyncTable, unknown[]>;
 }
@@ -624,7 +624,7 @@ export async function exportAll(): Promise<ExportFile> {
   const db = getDb();
   const data = {} as Record<SyncTable, unknown[]>;
   for (const t of SYNC_TABLES) data[t] = await db.table(t).toArray();
-  return { app: 'tango-dojo', schema: 2, exportedAt: Date.now(), data };
+  return { app: 'tango-dojo', schema: 3, exportedAt: Date.now(), data };
 }
 
 /**
@@ -645,7 +645,7 @@ export async function importAll(file: ExportFile): Promise<{ upserted: number }>
         if (t === 'cards' && typeof r.correctCount !== 'number') r.correctCount = 0;
         if (t === 'reviewLogs' && !r.variant) r.variant = 'standard';
         const cur = (await table.get(raw.id)) as { updatedAt: number } | undefined;
-        if (t === 'reviewLogs' ? !cur : !cur || (raw.updatedAt ?? 0) > (cur.updatedAt ?? 0)) {
+        if (t === 'reviewLogs' || t === 'testRuns' ? !cur : !cur || (raw.updatedAt ?? 0) > (cur.updatedAt ?? 0)) {
           await table.put(r);
           upserted++;
         }

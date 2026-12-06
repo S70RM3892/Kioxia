@@ -1,7 +1,7 @@
 import Dexie, { type Table, type Transaction } from 'dexie';
-import type { Card, Meta, ReviewLog, Sense, Settings, Word } from './types';
+import type { Card, Meta, ReviewLog, Sense, Settings, Star, TestRun, Word } from './types';
 
-export const SYNC_TABLES = ['words', 'senses', 'cards', 'reviewLogs', 'settings'] as const;
+export const SYNC_TABLES = ['words', 'senses', 'cards', 'reviewLogs', 'settings', 'stars', 'testRuns'] as const;
 export type SyncTable = (typeof SYNC_TABLES)[number];
 
 export class AppDB extends Dexie {
@@ -10,6 +10,8 @@ export class AppDB extends Dexie {
   cards!: Table<Card, string>;
   reviewLogs!: Table<ReviewLog, string>;
   settings!: Table<Settings, string>;
+  stars!: Table<Star, string>;
+  testRuns!: Table<TestRun, string>;
   /** 端末ローカルのメタ情報（同期しない） */
   meta!: Table<Meta, string>;
 
@@ -37,12 +39,19 @@ export class AppDB extends Dexie {
         meta: 'key',
       })
       .upgrade(migrateToV2);
+    // v3（Phase 3）: スター・テスト結果、カードの仕分け・苦手（lapses）索引
+    this.version(3).stores({
+      cards:
+        'id, senseId, wordId, due, [state+due], [state+mode], firstCorrectAt, deleted, updatedAt, triage, lapses',
+      stars: 'id, deleted, updatedAt',
+      testRuns: 'id, kind, finishedAt, updatedAt',
+    });
   }
 }
 
 /** v1 → v2 のデータ移行（テストから直接呼べるよう export） */
 export async function migrateToV2(tx: Transaction): Promise<void> {
-  for (const t of SYNC_TABLES) {
+  for (const t of ['words', 'senses', 'cards', 'reviewLogs', 'settings']) {
     await tx
       .table(t)
       .toCollection()

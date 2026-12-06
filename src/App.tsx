@@ -6,6 +6,7 @@ import Study from './screens/Study';
 import Words from './screens/Words';
 import Import from './screens/Import';
 import SettingsScreen from './screens/Settings';
+import { installSyncTriggers, onSyncApplied, requestSync } from './sync/controller';
 
 export type Screen = 'home' | 'study' | 'words' | 'import' | 'settings';
 
@@ -45,11 +46,15 @@ export default function App() {
       try {
         await ensureSeedIfNeeded();
         setSettings(await getSettings());
+        installSyncTriggers();
       } catch (e) {
         setError(String(e));
       }
     })();
   }, []);
+
+  // 同期で設定が変わったら読み直す
+  useEffect(() => onSyncApplied(() => void getSettings().then(setSettings)), []);
 
   useEffect(() => {
     if (settings) document.documentElement.dataset.theme = settings.theme;
@@ -63,7 +68,13 @@ export default function App() {
   if (!settings) return <div className="boot">読み込み中…</div>;
 
   if (screen === 'study') {
-    return <Study settings={settings} onExit={() => setScreen('home')} />;
+    return <Study
+        settings={settings}
+        onExit={() => {
+          setScreen('home');
+          void requestSync('session-end');
+        }}
+      />;
   }
 
   return (

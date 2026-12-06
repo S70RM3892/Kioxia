@@ -534,3 +534,12 @@ input[type='range'] {
 .credits dd {
   margin: 0;
 }
+
+.error {
+  color: var(--ng);
+}
+.sync-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

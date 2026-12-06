@@ -1,6 +1,8 @@
-import { useState } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import type { Settings } from '../db/types';
 import { exportAll, importAll } from '../db/repo';
+
+const SyncPanel = lazy(() => import('./SyncPanel'));
 
 export default function SettingsScreen({
   settings,
@@ -103,6 +105,11 @@ export default function SettingsScreen({
         />
         <span>ライトテーマ</span>
       </label>
+
+      <h3>同期</h3>
+      <Suspense fallback={<p className="muted small">読み込み中…</p>}>
+        <SyncPanel />
+      </Suspense>
 
       <h3>データ</h3>
       <div className="row gap">
