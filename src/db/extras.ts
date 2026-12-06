@@ -222,6 +222,18 @@ export async function testPool(data: StudyData, allowListen: boolean, rng: () =>
   return spreadByWord(cards);
 }
 
+/**
+ * テストで間違えた・時間切れになったカードを、ふだんの学習で今日確かめ直すように期日を前倒しする。
+ * テスト（10 秒制限・ヒントなし）の結果そのものは記憶の記録にしない: 遅かっただけで「忘れた」扱いになり、
+ * 何十日も育てた間隔が数日に戻ってしまうため。前倒しした先の、時間制限のない解答で判定する。
+ */
+export async function flagForRecheck(cardId: string, now = Date.now()): Promise<void> {
+  const db = getDb();
+  const c = await db.cards.get(cardId);
+  if (!c || c.deleted || c.state !== 2 || c.due <= now) return;
+  await db.cards.put({ ...c, due: now, updatedAt: now });
+}
+
 export async function saveTestRun(run: Omit<TestRun, 'id' | 'updatedAt' | 'deleted'>): Promise<TestRun> {
   const r: TestRun = { ...run, id: newId(), updatedAt: run.finishedAt, deleted: 0 };
   await getDb().testRuns.add(r);

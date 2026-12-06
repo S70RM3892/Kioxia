@@ -25,8 +25,10 @@ import {
 } from './types';
 import { newId, builtinSenseId, builtinWordId, cardId } from '../lib/ids';
 import { hasMark } from '../lib/example';
-import { applyReview, newCard, outcomeToRating, type RatingOverride } from '../lib/scheduler';
-import { buildQueue, dayStart, type CardInfo } from '../lib/session';
+import { applyReview, newCard, mirrorReview, outcomeToRating, type RatingOverride } from '../lib/scheduler';
+import { buildQueue, dayStart, isDue, type CardInfo } from '../lib/session';
+
+const DAY_MS = 24 * 3600 * 1000;
 import { countToday, effectiveLogs, type TodayCounts } from '../lib/logs';
 import type { CsvWord } from '../lib/csv';
 import { BUILTIN_DATA_VERSION } from '../data/version';
@@ -475,6 +477,8 @@ export interface StudyData {
   sensesByWord: Map<string, Sense[]>;
   /** セッション候補: 期日の来た復習カード ＋ 新規カード候補 */
   cards: Card[];
+  /** 語義 id → 期日前のきょうだいカード（復習段階）。期日の来た語義をどの形式で出すかの持ち回りに使う */
+  rotation?: Map<string, Card[]>;
   /** 語義 id → en2ja に初めて正解した時刻 */
   firstCorrect: Map<string, number>;
   today: TodayCounts;
@@ -515,7 +519,8 @@ export async function refreshStudyData(
   const [dueCards, newEn2ja, studied] = await Promise.all([
     Promise.all(
       [1, 2, 3].map((st) =>
-        db.cards.where('[state+due]').between([st, Dexie.minKey], [st, now], true, true).toArray(),
+        // 復習段階（2）は日単位: 今日のうちに期日が来るものまで（isDue と同じ規則）
+        db.cards.where('[state+due]').between([st, Dexie.minKey], [st, st === 2 ? dayStart(now) + DAY_MS - 1 : now], true, true).toArray(),
       ),
     ).then((xs) => xs.flat()),
     db.cards.where('[state+mode]').equals([0, 'en2ja']).toArray(),
@@ -533,11 +538,27 @@ export async function refreshStudyData(
   const unlockCards = (await db.cards.bulkGet(unlockIds)).filter((c): c is Card => !!c && c.state === 0);
 
   const cards = [...dueCards, ...newEn2ja, ...unlockCards].filter((c) => !c.deleted && base.senses.has(c.senseId));
+  // 出題形式の持ち回り: 期日の来た復習カードの、まだ期日でないきょうだい（復習段階）も読んでおく
+  const have = new Set(cards.map((c) => c.id));
+  const sibIds = new Set<string>();
+  for (const c of cards) {
+    if (c.state !== 2 || c.recheck) continue;
+    for (const m of ALL_MODES) {
+      const id = cardId(c.senseId, m);
+      if (!have.has(id)) sibIds.add(id);
+    }
+  }
+  const rotation = new Map<string, Card[]>();
+  for (const s of await db.cards.bulkGet([...sibIds])) {
+    if (!s || s.deleted || s.state !== 2 || s.recheck) continue;
+    rotation.set(s.senseId, [...(rotation.get(s.senseId) ?? []), s]);
+  }
   return {
     words: base.words,
     senses: base.senses,
     sensesByWord: base.sensesByWord,
     cards,
+    rotation,
     firstCorrect,
     today: countToday(await todayLogs(now)),
   };
@@ -610,6 +631,7 @@ export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.
     unlockRemaining: batch,
     introducedWordsToday: introduced,
     answeredSensesToday: data.today.answeredSenses,
+    rotation: data.rotation,
     queuedSenses: new Set((opts.queued ?? []).map((c) => c.senseId)),
     allowListen: opts.allowListen ?? true,
     inStage: stageFilter(data, settings.stage),
@@ -640,6 +662,10 @@ function withStyleFields(card: Card, before: Card, style: AnswerStyle | undefine
   else if (before.firm) c.firm = 1;
   if (style === 'self' && correct) c.selfStreak = (before.selfStreak ?? 0) + 1;
   else delete c.selfStreak;
+  // 出題形式の持ち回り用: 実際に出した時刻と、この形式で間違えたまま（自分で確かめ直す）の印
+  c.shownAt = card.lastReview ?? card.updatedAt;
+  if (correct) delete c.recheck;
+  else c.recheck = 1;
   return c;
 }
 
@@ -683,9 +709,17 @@ export async function recordReview(params: {
     updatedAt: now,
     deleted: 0,
   };
+  // 復習段階のカードに正解したら、同じ語義の別形式にも同じ復習を映す（1 語義 1 つの日程にそろえる）
+  const mirror = params.correct && params.card.state === 2;
   await db.transaction('rw', db.cards, db.reviewLogs, async () => {
     await db.cards.put(res.card);
     await db.reviewLogs.add(log);
+    if (!mirror) return;
+    const ids = ALL_MODES.filter((m) => m !== params.card.mode).map((m) => cardId(params.card.senseId, m));
+    for (const sib of await db.cards.bulkGet(ids)) {
+      const next = sib && mirrorReview(sib, rating, now, params.desiredRetention);
+      if (next) await db.cards.put(next);
+    }
   });
   return { card: res.card, log, before: params.card };
 }
@@ -765,7 +799,7 @@ export async function getHomeStats(settings: Settings, now = Date.now(), opts: S
   const data = await loadStudyData(now);
   const allowListen = opts.allowListen ?? true;
   return {
-    due: data.cards.filter((c) => c.state !== 0 && c.due <= now && (allowListen || c.mode !== 'listen')).length,
+    due: data.cards.filter((c) => isDue(c, now) && (allowListen || c.mode !== 'listen')).length,
     newToday: data.today.newSenses,
     unlockedToday: data.today.unlocked,
     canStudy: buildTodayQueue(data, settings, now, opts).length > 0,

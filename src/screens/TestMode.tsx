@@ -2,13 +2,13 @@
  * テストモード: これまでに学習した語から出題。ヒントなし（例文・先に思い出す無し）、1 問 10 秒。
  * - サドンデス: 1 問でも間違えたら終了
  * - 20 問: 20 問解いて正解数を競う
- * 結果は通常の復習として FSRS に記録し、テスト結果（自己ベストの履歴）も保存する。
+ * 解答は FSRS には記録しない（外したカードだけ、ふだんの学習で今日確かめ直す）。テスト結果（自己ベストの履歴）は保存する。
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Card, Settings, TestKind, TestRun } from '../db/types';
 import { MODE_LABELS } from '../db/types';
-import { loadStudyData, recordReview, type StudyData } from '../db/repo';
-import { personalBest, saveTestRun, TEST_SECONDS, TEST_SIZE, testHistory, testPool } from '../db/extras';
+import { loadStudyData, type StudyData } from '../db/repo';
+import { flagForRecheck, personalBest, saveTestRun, TEST_SECONDS, TEST_SIZE, testHistory, testPool } from '../db/extras';
 import { buildCandidatePool, buildQuestion, type Question } from '../lib/question';
 import { speak, speechSupported } from '../lib/speech';
 import { ExampleText } from '../components/ExampleText';
@@ -36,7 +36,6 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
   const [history, setHistory] = useState<Record<TestKind, TestRun[]>>({ 'sudden-death': [], twenty: [] });
   const [available, setAvailable] = useState<number | null>(null);
   const startedAt = useRef(0);
-  const shownAt = useRef(0);
   const timer = useRef<number | null>(null);
   const rate = settings.speechRate ?? 1;
 
@@ -96,8 +95,7 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
     setQuestion(q);
     setChosen(null);
     setTimeUp(false);
-    shownAt.current = performance.now();
-    if (q && (q.audioOnly || (settings.autoPlay && q.card.mode === 'en2ja'))) speak(q.word.headword, rate);
+        if (q && (q.audioOnly || (settings.autoPlay && q.card.mode === 'en2ja'))) speak(q.word.headword, rate);
     timer.current = window.setTimeout(() => setTimeUp(true), TEST_SECONDS * 1000);
     return () => {
       if (timer.current !== null) window.clearTimeout(timer.current);
@@ -111,14 +109,8 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
       if (timer.current !== null) window.clearTimeout(timer.current);
       const correct = i !== null && i === question.answerIndex;
       setChosen(i ?? -1);
-      await recordReview({
-        card: question.card,
-        correct,
-        chosen: i === null ? '（時間切れ）' : question.choices[i],
-        responseMs: performance.now() - shownAt.current,
-        desiredRetention: settings.desiredRetention,
-        variant: 'standard',
-      });
+      // テストの解答は記憶の記録にしない。外したカードだけ、ふだんの学習で確かめ直す
+      if (!correct) await flagForRecheck(question.card.id);
       const nextScore = score + (correct ? 1 : 0);
       setScore(nextScore);
       const over = (!correct && kind === 'sudden-death') || idx + 1 >= cards.length;
@@ -130,7 +122,7 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
         correct ? 350 : 1400,
       );
     },
-    [question, chosen, done, settings.desiredRetention, score, kind, idx, cards.length, finish],
+    [question, chosen, done, score, kind, idx, cards.length, finish],
   );
 
   useEffect(() => {
@@ -167,7 +159,7 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
             </section>
           )}
           <p className="muted small">
-            これまでに学習した語から出題します。ヒントなし、1 問 {TEST_SECONDS} 秒。結果はふだんの復習としても記録されます。
+            これまでに学習した語から出題します。ヒントなし、1 問 {TEST_SECONDS} 秒。外した語は、ふだんの学習でもう一度確かめます。
           </p>
           {available === 0 && <p className="warn">まだ学習した語がありません。先に学習してください。</p>}
           {(['sudden-death', 'twenty'] as TestKind[]).map((k) => {

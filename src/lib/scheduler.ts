@@ -95,3 +95,17 @@ export function applyReview(
     },
   };
 }
+
+/**
+ * 同じ語義の別形式（きょうだいカード）に、同じ復習を映す。
+ * 4 つの形式は同じ記憶を確かめているのに別々の日程を持つので、放っておくと 1 語義の復習が約 4 倍になる。
+ * 復習段階のカードに正解したら、復習段階にいるきょうだいにも同じ評価の復習を適用して日程をそろえ、
+ * 次に期日が来たときは「いちばん長く出していない形式」で出す（session.ts の出題形式の持ち回り）。
+ * 映すのは記憶の状態と期日だけ。正解回数・出題した時刻は、実際に出したカードだけが持つ。
+ * その形式で間違えたまま（recheck）のカードには映さない: 自分自身で確かめ直すまで日程を進めない。
+ */
+export function mirrorReview(sibling: Card, rating: RatingValue, now: number, desiredRetention: number): Card | null {
+  if (sibling.state !== 2 || sibling.recheck || sibling.deleted) return null;
+  const next = applyReview(sibling, rating, now, desiredRetention, true).card;
+  return { ...next, correctCount: sibling.correctCount, firstCorrectAt: sibling.firstCorrectAt };
+}

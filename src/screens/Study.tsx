@@ -18,7 +18,7 @@ import type { AnswerStyle, Card, Settings } from '../db/types';
 import { MODE_LABELS, POS_LABELS, STYLE_LABELS } from '../db/types';
 import { amendReview, loadStudyData, recordReview, refreshStudyData, type RecordedReview, type StudyData } from '../db/repo';
 import { isPastNightCutoff, isStreamPlan, planQueue, type SessionPlan } from '../db/extras';
-import { advanceSession, startSession, type SessionState } from '../lib/session';
+import { advanceSession, isPracticeAnswer, startSession, type SessionState } from '../lib/session';
 import { buildCandidatePool, buildQuestion, type Question } from '../lib/question';
 import type { RatingOverride } from '../lib/scheduler';
 import { speak, speechSupported, stopSpeaking } from '../lib/speech';
@@ -221,6 +221,20 @@ export default function Study({
       answeredDuringRefill.current?.add(question.card.id);
       // 新しい語義を導入した数（目安を超えたら一度だけ知らせる。止めはしない）
       const introduces = question.card.state === 0 && question.card.mode === 'en2ja';
+      // 間違えた直後の出し直し（覚え直しの時刻より前）は確認だけ。記録すると 10 分後の確認を飛ばしてしまう
+      if (isPracticeAnswer(question.card, Date.now())) {
+        recorded.current = { card: question.card, before: question.card, log: { correct } as RecordedReview['log'] };
+        if (settings.autoPlay && question.card.mode !== 'en2ja' && question.card.mode !== 'listen') speak(question.word.headword, rate);
+        if (correct && settings.autoAdvanceMs > 0) {
+          setAutoNext(true);
+          autoTimer.current = window.setTimeout(() => {
+            autoTimer.current = null;
+            setAutoNext(false);
+            void nextRef.current();
+          }, settings.autoAdvanceMs);
+        }
+        return;
+      }
       setToday((t) => {
         if (!t) return t;
         const newSenses = t.newSenses + (introduces ? 1 : 0);

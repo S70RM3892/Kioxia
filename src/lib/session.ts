@@ -20,6 +20,32 @@ export function dayStart(now: number): number {
   return d.getTime();
 }
 
+const DAY_MS = 24 * 3600 * 1000;
+
+/**
+ * 期日が来ているか。
+ * 復習段階のカードは「日」単位: 期日が今日（午前 4 時区切り）のうちなら、時刻を待たずに出す。
+ * 時刻で比べると、前回より早い時間に勉強した日は出ず翌日に回り、2 日の間隔が 3 日に延びてしまう。
+ * 覚え始め・覚え直しの途中（1 分・10 分の段階）は時刻どおり。
+ */
+export function isDue(card: Pick<Card, 'state' | 'due'>, now: number): boolean {
+  if (card.state === 0) return false;
+  return card.state === 2 ? card.due < dayStart(now) + DAY_MS : card.due <= now;
+}
+
+/** 段階の時刻より、これ以上早い解答は記録しない（1 分の段階を数十秒早く答えるのは許す） */
+export const EARLY_STEP_TOLERANCE_MS = 60_000;
+
+/**
+ * 記録しない「確認だけ」の解答か。
+ * 間違えたカードは数枚後にもう一度出すが、覚え直しの段階（10 分後）より前の正解は短期記憶の産物で、
+ * これを復習として記録すると 10 分の確認を飛ばして数日先へ進んでしまう。
+ * その場合は答え合わせだけして、本番の確認は時刻が来てから出す。
+ */
+export function isPracticeAnswer(card: Pick<Card, 'state' | 'due'>, now: number): boolean {
+  return (card.state === 1 || card.state === 3) && card.due - now > EARLY_STEP_TOLERANCE_MS;
+}
+
 export interface CardInfo {
   /** 単語の頻度順位 */
   rank: number;
@@ -55,6 +81,8 @@ export interface QueueInput {
   introducedWordsToday?: Set<string>;
   /** 今日すでに解答した語義 id → 解答したカード id。同じ語義を同じ日に別の形式で出さない */
   answeredSensesToday?: Map<string, Set<string>>;
+  /** 語義 id → 期日前のきょうだいカード（復習段階）。期日の来た語義を、いちばん長く出していない形式で出す */
+  rotation?: Map<string, Card[]>;
   /** すでにこの回の列にある語義（別の形式を重ねない） */
   queuedSenses?: Set<string>;
   /** リスニング問題を出せるか（音声合成が使えるか）。既定 true */
@@ -105,13 +133,25 @@ export function buildQueue(input: QueueInput): Card[] {
     return false;
   };
   const allDue = cards
-    .filter((c) => c.state !== 0 && c.due <= now)
+    .filter((c) => isDue(c, now))
     .sort((a, b) => Number(midStep(b)) - Number(midStep(a)) || a.due - b.due || a.id.localeCompare(b.id));
+  // 出題形式の持ち回り: 期日の来た語義は、復習段階のきょうだいのうちいちばん長く出していない形式で確かめる
+  // （正解すれば全形式に同じ復習が映る）。この形式で間違えたままのカードは、必ずそれ自身で確かめる
+  const rotate = (c: Card): Card => {
+    if (c.state !== 2 || c.recheck) return c;
+    const sibs = [...allDue.filter((x) => x.senseId === c.senseId && x.id !== c.id), ...(input.rotation?.get(c.senseId) ?? [])].filter(
+      (x) => x.state === 2 && !x.recheck && (input.allowListen !== false || x.mode !== 'listen'),
+    );
+    let best = c;
+    for (const x of sibs) if ((x.shownAt ?? 0) < (best.shownAt ?? 0)) best = x;
+    // 並び順と「期日が来ている」扱いは元のカードの期日で
+    return best === c ? c : { ...best, due: Math.min(best.due, c.due) };
+  };
   const due: Card[] = [];
   for (const c of allDue) {
     if (!midStep(c) && (siblingDoneToday(c) || claimed.has(c.senseId))) continue;
     claimed.add(c.senseId);
-    due.push(c);
+    due.push(rotate(c));
   }
   due.sort((a, b) => a.due - b.due || a.id.localeCompare(b.id));
 
