@@ -4,9 +4,9 @@ import { importCsvWords, listWords, type ImportSummary } from '../db/repo';
 import { parseWordCsv, type CsvParseResult } from '../lib/csv';
 
 const SAMPLE = `headword,pos,meaning,usage,example_en,example_ja
-grant,v,〈許可・願いなど〉を与える,grant A B,The school granted him permission to leave early.,学校は彼に早退の許可を与えた。
-grant,n,補助金、助成金,,She received a grant to study marine plants.,彼女は海洋植物を研究するための助成金を受けた。
-take A for granted,phrase,A を当然のことと思う,,We often take clean water for granted.,私たちはきれいな水を当然のものと思いがちだ。`;
+harbor,n,港,,Several fishing boats were tied up in the harbor.,数隻の漁船が港につながれていた。
+harbor,v,〈感情・考え〉を心に抱く,harbor doubts about A,He still harbors doubts about the plan.,彼はまだその計画に疑いを抱いている。
+set aside,phrase,〈お金・時間〉を取っておく,,She sets aside some money every month for travel.,彼女は旅行のために毎月いくらかのお金を取っておく。`;
 
 export default function Import() {
   const [text, setText] = useState('');
