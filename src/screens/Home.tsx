@@ -11,6 +11,7 @@ export default function Home({
   onSettings,
   onTriage,
   onTest,
+  onFeedback,
   seeding = null,
 }: {
   seeding?: { done: number; total: number } | null;
@@ -19,6 +20,7 @@ export default function Home({
   onSettings: (patch: Partial<Settings>) => void;
   onTriage: () => void;
   onTest: () => void;
+  onFeedback: () => void;
 }) {
   const [stats, setStats] = useState<HomeStats | null>(null);
   const [saved, setSaved] = useState<SavedSession | null>(null);
@@ -201,6 +203,10 @@ export default function Home({
           </button>
         </div>
       </div>
+
+      <button className="feedback-link" onClick={onFeedback}>
+        意見・文句を送る
+      </button>
 
       {openId && (
         <WordEntry

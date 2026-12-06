@@ -37,11 +37,11 @@ const PLAN_TITLES: Record<SessionPlan['kind'], string> = {
 export default function Study({
   settings,
   plan,
-  onExit,
-}: {
+  onExit, onFeedback }: {
   settings: Settings;
   plan: SessionPlan;
   onExit: () => void;
+  onFeedback?: (context: string) => void;
 }) {
   const [data, setData] = useState<StudyData | null>(null);
   const cardsRef = useRef<Map<string, Card>>(new Map());
@@ -293,6 +293,15 @@ export default function Study({
         {word.level && <span className="level-chip">{word.level === 'A1' || word.level === 'A2' ? '多義' : word.level}</span>}
         {PLAN_TITLES[plan.kind] && <span className="chip">{PLAN_TITLES[plan.kind]}</span>}
         <span className="muted small">残り {remaining}</span>
+        {onFeedback && (
+          <button
+            className="btn ghost flag-btn"
+            aria-label="この問題について意見を送る"
+            onClick={() => onFeedback(`${word.headword} / ${sense.meaning} / ${MODE_LABELS[card.mode]}・${STYLE_LABELS[question.style]}`)}
+          >
+            ⚑
+          </button>
+        )}
       </header>
       <div className="progress" aria-hidden="true">
         <div className="progress-bar" style={{ transform: `scaleX(${session.answered / Math.max(1, session.answered + remaining)})` }} />

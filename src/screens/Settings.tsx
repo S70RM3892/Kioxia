@@ -18,11 +18,11 @@ const STYLE_HELP: Record<AnswerStyle, string> = {
 export default function SettingsScreen({
   settings,
   onChange,
-  onShowOnboarding,
-}: {
+  onShowOnboarding, onFeedback }: {
   settings: Settings;
   onChange: (patch: Partial<Settings>) => void;
   onShowOnboarding: () => void;
+  onFeedback: () => void;
 }) {
   const styles = settings.answerStyles ?? ['ja4'];
   const [msg, setMsg] = useState<string | null>(null);
@@ -320,6 +320,13 @@ export default function SettingsScreen({
       <p className="muted small">読み込みは更新日時の新しい方を残してマージします（上書き消去はしません）。</p>
       {msg && <p className="ok">{msg}</p>}
 
+      </section>
+      <section className="group">
+      <h3>意見</h3>
+      <p className="muted small">使いにくい所、おかしい所、ほしい機能。サインインなしで送れます。</p>
+      <button className="btn" onClick={onFeedback}>
+        意見・文句を送る
+      </button>
       </section>
       <section className="group">
       <h3>クレジット</h3>

@@ -2916,3 +2916,70 @@ h2 {
 .sw-glass i:nth-child(3) {
   background: linear-gradient(100deg, #7b5cff, #ff5fa8);
 }
+
+/* ---- 意見を送る ---- */
+.feedback {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+.feedback h2,
+.feedback p {
+  margin: 0;
+}
+.feedback .input {
+  background: var(--surface-2);
+}
+.feedback-kinds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.kind {
+  border: 1px solid var(--border-strong);
+  background: none;
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  min-height: 38px;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+.kind.on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-text);
+  font-weight: 700;
+}
+.feedback-context {
+  background: var(--surface-2);
+  border-radius: 10px;
+  padding: 0.5rem 0.7rem;
+  overflow-wrap: anywhere;
+}
+.feedback-done {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding: 1rem 0 0.5rem;
+  text-align: center;
+}
+.feedback-link {
+  align-self: center;
+  background: none;
+  border: none;
+  color: var(--muted);
+  font-size: 0.78rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  min-height: 36px;
+  cursor: pointer;
+}
+.study-bar .flag-btn {
+  min-width: 36px;
+  font-size: 0.95rem;
+  margin-left: 0.1rem;
+}
+.study-bar .muted + .flag-btn {
+  margin-left: 0;
+}

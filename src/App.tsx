@@ -10,6 +10,8 @@ import Import from './screens/Import';
 import SettingsScreen from './screens/Settings';
 import Triage from './screens/Triage';
 import Onboarding from './screens/Onboarding';
+import { FeedbackSheet } from './components/FeedbackSheet';
+import { flushFeedback } from './lib/feedback';
 import { installSyncTriggers, onSyncApplied, requestSync } from './sync/controller';
 
 // 統計とテストは開いたときに読み込む
@@ -59,6 +61,12 @@ export default function App() {
   const [settings, setSettings] = useState<Settings | null>(null);
   const [onboarding, setOnboarding] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  /** 意見を送るシート（どの画面から・どの問題について） */
+  const [feedback, setFeedback] = useState<{ screen: string; context?: string } | null>(null);
+  const feedbackSheet = feedback && <FeedbackSheet screen={feedback.screen} context={feedback.context} onClose={() => setFeedback(null)} />;
+  useEffect(() => {
+    void flushFeedback();
+  }, []);
   /** 組み込みデータの投入状況。null = 完了。最初の区切りが済むまでは学習画面を出さない */
   const [seeding, setSeeding] = useState<{ done: number; total: number } | null>({ done: 0, total: 0 });
 
@@ -131,7 +139,13 @@ export default function App() {
 
   if (seeding && seeding.done === 0) return <div className="boot">単語データを準備中…</div>;
 
-  if (screen === 'study') return <Study key={JSON.stringify(plan)} settings={settings} plan={plan} onExit={backHome} />;
+  if (screen === 'study')
+    return (
+      <>
+        <Study key={JSON.stringify(plan)} settings={settings} plan={plan} onExit={backHome} onFeedback={(context) => setFeedback({ screen: 'study', context })} />
+        {feedbackSheet}
+      </>
+    );
   if (screen === 'triage') return <Triage settings={settings} onExit={backHome} onStudy={() => startStudy({ kind: 'normal' })} />;
   if (screen === 'test')
     return (
@@ -152,6 +166,7 @@ export default function App() {
             onSettings={updateSettings}
             onTriage={() => setScreen('triage')}
             onTest={() => setScreen('test')}
+            onFeedback={() => setFeedback({ screen: 'home' })}
           />
         )}
         {screen === 'words' && <Words />}
@@ -162,7 +177,7 @@ export default function App() {
         )}
         {screen === 'import' && <Import />}
         {screen === 'settings' && (
-          <SettingsScreen settings={settings} onChange={updateSettings} onShowOnboarding={() => setOnboarding(true)} />
+          <SettingsScreen settings={settings} onChange={updateSettings} onShowOnboarding={() => setOnboarding(true)} onFeedback={() => setFeedback({ screen: 'settings' })} />
         )}
       </main>
       <nav className="tabbar" aria-label="メニュー">
@@ -180,6 +195,7 @@ export default function App() {
           </button>
         ))}
       </nav>
+      {feedbackSheet}
     </div>
   );
 }
