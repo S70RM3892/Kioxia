@@ -262,6 +262,16 @@ export default function SettingsScreen({
       </label>
 
       <label className="toggle">
+        <input type="checkbox" checked={!!settings.noListen} onChange={(e) => onChange({ noListen: e.target.checked })} />
+        <span>
+          リスニング問題を出さない
+          <span className="muted small block">
+            音だけ聞いて意味を選ぶ形式を、学習・復習・テストから外します。音を出せない場所で使うとき用。OFF に戻せば続きから出ます
+          </span>
+        </span>
+      </label>
+
+      <label className="toggle">
         <input
           type="checkbox"
           checked={settings.audioOnly && speechSupported()}

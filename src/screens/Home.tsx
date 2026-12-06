@@ -71,7 +71,7 @@ export default function Home({
   const night = isPastNightCutoff(settings);
 
   useEffect(() => {
-    getHomeStats(settings, Date.now(), { reviewsOnly: night, allowListen: speechSupported() && !settings.audioOnly }).then((st) => {
+    getHomeStats(settings, Date.now(), { reviewsOnly: night, allowListen: speechSupported() && !settings.audioOnly && !settings.noListen }).then((st) => {
       lastStats = st;
       setStats(st);
     });

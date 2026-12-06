@@ -246,6 +246,8 @@ export interface Settings extends SyncFields {
   soundEffects?: boolean;
   /** 効果音の音量 0〜1。未設定は 0.6 */
   soundVolume?: number;
+  /** リスニング問題（音だけ聞いて意味を選ぶ形式）を出さない */
+  noListen?: boolean;
   /** 読み上げの速さ（0.6〜1.4） */
   speechRate: number;
   /** 正解したら自動で次へ進むまでの時間（ms、0 で無効） */

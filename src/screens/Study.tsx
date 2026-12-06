@@ -75,7 +75,7 @@ export default function Study({
   const rate = settings.speechRate ?? 1;
   const canSpeak = speechSupported();
   // 「発音のみ」の間は英→日がすべて音声で出るので、リスニング問題は別に出さない
-  const allowListen = canSpeak && !settings.audioOnly;
+  const allowListen = canSpeak && !settings.audioOnly && !settings.noListen;
   const stream = isStreamPlan(plan);
   /** 今日の解答数・新しい語義の数（開始時の記録＋このセッション） */
   const [today, setToday] = useState<{ answers: number; newSenses: number } | null>(null);

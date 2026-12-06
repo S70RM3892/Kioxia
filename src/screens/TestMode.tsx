@@ -48,7 +48,7 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
     (async () => {
       const d = await loadStudyData();
       setData(d);
-      setAvailable((await testPool(d, speechSupported())).length);
+      setAvailable((await testPool(d, speechSupported() && !settings.noListen)).length);
     })();
   }, [refreshHistory]);
 
@@ -56,7 +56,7 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
 
   const start = async (k: TestKind) => {
     if (!data) return;
-    const all = await testPool(data, speechSupported());
+    const all = await testPool(data, speechSupported() && !settings.noListen);
     setCards(k === 'twenty' ? all.slice(0, TEST_SIZE) : all);
     setKind(k);
     setIdx(0);
