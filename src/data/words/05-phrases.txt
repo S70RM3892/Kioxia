@@ -1,0 +1,140 @@
+# 機能表現・熟語: 和訳で誤訳しやすいもの
+# 熟語の例文は、空所にしたとき全体が埋まるように熟語全体を {{ }} で囲む
+
+@ if anything | phrase | 3500 | 機能表現
+- | （前言を受けて）どちらかと言えば、むしろ | | The new rules haven't reduced the noise; {{if anything}}, it's gotten worse. | 新しい規則で騒音は減っていない。むしろひどくなった。
+
+@ as it were | phrase | 4500 | 機能表現
+- | いわば、言ってみれば | | The old librarian was, {{as it were}}, a walking dictionary. | その年配の図書館員は、いわば生き字引だった。
+
+@ let alone | phrase | 4000 | 機能表現
+- | （否定文の後で）まして～ない | | I can't afford a bicycle, {{let alone}} a car. | 自転車さえ買えないのだから、まして車なんて買えない。
+
+@ for all | phrase | 4200 | 機能表現
+- | ～にもかかわらず | for all A | {{For all}} his wealth, he was not a happy man. | あれほど裕福だったにもかかわらず、彼は幸せな人ではなかった。
+
+@ as such | phrase | 4300 | 機能表現,多義語
+- | そういうものとして、それにふさわしく | | She is the team captain and should be treated {{as such}}. | 彼女はチームの主将なのだから、それにふさわしく扱われるべきだ。
+- | （名詞の後で）それ自体は、厳密な意味での | A as such | Money {{as such}} does not make people happy. | お金それ自体が人を幸せにするわけではない。
+
+@ if not | phrase | 4400 | 機能表現
+- | ～とは言わないまでも | A, if not B | The task will take hours, {{if not}} days. | その作業には、何日とは言わないまでも何時間もかかるだろう。
+
+@ not to mention | phrase | 3800 | 機能表現
+- | ～は言うまでもなく | | The hotel was expensive, {{not to mention}} far from the station. | そのホテルは高かったし、駅から遠いことは言うまでもない。
+
+@ so to speak | phrase | 4000 | 機能表現
+- | いわば、言うなれば | | The cat is the boss of the house, {{so to speak}}. | その猫は、言うなれば家の主人だ。
+
+@ at best | phrase | 4100 | 機能表現
+- | よくても、せいぜい | | The plan will save a few hundred yen a month {{at best}}. | その計画で節約できるのは、せいぜい月に数百円だろう。
+
+@ by no means | phrase | 3900 | 機能表現
+- | 決して～ない | | The problem is {{by no means}} easy to solve. | その問題は決して解決しやすくはない。
+
+@ anything but | phrase | 4300 | 機能表現
+- | 決して～ない、～とはほど遠い | | The weather during our trip was {{anything but}} pleasant. | 旅行中の天気は快適とはほど遠かった。
+
+@ all but | phrase | 4800 | 機能表現
+- | ほとんど、～も同然 | | By the end of the game, the stadium was {{all but}} empty. | 試合の終わりには、スタジアムはほとんど空っぽだった。
+
+@ nothing but | phrase | 3600 | 機能表現
+- | ～にすぎない、～だけ | | The rumor turned out to be {{nothing but}} a lie. | そのうわさは真っ赤なうそにすぎないと分かった。
+
+@ no longer | phrase | 2500 | 機能表現
+- | もはや～ない | | This old map is {{no longer}} useful. | この古い地図はもはや役に立たない。
+
+@ as far as A is concerned | phrase | 3700 | 機能表現
+- | A に関する限り | | {{As far as I am concerned}}, the matter is closed. | 私に関する限り、その件はもう終わったことだ。
+
+@ in terms of | phrase | 2800 | 機能表現
+- | ～の観点から、～の点で | | {{In terms of}} price, the second hotel is better. | 値段の点では、2 つ目のホテルのほうがよい。
+
+@ on the contrary | phrase | 3600 | 機能表現
+- | それどころか、とんでもない | | "Was the movie boring?" "{{On the contrary}}, it was exciting from start to finish." | 「映画は退屈だった？」「とんでもない、最初から最後までわくわくしたよ」
+
+@ in itself | phrase | 4200 | 機能表現
+- | それ自体（は）、本質的に | | Making a mistake is not a problem {{in itself}}; repeating it is. | 間違えること自体は問題ではない。それを繰り返すことが問題なのだ。
+
+@ not so much A as B | phrase | 4400 | 機能表現
+- | A というよりむしろ B | | He is {{not so much a teacher as}} a friend to his students. | 彼は生徒にとって教師というよりむしろ友人だ。
+
+@ only to do | phrase | 4600 | 機能表現
+- | （結果を表して）結局～しただけだった | | I hurried to the station, {{only to find}} that the train had already left. | 急いで駅に行ったが、結局電車はもう出てしまっていた。
+
+@ It is not until A that B | phrase | 4200 | 機能表現
+- | A して初めて B する | | {{It was not until I lived abroad that}} I understood my own culture. | 外国で暮らして初めて自分の文化が分かった。
+
+@ what is more | phrase | 3900 | 機能表現
+- | さらに、その上 | | The room was small; {{what is more}}, it was very noisy. | 部屋は狭く、その上とてもうるさかった。
+
+@ much less | phrase | 4700 | 機能表現
+- | （否定文の後で）ましてや～ない、なおさら～ない | | He can't read Japanese, {{much less}} write it. | 彼は日本語を読めないのだから、ましてや書くことなどできない。
+
+@ as is often the case with | phrase | 5000 | 機能表現
+- | ～にはよくあることだが | as is often the case with A | {{As is often the case with}} young children, my son hates going to bed. | 幼い子どもにはよくあることだが、息子は寝るのを嫌がる。
+
+@ in that | phrase | 4500 | 機能表現
+- | ～という点で | | Humans differ from other animals {{in that}} they use complex language. | 人間は複雑な言語を使うという点で他の動物と異なる。
+
+@ now that | phrase | 3300 | 機能表現
+- | 今や～なので | | {{Now that}} I live near school, I can sleep longer. | 学校の近くに住むようになったので、前より長く眠れる。
+
+@ once | conjunction | 600 | 多義語
+- | いったん～すると、～するとすぐ | | {{Once}} you learn to ride a bicycle, you never forget. | いったん自転車に乗れるようになれば、決して忘れない。
+- adverb | 一度、かつて | | My grandfather {{once}} lived in Brazil. | 祖父はかつてブラジルに住んでいた。
+
+@ no sooner than | phrase | 5000 | 機能表現
+- | （No sooner had A done than B で）A するとすぐに B | No sooner had A done than B | {{No sooner had I arrived than}} it started to rain. | 私が着くとすぐに雨が降り出した。
+
+@ at the expense of | phrase | 4400 | 機能表現
+- | ～を犠牲にして | | He finished the project {{at the expense of}} his health. | 彼は健康を犠牲にしてその計画を終えた。
+
+@ owe | verb | 2400 | 多義語
+- | ～に借りがある、〈金〉を借りている | owe A B / owe B to A | I still {{owe}} my brother 3,000 yen. | 私はまだ兄に 3000 円借りている。
+- | （owe A to B で）A は B のおかげである | owe A to B | She {{owes}} her success to her teacher's encouragement. | 彼女の成功は先生の励ましのおかげだ。
+
+@ make up for | phrase | 3300 | 熟語
+- | ～の埋め合わせをする、～を補う | | I studied all weekend to {{make up for}} the lost time. | 失った時間を取り戻すため、週末はずっと勉強した。
+
+@ take A for granted | phrase | 3200 | 熟語
+- | A を当然のことと思う | | We often {{take clean water for granted}}. | 私たちはきれいな水を当たり前のものと思いがちだ。
+
+@ stand for | phrase | 3000 | 熟語
+- | 〈略語などが〉～を表す、象徴する | | "UN" {{stands for}} the United Nations. | 「UN」は国際連合を表す。
+
+@ come up with | phrase | 2600 | 熟語
+- | 〈考え・案〉を思いつく、考え出す | | She {{came up with}} a clever way to save energy. | 彼女はエネルギーを節約する賢い方法を思いついた。
+
+@ make out | phrase | 3900 | 熟語
+- | ～を理解する、判読する | | I couldn't {{make out}} what the sign said in the fog. | 霧の中で標識に何と書いてあるのか読み取れなかった。
+
+@ put up with | phrase | 3400 | 熟語
+- | ～を我慢する、～に耐える | | I can't {{put up with}} this noise any longer. | この騒音にはもう我慢できない。
+
+@ look down on | phrase | 3600 | 熟語
+- | ～を見下す、軽蔑する | | You should never {{look down on}} people because of their jobs. | 仕事のせいで人を見下してはいけない。
+
+@ do without | phrase | 3800 | 熟語
+- | ～なしで済ませる | | Many people feel they can't {{do without}} their smartphones. | スマートフォンなしでは済ませられないと感じている人は多い。
+
+@ turn out | phrase | 2400 | 熟語
+- | ～だと分かる、結局～になる | turn out (to be) A / It turns out that ... | The rumor {{turned out}} to be true. | そのうわさは本当だと分かった。
+
+@ bring about | phrase | 3500 | 熟語
+- | 〈変化など〉をもたらす、引き起こす | | The internet has {{brought about}} great changes in how we work. | インターネットは働き方に大きな変化をもたらした。
+
+@ call for | phrase | 3000 | 熟語
+- | ～を必要とする、要求する | | This situation {{calls for}} quick action. | この状況では迅速な行動が必要だ。
+
+@ give way to | phrase | 4300 | 熟語
+- | ～に取って代わられる、～に屈する | | Old wooden houses gradually {{gave way to}} concrete buildings. | 古い木造家屋はしだいにコンクリートの建物に取って代わられた。
+
+@ by and large | phrase | 4600 | 機能表現
+- | 概して、全体的に見て | | {{By and large}}, the students were satisfied with the course. | 概して学生たちはその講座に満足していた。
+
+@ in vain | phrase | 4000 | 機能表現
+- | むだに、むなしく | | We searched for the lost ring, but {{in vain}}. | 私たちはなくした指輪を探したが、むだだった。
+
+@ at stake | phrase | 4600 | 機能表現
+- | 危うくなって、（成否が）かかって | | The future of the company is {{at stake}}. | 会社の将来がかかっている。

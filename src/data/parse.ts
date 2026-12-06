@@ -185,7 +185,7 @@ export const IRREGULAR: Record<string, string[]> = {
   uphold: ['upheld'],
   wake: ['woke', 'woken'],
   withhold: ['withheld'],
-  is: ['was', 'are', 'were'],
+  is: ['was', 'are', 'were', 'am', 'be', 'been'],
   it: [],
 };
 

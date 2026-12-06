@@ -54,7 +54,7 @@ export function meaningParts(meaning: string): string[] {
 function normalizeJa(s: string): string {
   return s
     .trim()
-    .replace(/^[～〜~][をにがでとのへはもより]{0,2}/u, '')
+    .replace(/^[～〜~][をにがでとのへはもよりだ]{0,2}/u, '')
     .replace(/[～〜~]/g, '')
     .replace(/[をにがでとのへはも]$/u, '')
     .replace(/\s+/g, '')
