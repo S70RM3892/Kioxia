@@ -116,22 +116,44 @@ export default function Home({
         </p>
       )}
 
-      <div className="stat-grid">
-        <div className="stat">
-          <div className="stat-num">{stats?.due ?? '–'}</div>
-          <div className="stat-label">復習</div>
-        </div>
-        <div className="stat">
-          <div className="stat-num">{stats?.newCount ?? '–'}</div>
-          <div className="stat-label">新しい語義</div>
-          {stats && stats.unlockCount > 0 && <div className="stat-sub">＋新形式 {stats.unlockCount}</div>}
-          {verify > 0 && <div className="stat-sub">＋確認 {verify}</div>}
-        </div>
-        <div className="stat">
-          <div className="stat-num">{stats?.reviewedToday ?? '–'}</div>
-          <div className="stat-label">今日の解答</div>
-        </div>
-      </div>
+      {(() => {
+        const doneToday = stats?.reviewedToday ?? 0;
+        const frac = stats ? doneToday / Math.max(1, doneToday + total) : 0;
+        const R = 88;
+        const C = 2 * Math.PI * R;
+        return (
+          <section className="hero" aria-label="今日の学習">
+            <div className="hero-ring">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle className="ring-track" cx="100" cy="100" r={R} />
+                <circle className="ring-fill" cx="100" cy="100" r={R} strokeDasharray={C} strokeDashoffset={C * (1 - frac)} />
+              </svg>
+              <div className="hero-center">
+                <div className="hero-num">{stats ? total : '–'}</div>
+                <div className="hero-label">{stats && total === 0 ? '今日は完了' : '今日の残り'}</div>
+              </div>
+            </div>
+            <dl className="hero-break">
+              <div>
+                <dt>復習</dt>
+                <dd>{stats?.due ?? '–'}</dd>
+              </div>
+              <div>
+                <dt>新しい語義</dt>
+                <dd>
+                  {stats?.newCount ?? '–'}
+                  {stats && stats.unlockCount > 0 && <span className="hero-plus">＋新形式 {stats.unlockCount}</span>}
+                  {verify > 0 && <span className="hero-plus">＋確認 {verify}</span>}
+                </dd>
+              </div>
+              <div>
+                <dt>解答済み</dt>
+                <dd>{stats?.reviewedToday ?? '–'}</dd>
+              </div>
+            </dl>
+          </section>
+        );
+      })()}
 
       <div className="segmented" role="radiogroup" aria-label="新しい語の範囲">
         {(Object.keys(STAGE_LABELS) as Stage[]).map((st) => (

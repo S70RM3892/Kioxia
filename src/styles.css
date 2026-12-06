@@ -1836,3 +1836,448 @@ textarea.input.mono {
 .tabbar {
   background: color-mix(in srgb, var(--bg) 95%, transparent);
 }
+
+/* =====================================================================
+   仕上げ 3: 見た目の作り直し。
+   方針: 枠線を減らして面の濃淡で区切る／英語は辞書のようなセリフ体、
+   日本語はゴシック体／色は地・面・文字の3段と差し色1つに絞る。
+   ===================================================================== */
+:root:not([data-theme='light']) {
+  --bg: #0c0d0f;
+  --surface: #15171a;
+  --surface-2: #1d2024;
+  --border: #23262b;
+  --border-strong: #33373e;
+  --text: #ececee;
+  --muted: #80868f;
+  --accent: #8ed1bd;
+  --accent-text: #0a1512;
+  --accent-soft: rgb(142 209 189 / 0.12);
+  --ok: #7fcf9a;
+  --ok-bg: #14261c;
+  --ng: #e58b86;
+  --ng-bg: #2b1817;
+  --target: #f0cf8a;
+  --shadow: none;
+}
+[data-theme='light'] {
+  --bg: #f4f3ef;
+  --surface: #ffffff;
+  --surface-2: #eceae4;
+  --border: #e3e1da;
+  --border-strong: #cfccc2;
+  --text: #1c1e21;
+  --muted: #6d727a;
+  --accent: #1f6f5f;
+  --accent-text: #ffffff;
+  --accent-soft: rgb(31 111 95 / 0.09);
+  --target: #8a5a00;
+  --shadow: none;
+}
+:root {
+  --serif: ui-serif, 'New York', 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Noto Serif', Georgia, serif;
+}
+
+/* ---- 共通 ---- */
+h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  margin: 0.5rem 0 0.25rem;
+}
+.btn {
+  border-color: transparent;
+  background: var(--surface-2);
+}
+.btn.primary {
+  box-shadow: none;
+  border-color: transparent;
+}
+.btn.subtle,
+.btn.ghost {
+  background: none;
+}
+.btn.danger {
+  border-color: transparent;
+  background: var(--ng-bg);
+}
+.input {
+  border-color: transparent;
+  background: var(--surface);
+}
+.group .input,
+.sense-form .input {
+  background: var(--surface-2);
+}
+
+/* ---- タブバー ---- */
+.tabbar {
+  border-top-color: var(--border);
+}
+.tab {
+  padding: 0.5rem 0 0.4rem;
+}
+.tab-icon {
+  width: auto;
+  height: 26px;
+  background: none !important;
+}
+.tab-label {
+  font-size: 0.64rem;
+}
+
+/* ---- ホーム ---- */
+.search-input {
+  background: var(--surface);
+  min-height: 46px;
+}
+.hero {
+  margin-block: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.4rem;
+  padding: 0.5rem 0;
+}
+.hero-ring {
+  position: relative;
+  width: min(56vw, 220px);
+  aspect-ratio: 1;
+}
+.hero-ring svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+.ring-track,
+.ring-fill {
+  fill: none;
+  stroke-width: 7;
+}
+.ring-track {
+  stroke: var(--surface-2);
+}
+.ring-fill {
+  stroke: var(--accent);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.hero-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.hero-num {
+  font-size: 4.2rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.hero-label {
+  margin-top: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+  letter-spacing: 0.14em;
+}
+.hero-break {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  margin: 0;
+}
+.hero-break > div {
+  text-align: center;
+  border-right: 1px solid var(--border);
+}
+.hero-break > div:last-child {
+  border-right: none;
+}
+.hero-break dt {
+  font-size: 0.7rem;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+.hero-break dd {
+  margin: 0.1rem 0 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+}
+.hero-plus {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+.segmented {
+  background: var(--surface);
+  padding: 4px;
+  border-radius: 14px;
+}
+.seg {
+  border-radius: 10px;
+}
+.seg.on {
+  background: var(--surface-2);
+  box-shadow: none;
+}
+.home-note {
+  opacity: 0.8;
+}
+.cta,
+.btn.quick {
+  min-height: 64px;
+  border-radius: 18px;
+}
+.btn.tile {
+  background: var(--surface);
+  border-radius: 16px;
+  min-height: 60px;
+  color: var(--text);
+}
+.btn.resume {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* ---- 学習 ---- */
+.study-bar {
+  gap: 0.55rem;
+}
+.study-bar .mode-chip,
+.study-bar .chip,
+.study-bar .style-chip,
+.study-bar .level-chip {
+  border: none;
+  background: none;
+  padding: 0;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+.study-bar .mode-chip {
+  color: var(--text);
+}
+.progress {
+  height: 2px;
+}
+/* 問題は枠に入れず、地の上に大きく置く */
+.prompt {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 1rem 0.25rem;
+}
+.prompt-word {
+  font-family: var(--serif);
+  font-size: 3.1rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}
+.prompt-word .speak-btn {
+  vertical-align: 0.5em;
+}
+.prompt > .muted {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  margin-top: 0.35rem;
+}
+.prompt-example {
+  font-family: var(--serif);
+  font-size: 1.22rem;
+  line-height: 1.55;
+  border-top: none;
+  padding: 0 0 0 0.9rem;
+  margin-top: 1.6rem;
+  border-left: 2px solid var(--border-strong);
+  color: var(--text);
+}
+.prompt-example.cloze {
+  border-left: none;
+  padding-left: 0;
+  font-size: 1.35rem;
+  text-align: left;
+}
+.prompt-meaning {
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+.target {
+  font-weight: 600;
+  font-style: italic;
+}
+.study-main.swipeable > .prompt {
+  padding-block: 0.25rem 0.5rem;
+}
+.study-main.swipeable .prompt-word {
+  font-size: 2rem;
+}
+.study-main.swipeable .prompt-example {
+  margin-top: 0.75rem;
+  font-size: 1.05rem;
+}
+.choice {
+  border-color: transparent;
+  background: var(--surface);
+  border-radius: 16px;
+  min-height: 60px;
+  font-size: 1.04rem;
+}
+.choice-num {
+  background: none;
+  color: var(--muted);
+  width: 1.1rem;
+  font-size: 0.78rem;
+}
+.choice.right {
+  border-color: transparent;
+  background: var(--ok-bg);
+  color: var(--ok);
+  font-weight: 600;
+}
+.choice.wrong {
+  border-color: transparent;
+  background: var(--ng-bg);
+  color: var(--ng);
+}
+.choices.style-kanji .choice,
+.choices.style-binary .choice,
+.choices.style-judge .choice {
+  border-radius: 20px;
+  min-height: 96px;
+  font-size: 1.8rem;
+}
+.choices.style-paraphrase .choice {
+  font-family: var(--serif);
+  font-size: 1.12rem;
+}
+.reveal-btn {
+  border: none;
+  background: var(--surface);
+  border-radius: 20px;
+  color: var(--text);
+}
+.reveal-btn .muted {
+  font-weight: 400;
+}
+.verdict {
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+}
+.detail {
+  border: none;
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 1rem 1.1rem 0.5rem;
+}
+.detail-word {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.detail-head .pos-chip,
+.detail-head .level-chip,
+.pos-chip.small,
+.basic-chip,
+.word-row-head .level-chip,
+.triage-card .level-chip {
+  border: none;
+  background: var(--surface-2);
+  border-radius: 6px;
+  padding: 0.1rem 0.45rem;
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.sense {
+  border-bottom-color: var(--border);
+  padding-block: 0.75rem;
+}
+.sense::before {
+  top: 0.9rem;
+}
+.sense.current .sense-meaning {
+  font-size: 1.1rem;
+}
+.sense-usage {
+  color: var(--muted);
+}
+.sense-example {
+  font-family: var(--serif);
+  font-size: 1rem;
+  margin-top: 0.55rem;
+}
+.sense-example .muted {
+  font-family: 'Inter', system-ui, -apple-system, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  font-size: 0.8rem;
+  margin-top: 0.05rem;
+}
+.next-bar .btn {
+  border-radius: 16px;
+  min-height: 54px;
+}
+.next-bar .btn.subtle {
+  background: var(--surface);
+  border-color: transparent;
+  color: var(--text);
+}
+.listen-btn {
+  width: 120px;
+  height: 120px;
+}
+.self-answer {
+  font-size: 1.4rem;
+  margin-top: 1.4rem;
+}
+
+/* ---- 一覧 ---- */
+.word-row-head,
+.search-hit .word-row-head {
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  font-weight: 600;
+}
+.word-row {
+  border-bottom-color: var(--border);
+  padding: 0.75rem 0.25rem;
+}
+.word-row-meaning {
+  font-size: 0.84rem;
+}
+
+/* ---- 面で区切る（枠線なし） ---- */
+.group,
+.stats section,
+.test-kind,
+.test-result,
+.night-note,
+.sense-form,
+.triage-card,
+.search-results {
+  border-color: transparent;
+}
+.group,
+.stats section {
+  border-radius: 18px;
+  padding: 1rem 1.1rem 1.1rem;
+}
+.triage-card .prompt-word {
+  font-size: 3rem;
+}
+.onboarding-body h2 {
+  font-size: 1.9rem;
+  letter-spacing: 0;
+}
+.prompt-word .speak-btn {
+  vertical-align: middle;
+  opacity: 0.7;
+}
+.tabbar {
+  background: var(--bg);
+}
