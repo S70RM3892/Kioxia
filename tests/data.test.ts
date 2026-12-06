@@ -1,20 +1,13 @@
-import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { parseDataFile, spanHasHeadword, toSeedWords, validateWords, type DataError, type ParsedWord } from '../src/data/parse';
+import { parseDataFile, spanHasHeadword, toSeedWords, validateWords, type DataError } from '../src/data/parse';
 import { BUILTIN_DATA_VERSION } from '../src/data/version';
 import builtin from '../src/data/builtin.json';
-import { listDataFiles } from '../scripts/data-files';
+import { loadAllData } from '../scripts/data-files';
 
-const dir = join(__dirname, '../src/data/words');
 
 function loadAll() {
-  const errors: DataError[] = [];
-  const words: ParsedWord[] = [];
-  for (const f of listDataFiles(dir)) {
-    words.push(...parseDataFile(f, readFileSync(join(dir, f), 'utf8'), errors));
-  }
-  return { words, errors: [...errors, ...validateWords(words)] };
+  return loadAllData(join(__dirname, '../src/data'));
 }
 
 describe('built-in word data', () => {

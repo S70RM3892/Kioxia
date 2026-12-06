@@ -21,6 +21,13 @@ export interface DataSense {
   exampleEn: string;
   exampleJa: string;
   basic?: true;
+  // 回答方式の補助データ（src/data/extras/）
+  core?: string[];
+  contrast?: string[];
+  paraphrase?: string[];
+  misuse?: string;
+  emoji?: string;
+  moreExamples?: { en: string; ja: string }[];
 }
 
 export interface DataWord {
@@ -303,8 +310,208 @@ export function toSeedWords(words: ParsedWord[]): DataWord[] {
       if (s.pos) o.pos = s.pos;
       if (s.usage) o.usage = s.usage;
       if (s.basic) o.basic = true;
+      if (s.core?.length) o.core = s.core;
+      if (s.contrast?.length) o.contrast = s.contrast;
+      if (s.paraphrase?.length) o.paraphrase = s.paraphrase;
+      if (s.misuse) o.misuse = s.misuse;
+      if (s.emoji) o.emoji = s.emoji;
+      if (s.moreExamples?.length) o.moreExamples = s.moreExamples;
       return o;
     });
     return out;
   });
+}
+
+// ---------------- 回答方式の補助データ（src/data/extras/NN-name.txt） ----------------
+/*
+ * 単語ファイルと同じ名前・同じ語順・同じ語義順:
+ *   @ 見出し
+ *   - 核 | 対 | やさしい英語の言い換え | 誤用の例文({{ }} で対象を囲む) | 絵文字(任意)
+ * 核は 1〜3 通り（「・」区切り、各 1〜3 文字）、対は 1〜2 通り（「・」区切り）、言い換えは 1〜2 通り（「 / 」区切り）。
+ * 空欄の項目はその方式に使わない（ほかの方式に回る）。
+ */
+export interface ExtraSense {
+  core: string[];
+  contrast: string[];
+  paraphrase: string[];
+  misuse?: string;
+  emoji?: string;
+  line: number;
+}
+export interface ExtraWord {
+  headword: string;
+  line: number;
+  senses: ExtraSense[];
+}
+
+const splitVariants = (s: string, sep: RegExp) =>
+  s
+    .split(sep)
+    .map((x) => x.trim())
+    .filter(Boolean);
+
+export function parseExtrasFile(file: string, text: string, errors: DataError[]): ExtraWord[] {
+  const words: ExtraWord[] = [];
+  let cur: ExtraWord | null = null;
+  text.split(/\r?\n/).forEach((raw, i) => {
+    const line = i + 1;
+    const t = raw.trim();
+    if (!t || t.startsWith('#')) return;
+    if (t.startsWith('@')) {
+      cur = { headword: t.slice(1).split('|')[0].trim(), line, senses: [] };
+      words.push(cur);
+      return;
+    }
+    if (t.startsWith('-')) {
+      if (!cur) {
+        errors.push({ file, line, message: '見出しの前に語義行がある' });
+        return;
+      }
+      const cols = t.slice(1).split('|').map((c) => c.trim());
+      if (cols.length < 4 || cols.length > 5) {
+        errors.push({ file, line, message: `列の数が ${cols.length}（4〜5 列）` });
+        return;
+      }
+      const [core = '', contrast = '', para = '', misuse = '', emoji = ''] = cols;
+      (cur as ExtraWord).senses.push({
+        core: splitVariants(core, /・/),
+        contrast: splitVariants(contrast, /・/),
+        paraphrase: splitVariants(para, /\s+\/\s+/),
+        ...(misuse ? { misuse } : {}),
+        ...(emoji ? { emoji } : {}),
+        line,
+      });
+      return;
+    }
+    errors.push({ file, line, message: '行の書式が不正（@ か - で始める）' });
+  });
+  return words;
+}
+
+const JA = /[\u3040-\u30ff\u3400-\u9fff]/;
+
+/** 単語ファイルとの対応（語順・語義数）と各項目の書式を確かめ、問題がなければ語義に付ける */
+export function attachExtras(file: string, words: ParsedWord[], extras: ExtraWord[], errors: DataError[]): void {
+  const n = Math.max(words.length, extras.length);
+  for (let i = 0; i < n; i++) {
+    const w = words[i];
+    const x = extras[i];
+    if (!w || !x) {
+      const line = x?.line ?? w?.line ?? 0;
+      errors.push({ file, line, message: `語の数が単語ファイルと違う（単語 ${words.length}・補助 ${extras.length}）` });
+      return;
+    }
+    if (w.headword !== x.headword) {
+      errors.push({ file, line: x.line, message: `見出しが単語ファイルと違う: ${x.headword}（単語ファイルは ${w.headword}）` });
+      return; // ずれたら以降は全部ずれるので止める
+    }
+    if (w.senses.length !== x.senses.length) {
+      errors.push({ file, line: x.line, message: `${x.headword}: 語義の数が単語ファイルと違う（${w.senses.length} と ${x.senses.length}）` });
+      continue;
+    }
+    x.senses.forEach((e, si) => {
+      const err = (message: string) => errors.push({ file, line: e.line, message: `${x.headword}: ${message}` });
+      if (e.core.length > 3) err(`核が ${e.core.length} 通り（3 まで）`);
+      for (const c of e.core) if ([...c].length > 3 || /[a-zA-Z]/.test(c)) err(`核「${c}」は 1〜3 文字の日本語`);
+      if (e.contrast.length > 2) err(`対が ${e.contrast.length} 通り（2 まで）`);
+      for (const c of e.contrast) if (e.core.includes(c)) err(`対「${c}」が核と同じ`);
+      if (e.paraphrase.length > 2) err(`言い換えが ${e.paraphrase.length} 通り（2 まで）`);
+      for (const p of e.paraphrase) if (JA.test(p)) err(`言い換え「${p}」に日本語が混ざっている`);
+      if (e.misuse) {
+        const marks = [...e.misuse.matchAll(MARK)];
+        if (marks.length !== 1) err(`誤用例文の {{ }} が ${marks.length} 個`);
+        else if (!spanHasHeadword(marks[0][1], w.headword)) err(`誤用例文の {{${marks[0][1]}}} に見出し語の形が含まれない`);
+      }
+      if (e.emoji && (/[a-zA-Z0-9]/.test(e.emoji) || JA.test(e.emoji))) err(`絵文字の欄に文字がある: ${e.emoji}`);
+      const s = w.senses[si];
+      if (e.core.length) s.core = e.core;
+      if (e.contrast.length) s.contrast = e.contrast;
+      if (e.paraphrase.length) s.paraphrase = e.paraphrase;
+      if (e.misuse) s.misuse = e.misuse;
+      if (e.emoji) s.emoji = e.emoji;
+    });
+  }
+}
+
+// ---------------- 追加の例文（src/data/examples/NN-name.txt） ----------------
+/*
+ * 単語ファイルと同じ名前・同じ語順・同じ語義順:
+ *   @ 見出し
+ *   - 英語例文2({{ }}) | 和訳2 | 英語例文3({{ }}) | 和訳3
+ * 「-」だけの行は追加の例文なし（基本の語義など）。
+ */
+export interface ExampleWord {
+  headword: string;
+  line: number;
+  senses: { examples: { en: string; ja: string }[]; line: number }[];
+}
+
+export function parseExamplesFile(file: string, text: string, errors: DataError[]): ExampleWord[] {
+  const words: ExampleWord[] = [];
+  let cur: ExampleWord | null = null;
+  text.split(/\r?\n/).forEach((raw, i) => {
+    const line = i + 1;
+    const t = raw.trim();
+    if (!t || t.startsWith('#')) return;
+    if (t.startsWith('@')) {
+      cur = { headword: t.slice(1).split('|')[0].trim(), line, senses: [] };
+      words.push(cur);
+      return;
+    }
+    if (t.startsWith('-')) {
+      if (!cur) {
+        errors.push({ file, line, message: '見出しの前に語義行がある' });
+        return;
+      }
+      const body = t.slice(1).trim();
+      const cols = body ? body.split('|').map((c) => c.trim()) : [];
+      if (cols.length % 2 !== 0) {
+        errors.push({ file, line, message: `列の数が ${cols.length}（英文と訳の組で 2 か 4 列）` });
+        return;
+      }
+      const examples: { en: string; ja: string }[] = [];
+      for (let k = 0; k < cols.length; k += 2) if (cols[k] || cols[k + 1]) examples.push({ en: cols[k], ja: cols[k + 1] });
+      (cur as ExampleWord).senses.push({ examples, line });
+      return;
+    }
+    errors.push({ file, line, message: '行の書式が不正（@ か - で始める）' });
+  });
+  return words;
+}
+
+/** 単語ファイルとの対応と各例文の書式を確かめ、問題がなければ語義に付ける */
+export function attachExamples(file: string, words: ParsedWord[], extra: ExampleWord[], errors: DataError[]): void {
+  const n = Math.max(words.length, extra.length);
+  for (let i = 0; i < n; i++) {
+    const w = words[i];
+    const x = extra[i];
+    if (!w || !x) {
+      errors.push({ file, line: x?.line ?? w?.line ?? 0, message: `語の数が単語ファイルと違う（単語 ${words.length}・例文 ${extra.length}）` });
+      return;
+    }
+    if (w.headword !== x.headword) {
+      errors.push({ file, line: x.line, message: `見出しが単語ファイルと違う: ${x.headword}（単語ファイルは ${w.headword}）` });
+      return;
+    }
+    if (w.senses.length !== x.senses.length) {
+      errors.push({ file, line: x.line, message: `${x.headword}: 語義の数が単語ファイルと違う（${w.senses.length} と ${x.senses.length}）` });
+      continue;
+    }
+    x.senses.forEach((e, si) => {
+      const err = (message: string) => errors.push({ file, line: e.line, message: `${x.headword}: ${message}` });
+      const s = w.senses[si];
+      const ok: { en: string; ja: string }[] = [];
+      for (const ex of e.examples) {
+        const marks = [...ex.en.matchAll(MARK)];
+        if (!ex.en || !ex.ja) err('例文か訳が空');
+        else if (marks.length !== 1) err(`例文の {{ }} が ${marks.length} 個`);
+        else if (!spanHasHeadword(marks[0][1], w.headword)) err(`{{${marks[0][1]}}} に見出し語の形が含まれない`);
+        else if (/[{}]/.test(ex.en.replace(MARK, ''))) err('例文の括弧 { } が不正');
+        else if (/[a-zA-Z]{4,}/.test(ex.ja) && !/[（(]/.test(ex.ja)) err('訳に英語が混ざっている');
+        else if (ex.en === s.exampleEn || ok.some((o) => o.en === ex.en)) err('同じ例文が重複している');
+        else ok.push(ex);
+      }
+      if (ok.length) s.moreExamples = ok;
+    });
+  }
 }

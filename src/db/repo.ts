@@ -5,16 +5,19 @@ import Dexie from 'dexie';
 import { getDb, SYNC_TABLES, type SyncTable } from './db';
 import {
   ALL_MODES,
+  BINARY_STYLES,
   CEFR_LEVELS,
   DEFAULT_SETTINGS,
   STAGE_LEVELS,
   type Stage,
   SETTINGS_ID,
+  type AnswerStyle,
   type Card,
   type CardMode,
   type CefrLevel,
   type PartOfSpeech,
   type QuestionVariant,
+  type RatingValue,
   type ReviewLog,
   type Sense,
   type Settings,
@@ -55,7 +58,25 @@ export interface SenseDraft {
   exampleJa?: string;
   /** 基本の語義（出題しない） */
   basic?: boolean | 1;
+  core?: string[];
+  contrast?: string[];
+  paraphrase?: string[];
+  misuse?: string;
+  emoji?: string;
+  moreExamples?: { en: string; ja: string }[];
 }
+
+const EXTRA_KEYS = ['core', 'contrast', 'paraphrase', 'misuse', 'emoji', 'moreExamples'] as const;
+/** 回答方式の補助データだけを取り出す（空のものは付けない） */
+function extrasOf(s: SenseDraft | Sense): Partial<Pick<Sense, (typeof EXTRA_KEYS)[number]>> {
+  const o: Record<string, unknown> = {};
+  for (const k of EXTRA_KEYS) {
+    const v = s[k];
+    if (Array.isArray(v) ? v.length : v) o[k] = v;
+  }
+  return o;
+}
+const sameExtras = (a: Sense, b: Sense) => JSON.stringify(extrasOf(a)) === JSON.stringify(extrasOf(b));
 
 export interface WordDraft {
   id?: string;
@@ -133,6 +154,9 @@ export async function saveWord(
         deleted: 0,
       };
       if (d.basic) sense.basic = 1;
+      // 編集しても意味が同じなら回答方式の補助データは引き継ぐ（意味を変えたら合わなくなるので外す）
+      const before = d.id ? await db.senses.get(d.id) : undefined;
+      Object.assign(sense, before && before.meaning === sense.meaning ? extrasOf(before) : extrasOf(d));
       await db.senses.put(sense);
       for (const mode of modesForSense(sense)) {
         const cid = cardId(id, mode);
@@ -291,6 +315,7 @@ function sameSense(a: Sense, b: Sense): boolean {
     a.exampleEn === b.exampleEn &&
     a.exampleJa === b.exampleJa &&
     !!a.basic === !!b.basic &&
+    sameExtras(a, b) &&
     !a.deleted
   );
 }
@@ -384,6 +409,7 @@ async function seedChunk(seedWords: SeedFile['words'], now: number): Promise<{ a
         senseIds.push(sid);
         seedSenses.push({
           ...(s.basic ? { basic: 1 as const } : {}),
+          ...extrasOf(s),
           id: sid,
           wordId: id,
           order: si,
@@ -559,6 +585,26 @@ export interface RecordedReview {
   before: Card;
 }
 
+/**
+ * 二択（当て推量で 50%）の正解だけでは、まだ長い間隔に進めない。
+ * 二択以外で一度も正解していない（firm でない）学習前・学習中のカードは、正解でも Hard（学習段階にとどまる）にする。
+ */
+export function capBinaryRating(before: Card, style: AnswerStyle | undefined, rating: RatingValue): RatingValue {
+  if (!style || !BINARY_STYLES.includes(style)) return rating;
+  if (before.firm || before.state === 2) return rating;
+  return rating > 2 ? 2 : rating;
+}
+
+/** 回答方式ごとの記録（自己判定の連続回数、二択以外での正解） */
+function withStyleFields(card: Card, before: Card, style: AnswerStyle | undefined, correct: boolean): Card {
+  const c: Card = { ...card };
+  if (correct && !(style && BINARY_STYLES.includes(style))) c.firm = 1;
+  else if (before.firm) c.firm = 1;
+  if (style === 'self' && correct) c.selfStreak = (before.selfStreak ?? 0) + 1;
+  else delete c.selfStreak;
+  return c;
+}
+
 /** 解答した時点で保存する（不正解 → Again、正解 → Good） */
 export async function recordReview(params: {
   card: Card;
@@ -567,14 +613,16 @@ export async function recordReview(params: {
   responseMs: number;
   desiredRetention: number;
   variant?: QuestionVariant;
+  style?: AnswerStyle;
   now?: number;
 }): Promise<RecordedReview> {
   const db = getDb();
   const now = params.now ?? Date.now();
   // 仕分けで「知ってる」とした語の確認問題に正解したら Easy（長めの初回間隔）で卒業させる
   const verified = params.correct && params.card.triage === 'known' && params.card.state === 0;
-  const rating = outcomeToRating(params.correct, verified ? 'easy' : undefined);
+  const rating = capBinaryRating(params.card, params.style, outcomeToRating(params.correct, verified ? 'easy' : undefined));
   const res = applyReview(params.card, rating, now, params.desiredRetention, params.correct);
+  res.card = withStyleFields(res.card, params.card, params.style, params.correct);
   if (res.card.triage) delete res.card.triage;
   const log: ReviewLog = {
     id: newId(),
@@ -589,6 +637,7 @@ export async function recordReview(params: {
     correct: params.correct,
     wasNew: params.card.state === 0,
     variant: params.variant ?? 'standard',
+    ...(params.style && params.style !== 'ja4' ? { style: params.style } : {}),
     stateBefore: res.stateBefore,
     stabilityAfter: res.card.stability,
     difficultyAfter: res.card.difficulty,
@@ -615,11 +664,11 @@ export async function amendReview(
 ): Promise<RecordedReview> {
   if (!prev.log.correct) return prev; // 不正解は Again のまま
   const db = getDb();
-  const rating = outcomeToRating(true, override);
+  const rating = capBinaryRating(prev.before, prev.log.style, outcomeToRating(true, override));
   if (rating === prev.log.rating) return prev;
   const at = prev.log.reviewedAt;
   const res = applyReview(prev.before, rating, at, desiredRetention, true);
-  const card = { ...res.card, updatedAt: now };
+  const card = { ...withStyleFields(res.card, prev.before, prev.log.style, true), updatedAt: now };
   const log: ReviewLog = {
     ...prev.log,
     id: newId(),

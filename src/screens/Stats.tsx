@@ -6,7 +6,7 @@ import { getDb } from '../db/db';
 import { loadStudyData } from '../db/repo';
 import { weakestCards } from '../db/extras';
 import { computeStats, MATURE_DAYS, RETENTION_LABELS, type PeriodStats, type RetentionKey, type Stats } from '../lib/stats';
-import { MODE_LABELS, type Card, type Sense, type Word } from '../db/types';
+import { ALL_STYLES, MODE_LABELS, STYLE_LABELS, type Card, type Sense, type Word } from '../db/types';
 import { BarChart } from '../components/BarChart';
 
 const pct = (p: PeriodStats) => (p.accuracy === null ? '–' : `${Math.round(p.accuracy * 100)}%`);
@@ -139,6 +139,29 @@ export default function StatsScreen({ onStudyWeak }: { onStudyWeak: () => void }
             ))}
           </tbody>
         </table>
+      </section>
+
+      <section>
+        <h3>回答方式ごとの正答率（英→日、過去 30 日）</h3>
+        <table className="data-table">
+          <thead>
+            <tr>
+              <th>回答方式</th>
+              <th>解答</th>
+              <th>正答率</th>
+            </tr>
+          </thead>
+          <tbody>
+            {ALL_STYLES.filter((st) => stats.byStyle[st].reviews > 0 || st === 'ja4').map((st) => (
+              <tr key={st}>
+                <td>{STYLE_LABELS[st]}</td>
+                <td>{stats.byStyle[st].reviews}</td>
+                <td>{pct(stats.byStyle[st])}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="muted small">二択・○× は当て推量でも半分は当たります。自己判定は自分でつけた結果です。</p>
       </section>
 
       <section>

@@ -7,8 +7,8 @@
  * キーボード: Space/Enter = 表示・次へ、← = 難しかった、→ = 簡単、R = もう一度読み上げ。
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import type { Card, Settings } from '../db/types';
-import { MODE_LABELS, POS_LABELS } from '../db/types';
+import type { AnswerStyle, Card, Settings } from '../db/types';
+import { MODE_LABELS, POS_LABELS, STYLE_LABELS } from '../db/types';
 import { amendReview, loadStudyData, recordReview, type RecordedReview, type StudyData } from '../db/repo';
 import { clearSessionState, planQueue, saveSessionState, type SessionPlan } from '../db/extras';
 import { advanceSession, startSession, type SessionState } from '../lib/session';
@@ -20,7 +20,11 @@ import { ExampleText } from '../components/ExampleText';
 import { SenseDetail } from '../components/SenseDetail';
 import { SpeakButton } from '../components/SpeakButton';
 
-type Phase = 'prompt' | 'choices' | 'answered';
+/** prompt: 思い出す段階 / choices: 選ぶ段階 / reveal: 自己判定で答えを見た段階 / answered: 解答後 */
+type Phase = 'prompt' | 'choices' | 'reveal' | 'answered';
+
+/** 先に思い出してから選択肢を出す方式（二択・判定はすぐ選ぶ） */
+const RECALL_STYLES: AnswerStyle[] = ['ja4', 'kanji', 'paraphrase', 'emoji'];
 
 const PLAN_TITLES: Record<SessionPlan['kind'], string> = {
   normal: '',
@@ -45,6 +49,7 @@ export default function Study({
   const [question, setQuestion] = useState<Question | null>(null);
   const [phase, setPhase] = useState<Phase>('prompt');
   const [chosen, setChosen] = useState<number | null>(null);
+  const [lastCorrect, setLastCorrect] = useState(false);
   const [saving, setSaving] = useState(false);
   const [autoNext, setAutoNext] = useState(false);
   const recorded = useRef<RecordedReview | null>(null);
@@ -58,7 +63,8 @@ export default function Study({
   useEffect(() => {
     (async () => {
       const d = await loadStudyData();
-      const cards = await planQueue(plan, d, settings, { allowListen: canSpeak });
+      // 「発音のみ」の間は英→日がすべて音声で出るので、リスニング問題は別に出さない
+      const cards = await planQueue(plan, d, settings, { allowListen: canSpeak && !settings.audioOnly });
       cardsRef.current = new Map([...d.cards, ...cards].map((c) => [c.id, c]));
       setData(d);
       const s = plan.resume
@@ -95,14 +101,22 @@ export default function Study({
       return;
     }
     const card = cardsRef.current.get(currentId);
-    const q = card ? buildQuestion(card, data, pool) : null;
+    const q = card
+      ? buildQuestion(card, data, pool, Math.random, {
+          styles: settings.answerStyles,
+          selfGradeLimit: settings.selfGradeLimit,
+          rotateGlosses: settings.rotateGlosses,
+          audioOnly: settings.audioOnly && canSpeak,
+        })
+      : null;
     setQuestion(q);
     setChosen(null);
-    // リスニングは「先に思い出す」を使わない（音を聞いてすぐ選ぶ）
-    setPhase(settings.recallFirst && card?.mode !== 'listen' ? 'prompt' : 'choices');
+    // 自己判定は必ず思い出す段階から。リスニング・二択・判定は「先に思い出す」を使わない（すぐ選ぶ）
+    const recall = q?.style === 'self' || (settings.recallFirst && card?.mode !== 'listen' && !!q && RECALL_STYLES.includes(q.style));
+    setPhase(recall ? 'prompt' : 'choices');
     shownAt.current = performance.now();
-    if (q && (q.card.mode === 'listen' || (settings.autoPlay && q.card.mode === 'en2ja'))) speak(q.word.headword, rate);
-  }, [data, pool, currentId, session?.answered, settings.recallFirst, settings.autoPlay, rate]);
+    if (q && (q.audioOnly || (settings.autoPlay && q.card.mode === 'en2ja'))) speak(q.word.headword, rate);
+  }, [data, pool, currentId, session?.answered, settings.recallFirst, settings.autoPlay, settings.answerStyles, settings.selfGradeLimit, settings.rotateGlosses, settings.audioOnly, canSpeak, rate]);
 
   const cancelAuto = useCallback(() => {
     if (autoTimer.current !== null) window.clearTimeout(autoTimer.current);
@@ -142,21 +156,26 @@ export default function Study({
   // 選んだ瞬間に保存する（不正解 → Again、正解 → Good）。途中で閉じても失われない。
   const choose = useCallback(
     async (i: number) => {
-      if (phase !== 'choices' || !question || saving) return;
+      if (!question || saving) return;
+      const self = question.style === 'self';
+      if (self ? phase !== 'reveal' : phase !== 'choices') return;
       const responseMs = performance.now() - shownAt.current;
+      // 自己判定: 0 = 覚えてた、1 = 忘れてた
+      const correct = self ? i === 0 : i === question.answerIndex;
       setChosen(i);
+      setLastCorrect(correct);
       setPhase('answered');
       pendingNext.current = null;
       setSaving(true);
-      const correct = i === question.answerIndex;
       try {
         const r = await recordReview({
           card: question.card,
           correct,
-          chosen: question.choices[i],
+          chosen: self ? (correct ? '（覚えてた）' : '（忘れてた）') : question.choices[i],
           responseMs,
           desiredRetention: settings.desiredRetention,
           variant: question.variant,
+          style: question.style,
         });
         recorded.current = r;
         cardsRef.current.set(r.card.id, r.card);
@@ -185,11 +204,12 @@ export default function Study({
 
   useEffect(() => cancelAuto, [cancelAuto]);
 
-  const answeredCorrect = phase === 'answered' && chosen !== null && chosen === question?.answerIndex;
+  const answeredCorrect = phase === 'answered' && chosen !== null && lastCorrect;
+  // 解答後: 左 = 難しかった、右 = 簡単。自己判定で答えを見た後: 左 = 忘れてた、右 = 覚えてた
   const swipe = useSwipe({
-    enabled: phase === 'answered',
-    onLeft: () => void next(answeredCorrect ? 'hard' : undefined),
-    onRight: () => void next(answeredCorrect ? 'easy' : undefined),
+    enabled: phase === 'answered' || phase === 'reveal',
+    onLeft: () => void (phase === 'reveal' ? choose(1) : next(answeredCorrect ? 'hard' : undefined)),
+    onRight: () => void (phase === 'reveal' ? choose(0) : next(answeredCorrect ? 'easy' : undefined)),
   });
 
   // キーボード操作
@@ -202,9 +222,12 @@ export default function Study({
       }
       if (phase === 'prompt' && (e.key === ' ' || e.key === 'Enter')) {
         e.preventDefault();
-        setPhase('choices');
-      } else if (phase === 'choices' && /^[1-4]$/.test(e.key)) {
+        setPhase(question?.style === 'self' ? 'reveal' : 'choices');
+      } else if (phase === 'choices' && /^[1-4]$/.test(e.key) && Number(e.key) <= (question?.choices.length ?? 0)) {
         void choose(Number(e.key) - 1);
+      } else if (phase === 'reveal') {
+        if (e.key === 'ArrowRight' || e.key === '1') void choose(0);
+        else if (e.key === 'ArrowLeft' || e.key === '2') void choose(1);
       } else if (phase === 'answered') {
         if (e.key === ' ' || e.key === 'Enter') {
           e.preventDefault();
@@ -242,6 +265,7 @@ export default function Study({
   const { card, word, sense } = question;
   const isCloze = card.mode === 'cloze';
   const isListen = card.mode === 'listen';
+  const hide = question.audioOnly && phase !== 'answered';
   const answered = phase === 'answered';
   const dx = swipe.dx;
   const swipeHint = answered && Math.abs(dx) > 20 ? (dx < 0 ? (answeredCorrect ? '難しかった' : '次へ') : answeredCorrect ? '簡単' : '次へ') : null;
@@ -252,7 +276,12 @@ export default function Study({
         <button className="btn ghost" onClick={onExit} aria-label="学習をやめる">
           ✕
         </button>
-        <span className="mode-chip">{question.variant === 'context' ? '文脈で選ぶ' : MODE_LABELS[card.mode]}</span>
+        <span className="mode-chip">
+          {question.variant === 'context' ? '文脈で選ぶ' : MODE_LABELS[card.mode]}
+          {card.mode === 'en2ja' && question.audioOnly ? '（発音のみ）' : ''}
+        </span>
+        {question.style !== 'ja4' && <span className="style-chip">{STYLE_LABELS[question.style]}</span>}
+        {question.forced && <span className="chip">確認</span>}
         {word.level && <span className="level-chip">{word.level}</span>}
         {PLAN_TITLES[plan.kind] && <span className="chip">{PLAN_TITLES[plan.kind]}</span>}
         <span className="muted small">残り {remaining}</span>
@@ -270,30 +299,48 @@ export default function Study({
       >
         {swipeHint && <div className={dx < 0 ? 'swipe-hint left' : 'swipe-hint right'}>{swipeHint}</div>}
         <section className="prompt" aria-live="polite">
-          {card.mode === 'en2ja' && (
+          {(card.mode === 'en2ja' || isListen) && (
             <>
-              <div className="prompt-word">
-                {word.headword}
-                <SpeakButton text={word.headword} rate={rate} label="読み上げ" />
-              </div>
-              <div className="muted">{POS_LABELS[sense.pos ?? word.pos]}</div>
+              {/* つづりを隠すとき（リスニング・発音のみ）は再生ボタン。解答後につづりを見せる */}
+              {hide ? (
+                <>
+                  <button className="listen-btn" onClick={() => speak(word.headword, rate)} aria-label="もう一度聞く">
+                    <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true">
+                      <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" />
+                      <path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" strokeWidth="1.8" fill="none" strokeLinecap="round" />
+                    </svg>
+                  </button>
+                  <div className="muted small">{isListen ? '聞こえた語の意味は？（タップでもう一度）' : '発音のみ（タップでもう一度）'}</div>
+                </>
+              ) : (
+                <div className="prompt-word">
+                  {word.headword}
+                  <SpeakButton text={word.headword} rate={rate} label="読み上げ" />
+                </div>
+              )}
+              {/* 英語で言い換え: 問題側に日本語を出さない */}
+              {!isListen && question.style !== 'paraphrase' && <div className="muted">{POS_LABELS[sense.pos ?? word.pos]}</div>}
               {question.variant === 'context' && <div className="muted small">この文での意味は？</div>}
-              {(question.showExample || question.variant === 'context') && sense.exampleEn && (
+              {question.style !== 'judge' && (question.showExample || question.variant === 'context') && question.example && (
                 <p className="prompt-example">
-                  <ExampleText text={sense.exampleEn} />
+                  <ExampleText text={question.example.en} mask={hide} />
                 </p>
               )}
-            </>
-          )}
-          {isListen && (
-            <>
-              <button className="listen-btn" onClick={() => speak(word.headword, rate)} aria-label="もう一度聞く">
-                <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true">
-                  <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" />
-                  <path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" strokeWidth="1.8" fill="none" strokeLinecap="round" />
-                </svg>
-              </button>
-              <div className="muted small">{answered ? word.headword : '聞こえた語の意味は？（タップでもう一度）'}</div>
+              {question.style === 'judge' && question.sentence && (
+                <>
+                  <p className="prompt-example judge-sentence">
+                    <ExampleText text={question.sentence} mask={hide} />
+                  </p>
+                  <div className="prompt-question">意味が通る？</div>
+                </>
+              )}
+              {question.style === 'binary' && <div className="prompt-question">意味の核はどっち？</div>}
+              {question.style === 'self' && (phase === 'reveal' || answered) && <div className="self-answer">{sense.meaning}</div>}
+              {question.style === 'judge' && answered && question.answerIndex === 1 && question.example && (
+                <p className="muted small">
+                  正しい使い方: <ExampleText text={question.example.en} />
+                </p>
+              )}
             </>
           )}
           {card.mode === 'ja2en' && (
@@ -302,12 +349,12 @@ export default function Study({
               <div className="muted">{POS_LABELS[sense.pos ?? word.pos]}・英語は？</div>
             </>
           )}
-          {isCloze && sense.exampleEn && (
+          {isCloze && question.example && (
             <>
               <p className="prompt-example cloze">
-                <ExampleText text={sense.exampleEn} blank={!answered} />
+                <ExampleText text={question.example.en} blank={!answered} />
               </p>
-              {sense.exampleJa && <p className="muted">{sense.exampleJa}</p>}
+              {question.example.ja && <p className="muted">{question.example.ja}</p>}
               <p className="muted small">選択肢は原形で表示</p>
             </>
           )}
@@ -316,17 +363,49 @@ export default function Study({
         {answered && (
           <>
             <div className={answeredCorrect ? 'verdict ok' : 'verdict ng'}>
-              {answeredCorrect ? '正解' : '不正解 — あとでもう一度出ます'}
+              {question.style === 'self'
+                ? answeredCorrect
+                  ? '覚えてた'
+                  : '忘れてた — あとでもう一度出ます'
+                : answeredCorrect
+                  ? '正解'
+                  : '不正解 — あとでもう一度出ます'}
             </div>
-            <SenseDetail word={word} senses={data.sensesByWord.get(word.id) ?? [sense]} currentId={sense.id} rate={rate} />
+            <SenseDetail
+              word={word}
+              senses={data.sensesByWord.get(word.id) ?? [sense]}
+              currentId={sense.id}
+              askedExample={question.example?.en}
+              rate={rate}
+            />
           </>
         )}
       </div>
 
       <div className="dock">
         {/* 選択肢は常に描画し、思い出す段階では上に「選択肢を表示」を重ねる（押した後も高さ・位置が変わらない） */}
+        {question.style === 'self' ? (
+          <div className="self-grade">
+            {phase === 'prompt' && (
+              <button className="reveal-btn self" onClick={() => setPhase('reveal')}>
+                <span>答えを見る</span>
+                <span className="muted small">意味を思い出してから</span>
+              </button>
+            )}
+            {phase !== 'prompt' && (
+              <div className="self-buttons">
+                <button className="btn big self-forgot" onClick={() => void choose(1)} disabled={phase !== 'reveal'}>
+                  ← 忘れてた
+                </button>
+                <button className="btn primary big self-remembered" onClick={() => void choose(0)} disabled={phase !== 'reveal'}>
+                  覚えてた →
+                </button>
+              </div>
+            )}
+          </div>
+        ) : (
         <div className="choices-wrap">
-          <div className="choices" aria-hidden={phase === 'prompt'} style={phase === 'prompt' ? { visibility: 'hidden' } : undefined}>
+          <div className={`choices style-${question.style}`} aria-hidden={phase === 'prompt'} style={phase === 'prompt' ? { visibility: 'hidden' } : undefined}>
             {question.choices.map((c, i) => {
               let cls = 'choice';
               if (answered) {
@@ -349,6 +428,7 @@ export default function Study({
             </button>
           )}
         </div>
+        )}
         <div className={answered ? 'next-bar' : 'next-bar placeholder'} aria-hidden={!answered}>
           {answered && autoNext && <div className="auto-bar" style={{ animationDuration: `${settings.autoAdvanceMs}ms` }} />}
           {answeredCorrect ? (

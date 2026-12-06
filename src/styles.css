@@ -1026,3 +1026,57 @@ input[type='range'] {
     display: none;
   }
 }
+
+/* ---- 回答方式（見た目は後で作り直す前提の最小限） ---- */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+.answer-styles {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.style-chip {
+  font-size: 0.75rem;
+}
+.prompt-question {
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+.self-answer {
+  margin-top: 1rem;
+  font-size: 1.3rem;
+}
+.self-grade .reveal-btn.self {
+  position: static;
+  width: 100%;
+  min-height: 120px;
+}
+.self-buttons,
+.choices.style-binary,
+.choices.style-judge {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+.self-buttons .btn {
+  min-height: 120px;
+}
+.choices.style-kanji,
+.choices.style-emoji {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+.choices.style-kanji .choice,
+.choices.style-emoji .choice,
+.choices.style-binary .choice,
+.choices.style-judge .choice {
+  min-height: 96px;
+  justify-content: center;
+  font-size: 1.6rem;
+}

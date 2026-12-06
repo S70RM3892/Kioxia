@@ -92,6 +92,22 @@ export interface Sense extends SyncFields {
   exampleJa?: string;
   /** 基本の語義（高校 1 年生なら誰でも知っている）。出題せず、全語義表示で参考として出す */
   basic?: 1;
+  // --- 回答方式のための補助データ（組み込み語のみ。src/data/extras/）。無ければその方式は使わない ---
+  /** 意味の核を表す 1〜3 文字の漢字ラベル（1〜3 通り） */
+  core?: string[];
+  /** 核と対になる語（概念の二択の相手、1〜2 通り） */
+  contrast?: string[];
+  /** やさしい英語での言い換え（1〜2 通り） */
+  paraphrase?: string[];
+  /** 意味が通らない誤用の例文（対象語を {{ }} で囲む） */
+  misuse?: string;
+  /** 意味を表す絵文字 */
+  emoji?: string;
+  /**
+   * 組み込み語の追加の例文（src/data/examples/）。exampleEn / exampleJa が 1 つ目で、これは 2 つ目以降。
+   * 出題のたびに順番に別の例文を見せる。自分で追加した語は持たない（例文は exampleEn だけ）。
+   */
+  moreExamples?: { en: string; ja: string }[];
 }
 
 export type CardMode = 'en2ja' | 'ja2en' | 'cloze' | 'listen';
@@ -138,7 +154,35 @@ export interface Card extends SyncFields {
    * unknown: 「知らない」と申告 → 通常の学習に入る（新規の中で優先）
    */
   triage?: 'known' | 'unknown';
+  /** 自己判定で続けて「覚えてた」とした回数（規定回数に達したら次は選択式で確かめる） */
+  selfStreak?: number;
+  /** 二択以外の方式で正解したことがある（二択の正解だけでは長い間隔に進めない） */
+  firm?: 1;
 }
+
+/**
+ * 回答方式（en2ja カードの出し方）。どれも同じ en2ja カードの別の見せ方で、カードは増えない。
+ * - ja4: 日本語の 4 択（従来）
+ * - self: 自己判定（思い出して答えを見て、覚えてた／忘れてた）
+ * - kanji: 漢字ラベルの 4 択
+ * - binary: 概念の二択（核 vs 対）
+ * - paraphrase: 英語の言い換えの 4 択
+ * - judge: 成立判定 ○×（本物の例文か誤用か）
+ * - emoji: 絵文字の 4 択
+ */
+export type AnswerStyle = 'ja4' | 'self' | 'kanji' | 'binary' | 'paraphrase' | 'judge' | 'emoji';
+export const ALL_STYLES: AnswerStyle[] = ['ja4', 'self', 'kanji', 'binary', 'paraphrase', 'judge', 'emoji'];
+export const STYLE_LABELS: Record<AnswerStyle, string> = {
+  ja4: '日本語の4択',
+  self: '自己判定',
+  kanji: '漢字ラベル4択',
+  binary: '概念の二択',
+  paraphrase: '英語で言い換え',
+  judge: '成立判定 ○×',
+  emoji: '絵文字4択',
+};
+/** 当て推量で 50% 当たる方式 */
+export const BINARY_STYLES: AnswerStyle[] = ['binary', 'judge'];
 
 /** 1=Again 2=Hard 3=Good 4=Easy（ts-fsrs の Rating と同じ値） */
 export type RatingValue = 1 | 2 | 3 | 4;
@@ -170,6 +214,8 @@ export interface ReviewLog extends SyncFields {
   /** このレビューの時点でカードが New だったか（1 日の新規枚数カウント用） */
   wasNew: boolean;
   variant: QuestionVariant;
+  /** 回答方式（無ければ ja4。en2ja 以外の向きは ja4 扱い） */
+  style?: AnswerStyle;
   /** この行が置き換える（訂正する）行の id */
   supersedes?: string;
   // FSRS ログのスナップショット（将来のパラメータ最適化・統計用）
@@ -200,6 +246,17 @@ export interface Settings extends SyncFields {
   nightCutoff: string;
   /** 新しい語を出す範囲 */
   stage: Stage;
+  /** 使う回答方式（複数可。カードに使えるものの中で順番に出す） */
+  answerStyles: AnswerStyle[];
+  /** 自己判定で続けて「覚えてた」とできる回数。超えたら次は選択式で確かめる */
+  selfGradeLimit: number;
+  /** 4 択の訳語を毎回 1 つだけ、順番に変えて見せる */
+  rotateGlosses: boolean;
+  /**
+   * 発音のみ: 英→日の問題（どの回答方式でも）で見出し語と例文の対象語のつづりを隠し、音だけで出す。
+   * 解答後につづりを見せる。音声が使えない端末では効かない。ON の間はリスニング問題を別には出さない
+   */
+  audioOnly: boolean;
 }
 
 export const SETTINGS_ID = 'settings';
@@ -217,6 +274,10 @@ export const DEFAULT_SETTINGS: Omit<Settings, 'updatedAt'> = {
   autoAdvanceMs: 900,
   nightCutoff: '',
   stage: 'all',
+  answerStyles: ['ja4'],
+  selfGradeLimit: 3,
+  rotateGlosses: true,
+  audioOnly: false,
 };
 
 /** スター（ブックマーク）。id は単語 id。外すと deleted=1。 */

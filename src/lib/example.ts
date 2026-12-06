@@ -58,3 +58,14 @@ export function autoMark(example: string, headword: string): string {
   if (!m) return example;
   return example.slice(0, m.index) + `{{${m[0]}}}` + example.slice(m.index + m[0].length);
 }
+
+/** 語義の全例文（最初が元の例文、続いて追加の例文）。対象語の印 {{ }} がない例文は除く */
+export function senseExamples(sense: { exampleEn?: string; exampleJa?: string; moreExamples?: { en: string; ja: string }[] }): {
+  en: string;
+  ja: string;
+}[] {
+  const out: { en: string; ja: string }[] = [];
+  if (sense.exampleEn && hasMark(sense.exampleEn)) out.push({ en: sense.exampleEn, ja: sense.exampleJa ?? '' });
+  for (const x of sense.moreExamples ?? []) if (hasMark(x.en)) out.push(x);
+  return out;
+}

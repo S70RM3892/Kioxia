@@ -92,12 +92,12 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
       void finish(score, idx);
       return;
     }
-    const q = buildQuestion(card, data, pool, Math.random, { noHints: true });
+    const q = buildQuestion(card, data, pool, Math.random, { noHints: true, rotateGlosses: settings.rotateGlosses, audioOnly: settings.audioOnly && speechSupported() });
     setQuestion(q);
     setChosen(null);
     setTimeUp(false);
     shownAt.current = performance.now();
-    if (q && (q.card.mode === 'listen' || (settings.autoPlay && q.card.mode === 'en2ja'))) speak(q.word.headword, rate);
+    if (q && (q.audioOnly || (settings.autoPlay && q.card.mode === 'en2ja'))) speak(q.word.headword, rate);
     timer.current = window.setTimeout(() => setTimeUp(true), TEST_SECONDS * 1000);
     return () => {
       if (timer.current !== null) window.clearTimeout(timer.current);
@@ -218,16 +218,16 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
       </div>
       <div className="study-main">
         <section className="prompt">
-          {card.mode === 'en2ja' && <div className="prompt-word">{word.headword}</div>}
-          {card.mode === 'listen' && (
+          {card.mode === 'en2ja' && (!question.audioOnly || answered) && <div className="prompt-word">{word.headword}</div>}
+          {question.audioOnly && !answered && (
             <button className="listen-btn" onClick={() => speak(word.headword, rate)} aria-label="もう一度聞く">
               ♪
             </button>
           )}
           {card.mode === 'ja2en' && <div className="prompt-meaning">{sense.meaning}</div>}
-          {card.mode === 'cloze' && sense.exampleEn && (
+          {card.mode === 'cloze' && question.example && (
             <p className="prompt-example cloze">
-              <ExampleText text={sense.exampleEn} blank={!answered} />
+              <ExampleText text={question.example.en} blank={!answered} />
             </p>
           )}
           {answered && (

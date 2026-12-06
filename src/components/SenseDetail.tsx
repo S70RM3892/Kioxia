@@ -1,6 +1,15 @@
 import type { Sense, Word } from '../db/types';
 import { POS_LABELS } from '../db/types';
 import { ExampleText } from './ExampleText';
+import { senseExamples } from '../lib/example';
+
+/** 語義の例文。問題に使った例文があれば先頭に */
+function orderedExamples(s: Sense, first?: string) {
+  const all = senseExamples(s);
+  if (!all.length && s.exampleEn) all.push({ en: s.exampleEn, ja: s.exampleJa ?? '' });
+  if (!first) return all;
+  return [...all.filter((x) => x.en === first), ...all.filter((x) => x.en !== first)];
+}
 import { SpeakButton } from './SpeakButton';
 import { StarButton } from './StarButton';
 
@@ -9,11 +18,14 @@ export function SenseDetail({
   word,
   senses,
   currentId,
+  askedExample,
   rate = 1,
 }: {
   word: Word;
   senses: Sense[];
   currentId?: string;
+  /** 問題に使った例文（いま答えた語義ではこれを先頭に、ほかの例文をその下に出す） */
+  askedExample?: string;
   rate?: number;
 }) {
   return (
@@ -35,13 +47,13 @@ export function SenseDetail({
               {s.meaning}
             </div>
             {s.usage && <div className="sense-usage">語法: {s.usage}</div>}
-            {s.exampleEn && (
-              <div className="sense-example">
-                <ExampleText text={s.exampleEn} />
-                <SpeakButton text={s.exampleEn} rate={rate} label="例文を読み上げ" />
-                {s.exampleJa && <div className="muted">{s.exampleJa}</div>}
+            {orderedExamples(s, s.id === currentId ? askedExample : undefined).map((ex) => (
+              <div key={ex.en} className="sense-example">
+                <ExampleText text={ex.en} />
+                <SpeakButton text={ex.en} rate={rate} label="例文を読み上げ" />
+                {ex.ja && <div className="muted">{ex.ja}</div>}
               </div>
-            )}
+            ))}
           </li>
         ))}
       </ol>

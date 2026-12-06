@@ -2,6 +2,16 @@
 // 執筆中なので読み込まない（1 行に 1 つ。例: "1" で 10〜19 の全ファイルを除外）。
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import {
+  attachExamples,
+  attachExtras,
+  parseDataFile,
+  parseExamplesFile,
+  parseExtrasFile,
+  validateWords,
+  type DataError,
+  type ParsedWord,
+} from '../src/data/parse.ts';
 
 export function listDataFiles(dir: string): string[] {
   const wipFile = join(dir, '.wip');
@@ -14,4 +24,30 @@ export function listDataFiles(dir: string): string[] {
   return readdirSync(dir)
     .filter((f) => f.endsWith('.txt') && !wip.some((p) => f.startsWith(p)))
     .sort();
+}
+
+/**
+ * 単語データ一式を読み込んで検証する（src/data/words と、同名の extras・examples）。
+ * extras / examples の .wip に書いた接頭辞のファイルは執筆中として読まない。
+ */
+export function loadAllData(dataDir: string): { words: ParsedWord[]; errors: DataError[]; extrasFiles: number; exampleFiles: number } {
+  const dir = join(dataDir, 'words');
+  const extrasDir = join(dataDir, 'extras');
+  const examplesDir = join(dataDir, 'examples');
+  const extrasFiles = new Set(existsSync(extrasDir) ? listDataFiles(extrasDir) : []);
+  const exampleFiles = new Set(existsSync(examplesDir) ? listDataFiles(examplesDir) : []);
+  const errors: DataError[] = [];
+  const words: ParsedWord[] = [];
+  for (const f of listDataFiles(dir)) {
+    const ws = parseDataFile(f, readFileSync(join(dir, f), 'utf8'), errors);
+    if (extrasFiles.has(f))
+      attachExtras(`extras/${f}`, ws, parseExtrasFile(`extras/${f}`, readFileSync(join(extrasDir, f), 'utf8'), errors), errors);
+    if (exampleFiles.has(f))
+      attachExamples(`examples/${f}`, ws, parseExamplesFile(`examples/${f}`, readFileSync(join(examplesDir, f), 'utf8'), errors), errors);
+    words.push(...ws);
+  }
+  for (const f of extrasFiles) if (!existsSync(join(dir, f))) errors.push({ file: `extras/${f}`, line: 0, message: '対応する単語ファイルがない' });
+  for (const f of exampleFiles) if (!existsSync(join(dir, f))) errors.push({ file: `examples/${f}`, line: 0, message: '対応する単語ファイルがない' });
+  errors.push(...validateWords(words));
+  return { words, errors, extrasFiles: extrasFiles.size, exampleFiles: exampleFiles.size };
 }

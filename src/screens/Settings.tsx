@@ -1,9 +1,19 @@
 import { lazy, Suspense, useState } from 'react';
-import type { Settings } from '../db/types';
+import { ALL_STYLES, STYLE_LABELS, type AnswerStyle, type Settings } from '../db/types';
 import { exportAll, importAll } from '../db/repo';
 import { speak, speechSupported } from '../lib/speech';
 
 const SyncPanel = lazy(() => import('./SyncPanel'));
+
+const STYLE_HELP: Record<AnswerStyle, string> = {
+  ja4: '日本語の意味を4つから選ぶ（いつも使えます）',
+  self: '思い出してから答えを見て「覚えてた／忘れてた」を自分でつける。選択肢を読まないので速い',
+  kanji: '意味の核を表す短い漢字ラベル（1〜3文字）を4つから選ぶ',
+  binary: '核と対になる語の二択。覚えはじめ・まだ若いカードだけ（定着したカードは他の方式に回ります）',
+  paraphrase: 'やさしい英語の言い換えを4つから選ぶ（問題に日本語を出しません）',
+  judge: '本物の例文か誤用の文かを見て「意味が通る？」に ○／× で答える',
+  emoji: '意味を表す絵文字を4つから選ぶ。絵文字で表せる語義はわずかなので、出るのはまれです',
+};
 
 export default function SettingsScreen({
   settings,
@@ -14,6 +24,7 @@ export default function SettingsScreen({
   onChange: (patch: Partial<Settings>) => void;
   onShowOnboarding: () => void;
 }) {
+  const styles = settings.answerStyles ?? ['ja4'];
   const [msg, setMsg] = useState<string | null>(null);
 
   const doExport = async () => {
@@ -97,6 +108,71 @@ export default function SettingsScreen({
         <span>
           先に思い出す
           <span className="muted small block">選択肢を見る前に、まず自力で思い出す</span>
+        </span>
+      </label>
+
+      <h3>回答方式</h3>
+      <p className="muted small">
+        英→日の問題の出し方。いくつでも選べます。複数選ぶと、そのカードで使えるものを順番に出します（使えるものが無ければ日本語の4択）。
+        どの方式も同じカードの別の見せ方で、結果は同じように記録されます。
+      </p>
+      <fieldset className="answer-styles">
+        <legend className="visually-hidden">回答方式</legend>
+        {ALL_STYLES.map((st) => (
+          <label key={st} className="toggle">
+            <input
+              type="checkbox"
+              checked={styles.includes(st)}
+              onChange={(e) =>
+                onChange({ answerStyles: e.target.checked ? ALL_STYLES.filter((x) => x === st || styles.includes(x)) : styles.filter((x) => x !== st) })
+              }
+            />
+            <span>
+              {STYLE_LABELS[st]}
+              <span className="muted small block">{STYLE_HELP[st]}</span>
+            </span>
+          </label>
+        ))}
+      </fieldset>
+      {styles.length === 0 && <p className="muted small">何も選ばないときは日本語の4択で出します。</p>}
+      {styles.includes('self') && (
+        <label className="field">
+          <span>自己判定を続けてよい回数</span>
+          <input
+            className="input"
+            type="number"
+            min={1}
+            max={10}
+            value={settings.selfGradeLimit}
+            onChange={(e) => onChange({ selfGradeLimit: Math.max(1, Math.min(10, Number(e.target.value) || 3)) })}
+          />
+          <span className="muted small">この回数続けて「覚えてた」にしたカードは、次は選択式で確かめます</span>
+        </label>
+      )}
+      <label className="toggle">
+        <input type="checkbox" checked={settings.rotateGlosses} onChange={(e) => onChange({ rotateGlosses: e.target.checked })} />
+        <span>
+          訳語を毎回変える
+          <span className="muted small block">
+            「維持する、保つ」のような意味から毎回 1 つだけを順番に見せます（形で覚えてしまわないように）。解答後は全部表示します
+          </span>
+        </span>
+      </label>
+
+      <label className="toggle">
+        <input
+          type="checkbox"
+          checked={settings.audioOnly && speechSupported()}
+          disabled={!speechSupported()}
+          onChange={(e) => onChange({ audioOnly: e.target.checked })}
+        />
+        <span>
+          発音のみ
+          <span className="muted small block">
+            {speechSupported()
+              ? '英→日の問題（どの回答方式でも）でつづりを隠し、音だけで出します。解答後につづりを表示。ON の間はリスニング問題を別には出しません'
+              : 'この端末・ブラウザでは読み上げが使えないため使えません（つづりを表示して出題します）'}
+          </span>
         </span>
       </label>
 

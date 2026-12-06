@@ -1,7 +1,7 @@
 /**
  * 統計（純粋関数）。解答記録は訂正を除いた有効な行だけを数える。
  */
-import type { Card, CardMode, ReviewLog } from '../db/types';
+import { ALL_STYLES, type AnswerStyle, type Card, type CardMode, type ReviewLog } from '../db/types';
 import { effectiveLogs } from './logs';
 import { dayStart } from './session';
 
@@ -42,6 +42,8 @@ export interface Stats {
   daily: { day: number; reviews: number; correct: number }[];
   /** 形式ごとの定着率: 復習（新規以外）での正答率、過去 30 日 */
   retention: Record<RetentionKey, PeriodStats>;
+  /** 回答方式ごとの正答率（英→日、過去 30 日、新規を含む） */
+  byStyle: Record<AnswerStyle, PeriodStats>;
   /** 語義ごとの状態（英→日カードで数える） */
   maturity: MaturityCounts;
   /** 今日から 14 日の期日予報（今日は期日超過分を含む） */
@@ -82,6 +84,10 @@ export function computeStats(rawLogs: ReviewLog[], cards: Card[], now = Date.now
     );
   }
 
+  const byStyle = {} as Record<AnswerStyle, PeriodStats>;
+  const en2ja30 = inRange(since(30)).filter((l) => l.mode === 'en2ja');
+  for (const st of ALL_STYLES) byStyle[st] = period(en2ja30.filter((l) => (l.style ?? 'ja4') === st));
+
   const maturity: MaturityCounts = { new: 0, learning: 0, young: 0, mature: 0 };
   for (const c of cards) {
     if (c.deleted || c.mode !== 'en2ja') continue;
@@ -107,6 +113,7 @@ export function computeStats(rawLogs: ReviewLog[], cards: Card[], now = Date.now
     month: period(inRange(since(30))),
     daily,
     retention,
+    byStyle,
     maturity,
     forecast,
   };

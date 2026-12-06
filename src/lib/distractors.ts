@@ -18,6 +18,10 @@ export interface Candidate {
   pos: PartOfSpeech;
   rank: number;
   meaning: string;
+  /** 回答方式の補助データ（あれば） */
+  core?: string[];
+  paraphrase?: string[];
+  emoji?: string;
 }
 
 export interface DistractorInput {
@@ -33,6 +37,8 @@ export interface DistractorInput {
   rng?: () => number;
   /** 近い順にこの数までの候補からランダムに選ぶ */
   nearWindow?: number;
+  /** 追加の条件（漢字ラベルが正解と同じものを除く、など） */
+  accept?: (c: Candidate) => boolean;
 }
 
 /** 選択肢として表示する文字列 */
@@ -140,6 +146,7 @@ export function selectDistractors(input: DistractorInput): Candidate[] {
     if (normalizeText(choiceText(c, mode)) === answerText) return false;
     // 意味が正解語のどれかの語義と重なる → 正解が 2 つになるので除外
     if (meanings.some((m) => meaningsOverlap(m, c.meaning))) return false;
+    if (input.accept && !input.accept(c)) return false;
     return true;
   };
   const sorted = byRank(pool);
