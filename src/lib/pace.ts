@@ -22,13 +22,6 @@
  * - 日数は端末の暦の日付で数える（学習日の区切り時刻は考えない）。
  */
 
-export const FINISH_BEFORE_DAYS = 30;
-export const LONG_RANGE_DAYS = 180;
-export const NEW_SENSE_COST = 6;
-export const HEAVY_ANSWERS = 300;
-/** 設定画面の上限と同じ */
-export const MAX_DAILY_NEW = 200;
-
 export const RETENTION_LONG = 0.85;
 export const RETENTION_MID = 0.9;
 export const RETENTION_FINAL = 0.93;
@@ -42,6 +35,11 @@ export const PHASE_LABELS: Record<PacePhase, string> = {
   mid: '中期',
   final: '直前期',
 };
+
+export const FINISH_BEFORE_DAYS = 30;
+export const LONG_RANGE_DAYS = 180;
+export const NEW_SENSE_COST = 6;
+export const HEAVY_ANSWERS = 300;
 
 export interface PaceInput {
   /** 入試日（YYYY-MM-DD） */
@@ -107,7 +105,7 @@ export function suggestPace(input: PaceInput): PaceSuggestion | null {
 
   const daysToFinish = Math.max(0, daysLeft - FINISH_BEFORE_DAYS);
   const phase: PacePhase = daysToFinish === 0 ? 'final' : daysLeft > LONG_RANGE_DAYS ? 'long' : 'mid';
-  const dailyNew = phase === 'final' || unlearned === 0 ? 0 : Math.min(MAX_DAILY_NEW, Math.ceil(unlearned / daysToFinish));
+  const dailyNew = phase === 'final' || unlearned === 0 ? 0 : Math.ceil(unlearned / daysToFinish);
 
   let retention = phase === 'final' ? RETENTION_FINAL : phase === 'long' ? RETENTION_LONG : RETENTION_MID;
   const estimatedAnswers = Math.round(reviews + dailyNew * NEW_SENSE_COST);

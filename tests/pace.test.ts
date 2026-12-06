@@ -7,7 +7,6 @@ import {
   daysUntilExam,
   FINISH_BEFORE_DAYS,
   HEAVY_ANSWERS,
-  MAX_DAILY_NEW,
   NEW_SENSE_COST,
   parseExamDate,
   RETENTION_FINAL,
@@ -82,8 +81,8 @@ describe('suggestPace', () => {
     expect(far.retention).toBe(0.82);
   });
 
-  it('caps the daily amount, gives 0 when nothing is left, and returns null after the exam or for a bad date', () => {
-    expect(suggestPace({ examDate: '2027-01-15', unlearned: 99999, reviewsPerDay: 0, now })!.dailyNew).toBe(MAX_DAILY_NEW);
+  it('does not cap the daily amount, gives 0 when nothing is left, and returns null after the exam or for a bad date', () => {
+    expect(suggestPace({ examDate: '2027-01-15', unlearned: 99999, reviewsPerDay: 0, now })!.dailyNew).toBeGreaterThan(200);
     expect(suggestPace({ examDate: '2027-03-16', unlearned: 0, reviewsPerDay: 10, now })!.dailyNew).toBe(0);
     expect(suggestPace({ examDate: '2026-12-01', unlearned: 10, reviewsPerDay: 10, now })).toBeNull();
     expect(suggestPace({ examDate: 'someday', unlearned: 10, reviewsPerDay: 10, now })).toBeNull();

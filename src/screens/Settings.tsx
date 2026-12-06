@@ -174,10 +174,9 @@ export default function SettingsScreen({
           className="input"
           type="number"
           min={0}
-          max={200}
           value={settings.dailyNewLimit}
           onChange={(e) => {
-            const n = Math.max(0, Math.min(200, Math.floor(Number(e.target.value) || 0)));
+            const n = Math.max(0, Math.floor(Number(e.target.value) || 0));
             onChange({ dailyNewLimit: n });
           }}
         />
@@ -190,10 +189,9 @@ export default function SettingsScreen({
           className="input"
           type="number"
           min={0}
-          max={200}
           value={settings.dailyUnlockLimit}
           onChange={(e) => {
-            const n = Math.max(0, Math.min(200, Math.floor(Number(e.target.value) || 0)));
+            const n = Math.max(0, Math.floor(Number(e.target.value) || 0));
             onChange({ dailyUnlockLimit: n });
           }}
         />
