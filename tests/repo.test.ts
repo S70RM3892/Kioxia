@@ -38,7 +38,7 @@ describe('saveWord card sync', () => {
       { meaning: '屈する' },
     ]);
     const cards = await getDb().cards.where('wordId').equals(id).toArray();
-    expect(cards.map((c) => c.mode).sort()).toEqual(['cloze', 'en2ja', 'en2ja', 'ja2en', 'ja2en']);
+    expect(cards.map((c) => c.mode).sort()).toEqual(['cloze', 'en2ja', 'en2ja', 'ja2en', 'ja2en', 'listen', 'listen']);
     expect(cards.every((c) => c.deleted === 0 && c.correctCount === 0)).toBe(true);
   });
 
@@ -51,7 +51,7 @@ describe('saveWord card sync', () => {
     expect(senses).toHaveLength(2);
     expect(senses.filter((s) => s.deleted === 1)).toHaveLength(1);
     const live = await getDb().cards.where('deleted').equals(0).toArray();
-    expect(live).toHaveLength(2);
+    expect(live).toHaveLength(3); // en2ja・ja2en・listen
     await deleteWord(id);
     expect((await loadStudyData()).cards).toHaveLength(0);
     expect(await getDb().words.count()).toBe(1); // 墓石は残る
@@ -228,7 +228,7 @@ describe('session through the repository', () => {
     const sense1 = data.sensesByWord.get(first.wordId)![1];
     expect(mine.map((c) => `${c.senseId === first.senseId ? 's0' : c.senseId === sense1?.id ? 's1' : '?'}:${c.mode}`).sort()).toEqual(
       // s0:en2ja は復習（学習中カードの期日）、s0 の ja2en / cloze と s1 の en2ja が新規
-      ['s0:cloze', 's0:en2ja', 's0:ja2en', 's1:en2ja'].filter((x) => sense1 || !x.startsWith('s1')),
+      ['s0:cloze', 's0:en2ja', 's0:ja2en', 's0:listen', 's1:en2ja'].filter((x) => sense1 || !x.startsWith('s1')),
     );
   });
 

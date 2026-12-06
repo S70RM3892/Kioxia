@@ -70,16 +70,21 @@ export interface Sense extends SyncFields {
   exampleJa?: string;
 }
 
-export type CardMode = 'en2ja' | 'ja2en' | 'cloze';
+export type CardMode = 'en2ja' | 'ja2en' | 'cloze' | 'listen';
 
 export const MODE_LABELS: Record<CardMode, string> = {
   en2ja: '英→日',
   ja2en: '日→英',
   cloze: '穴埋め',
+  listen: 'リスニング',
 };
 
-/** 語義ごとに作るカードの向き（cloze は例文にマークがあるときだけ） */
-export const ALL_MODES: CardMode[] = ['en2ja', 'ja2en', 'cloze'];
+/**
+ * 語義ごとに作るカードの向き（cloze は例文にマークがあるときだけ）。
+ * listen: 音声だけを聞いて意味を選ぶ。音声合成が使えない端末では出題しない。
+ * en2ja 以外は、その語義の en2ja に正解した翌日以降に解放する。
+ */
+export const ALL_MODES: CardMode[] = ['en2ja', 'ja2en', 'cloze', 'listen'];
 
 /** FSRS の State に対応（0=New,1=Learning,2=Review,3=Relearning） */
 export type FsrsState = 0 | 1 | 2 | 3;
@@ -161,6 +166,14 @@ export interface Settings extends SyncFields {
   dailyUnlockLimit: number;
   recallFirst: boolean;
   theme: Theme;
+  /** 出題時に見出し語を自動で読み上げる */
+  autoPlay: boolean;
+  /** 読み上げの速さ（0.6〜1.4） */
+  speechRate: number;
+  /** 正解したら自動で次へ進むまでの時間（ms、0 で無効） */
+  autoAdvanceMs: number;
+  /** 夜の区切り（"23:00" など、空なら無効）。過ぎたら新しいカードを勧めない */
+  nightCutoff: string;
 }
 
 export const SETTINGS_ID = 'settings';
@@ -173,6 +186,10 @@ export const DEFAULT_SETTINGS: Omit<Settings, 'updatedAt'> = {
   dailyUnlockLimit: 20,
   recallFirst: true,
   theme: 'dark',
+  autoPlay: true,
+  speechRate: 0.9,
+  autoAdvanceMs: 900,
+  nightCutoff: '',
 };
 
 /** スター（ブックマーク）。id は単語 id。外すと deleted=1。 */

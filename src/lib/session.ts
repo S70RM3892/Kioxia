@@ -29,7 +29,7 @@ export interface CardInfo {
   prevSenseId: string | null;
 }
 
-const MODE_ORDER: Record<CardMode, number> = { en2ja: 0, ja2en: 1, cloze: 2 };
+const MODE_ORDER: Record<CardMode, number> = { en2ja: 0, ja2en: 1, cloze: 2, listen: 3 };
 
 export interface QueueInput {
   /**
@@ -47,6 +47,8 @@ export interface QueueInput {
   unlockRemaining: number;
   /** 今日すでに新しい語義を導入した単語 */
   introducedWordsToday?: Set<string>;
+  /** リスニング問題を出せるか（音声合成が使えるか）。既定 true */
+  allowListen?: boolean;
 }
 
 function correctBeforeToday(firstCorrect: Map<string, number>, senseId: string, now: number): boolean {
@@ -73,8 +75,9 @@ export function isNewCardUnlocked(
 }
 
 export function buildQueue(input: QueueInput): Card[] {
-  const { cards, info, now, firstCorrect } = input;
+  const { info, now, firstCorrect } = input;
   const introduced = input.introducedWordsToday ?? new Set<string>();
+  const cards = input.allowListen === false ? input.cards.filter((c) => c.mode !== 'listen') : input.cards;
 
   const due = cards
     .filter((c) => c.state !== 0 && c.due <= now)
@@ -90,13 +93,20 @@ export function buildQueue(input: QueueInput): Card[] {
       MODE_ORDER[a.mode] - MODE_ORDER[b.mode]
     );
   };
-  const fresh = cards.filter((c) => c.state === 0 && isNewCardUnlocked(c, firstCorrect, info(c), now)).sort(byRank);
+  // 仕分けで「知らない」とした語を先に
+  const byTriage = (a: Card, b: Card) =>
+    (a.triage === 'unknown' ? 0 : 1) - (b.triage === 'unknown' ? 0 : 1) || byRank(a, b);
+  const fresh = cards.filter((c) => c.state === 0 && isNewCardUnlocked(c, firstCorrect, info(c), now)).sort(byTriage);
+
+  // 仕分けで「知ってる」とした語の確認問題: 新規の上限とは別に、次のセッションで必ず出す
+  const verify = fresh.filter((c) => c.mode === 'en2ja' && c.triage === 'known');
+  const wordsTaken = new Set(introduced);
+  for (const c of verify) wordsTaken.add(c.wordId);
 
   // 新しい語義: 1 単語 1 日 1 語義まで
   const newSenses: Card[] = [];
-  const wordsTaken = new Set(introduced);
   for (const c of fresh) {
-    if (c.mode !== 'en2ja') continue;
+    if (c.mode !== 'en2ja' || c.triage === 'known') continue;
     if (newSenses.length >= input.newRemaining) break;
     if (wordsTaken.has(c.wordId)) continue;
     wordsTaken.add(c.wordId);
@@ -105,7 +115,7 @@ export function buildQueue(input: QueueInput): Card[] {
   // 新しい出題形式（別枠）
   const unlocked = fresh.filter((c) => c.mode !== 'en2ja').slice(0, Math.max(0, input.unlockRemaining));
 
-  return spreadByWord([...due, ...[...newSenses, ...unlocked].sort(byRank)]);
+  return spreadByWord([...due, ...verify, ...[...newSenses, ...unlocked].sort(byRank)]);
 }
 
 /** 同じ単語のカードの間に最低何枚はさむか（可能な範囲で） */

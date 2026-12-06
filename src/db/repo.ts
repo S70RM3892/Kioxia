@@ -447,7 +447,7 @@ export async function loadStudyData(now = Date.now()): Promise<StudyData> {
   const start = dayStart(now);
   const unlockIds: string[] = [];
   for (const [sid, t] of firstCorrect) {
-    if (t < start) unlockIds.push(cardId(sid, 'ja2en'), cardId(sid, 'cloze'));
+    if (t < start) unlockIds.push(cardId(sid, 'ja2en'), cardId(sid, 'cloze'), cardId(sid, 'listen'));
   }
   const unlockCards = (await db.cards.bulkGet(unlockIds)).filter((c): c is Card => !!c && c.state === 0);
 
@@ -503,8 +503,11 @@ export async function recordReview(params: {
 }): Promise<RecordedReview> {
   const db = getDb();
   const now = params.now ?? Date.now();
-  const rating = outcomeToRating(params.correct);
+  // 仕分けで「知ってる」とした語の確認問題に正解したら Easy（長めの初回間隔）で卒業させる
+  const verified = params.correct && params.card.triage === 'known' && params.card.state === 0;
+  const rating = outcomeToRating(params.correct, verified ? 'easy' : undefined);
   const res = applyReview(params.card, rating, now, params.desiredRetention, params.correct);
+  if (res.card.triage) delete res.card.triage;
   const log: ReviewLog = {
     id: newId(),
     cardId: params.card.id,

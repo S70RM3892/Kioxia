@@ -56,6 +56,7 @@ export function buildQuestion(
   data: { words: Map<string, Word>; senses: Map<string, Sense>; sensesByWord: Map<string, Sense[]> },
   pool: Candidate[],
   rng: () => number = Math.random,
+  opts: { noHints?: boolean } = {},
 ): Question | null {
   const word = data.words.get(card.wordId);
   const sense = data.senses.get(card.senseId);
@@ -63,7 +64,8 @@ export function buildQuestion(
   const answer = senseCandidate(word, sense);
   const wordSenses = data.sensesByWord.get(word.id) ?? [sense];
   const answerWordMeanings = wordSenses.map((s) => s.meaning);
-  const variant: QuestionVariant = isContextVariant(card, sense, wordSenses.length) ? 'context' : 'standard';
+  const variant: QuestionVariant =
+    !opts.noHints && isContextVariant(card, sense, wordSenses.length) ? 'context' : 'standard';
   const distractors =
     variant === 'context'
       ? selectContextDistractors({
@@ -76,7 +78,7 @@ export function buildQuestion(
       : selectDistractors({ answer, answerWordMeanings, pool, mode: card.mode, rng });
   const choices = buildChoices(answer, distractors, rng);
   // 多義語は例文（訳なし）を添えて、どの語義を問うているか分かるようにする
-  const showExample = card.mode === 'en2ja' && hasMark(sense.exampleEn) && wordSenses.length > 1;
+  const showExample = !opts.noHints && card.mode === 'en2ja' && hasMark(sense.exampleEn) && wordSenses.length > 1;
   return {
     card,
     word,

@@ -209,7 +209,7 @@ describe('two-device sync', () => {
     const senseB = await on(devB, () => getDb().senses.where('wordId').equals(wid).first());
     expect(senseB!.meaning).toBe('港');
     const cardsB = await on(devB, () => getDb().cards.where('wordId').equals(wid).toArray());
-    expect(cardsB.map((c) => c.mode).sort()).toEqual(['cloze', 'en2ja', 'ja2en']);
+    expect(cardsB.map((c) => c.mode).sort()).toEqual(['cloze', 'en2ja', 'ja2en', 'listen']);
 
     // 両方オフラインで編集（B の方が後）
     await new Promise((r) => setTimeout(r, 5));
@@ -227,7 +227,7 @@ describe('two-device sync', () => {
       expect(w!.headword).toBe('harbour');
       expect(s!.meaning).toBe('港（B）');
       const live = await on(db, () => getDb().cards.where('wordId').equals(wid).filter((c) => !c.deleted).toArray());
-      expect(live.map((c) => c.mode).sort()).toEqual(['cloze', 'en2ja', 'ja2en']);
+      expect(live.map((c) => c.mode).sort()).toEqual(['cloze', 'en2ja', 'ja2en', 'listen']);
     }
   });
 

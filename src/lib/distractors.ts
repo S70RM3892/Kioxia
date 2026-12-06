@@ -37,7 +37,7 @@ export interface DistractorInput {
 
 /** 選択肢として表示する文字列 */
 export function choiceText(c: Candidate, mode: CardMode): string {
-  return mode === 'en2ja' ? c.meaning : c.headword;
+  return mode === 'en2ja' || mode === 'listen' ? c.meaning : c.headword;
 }
 
 /** 意味の文字列を比較用の断片に分ける（「、」「；」「/」区切り、～ や括弧注記を除去） */

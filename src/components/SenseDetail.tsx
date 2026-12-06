@@ -1,15 +1,29 @@
 import type { Sense, Word } from '../db/types';
 import { POS_LABELS } from '../db/types';
 import { ExampleText } from './ExampleText';
+import { SpeakButton } from './SpeakButton';
+import { StarButton } from './StarButton';
 
-/** 解答後に表示する、単語の全語義 */
-export function SenseDetail({ word, senses, currentId }: { word: Word; senses: Sense[]; currentId: string }) {
+/** 単語の全語義（解答後・検索結果の表示に使う） */
+export function SenseDetail({
+  word,
+  senses,
+  currentId,
+  rate = 1,
+}: {
+  word: Word;
+  senses: Sense[];
+  currentId?: string;
+  rate?: number;
+}) {
   return (
     <section className="detail" aria-label="語義の詳細">
       <div className="detail-head">
         <span className="detail-word">{word.headword}</span>
+        <SpeakButton text={word.headword} rate={rate} label={`${word.headword} を読み上げ`} />
         {word.pronunciation && <span className="muted"> {word.pronunciation}</span>}
         <span className="pos-chip">{POS_LABELS[word.pos]}</span>
+        <StarButton wordId={word.id} />
       </div>
       <ol className="sense-list">
         {senses.map((s) => (
@@ -22,6 +36,7 @@ export function SenseDetail({ word, senses, currentId }: { word: Word; senses: S
             {s.exampleEn && (
               <div className="sense-example">
                 <ExampleText text={s.exampleEn} />
+                <SpeakButton text={s.exampleEn} rate={rate} label="例文を読み上げ" />
                 {s.exampleJa && <div className="muted">{s.exampleJa}</div>}
               </div>
             )}
