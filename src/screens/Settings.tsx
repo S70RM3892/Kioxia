@@ -128,8 +128,20 @@ export default function SettingsScreen({
       <dl className="credits">
         <dt>組み込み単語データ</dt>
         <dd>
-          見出し語の選定、日本語の意味・語法・例文・訳は、すべてこのアプリのために書き下ろしたものです。
-          市販の単語集・辞書・公開語彙リストからの転載はありません。頻度順位はおおよその目安です。
+          日本語の意味・語法・例文・訳は、すべてこのアプリのために書き下ろしたものです。
+          市販の単語集・辞書からの転載はありません。頻度順位はおおよその目安です。
+        </dd>
+        <dt>単語のレベル（CEFR）</dt>
+        <dd>
+          The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from
+          http://www.cefr-j.org/download.html（東京外国語大学 投野由紀夫研究室）
+        </dd>
+        <dd>
+          Octanove Vocabulary Profile for C1/C2 levels, version 1.0（Octanove Labs、CC BY-SA 4.0
+          https://creativecommons.org/licenses/by-sa/4.0/）
+        </dd>
+        <dd>
+          各語のレベルは上記の語彙表を参照して付けたものです（どちらにも載っていない熟語などは推定）。語彙表そのものは収録していません。
         </dd>
         <dt>ソフトウェア</dt>
         <dd>React（MIT）、Dexie.js（Apache-2.0）、ts-fsrs（MIT）、Vite・vite-plugin-pwa（MIT）、Workbox（MIT）</dd>

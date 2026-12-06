@@ -72,7 +72,10 @@ export default function Words() {
         {filtered.map((r) => (
           <li key={r.word.id}>
             <button className="word-row" onClick={() => setEditing(r.word.id)}>
-              <span className="word-row-head">{r.word.headword}</span>
+              <span className="word-row-head">
+                {r.word.headword}
+                {r.word.level && <span className="level-chip">{r.word.level}</span>}
+              </span>
               <span className="word-row-meaning">{r.meanings}</span>
             </button>
           </li>
@@ -119,6 +122,7 @@ function WordEditor({ wordId, onDone }: { wordId: string | null; onDone: () => v
           usage: s.usage ?? '',
           exampleEn: s.exampleEn ?? '',
           exampleJa: s.exampleJa ?? '',
+          basic: !!s.basic,
         })),
       );
       setLoaded(true);
@@ -209,6 +213,10 @@ function WordEditor({ wordId, onDone }: { wordId: string | null; onDone: () => v
         return (
           <fieldset key={s.key} className="sense-form">
             <legend>語義 {i + 1}</legend>
+            <label className="toggle small">
+              <input type="checkbox" checked={!!s.basic} onChange={(e) => updateSense(s.key, { basic: e.target.checked })} />
+              <span>基本の語義（出題しない・参考として表示）</span>
+            </label>
             <div className="row gap">
               <label className="field grow">
                 <span>意味（日本語）</span>

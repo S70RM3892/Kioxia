@@ -23,12 +23,14 @@ export function SenseDetail({
         <SpeakButton text={word.headword} rate={rate} label={`${word.headword} を読み上げ`} />
         {word.pronunciation && <span className="muted"> {word.pronunciation}</span>}
         <span className="pos-chip">{POS_LABELS[word.pos]}</span>
+        {word.level && <span className="level-chip">{word.level}</span>}
         <StarButton wordId={word.id} />
       </div>
       <ol className="sense-list">
         {senses.map((s) => (
-          <li key={s.id} className={s.id === currentId ? 'sense current' : 'sense'}>
+          <li key={s.id} className={['sense', s.id === currentId && 'current', s.basic && 'basic'].filter(Boolean).join(' ')}>
             <div className="sense-meaning">
+              {s.basic && <span className="basic-chip">基本</span>}
               {s.pos && s.pos !== word.pos && <span className="pos-chip small">{POS_LABELS[s.pos]}</span>}
               {s.meaning}
             </div>

@@ -5,10 +5,14 @@ import Dexie from 'dexie';
 import { getDb, SYNC_TABLES, type SyncTable } from './db';
 import {
   ALL_MODES,
+  CEFR_LEVELS,
   DEFAULT_SETTINGS,
+  STAGE_LEVELS,
+  type Stage,
   SETTINGS_ID,
   type Card,
   type CardMode,
+  type CefrLevel,
   type PartOfSpeech,
   type QuestionVariant,
   type ReviewLog,
@@ -19,7 +23,7 @@ import {
 import { newId, builtinSenseId, builtinWordId, cardId } from '../lib/ids';
 import { hasMark } from '../lib/example';
 import { applyReview, newCard, outcomeToRating, type RatingOverride } from '../lib/scheduler';
-import { buildQueue, dayStart } from '../lib/session';
+import { buildQueue, dayStart, type CardInfo } from '../lib/session';
 import { countToday, effectiveLogs, type TodayCounts } from '../lib/logs';
 import type { CsvWord } from '../lib/csv';
 import { BUILTIN_DATA_VERSION } from '../data/version';
@@ -49,6 +53,8 @@ export interface SenseDraft {
   usage?: string;
   exampleEn?: string;
   exampleJa?: string;
+  /** 基本の語義（出題しない） */
+  basic?: boolean | 1;
 }
 
 export interface WordDraft {
@@ -61,8 +67,9 @@ export interface WordDraft {
   source?: 'builtin' | 'user';
 }
 
-/** その語義に必要なカードの向き */
-export function modesForSense(sense: Pick<Sense, 'exampleEn'>): CardMode[] {
+/** その語義に必要なカードの向き（基本の語義は出題しないのでカードなし） */
+export function modesForSense(sense: Pick<Sense, 'exampleEn' | 'basic'>): CardMode[] {
+  if (sense.basic) return [];
   return ALL_MODES.filter((m) => m !== 'cloze' || hasMark(sense.exampleEn));
 }
 
@@ -100,6 +107,7 @@ export async function saveWord(
       updatedAt: now,
       deleted: 0,
     };
+    if (existing?.level) word.level = existing.level;
     if (existing?.userEdited || (opts.userEdited && source === 'builtin')) word.userEdited = 1;
     await db.words.put(word);
 
@@ -124,6 +132,7 @@ export async function saveWord(
         updatedAt: now,
         deleted: 0,
       };
+      if (d.basic) sense.basic = 1;
       await db.senses.put(sense);
       for (const mode of modesForSense(sense)) {
         const cid = cardId(id, mode);
@@ -241,6 +250,7 @@ export interface SeedSense extends Omit<SenseDraft, 'id'> {}
 export interface SeedWord {
   headword: string;
   pos: PartOfSpeech;
+  level?: CefrLevel;
   pronunciation?: string;
   rank: number;
   tags?: string[];
@@ -272,6 +282,7 @@ function sameSense(a: Sense, b: Sense): boolean {
     a.usage === b.usage &&
     a.exampleEn === b.exampleEn &&
     a.exampleJa === b.exampleJa &&
+    !!a.basic === !!b.basic &&
     !a.deleted
   );
 }
@@ -282,6 +293,7 @@ function sameWord(a: Word, b: Word): boolean {
     a.pos === b.pos &&
     a.pronunciation === b.pronunciation &&
     a.rank === b.rank &&
+    a.level === b.level &&
     a.tags.join(',') === b.tags.join(',') &&
     !a.deleted
   );
@@ -323,6 +335,7 @@ export async function ensureSeed(seed: SeedFile, now = Date.now()): Promise<{ ad
         rank: w.rank,
         tags: w.tags ?? [],
         source: 'builtin',
+        ...(w.level ? { level: w.level } : {}),
         createdAt: ex?.createdAt ?? now,
         updatedAt: now,
         deleted: 0,
@@ -338,6 +351,7 @@ export async function ensureSeed(seed: SeedFile, now = Date.now()): Promise<{ ad
         const sid = builtinSenseId(id, si);
         senseIds.push(sid);
         seedSenses.push({
+          ...(s.basic ? { basic: 1 as const } : {}),
           id: sid,
           wordId: id,
           order: si,
@@ -462,25 +476,48 @@ export async function loadStudyData(now = Date.now()): Promise<StudyData> {
   };
 }
 
+/** 出題する語義（基本の語義を除く）の中で、1 つ前の語義の id */
+export function prevQuizSenseId(siblings: Sense[], senseId: string): string | null {
+  const quiz = siblings.filter((s) => !s.basic);
+  const idx = quiz.findIndex((s) => s.id === senseId);
+  return idx > 0 ? quiz[idx - 1].id : null;
+}
+
+/** カードの並べ順・解放判定に使う情報 */
+export function cardInfoFor(data: StudyData): (c: Card) => CardInfo {
+  return (c) => {
+    const word = data.words.get(c.wordId);
+    return {
+      rank: word?.rank ?? DEFAULT_USER_RANK,
+      senseOrder: data.senses.get(c.senseId)?.order ?? 0,
+      prevSenseId: prevQuizSenseId(data.sensesByWord.get(c.wordId) ?? [], c.senseId),
+      level: word?.level ? CEFR_LEVELS.indexOf(word.level) : undefined,
+    };
+  };
+}
+
+/** 学習段階に含まれる語か（自分で追加した語はいつも含む） */
+export function stageFilter(data: StudyData, stage: Stage | undefined): ((c: Card) => boolean) | undefined {
+  const levels = STAGE_LEVELS[stage ?? 'all'];
+  if (!levels) return undefined;
+  return (c) => {
+    const level = data.words.get(c.wordId)?.level;
+    return !level || levels.includes(level);
+  };
+}
+
 /** 今日のセッションのキューを作る（期日カード → 新しい語義・新しい出題形式） */
-export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.now()): Card[] {
+export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.now(), allowListen = true): Card[] {
   return buildQueue({
     cards: data.cards,
     firstCorrect: data.firstCorrect,
-    info: (c) => {
-      const sense = data.senses.get(c.senseId);
-      const siblings = data.sensesByWord.get(c.wordId) ?? [];
-      const idx = siblings.findIndex((s) => s.id === c.senseId);
-      return {
-        rank: data.words.get(c.wordId)?.rank ?? DEFAULT_USER_RANK,
-        senseOrder: sense?.order ?? 0,
-        prevSenseId: idx > 0 ? siblings[idx - 1].id : null,
-      };
-    },
+    info: cardInfoFor(data),
     now,
     newRemaining: settings.dailyNewLimit - data.today.newSenses,
     unlockRemaining: (settings.dailyUnlockLimit ?? DEFAULT_SETTINGS.dailyUnlockLimit) - data.today.unlocked,
     introducedWordsToday: data.today.introducedWords,
+    allowListen,
+    inStage: stageFilter(data, settings.stage),
   });
 }
 

@@ -5,9 +5,13 @@
  * 書式:
  *   # コメント
  *   @ 見出し | 品詞 | 頻度順位 | タグ(カンマ区切り・任意) | 発音(任意)
- *   - 品詞(単語と同じなら空) | 意味 | 語法(任意) | 英語例文({{ }} で対象を囲む) | 例文の訳
+ *   - 品詞(単語と同じなら空) | 意味 | 語法(任意) | 英語例文({{ }} で対象を囲む) | 例文の訳 [| basic]
+ *
+ * タグには CEFR レベル（A1〜C2）をちょうど 1 つ含める（Word.level になる）。
+ * 6 列目の basic は「高校 1 年生なら誰でも知っている語義」（still の「まだ」など）。
+ * basic の語義は出題しない（カードを作らない）が、解答後の全語義表示には参考として出す。
  */
-import type { PartOfSpeech } from '../db/types';
+import { CEFR_LEVELS, type CefrLevel, type PartOfSpeech } from '../db/types.ts';
 import { meaningsOverlap } from '../lib/distractors.ts';
 
 export interface DataSense {
@@ -16,11 +20,13 @@ export interface DataSense {
   usage?: string;
   exampleEn: string;
   exampleJa: string;
+  basic?: true;
 }
 
 export interface DataWord {
   headword: string;
   pos: PartOfSpeech;
+  level: CefrLevel;
   rank: number;
   tags?: string[];
   pronunciation?: string;
@@ -56,11 +62,16 @@ export function parseDataFile(file: string, text: string, errors: DataError[]): 
         .map((x) => x.trim());
       if (!POS.includes(pos as PartOfSpeech)) err(`品詞が不正: ${pos}`);
       if (!/^\d+$/.test(rank)) err(`頻度順位が不正: ${rank}`);
+      const allTags = tags ? tags.split(',').map((x) => x.trim()).filter(Boolean) : [];
+      const levels = allTags.filter((x) => (CEFR_LEVELS as string[]).includes(x));
+      if (levels.length !== 1) err(`タグに CEFR レベル（A1〜C2）がちょうど 1 つ必要 (${levels.length} 個)`);
+      const rest = allTags.filter((x) => !(CEFR_LEVELS as string[]).includes(x));
       cur = {
         headword,
         pos: pos as PartOfSpeech,
+        level: (levels[0] ?? 'B1') as CefrLevel,
         rank: Number(rank),
-        tags: tags ? tags.split(',').map((x) => x.trim()).filter(Boolean) : undefined,
+        tags: rest.length ? rest : undefined,
         pronunciation: pron || undefined,
         senses: [],
         file,
@@ -74,16 +85,19 @@ export function parseDataFile(file: string, text: string, errors: DataError[]): 
     if (t.startsWith('-')) {
       if (!cur) return err('見出しより前に語義がある');
       const parts = t.slice(1).split('|').map((x) => x.trim());
-      if (parts.length !== 5) return err(`語義の列数が 5 ではない (${parts.length})`);
-      const [pos, meaning, usage, exampleEn, exampleJa] = parts;
+      if (parts.length !== 5 && parts.length !== 6) return err(`語義の列数が 5（または 6）ではない (${parts.length})`);
+      const [pos, meaning, usage, exampleEn, exampleJa, flag] = parts;
       if (pos && !POS.includes(pos as PartOfSpeech)) err(`品詞が不正: ${pos}`);
-      cur.senses.push({
+      if (parts.length === 6 && flag !== 'basic') err(`6 列目は basic のみ: ${flag}`);
+      const sense: DataSense = {
         pos: pos && pos !== cur.pos ? (pos as PartOfSpeech) : undefined,
         meaning,
         usage: usage || undefined,
         exampleEn,
         exampleJa,
-      });
+      };
+      if (flag === 'basic') sense.basic = true;
+      cur.senses.push(sense);
       cur.senseLines.push(line);
       return;
     }
@@ -262,13 +276,14 @@ export function validateWords(words: ParsedWord[]): DataError[] {
 
 export function toSeedWords(words: ParsedWord[]): DataWord[] {
   return words.map(({ file: _f, line: _l, senseLines: _s, ...w }) => {
-    const out: DataWord = { headword: w.headword, pos: w.pos, rank: w.rank, senses: w.senses };
+    const out: DataWord = { headword: w.headword, pos: w.pos, level: w.level, rank: w.rank, senses: w.senses };
     if (w.tags?.length) out.tags = w.tags;
     if (w.pronunciation) out.pronunciation = w.pronunciation;
     out.senses = w.senses.map((s) => {
       const o: DataSense = { meaning: s.meaning, exampleEn: s.exampleEn, exampleJa: s.exampleJa };
       if (s.pos) o.pos = s.pos;
       if (s.usage) o.usage = s.usage;
+      if (s.basic) o.basic = true;
       return o;
     });
     return out;

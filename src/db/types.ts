@@ -31,6 +31,26 @@ export const POS_LABELS: Record<PartOfSpeech, string> = {
 
 export const ALL_POS = Object.keys(POS_LABELS) as PartOfSpeech[];
 
+/** CEFR レベル（CEFR-J Vocabulary Profile 1.5 / Octanove C1・C2 に基づく。リストにない語は推定） */
+export type CefrLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
+export const CEFR_LEVELS: CefrLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+
+/** 学習段階（ホームで選ぶ新しい語の範囲） */
+export type Stage = 'all' | 'kyotsu' | 'niji' | 'sainankan';
+export const STAGE_LABELS: Record<Stage, string> = {
+  all: 'すべて',
+  kyotsu: '共テ',
+  niji: '二次・難関',
+  sainankan: '最難関',
+};
+/** その段階に含まれるレベル */
+export const STAGE_LEVELS: Record<Stage, CefrLevel[] | null> = {
+  all: null,
+  kyotsu: ['A1', 'A2', 'B1'],
+  niji: ['B2'],
+  sainankan: ['C1', 'C2'],
+};
+
 /** 論理削除フラグ。IndexedDB は boolean を索引できないので 0/1 で持つ（v2 から）。 */
 export type Tombstone = 0 | 1;
 
@@ -48,6 +68,8 @@ export interface Word extends SyncFields {
   pronunciation?: string;
   /** 頻度順位（小さいほど高頻度）。誤答選択肢の近さ判定に使う。 */
   rank: number;
+  /** CEFR レベル（組み込み語のみ。自分で追加した語は無し） */
+  level?: CefrLevel;
   tags: string[];
   source: 'builtin' | 'user';
   /** 組み込み語をユーザーが編集したら 1。組み込みデータ更新時に上書きしない。 */
@@ -68,6 +90,8 @@ export interface Sense extends SyncFields {
   /** 英語例文。対象語は {{ }} で囲む（例: "She {{addressed}} the audience."） */
   exampleEn?: string;
   exampleJa?: string;
+  /** 基本の語義（高校 1 年生なら誰でも知っている）。出題せず、全語義表示で参考として出す */
+  basic?: 1;
 }
 
 export type CardMode = 'en2ja' | 'ja2en' | 'cloze' | 'listen';
@@ -174,6 +198,8 @@ export interface Settings extends SyncFields {
   autoAdvanceMs: number;
   /** 夜の区切り（"23:00" など、空なら無効）。過ぎたら新しいカードを勧めない */
   nightCutoff: string;
+  /** 新しい語を出す範囲 */
+  stage: Stage;
 }
 
 export const SETTINGS_ID = 'settings';
@@ -190,6 +216,7 @@ export const DEFAULT_SETTINGS: Omit<Settings, 'updatedAt'> = {
   speechRate: 0.9,
   autoAdvanceMs: 900,
   nightCutoff: '',
+  stage: 'all',
 };
 
 /** スター（ブックマーク）。id は単語 id。外すと deleted=1。 */

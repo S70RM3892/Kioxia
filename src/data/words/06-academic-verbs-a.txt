@@ -2,207 +2,207 @@
 # 近い意味の語どうしは、意味の文字列に共通の語句（例: 「促進する」）を入れておく。
 # 共通の語句があると、互いの誤答選択肢に使われなくなる（正解が 2 つになるのを防ぐ）。
 
-@ accomplish | verb | 3600
+@ accomplish | verb | 3600 | B1
 - | ～を成し遂げる、達成する | | She {{accomplished}} her goal of running a full marathon. | 彼女はフルマラソンを走るという目標を成し遂げた。
 
-@ adapt | verb | 2900
+@ adapt | verb | 2900 | B1
 - | 適応する、～を（目的に合わせて）変える | adapt to A / adapt A for B | Children usually {{adapt}} to a new school faster than adults expect. | 子どもはたいてい大人が思うより早く新しい学校に慣れる。
 
-@ adopt | verb | 2700 | 多義語
+@ adopt | verb | 2700 | 多義語,B1
 - | 〈方針・方法など〉を採用する | | The school {{adopted}} a new method of teaching English. | その学校は新しい英語の教授法を採用した。
 - | ～を養子にする | | The couple {{adopted}} a baby girl from an orphanage. | その夫婦は孤児院から女の子の赤ちゃんを養子に迎えた。
 
-@ advocate | verb | 4600
+@ advocate | verb | 4600 | C1
 - | ～を（公に）支持する、提唱する | | Many doctors {{advocate}} a diet low in salt. | 多くの医師が塩分の少ない食事を推奨している。
 
-@ allocate | verb | 5200
+@ allocate | verb | 5200 | C1
 - | 〈資金・時間など〉を割り当てる、配分する | allocate A to B | The city {{allocated}} more money to public libraries. | 市は公立図書館により多くの予算を割り当てた。
 
-@ analyze | verb | 2800
+@ analyze | verb | 2800 | B1
 - | ～を分析する | | Scientists {{analyzed}} the water samples from the river. | 科学者たちは川から採った水のサンプルを分析した。
 
-@ anticipate | verb | 4200
+@ anticipate | verb | 4200 | B2
 - | ～を予期する、予想する | | Nobody {{anticipated}} that the meeting would last so long. | 会議がそれほど長く続くとは誰も予想していなかった。
 
-@ approve | verb | 2600
+@ approve | verb | 2600 | B1
 - | ～を承認する、（approve of で）～に賛成する | approve of A | My parents didn't {{approve}} of my plan to travel alone. | 両親は私が一人旅をする計画に賛成しなかった。
 
-@ assess | verb | 3800
+@ assess | verb | 3800 | B2
 - | ～を評価する、査定する | | It is hard to {{assess}} the true value of the old painting. | その古い絵の本当の価値を評価するのは難しい。
 
-@ attain | verb | 4900
+@ attain | verb | 4900 | B1
 - | 〈目標・地位など〉を達成する、～に到達する | | Few climbers {{attain}} the summit without oxygen. | 酸素なしで山頂に到達する登山者はほとんどいない。
 
-@ attribute | verb | 4100
+@ attribute | verb | 4100 | B2
 - | （attribute A to B で）A を B のせいにする、A を B に帰する | attribute A to B | He {{attributes}} his good health to daily walks. | 彼は自分が健康なのは毎日の散歩のおかげだと考えている。
 
-@ cease | verb | 4300
+@ cease | verb | 4300 | B2
 - | ～をやめる、終わる | cease to do / cease doing | The factory {{ceased}} production last year. | その工場は昨年生産をやめた。
 
-@ cite | verb | 4300
+@ cite | verb | 4300 | C1
 - | ～を引用する、（例・理由として）挙げる | | The author {{cites}} several studies to support her claim. | 著者は自分の主張を裏付けるためにいくつかの研究を引用している。
 
-@ coincide | verb | 5300
+@ coincide | verb | 5300 | B2
 - | 同時に起こる、一致する | coincide with A | The festival {{coincided}} with the first day of spring. | その祭りは春の初日と重なった。
 
-@ collapse | verb | 3200
+@ collapse | verb | 3200 | B2
 - | 崩壊する、倒れる | | The old bridge {{collapsed}} during the earthquake. | 古い橋は地震で崩れ落ちた。
 
-@ compensate | verb | 4800
+@ compensate | verb | 4800 | B2
 - | （compensate for で）～を埋め合わせる、補う、～を補償する | compensate for A | Hard work can {{compensate}} for a lack of talent. | 努力は才能の不足を補うことができる。
 
-@ comprise | verb | 5000
+@ comprise | verb | 5000 | C1
 - | ～から成る、～を構成する | be comprised of A | The committee {{comprises}} ten members from different fields. | その委員会はさまざまな分野の 10 人の委員から成る。
 
-@ conceive | verb | 4800 | 多義語
+@ conceive | verb | 4800 | 多義語,B2
 - | 〈考え・計画など〉を思いつく、考え出す | conceive of A | The idea for the novel was {{conceived}} during a long train journey. | その小説の着想は長い列車の旅の間に生まれた。
 - | ～を想像する、心に描く | conceive of A as B | It is hard to {{conceive}} of a world without electricity. | 電気のない世界を想像するのは難しい。
 
-@ confine | verb | 4700
+@ confine | verb | 4700 | B2
 - | ～を（狭い範囲に）限定する、閉じ込める | be confined to A | Please {{confine}} your comments to the topic of today's meeting. | 意見は今日の会議の議題に限ってください。
 
-@ confirm | verb | 2700
+@ confirm | verb | 2700 | B1
 - | ～を確認する、裏付ける | | The test results {{confirmed}} the doctor's suspicion. | 検査結果は医師の疑いを裏付けた。
 
-@ conform | verb | 5100
+@ conform | verb | 5100 | C1
 - | （conform to で）〈規則・慣習など〉に従う、合わせる | conform to A | Students are expected to {{conform}} to the school rules. | 生徒は校則に従うことが求められている。
 
-@ consult | verb | 3200
+@ consult | verb | 3200 | B2
 - | 〈専門家〉に相談する、〈辞書など〉を調べる | | You should {{consult}} a doctor if the pain continues. | 痛みが続くなら医者に診てもらうべきだ。
 
-@ consume | verb | 2600
+@ consume | verb | 2600 | B1
 - | ～を消費する、食べる、飲む | | Large cars {{consume}} a lot of fuel. | 大型車は多くの燃料を消費する。
 
-@ contradict | verb | 4900
+@ contradict | verb | 4900 | B2
 - | ～と矛盾する、～に反論する | | His actions {{contradict}} what he says in public. | 彼の行動は彼が人前で言っていることと矛盾している。
 
-@ convert | verb | 3300
+@ convert | verb | 3300 | B2
 - | ～を（別の形・用途に）変える、転換する | convert A into B | The old warehouse was {{converted}} into a café. | 古い倉庫はカフェに改装された。
 
-@ convey | verb | 3600
+@ convey | verb | 3600 | B1
 - | 〈意味・感情など〉を伝える、〈物〉を運ぶ | | Music can {{convey}} feelings that words cannot. | 音楽は言葉では伝えられない感情を伝えることができる。
 
-@ cooperate | verb | 3700
+@ cooperate | verb | 3700 | B2
 - | 協力する | cooperate with A | The two countries {{cooperated}} to fight the disease. | 両国はその病気と闘うために協力した。
 
-@ correspond | verb | 4000 | 多義語
+@ correspond | verb | 4000 | 多義語,B2
 - | （correspond to / with で）～に一致する、相当する | correspond to A | The Japanese word does not exactly {{correspond}} to any English word. | その日本語の単語はどの英単語ともぴったりとは対応しない。
 - | （correspond with で）～と文通する | correspond with A | I have {{corresponded}} with a pen pal in Canada for five years. | 私は 5 年間カナダのペンフレンドと文通している。
 
-@ decline | verb | 2300 | 多義語
+@ decline | verb | 2300 | 多義語,B2
 - | 減少する、衰える | | The number of farmers has {{declined}} sharply. | 農業従事者の数は急激に減少した。
 - | 〈申し出・招待など〉を（丁寧に）断る | | She politely {{declined}} the invitation to the party. | 彼女はパーティーへの招待を丁重に断った。
 
-@ deduce | verb | 5600
+@ deduce | verb | 5600 | B2
 - | ～を推論する、演繹する | deduce A from B | From the footprints, the detective {{deduced}} that the thief was tall. | 足跡から、探偵は泥棒が背の高い人物だと推論した。
 
-@ define | verb | 2400
+@ define | verb | 2400 | B1
 - | ～を定義する、明確にする | define A as B | The dictionary {{defines}} "home" as the place where one lives. | その辞書は「家」を人が住む場所と定義している。
 
-@ demonstrate | verb | 2700 | 多義語
+@ demonstrate | verb | 2700 | 多義語,B1
 - | ～を論証する、（実例で）示す | demonstrate that ... | The experiment {{demonstrated}} that plants need light to grow. | その実験は植物が育つには光が必要だということを示した。
 - | デモをする、抗議運動をする | demonstrate against A | Thousands of people {{demonstrated}} against the war. | 何千人もの人々が戦争に反対するデモを行った。
 
-@ deny | verb | 1900 | 多義語
+@ deny | verb | 1900 | 多義語,B1
 - | ～を否定する | deny doing / deny that ... | He {{denied}} taking the money. | 彼はそのお金を取ったことを否定した。
 - | 〈人〉に～を与えない、拒む | deny A B | No child should be {{denied}} an education. | どの子どもも教育を受ける機会を奪われてはならない。
 
-@ derive | verb | 3500
+@ derive | verb | 3500 | B1
 - | （derive from で）～に由来する、（derive A from B で）B から A を得る | derive from A | Many English words {{derive}} from Latin. | 多くの英単語はラテン語に由来する。
 
-@ detect | verb | 3400
+@ detect | verb | 3400 | B2
 - | ～を検出する、見つける、～に気づく | | The test can {{detect}} the disease at an early stage. | その検査でその病気を初期の段階で見つけることができる。
 
-@ deteriorate | verb | 5600
+@ deteriorate | verb | 5600 | C1
 - | 悪化する、劣化する | | His health {{deteriorated}} rapidly over the winter. | 冬の間に彼の健康状態は急速に悪化した。
 
-@ diminish | verb | 4600
+@ diminish | verb | 4600 | C2
 - | 減少する、～を減らす、弱める | | The pain gradually {{diminished}} after I took the medicine. | 薬を飲むと痛みはしだいに和らいだ。
 
-@ discard | verb | 5400
+@ discard | verb | 5400 | C1
 - | 〈不要な物〉を捨てる、処分する | | Don't {{discard}} the receipt until you have checked the goods. | 品物を確認するまではレシートを捨てないでください。
 
-@ disclose | verb | 5200
+@ disclose | verb | 5200 | C1
 - | ～を公表する、明らかにする | | The company refused to {{disclose}} the details of the contract. | その会社は契約の詳細を公表することを拒んだ。
 
-@ dispose | verb | 5300
+@ dispose | verb | 5300 | C1
 - | （dispose of で）～を処分する、片付ける | dispose of A | How should we {{dispose}} of used batteries? | 使用済みの電池はどのように処分すればよいですか。
 
-@ distort | verb | 5200
+@ distort | verb | 5200 | C1
 - | 〈事実・形など〉をゆがめる、歪曲する | | The newspaper {{distorted}} the facts to make the story more exciting. | その新聞は記事を面白くするために事実をゆがめた。
 
-@ dominate | verb | 3300
+@ dominate | verb | 3300 | B2
 - | ～を支配する、～で優位を占める | | A few large companies {{dominate}} the market. | いくつかの大企業がその市場を支配している。
 
-@ eliminate | verb | 3300
+@ eliminate | verb | 3300 | B1
 - | ～を取り除く、排除する | | The new system will {{eliminate}} the need for paper forms. | 新しい仕組みによって紙の書類は不要になるだろう。
 
-@ embrace | verb | 4000 | 多義語
+@ embrace | verb | 4000 | 多義語,B2
 - | 〈考え・変化など〉を受け入れる | | The town {{embraced}} the idea of becoming car-free on Sundays. | その町は日曜日に車を締め出すという考えを受け入れた。
 - | ～を抱きしめる | | The mother {{embraced}} her son at the airport. | 母親は空港で息子を抱きしめた。
 
-@ emerge | verb | 2900
+@ emerge | verb | 2900 | B1
 - | 現れる、出てくる、〈事実が〉明らかになる | | A new problem {{emerged}} during the discussion. | 議論の中で新たな問題が浮かび上がった。
 
-@ enable | verb | 2400
+@ enable | verb | 2400 | B1
 - | （enable A to do で）A が～できるようにする | enable A to do | The scholarship {{enabled}} her to study abroad. | その奨学金のおかげで彼女は留学できた。
 
-@ encounter | verb | 3400
+@ encounter | verb | 3400 | B2
 - | 〈困難など〉に直面する、～に（偶然）出会う | | We {{encountered}} heavy traffic on the way to the airport. | 空港へ行く途中でひどい渋滞にあった。
 
-@ endure | verb | 4400
+@ endure | verb | 4400 | B1
 - | ～に耐える、持ちこたえる | | The early settlers had to {{endure}} long, harsh winters. | 初期の入植者たちは長く厳しい冬に耐えなければならなかった。
 
-@ enhance | verb | 3700
+@ enhance | verb | 3700 | B2
 - | 〈価値・能力など〉を高める、向上させる | | Good lighting can {{enhance}} the beauty of a room. | よい照明は部屋の美しさを引き立てる。
 
-@ ensure | verb | 2500
+@ ensure | verb | 2500 | B1
 - | ～を確実にする、保証する | ensure that ... | Please {{ensure}} that all the windows are locked before you leave. | 帰る前にすべての窓に鍵がかかっていることを確かめてください。
 
-@ establish | verb | 1800
+@ establish | verb | 1800 | A2
 - | ～を設立する、確立する | | The university was {{established}} in 1897. | その大学は 1897 年に設立された。
 
-@ estimate | verb | 2500
+@ estimate | verb | 2500 | B1
 - | ～を見積もる、推定する | | Experts {{estimate}} that the repairs will cost ten million yen. | 専門家は修理に 1000 万円かかると見積もっている。
 
-@ evaluate | verb | 3300
+@ evaluate | verb | 3300 | B2
 - | ～を評価する | | Teachers {{evaluate}} students on both tests and class work. | 教師は試験と授業中の取り組みの両方で生徒を評価する。
 
-@ evolve | verb | 3300
+@ evolve | verb | 3300 | B2
 - | 進化する、徐々に発展する | | Birds are believed to have {{evolved}} from small dinosaurs. | 鳥は小型の恐竜から進化したと考えられている。
 
-@ exaggerate | verb | 4500
+@ exaggerate | verb | 4500 | B2
 - | ～を誇張する、大げさに言う | | He tends to {{exaggerate}} the dangers of his job. | 彼は自分の仕事の危険を大げさに言いがちだ。
 
-@ exceed | verb | 3700
+@ exceed | verb | 3700 | B2
 - | ～を超える、上回る | | The cost of the project {{exceeded}} our budget. | その事業の費用は予算を超えた。
 
-@ exclude | verb | 3600
+@ exclude | verb | 3600 | B2
 - | ～を除外する、締め出す | exclude A from B | Children under twelve are {{excluded}} from the competition. | 12 歳未満の子どもはその競技会に参加できない。
 
-@ exhibit | verb | 3800 | 多義語
+@ exhibit | verb | 3800 | 多義語,B2
 - | ～を展示する | | Her paintings were {{exhibited}} at a gallery in Kyoto. | 彼女の絵は京都のギャラリーで展示された。
 - | 〈性質・兆候など〉を示す、表す | | The patient {{exhibited}} no signs of fever. | その患者には熱の兆候が見られなかった。
 
-@ expand | verb | 2400
+@ expand | verb | 2400 | B1
 - | 拡大する、～を広げる | | The company plans to {{expand}} its business into Asia. | その会社はアジアに事業を拡大する計画だ。
 
-@ exploit | verb | 4300 | 多義語
+@ exploit | verb | 4300 | 多義語,B2
 - | 〈資源・機会など〉を（十分に）利用する、開発する | | The country has not yet {{exploited}} its natural resources. | その国はまだ天然資源を開発していない。
 - | 〈人〉を搾取する、食い物にする | | The workers were {{exploited}} and paid very little. | 労働者たちは搾取され、ごくわずかな賃金しかもらえなかった。
 
-@ expose | verb | 2900 | 多義語
+@ expose | verb | 2900 | 多義語,B1
 - | 〈危険・日光など〉に～をさらす | expose A to B | Don't {{expose}} the film to direct sunlight. | フィルムを直射日光にさらさないでください。
 - | 〈悪事など〉を暴露する、暴く | | The reporter {{exposed}} the politician's lies. | その記者は政治家のうそを暴いた。
 
-@ facilitate | verb | 4800
+@ facilitate | verb | 4800 | B2
 - | ～を容易にする、促進する | | The new road will {{facilitate}} trade between the two cities. | 新しい道路は 2 つの都市間の取引を促進するだろう。
 
-@ flourish | verb | 4700
+@ flourish | verb | 4700 | C1
 - | 栄える、繁栄する、〈植物が〉よく育つ | | Trade {{flourished}} in the port city during the 16th century. | 16 世紀にはその港町で交易が栄えた。
 
-@ foster | verb | 4600
+@ foster | verb | 4600 | C1
 - | ～を育成する、促進する | | The program aims to {{foster}} creativity in young children. | その計画は幼い子どもの創造性を育むことを目指している。
 
-@ generate | verb | 2500
+@ generate | verb | 2500 | B1
 - | ～を生み出す、発生させる | | Wind turbines {{generate}} electricity without burning fuel. | 風力発電機は燃料を燃やさずに電気を生み出す。

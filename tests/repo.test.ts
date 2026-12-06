@@ -19,6 +19,7 @@ import {
   type SeedFile,
 } from '../src/db/repo';
 import { parseWordCsv } from '../src/lib/csv';
+import { DEFAULT_SETTINGS } from '../src/db/types';
 import { builtinSenseId, builtinWordId, cardId } from '../src/lib/ids';
 import { effectiveLogs } from '../src/lib/logs';
 import seedV1 from './fixtures/seed-v1.json';
@@ -99,6 +100,73 @@ describe('seed', () => {
     expect((await getDb().senses.get(builtinSenseId(subject, 0)))?.meaning).toBe('自分で書いた意味');
     // もう一度走らせても何もしない
     expect(await ensureSeed(v2)).toEqual({ added: 0, updated: 0 });
+  });
+});
+
+describe('basic senses and stages', () => {
+  const W = (senses: { meaning: string; basic?: boolean }[], level: 'A1' | 'A2' | 'B2' | 'C1' = 'A2', headword = 'still') => ({
+    headword,
+    pos: 'adverb' as const,
+    level,
+    rank: 100,
+    senses: senses.map((s) => ({ ...s, exampleEn: `x {{${headword}}} y`, exampleJa: '訳' })),
+  });
+
+  it('existing cards of a sense that becomes basic are tombstoned on update; progress elsewhere is kept', async () => {
+    const v1: SeedFile = { version: 1, words: [W([{ meaning: 'まだ' }, { meaning: 'さらに' }])] };
+    await ensureSeed(v1, 1000);
+    const wid = builtinWordId('still');
+    const s0 = builtinSenseId(wid, 0);
+    const s1 = builtinSenseId(wid, 1);
+    const c0 = (await getDb().cards.get(cardId(s0, 'en2ja')))!;
+    await recordReview({ card: c0, correct: true, chosen: 'まだ', responseMs: 900, desiredRetention: 0.9, now: 2000 });
+    const v2: SeedFile = { version: 2, words: [W([{ meaning: 'まだ', basic: true }, { meaning: 'さらに' }])] };
+    await ensureSeed(v2, 3000);
+    const cards = await getDb().cards.where('wordId').equals(wid).toArray();
+    expect(cards.filter((c) => c.senseId === s0).every((c) => c.deleted === 1)).toBe(true);
+    expect(cards.filter((c) => c.senseId === s1 && !c.deleted).map((c) => c.mode).sort()).toEqual([
+      'cloze',
+      'en2ja',
+      'ja2en',
+      'listen',
+    ]);
+    // 記録（ログ）は消えない、語義は参考として残る
+    expect(await getDb().reviewLogs.count()).toBe(1);
+    expect((await getDb().senses.get(s0))!.basic).toBe(1);
+    // 基本の語義を飛ばして、次の語義が出せる（「前の語義に正解」の条件は出題する語義だけで見る）
+    const later = 2 * DAY;
+    const data = await loadStudyData(later);
+    const q = buildTodayQueue(data, await getSettings(), later);
+    expect(q.map((c) => c.id)).toContain(cardId(s1, 'en2ja'));
+  });
+
+  it('a word whose every sense is basic is never quizzed', async () => {
+    await ensureSeed({ version: 1, words: [W([{ meaning: 'テーブル', basic: true }], 'A1', 'table')] }, 1000);
+    expect(await getDb().cards.count()).toBe(0);
+    const data = await loadStudyData(2000);
+    expect(buildTodayQueue(data, await getSettings(), 2000)).toHaveLength(0);
+    expect(data.words.size).toBe(1); // 単語一覧・検索には残る
+  });
+
+  it('stage filter limits new words by level; order is level then rank', async () => {
+    await ensureSeed(
+      {
+        version: 1,
+        words: [
+          { ...W([{ meaning: '奇妙な' }], 'C1', 'odd'), rank: 10 },
+          { ...W([{ meaning: '維持する' }], 'B2', 'maintain'), rank: 900 },
+          { ...W([{ meaning: '保つ' }], 'A2', 'keep'), rank: 5000 },
+        ],
+      },
+      1000,
+    );
+    const data = await loadStudyData(2000);
+    const heads = (stage: 'all' | 'kyotsu' | 'niji' | 'sainankan') =>
+      buildTodayQueue(data, { ...DEFAULT_SETTINGS, updatedAt: 0, stage }, 2000).map((c) => data.words.get(c.wordId)!.headword);
+    expect(heads('all')).toEqual(['keep', 'maintain', 'odd']);
+    expect(heads('kyotsu')).toEqual(['keep']);
+    expect(heads('niji')).toEqual(['maintain']);
+    expect(heads('sainankan')).toEqual(['odd']);
   });
 });
 

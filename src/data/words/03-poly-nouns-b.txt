@@ -1,166 +1,166 @@
 # 多義語（名詞・形容詞・副詞 その 2）
 
-@ sense | noun | 800 | 多義語
+@ sense | noun | 800 | 多義語,A2
 - | 感覚、～の感覚 | a sense of humor / direction | She has a great {{sense}} of humor. | 彼女はユーモアのセンスがとてもある。
 - | 意味 | in a sense | In a {{sense}}, every mistake is a chance to learn. | ある意味では、どんな間違いも学ぶ機会だ。
 - | 分別、良識 | common sense / have the sense to do | He had the {{sense}} to stay inside during the storm. | 彼は嵐の間、賢明にも屋内にとどまった。
 
-@ view | noun | 700 | 多義語
-- | 眺め、景色 | | The room has a beautiful {{view}} of Mt. Fuji. | その部屋からは富士山の美しい眺めが見える。
+@ view | noun | 700 | 多義語,A2
+- | 眺め、景色 | | The room has a beautiful {{view}} of Mt. Fuji. | その部屋からは富士山の美しい眺めが見える。 | basic
 - | 見解、意見 | in my view / a point of view | In my {{view}}, the plan costs too much. | 私の考えでは、その計画は費用がかかりすぎる。
 - verb | ～を（…と）みなす、とらえる | view A as B | Many people {{view}} failure as a step toward success. | 多くの人は失敗を成功への一歩とみなしている。
 
-@ regard | verb | 1400 | 多義語
+@ regard | verb | 1400 | 多義語,B1
 - | （regard A as B で）A を B とみなす、考える | regard A as B | She is {{regarded}} as one of the best pianists in Japan. | 彼女は日本で最高のピアニストの一人と考えられている。
 - noun | 点、事柄 | in this regard / with regard to A | In this {{regard}}, the two plans are quite similar. | この点では、2 つの計画はかなり似ている。
 - noun | 敬意、配慮 | have (high) regard for A / without regard to A | He acted without {{regard}} for the feelings of others. | 彼は他人の気持ちに配慮せずに行動した。
 
-@ letter | noun | 700 | 多義語
-- | 手紙 | | I wrote a {{letter}} of thanks to my host family. | ホストファミリーにお礼の手紙を書いた。
-- | 文字 | | The English alphabet has twenty-six {{letters}}. | 英語のアルファベットには 26 文字ある。
+@ letter | noun | 700 | 多義語,A1
+- | 手紙 | | I wrote a {{letter}} of thanks to my host family. | ホストファミリーにお礼の手紙を書いた。 | basic
+- | 文字 | | The English alphabet has twenty-six {{letters}}. | 英語のアルファベットには 26 文字ある。 | basic
 
-@ race | noun | 1300 | 多義語
-- | 競走、競争 | | She came second in the 100-meter {{race}}. | 彼女は 100 メートル競走で 2 位になった。
+@ race | noun | 1300 | 多義語,B1
+- | 競走、競争 | | She came second in the 100-meter {{race}}. | 彼女は 100 メートル競走で 2 位になった。 | basic
 - | 人種、民族 | | The law forbids discrimination on the basis of {{race}}. | その法律は人種に基づく差別を禁じている。
 
-@ mind | noun | 600 | 多義語
-- | 心、精神、頭脳 | | Reading is to the {{mind}} what exercise is to the body. | 読書と精神の関係は運動と身体の関係に等しい。
+@ mind | noun | 600 | 多義語,A1
+- | 心、精神、頭脳 | | Reading is to the {{mind}} what exercise is to the body. | 読書と精神の関係は運動と身体の関係に等しい。 | basic
 - verb | ～を嫌だと思う、気にする | Would you mind doing ...? | Would you {{mind}} opening the window? | 窓を開けていただけませんか。
 - verb | ～に気をつける | | {{Mind}} the step when you get off the train. | 電車を降りるときは段差に気をつけてください。
 
-@ cell | noun | 1600 | 多義語
+@ cell | noun | 1600 | 多義語,B1
 - | 細胞 | | Red blood {{cells}} carry oxygen around the body. | 赤血球は酸素を体中に運ぶ。
 - | （刑務所の）独房、小部屋 | | The prisoner spent ten years in a small {{cell}}. | その囚人は狭い独房で 10 年を過ごした。
 
-@ current | adjective | 1200 | 多義語
+@ current | adjective | 1200 | 多義語,B1
 - | 現在の、最新の | | The {{current}} president took office last year. | 現在の大統領は昨年就任した。
 - noun | （水・空気の）流れ、海流 | | The {{current}} was too strong for us to swim across the river. | 流れが強すぎて私たちは川を泳いで渡れなかった。
 - noun | 電流 | | An electric {{current}} flows through the wire. | 電線には電流が流れている。
 
-@ feature | noun | 1200 | 多義語
+@ feature | noun | 1200 | 多義語,A2
 - | 特徴、特色 | | The most striking {{feature}} of the building is its glass roof. | その建物の最も目立つ特徴はガラスの屋根だ。
 - verb | ～を呼び物にする、大きく取り上げる | | This month's magazine {{features}} an interview with the author. | 今月号の雑誌はその作家へのインタビューを特集している。
 - | （複数形で）顔立ち | | She has her mother's delicate {{features}}. | 彼女は母親譲りの繊細な顔立ちをしている。
 
-@ nature | noun | 600 | 多義語
-- | 自然 | | We should protect {{nature}} for future generations. | 私たちは将来の世代のために自然を守るべきだ。
+@ nature | noun | 600 | 多義語,A2
+- | 自然 | | We should protect {{nature}} for future generations. | 私たちは将来の世代のために自然を守るべきだ。 | basic
 - | 性質、本質 | by nature / the nature of A | It is human {{nature}} to want to be liked by others. | 他人から好かれたいと思うのは人間の性(さが)だ。
 
-@ sign | noun | 800 | 多義語
+@ sign | noun | 800 | 多義語,A1
 - | 兆候、しるし | a sign of A | Dark clouds are a {{sign}} of rain. | 黒い雲は雨の兆しだ。
 - | 標識、看板、記号 | | The {{sign}} said "No Parking." | 標識には「駐車禁止」と書いてあった。
 - verb | ～に署名する | | Please {{sign}} your name at the bottom of the form. | 用紙の一番下に署名してください。
 
-@ volume | noun | 1900 | 多義語
+@ volume | noun | 1900 | 多義語,B1
 - | 量、体積 | the volume of A | The {{volume}} of traffic has doubled in ten years. | 交通量は 10 年で倍になった。
 - | （本の）巻、冊 | | The dictionary comes in three {{volumes}}. | その辞書は 3 巻からなる。
-- | 音量 | | Could you turn down the {{volume}} of the TV? | テレビの音量を下げてくれませんか。
+- | 音量 | | Could you turn down the {{volume}} of the TV? | テレビの音量を下げてくれませんか。 | basic
 
-@ will | noun | 1100 | 多義語
+@ will | noun | 1100 | 多義語,B2
 - | 意志 | against one's will | He was forced to sign the paper against his {{will}}. | 彼は意に反してその書類に署名させられた。
 - | 遺言、遺言書 | | She left all her money to a hospital in her {{will}}. | 彼女は遺言で全財産を病院に残した。
 
-@ bank | noun | 800 | 多義語
-- | 銀行 | | I need to go to the {{bank}} to pay the bill. | 料金を払いに銀行へ行かなければならない。
+@ bank | noun | 800 | 多義語,A1
+- | 銀行 | | I need to go to the {{bank}} to pay the bill. | 料金を払いに銀行へ行かなければならない。 | basic
 - | 土手、岸 | the bank of a river | We had lunch on the {{bank}} of the Kamo River. | 私たちは鴨川の土手で昼食をとった。
 
-@ board | noun | 1100 | 多義語
-- | 板、掲示板 | | The schedule is posted on the {{board}} by the entrance. | 予定表は入り口のそばの掲示板に貼ってある。
+@ board | noun | 1100 | 多義語,A1
+- | 板、掲示板 | | The schedule is posted on the {{board}} by the entrance. | 予定表は入り口のそばの掲示板に貼ってある。 | basic
 - | 委員会、役員会 | the board of directors | The {{board}} voted to build a new factory. | 役員会は新工場の建設を決議した。
 - verb | 〈乗り物〉に乗り込む | | Passengers may now {{board}} the plane. | ただいまより飛行機にご搭乗いただけます。
 
-@ pupil | noun | 3000 | 多義語
+@ pupil | noun | 3000 | 多義語,B1
 - | 生徒、教え子 | | The school has about four hundred {{pupils}}. | その学校には約 400 人の生徒がいる。
 - | 瞳、瞳孔 | | In the dark, your {{pupils}} become larger to let in more light. | 暗い所では、より多くの光を取り入れるために瞳孔が大きくなる。
 
-@ spring | noun | 800 | 多義語
-- | 春 | | Cherry trees bloom in early {{spring}} in Kyushu. | 九州では桜は早春に咲く。
+@ spring | noun | 800 | 多義語,A1
+- | 春 | | Cherry trees bloom in early {{spring}} in Kyushu. | 九州では桜は早春に咲く。 | basic
 - | 泉、温泉 | hot spring | There are many hot {{springs}} in this area. | この地域には温泉がたくさんある。
 - | ばね | | The old bed had a broken {{spring}}. | その古いベッドはばねが壊れていた。
 
-@ light | noun | 500 | 多義語
-- | 光、明かり | | The plants grew toward the {{light}}. | 植物は光の方へ伸びた。
-- adjective | 軽い | | This bag is {{light}} enough for a child to carry. | このかばんは子どもでも運べるくらい軽い。
+@ light | noun | 500 | 多義語,A1
+- | 光、明かり | | The plants grew toward the {{light}}. | 植物は光の方へ伸びた。 | basic
+- adjective | 軽い | | This bag is {{light}} enough for a child to carry. | このかばんは子どもでも運べるくらい軽い。 | basic
 - verb | ～に火をつける | | We {{lit}} a fire to keep warm. | 私たちは暖をとるために火をおこした。
 
-@ very | adverb | 200 | 多義語
-- | とても、非常に | | The test was {{very}} difficult. | テストはとても難しかった。
+@ very | adverb | 200 | 多義語,A1
+- | とても、非常に | | The test was {{very}} difficult. | テストはとても難しかった。 | basic
 - adjective | （the very で）まさにその、～そのもの | the very A | That's the {{very}} book I was looking for! | それこそまさに私が探していた本だ！
 - adjective | （the very で）～さえ、～だけでも | | The {{very}} thought of speaking in public makes me nervous. | 人前で話すと考えただけで緊張する。
 
-@ given | adjective | 2000 | 多義語
+@ given | adjective | 2000 | 多義語,A2
 - preposition | ～を考慮すると、～を仮定すると | given A / given that ... | {{Given}} his age, he is a remarkably fast runner. | 年齢を考えると、彼は驚くほど足が速い。
 - | 特定の、定められた | at a given time | You must finish the task within a {{given}} time. | 定められた時間内にその課題を終えなければならない。
 
-@ discipline | noun | 3000 | 多義語
+@ discipline | noun | 3000 | 多義語,B2
 - | 規律、しつけ | | Strict {{discipline}} is maintained in the dormitory. | その寮では厳しい規律が守られている。
 - | 学問分野 | | History and economics are closely related {{disciplines}}. | 歴史学と経済学は密接に関連した学問分野だ。
 
-@ room | noun | 400 | 多義語
-- | 部屋 | | My {{room}} is on the second floor. | 私の部屋は 2 階にある。
+@ room | noun | 400 | 多義語,A1
+- | 部屋 | | My {{room}} is on the second floor. | 私の部屋は 2 階にある。 | basic
 - | 余地、空間 | room for A / room to do | There is still {{room}} for improvement in your essay. | 君の作文にはまだ改善の余地がある。
 
-@ cause | noun | 700 | 多義語
+@ cause | noun | 700 | 多義語,B2
 - | 原因 | the cause of A | The {{cause}} of the fire is still unknown. | 火事の原因はまだ分かっていない。
 - | 大義、（社会的な）運動 | for a good cause | The concert raised money for a good {{cause}}. | そのコンサートは社会のためになる活動の資金を集めた。
 - verb | ～を引き起こす | cause A to do | The storm {{caused}} serious damage to the crops. | 嵐は作物に深刻な被害をもたらした。
 
-@ culture | noun | 1000 | 多義語
-- | 文化 | | Food is an important part of every {{culture}}. | 食べ物はどの文化においても重要な一部だ。
+@ culture | noun | 1000 | 多義語,A1
+- | 文化 | | Food is an important part of every {{culture}}. | 食べ物はどの文化においても重要な一部だ。 | basic
 - | 栽培、培養 | | The lab grows bacteria in {{culture}} dishes. | その研究室では培養皿で細菌を育てている。
 
-@ spot | noun | 1800 | 多義語
+@ spot | noun | 1800 | 多義語,A1
 - | 場所、地点 | | This is a popular {{spot}} for watching the sunset. | ここは夕日を見るのに人気の場所だ。
 - | 斑点、しみ | | There was a coffee {{spot}} on his white shirt. | 彼の白いシャツにコーヒーのしみがついていた。
 - verb | ～を見つける、見抜く | | I {{spotted}} my friend in the crowd. | 人ごみの中で友人を見つけた。
 
-@ rest | noun | 900 | 多義語
-- | 休息、休憩 | take a rest | Let's take a short {{rest}} before we climb any higher. | これ以上登る前に少し休憩しよう。
+@ rest | noun | 900 | 多義語,B1
+- | 休息、休憩 | take a rest | Let's take a short {{rest}} before we climb any higher. | これ以上登る前に少し休憩しよう。 | basic
 - | （the rest で）残り、その他 | the rest of A | I'll spend the {{rest}} of the summer in Hokkaido. | 夏の残りは北海道で過ごすつもりだ。
 
-@ relative | noun | 2200 | 多義語
+@ relative | noun | 2200 | 多義語,B1
 - | 親戚、親類 | | We visit our {{relatives}} in Kagoshima every New Year. | 毎年正月に鹿児島の親戚を訪ねる。
 - adjective | 相対的な、比較上の | | After the war the country enjoyed a period of {{relative}} peace. | 戦後、その国は比較的平和な時期を迎えた。
 
-@ major | adjective | 900 | 多義語
+@ major | adjective | 900 | 多義語,A2
 - | 主要な、重大な | | Traffic is a {{major}} cause of air pollution in cities. | 交通は都市の大気汚染の主な原因だ。
 - verb | （major in で）～を専攻する | major in A | She {{majored}} in chemistry at university. | 彼女は大学で化学を専攻した。
 
-@ reason | noun | 500 | 多義語
-- | 理由 | the reason for A / the reason why ... | Nobody knows the {{reason}} why she left. | 彼女がなぜ去ったのか誰も知らない。
+@ reason | noun | 500 | 多義語,A1
+- | 理由 | the reason for A / the reason why ... | Nobody knows the {{reason}} why she left. | 彼女がなぜ去ったのか誰も知らない。 | basic
 - | 理性、道理 | | Humans are often said to be animals with {{reason}}. | 人間はしばしば理性をもった動物だと言われる。
 - verb | ～と推論する、論理的に考える | reason that ... | He {{reasoned}} that the thief must have known the code. | 泥棒は暗証番号を知っていたに違いない、と彼は推論した。
 
-@ flat | adjective | 1600 | 多義語
-- | 平らな | | The land around here is very {{flat}}. | このあたりの土地はとても平らだ。
+@ flat | adjective | 1600 | 多義語,B1
+- | 平らな | | The land around here is very {{flat}}. | このあたりの土地はとても平らだ。 | basic
 - noun | アパート、（集合住宅の）一戸 | | She rents a small {{flat}} in London. | 彼女はロンドンで小さなアパートを借りている。
 - | 〈料金が〉均一の、定額の | a flat rate | The taxi charges a {{flat}} rate to the airport. | そのタクシーは空港まで定額料金だ。
 
-@ date | noun | 900 | 多義語
-- | 日付、日取り | | Have you decided on the {{date}} of the wedding? | 結婚式の日取りは決めましたか。
+@ date | noun | 900 | 多義語,A1
+- | 日付、日取り | | Have you decided on the {{date}} of the wedding? | 結婚式の日取りは決めましたか。 | basic
 - verb | （date back to / date from で）～にさかのぼる | date back to A | This temple {{dates}} back to the eighth century. | この寺は 8 世紀にさかのぼる。
-- | （人と会う）約束、デート | | He asked her out on a {{date}}. | 彼は彼女をデートに誘った。
+- | （人と会う）約束、デート | | He asked her out on a {{date}}. | 彼は彼女をデートに誘った。 | basic
 
-@ fashion | noun | 1700 | 多義語
-- | 流行、ファッション | in fashion / out of fashion | Long skirts are back in {{fashion}} this year. | 今年はロングスカートが再び流行している。
+@ fashion | noun | 1700 | 多義語,A2
+- | 流行、ファッション | in fashion / out of fashion | Long skirts are back in {{fashion}} this year. | 今年はロングスカートが再び流行している。 | basic
 - | やり方、流儀 | in a ~ fashion | The meeting was held in an orderly {{fashion}}. | 会議は整然としたやり方で進められた。
 
-@ fine | adjective | 900 | 多義語
-- | 素晴らしい、元気な、申し分ない | | "How are you?" "I'm {{fine}}, thanks." | 「お元気ですか」「元気です、ありがとう」
+@ fine | adjective | 900 | 多義語,A1
+- | 素晴らしい、元気な、申し分ない | | "How are you?" "I'm {{fine}}, thanks." | 「お元気ですか」「元気です、ありがとう」 | basic
 - | 細かい、微細な | | The beach is covered with {{fine}} white sand. | その浜辺は細かい白い砂に覆われている。
 - noun | 罰金 | | He had to pay a {{fine}} for parking illegally. | 彼は違法駐車で罰金を払わなければならなかった。
 
-@ bill | noun | 1300 | 多義語
+@ bill | noun | 1300 | 多義語,A2
 - | 請求書、勘定 | | Can we have the {{bill}}, please? | お勘定をお願いします。
 - | 法案 | | The {{bill}} was debated in parliament for weeks. | その法案は議会で何週間も議論された。
 - | 紙幣（米） | | He pulled a twenty-dollar {{bill}} out of his wallet. | 彼は財布から 20 ドル札を取り出した。
 
-@ suit | verb | 1500 | 多義語
+@ suit | verb | 1500 | 多義語,A2
 - | 〈人〉に似合う、都合がよい | | That color really {{suits}} you. | その色は本当にあなたに似合う。
-- noun | スーツ、（服の）一揃い | | He bought a new {{suit}} for the interview. | 彼は面接のために新しいスーツを買った。
+- noun | スーツ、（服の）一揃い | | He bought a new {{suit}} for the interview. | 彼は面接のために新しいスーツを買った。 | basic
 - noun | 訴訟 | file a suit against A | The family filed a {{suit}} against the company. | その家族は会社を相手に訴訟を起こした。
 
-@ well | adverb | 300 | 多義語
-- | よく、上手に | | She speaks English very {{well}}. | 彼女はとても上手に英語を話す。
+@ well | adverb | 300 | 多義語,A1
+- | よく、上手に | | She speaks English very {{well}}. | 彼女はとても上手に英語を話す。 | basic
 - noun | 井戸 | | The villagers dug a new {{well}} for drinking water. | 村人たちは飲み水のために新しい井戸を掘った。
 - | （may well do で）たぶん～だろう、～するのももっともだ | may well do | It may {{well}} rain this afternoon. | 今日の午後はたぶん雨になるだろう。

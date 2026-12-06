@@ -25,8 +25,10 @@ export interface CardInfo {
   rank: number;
   /** 単語内での語義の順番 */
   senseOrder: number;
-  /** 同じ単語で 1 つ前の（生きている）語義の id。先頭の語義なら null */
+  /** 同じ単語で 1 つ前の（生きている、出題する）語義の id。先頭の語義なら null */
   prevSenseId: string | null;
+  /** CEFR レベルの順位（A1=0 … C2=5）。自分で追加した語は無し（レベル順では先頭に置く） */
+  level?: number;
 }
 
 const MODE_ORDER: Record<CardMode, number> = { en2ja: 0, ja2en: 1, cloze: 2, listen: 3 };
@@ -49,6 +51,8 @@ export interface QueueInput {
   introducedWordsToday?: Set<string>;
   /** リスニング問題を出せるか（音声合成が使えるか）。既定 true */
   allowListen?: boolean;
+  /** 新しい語義として出してよいか（学習段階の絞り込み）。既定はすべて可 */
+  inStage?: (card: Card) => boolean;
 }
 
 function correctBeforeToday(firstCorrect: Map<string, number>, senseId: string, now: number): boolean {
@@ -87,6 +91,7 @@ export function buildQueue(input: QueueInput): Card[] {
     const ia = info(a);
     const ib = info(b);
     return (
+      (ia.level ?? -1) - (ib.level ?? -1) ||
       ia.rank - ib.rank ||
       a.wordId.localeCompare(b.wordId) ||
       ia.senseOrder - ib.senseOrder ||
@@ -107,6 +112,7 @@ export function buildQueue(input: QueueInput): Card[] {
   const newSenses: Card[] = [];
   for (const c of fresh) {
     if (c.mode !== 'en2ja' || c.triage === 'known') continue;
+    if (input.inStage && !input.inStage(c)) continue;
     if (newSenses.length >= input.newRemaining) break;
     if (wordsTaken.has(c.wordId)) continue;
     wordsTaken.add(c.wordId);

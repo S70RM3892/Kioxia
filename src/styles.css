@@ -543,3 +543,53 @@ input[type='range'] {
   flex-direction: column;
   gap: 10px;
 }
+
+/* ---- レベル・基本の語義 ---- */
+.level-chip {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0 0.35rem;
+  margin-left: 0.4rem;
+  color: var(--muted);
+  vertical-align: 0.1em;
+}
+.sense.basic {
+  opacity: 0.5;
+}
+.basic-chip {
+  font-size: 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0 0.3rem;
+  margin-right: 0.4rem;
+  color: var(--muted);
+}
+.segmented {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.seg {
+  background: none;
+  border: none;
+  border-right: 1px solid var(--border);
+  padding: 0.5rem 0.2rem;
+  min-height: 44px;
+  font-size: 0.88rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+.seg:last-child {
+  border-right: none;
+}
+.seg.on {
+  background: var(--surface-2);
+  color: var(--text);
+  font-weight: 600;
+}

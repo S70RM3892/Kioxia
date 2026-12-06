@@ -1,151 +1,151 @@
 # 多義語（その 3）
 
-@ deal | noun | 800 | 多義語
+@ deal | noun | 800 | 多義語,A2
 - | 取引、契約 | make a deal | The two companies made a {{deal}} to share the technology. | 2 社はその技術を共有する契約を結んだ。
 - verb | （deal with で）～に対処する、～を扱う | deal with A | The new manager {{dealt}} with the complaints quickly. | 新しい責任者はその苦情に素早く対処した。
 - | （a great deal で）大量、多量 | a great deal of A | She spends a great {{deal}} of time reading. | 彼女は読書に多くの時間を費やす。
 
-@ end | noun | 400 | 多義語
-- | 終わり、端 | at the end of A | We'll meet again at the {{end}} of the month. | 月末にまた会いましょう。
+@ end | noun | 400 | 多義語,A1
+- | 終わり、端 | at the end of A | We'll meet again at the {{end}} of the month. | 月末にまた会いましょう。 | basic
 - | 目的 | a means to an end / to this end | For him, money was only a means to an {{end}}. | 彼にとってお金は目的のための手段にすぎなかった。
 
-@ point | noun | 500 | 多義語
+@ point | noun | 500 | 多義語,A1
 - | 要点、論点 | get to the point | I don't see your {{point}}; could you explain it again? | 君の言いたいことが分からない。もう一度説明してくれる？
 - | 時点、地点 | at this point | At this {{point}}, it is too early to decide. | 現時点では、決めるのは早すぎる。
 - verb | （point out で）～を指摘する | point out A / point out that ... | My teacher {{pointed}} out several mistakes in my essay. | 先生は私の作文のいくつかの誤りを指摘した。
 
-@ free | adjective | 500 | 多義語
-- | 自由な、暇な | | Are you {{free}} this Saturday afternoon? | 今度の土曜の午後は空いていますか。
-- | 無料の | free of charge | Admission is {{free}} for children under six. | 6 歳未満の子どもは入場無料だ。
+@ free | adjective | 500 | 多義語,A1
+- | 自由な、暇な | | Are you {{free}} this Saturday afternoon? | 今度の土曜の午後は空いていますか。 | basic
+- | 無料の | free of charge | Admission is {{free}} for children under six. | 6 歳未満の子どもは入場無料だ。 | basic
 - | （free from / free of で）～がない、～を免れた | be free from A | The food is {{free}} from artificial colors. | その食品には人工着色料が含まれていない。
 
-@ hard | adjective | 500 | 多義語
-- | 難しい、つらい | | It was {{hard}} to say goodbye to my friends. | 友達に別れを告げるのはつらかった。
-- adverb | 熱心に、一生懸命 | | She studied {{hard}} for the exam. | 彼女は試験に向けて一生懸命勉強した。
-- | 硬い、固い | | The bread was as {{hard}} as a stone. | そのパンは石のように硬かった。
+@ hard | adjective | 500 | 多義語,A1
+- | 難しい、つらい | | It was {{hard}} to say goodbye to my friends. | 友達に別れを告げるのはつらかった。 | basic
+- adverb | 熱心に、一生懸命 | | She studied {{hard}} for the exam. | 彼女は試験に向けて一生懸命勉強した。 | basic
+- | 硬い、固い | | The bread was as {{hard}} as a stone. | そのパンは石のように硬かった。 | basic
 
-@ fit | verb | 1100 | 多義語
+@ fit | verb | 1100 | 多義語,B1
 - | 〈大きさ・形が〉～に合う | | These shoes don't {{fit}} me anymore. | この靴はもう私の足に合わない。
 - adjective | 健康な、体調がよい | keep fit | My grandmother keeps {{fit}} by walking every day. | 祖母は毎日歩いて健康を保っている。
 - adjective | 適した、ふさわしい | be fit for A / be fit to do | This water is not {{fit}} to drink. | この水は飲用に適さない。
 
-@ appear | verb | 700 | 多義語
-- | 現れる、出現する | | A deer suddenly {{appeared}} in front of our car. | 車の前に突然シカが現れた。
+@ appear | verb | 700 | 多義語,A2
+- | 現れる、出現する | | A deer suddenly {{appeared}} in front of our car. | 車の前に突然シカが現れた。 | basic
 - | ～のように見える、～らしい | appear (to be) A / It appears that ... | He {{appears}} to be in his forties. | 彼は 40 代に見える。
 
-@ turn | verb | 500 | 多義語
-- | ～を回す、曲がる | | {{Turn}} left at the next corner. | 次の角を左に曲がりなさい。
+@ turn | verb | 500 | 多義語,A1
+- | ～を回す、曲がる | | {{Turn}} left at the next corner. | 次の角を左に曲がりなさい。 | basic
 - | ～（の状態）になる、変わる | turn + 形容詞 / turn into A | The leaves {{turn}} red in autumn. | 秋には葉が赤くなる。
 - noun | 順番 | It's A's turn to do | It's your {{turn}} to wash the dishes. | 皿を洗うのは君の番だ。
 
-@ carry | verb | 700 | 多義語
-- | ～を運ぶ、持ち歩く | | He {{carried}} the heavy box up the stairs. | 彼は重い箱を階段の上まで運んだ。
+@ carry | verb | 700 | 多義語,A1
+- | ～を運ぶ、持ち歩く | | He {{carried}} the heavy box up the stairs. | 彼は重い箱を階段の上まで運んだ。 | basic
 - | 〈店が商品〉を置いている、扱っている | | Does this store {{carry}} Japanese newspapers? | この店では日本の新聞を置いていますか。
 - | （carry out で）～を実行する、行う | carry out A | The plan was {{carried}} out without any problems. | その計画は何の問題もなく実行された。
 
-@ draw | verb | 700 | 多義語
-- | 〈絵・線〉を描く | | The child {{drew}} a picture of her family. | その子は家族の絵を描いた。
+@ draw | verb | 700 | 多義語,A1
+- | 〈絵・線〉を描く | | The child {{drew}} a picture of her family. | その子は家族の絵を描いた。 | basic
 - | 〈注意・関心〉を引く、〈人〉を引きつける | draw attention to A | The festival {{draws}} thousands of tourists every year. | その祭りは毎年何千人もの観光客を引きつける。
 - | 〈結論など〉を引き出す | draw a conclusion | It is too early to {{draw}} any conclusions from the data. | そのデータから何らかの結論を引き出すのは時期尚早だ。
 
-@ drive | verb | 700 | 多義語
-- | 〈車〉を運転する | | My mother {{drives}} me to school when it rains. | 雨の日は母が学校まで車で送ってくれる。
+@ drive | verb | 700 | 多義語,A2
+- | 〈車〉を運転する | | My mother {{drives}} me to school when it rains. | 雨の日は母が学校まで車で送ってくれる。 | basic
 - | 〈人〉を駆り立てる、（ある状態に）追いやる | drive A to do / drive A mad | Curiosity {{drove}} him to open the box. | 好奇心に駆られて彼はその箱を開けた。
 
-@ produce | verb | 900 | 多義語
+@ produce | verb | 900 | 多義語,A2
 - | ～を生産する、生み出す | | The factory {{produces}} two hundred cars a day. | その工場は 1 日に 200 台の車を生産している。
 - noun | 農産物 | | The market sells fresh local {{produce}}. | その市場では新鮮な地元の農産物を売っている。
 
-@ move | verb | 500 | 多義語
-- | 動く、～を動かす | | Don't {{move}}; there's a bee on your shoulder. | 動かないで。肩に蜂がとまっているよ。
-- | 引っ越す | move to A | We {{moved}} to Kyoto when I was ten. | 私が 10 歳のとき、私たちは京都に引っ越した。
+@ move | verb | 500 | 多義語,A2
+- | 動く、～を動かす | | Don't {{move}}; there's a bee on your shoulder. | 動かないで。肩に蜂がとまっているよ。 | basic
+- | 引っ越す | move to A | We {{moved}} to Kyoto when I was ten. | 私が 10 歳のとき、私たちは京都に引っ越した。 | basic
 - | ～を感動させる | be moved by A | Everyone was deeply {{moved}} by her speech. | 誰もが彼女のスピーチに深く心を動かされた。
 
-@ touch | verb | 1000 | 多義語
-- | ～に触る、触れる | | Please don't {{touch}} the paintings. | 絵に触らないでください。
+@ touch | verb | 1000 | 多義語,B1
+- | ～に触る、触れる | | Please don't {{touch}} the paintings. | 絵に触らないでください。 | basic
 - | （touch on で）〈話題〉に軽く触れる、言及する | touch on A | The speaker only {{touched}} on the problem of cost. | 講演者は費用の問題には軽く触れただけだった。
 - noun | 連絡、接触 | keep in touch with A / get in touch with A | Let's keep in {{touch}} after graduation. | 卒業後も連絡を取り合おう。
 
-@ direct | adjective | 1300 | 多義語
+@ direct | adjective | 1300 | 多義語,A2
 - | 直接の、まっすぐな | | There is no {{direct}} flight from here to Lisbon. | ここからリスボンへの直行便はない。
 - verb | 〈注意・努力など〉を向ける | direct A to / toward B | The campaign {{directed}} public attention to the problem of waste. | その運動は人々の関心をごみ問題に向けさせた。
 - verb | ～を監督する、指揮する | | The film was {{directed}} by a young Korean director. | その映画は若い韓国人監督が手がけた。
 
-@ poor | adjective | 800 | 多義語
-- | 貧しい | | The family was too {{poor}} to buy new clothes. | その家族は貧しくて新しい服を買えなかった。
+@ poor | adjective | 800 | 多義語,A1
+- | 貧しい | | The family was too {{poor}} to buy new clothes. | その家族は貧しくて新しい服を買えなかった。 | basic
 - | 下手な、劣った、乏しい | be poor at A | I am {{poor}} at remembering people's names. | 私は人の名前を覚えるのが苦手だ。
 - | かわいそうな、気の毒な | | The {{poor}} dog had been left out in the rain. | かわいそうに、その犬は雨の中に置き去りにされていた。
 
-@ bright | adjective | 1500 | 多義語
-- | 明るい、輝いている | | The room was {{bright}} and full of sunshine. | 部屋は明るく、日の光にあふれていた。
+@ bright | adjective | 1500 | 多義語,A1
+- | 明るい、輝いている | | The room was {{bright}} and full of sunshine. | 部屋は明るく、日の光にあふれていた。 | basic
 - | 頭のよい、利口な | | She is a {{bright}} student who asks good questions. | 彼女はよい質問をする利発な生徒だ。
 
-@ sharp | adjective | 1700 | 多義語
-- | 鋭い、とがった | | Be careful; that knife is very {{sharp}}. | 気をつけて。そのナイフはとても鋭いから。
+@ sharp | adjective | 1700 | 多義語,B1
+- | 鋭い、とがった | | Be careful; that knife is very {{sharp}}. | 気をつけて。そのナイフはとても鋭いから。 | basic
 - | 急激な、急な | a sharp rise / fall | There has been a {{sharp}} rise in food prices. | 食料品の価格が急激に上昇している。
 - adverb | （時刻の後で）ちょうど | at five o'clock sharp | The meeting starts at nine o'clock {{sharp}}. | 会議は 9 時ちょうどに始まる。
 
-@ hit | verb | 800 | 多義語
-- | ～を打つ、たたく、～にぶつかる | | The ball {{hit}} the window and broke it. | ボールが窓に当たり、ガラスが割れた。
+@ hit | verb | 800 | 多義語,A2
+- | ～を打つ、たたく、～にぶつかる | | The ball {{hit}} the window and broke it. | ボールが窓に当たり、ガラスが割れた。 | basic
 - | 〈災害・不況などが〉～を襲う | | A huge typhoon {{hit}} the island last week. | 先週、巨大な台風がその島を襲った。
 - noun | ヒット作、大当たり | | Her first song was a big {{hit}} in Asia. | 彼女の最初の曲はアジアで大ヒットした。
 
-@ position | noun | 900 | 多義語
+@ position | noun | 900 | 多義語,A2
 - | 位置、場所 | | Mark the {{position}} of your house on this map. | この地図に自分の家の位置を書き込みなさい。
 - | 立場、状況 | be in a position to do | I'm not in a {{position}} to give you advice. | 私はあなたに助言できる立場にない。
 - | 職、地位 | | She applied for a {{position}} at the bank. | 彼女はその銀行の職に応募した。
 
-@ function | noun | 1500 | 多義語
+@ function | noun | 1500 | 多義語,B1
 - | 機能、働き | | The main {{function}} of the heart is to pump blood. | 心臓の主な働きは血液を送り出すことだ。
 - verb | 機能する、働く | function as A | The old station now {{functions}} as a museum. | その古い駅は今では博物館として機能している。
 - | （数学の）関数 | | In this lesson we will learn about quadratic {{functions}}. | この授業では 2 次関数について学ぶ。
 
-@ stage | noun | 1300 | 多義語
-- | 舞台 | | The actors came back on {{stage}} to bow. | 役者たちはお辞儀をするために再び舞台に出てきた。
+@ stage | noun | 1300 | 多義語,A1
+- | 舞台 | | The actors came back on {{stage}} to bow. | 役者たちはお辞儀をするために再び舞台に出てきた。 | basic
 - | 段階、時期 | at an early stage | The project is still in its early {{stages}}. | その計画はまだ初期の段階にある。
 
-@ table | noun | 800 | 多義語
-- | テーブル、食卓 | | We sat around the {{table}} and talked. | 私たちは食卓を囲んで話をした。
+@ table | noun | 800 | 多義語,A1
+- | テーブル、食卓 | | We sat around the {{table}} and talked. | 私たちは食卓を囲んで話をした。 | basic
 - | 表、一覧表 | | The {{table}} below shows the results of the survey. | 下の表は調査の結果を示している。
 
-@ quarter | noun | 1800 | 多義語
+@ quarter | noun | 1800 | 多義語,A1
 - | 4 分の 1、15 分 | | A {{quarter}} of the students walk to school. | 生徒の 4 分の 1 が歩いて通学している。
 - | 地区、街 | | We stayed in the old {{quarter}} of the city. | 私たちは街の旧市街地区に滞在した。
 
-@ second | adjective | 400 | 多義語
-- | 2 番目の | | This is my {{second}} visit to Hokkaido. | 今回が 2 度目の北海道訪問だ。
-- noun | 秒、ちょっとの間 | | Wait a {{second}}; I'll get my coat. | ちょっと待って。コートを取ってくるから。
+@ second | adjective | 400 | 多義語,A1
+- | 2 番目の | | This is my {{second}} visit to Hokkaido. | 今回が 2 度目の北海道訪問だ。 | basic
+- noun | 秒、ちょっとの間 | | Wait a {{second}}; I'll get my coat. | ちょっと待って。コートを取ってくるから。 | basic
 - verb | 〈動議・提案〉に賛成する、支持する | | "I {{second}} that proposal," said the vice-chair. | 「その提案に賛成します」と副議長は言った。
 
-@ field | noun | 900 | 多義語
-- | 野原、畑 | | Cows were eating grass in the {{field}}. | 牛たちが野原で草を食べていた。
+@ field | noun | 900 | 多義語,A1
+- | 野原、畑 | | Cows were eating grass in the {{field}}. | 牛たちが野原で草を食べていた。 | basic
 - | 分野、領域 | | She is an expert in the {{field}} of genetics. | 彼女は遺伝学の分野の専門家だ。
 
-@ vision | noun | 2000 | 多義語
+@ vision | noun | 2000 | 多義語,B1
 - | 視力、視覚 | | My {{vision}} has gotten worse since I started using a smartphone. | スマートフォンを使い始めてから視力が落ちた。
 - | 展望、構想、先見性 | a vision for A | The new leader has a clear {{vision}} for the future of the town. | 新しい指導者は町の将来について明確な構想を持っている。
 
-@ process | noun | 1100 | 多義語
+@ process | noun | 1100 | 多義語,B1
 - | 過程、手順 | in the process of A | Learning a language is a slow {{process}}. | 言語の習得はゆっくりとした過程だ。
 - verb | ～を処理する、加工する | | The computer can {{process}} huge amounts of data in seconds. | そのコンピューターは膨大なデータを数秒で処理できる。
 
-@ material | noun | 1100 | 多義語
+@ material | noun | 1100 | 多義語,A2
 - | 材料、原料、素材 | | The bridge was built with local {{materials}}. | その橋は地元の材料で造られた。
 - | 資料、題材 | | She is collecting {{material}} for a book about the war. | 彼女は戦争についての本のために資料を集めている。
 
-@ fortune | noun | 2400 | 多義語
+@ fortune | noun | 2400 | 多義語,A2
 - | 財産、大金 | make a fortune | He made a {{fortune}} selling used cars. | 彼は中古車を売って一財産を築いた。
 - | 運、幸運 | | I had the good {{fortune}} to meet a great teacher. | 私は幸運にも素晴らしい先生に出会えた。
 
-@ tongue | noun | 2600 | 多義語
-- | 舌 | | The doctor asked me to stick out my {{tongue}}. | 医者は私に舌を出すように言った。
+@ tongue | noun | 2600 | 多義語,B1
+- | 舌 | | The doctor asked me to stick out my {{tongue}}. | 医者は私に舌を出すように言った。 | basic
 - | 言語 | mother tongue | Her mother {{tongue}} is Spanish, but she also speaks Japanese. | 彼女の母語はスペイン語だが、日本語も話す。
 
-@ institution | noun | 2200 | 多義語
+@ institution | noun | 2200 | 多義語,B2
 - | 機関、施設 | | Universities are {{institutions}} of research as well as teaching. | 大学は教育だけでなく研究の機関でもある。
 - | 制度、慣習 | | Marriage is one of the oldest social {{institutions}}. | 結婚は最も古い社会制度の一つだ。
 
-@ fix | verb | 1300 | 多義語
-- | ～を修理する | | My father {{fixed}} my bicycle. | 父が自転車を修理してくれた。
+@ fix | verb | 1300 | 多義語,B1
+- | ～を修理する | | My father {{fixed}} my bicycle. | 父が自転車を修理してくれた。 | basic
 - | 〈日時・値段など〉を決める、固定する | | The price was {{fixed}} at 500 yen per person. | 料金は 1 人 500 円に決められた。
 - | 〈食事〉を用意する | fix A B | Let me {{fix}} you a sandwich. | サンドイッチを作ってあげよう。

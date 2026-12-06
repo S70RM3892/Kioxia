@@ -27,6 +27,7 @@
   "include": [
     "src",
     "tests",
-    "scripts/build-data.ts"
+    "scripts/build-data.ts",
+    "scripts/data-files.ts"
   ]
 }

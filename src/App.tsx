@@ -80,7 +80,7 @@ export default function App() {
   return (
     <div className="app">
       <main className="main">
-        {screen === 'home' && <Home settings={settings} onStart={() => setScreen('study')} />}
+        {screen === 'home' && <Home settings={settings} onStart={() => setScreen('study')} onSettings={updateSettings} />}
         {screen === 'words' && <Words />}
         {screen === 'import' && <Import />}
         {screen === 'settings' && <SettingsScreen settings={settings} onChange={updateSettings} />}

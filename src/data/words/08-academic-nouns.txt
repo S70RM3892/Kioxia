@@ -1,320 +1,320 @@
 # 学術・論説文の名詞
 
-@ access | noun | 2000
+@ access | noun | 2000 | B1
 - | 利用する権利・機会、接近（の方法） | have access to A | Not every child has {{access}} to the internet at home. | すべての子どもが家でインターネットを利用できるわけではない。
 
-@ advantage | noun | 1600
+@ advantage | noun | 1600 | A2
 - | 利点、有利な点 | take advantage of A | One {{advantage}} of living in the city is good public transport. | 都会に住む利点の一つは公共交通機関が充実していることだ。
 
-@ agriculture | noun | 3200
+@ agriculture | noun | 3200 | B1
 - | 農業 | | {{Agriculture}} is still the main industry in this region. | この地域では今でも農業が主要な産業だ。
 
-@ alternative | noun | 2500 | 多義語
+@ alternative | noun | 2500 | 多義語,B1
 - | 代わりの手段、選択肢 | an alternative to A | We had no {{alternative}} but to cancel the trip. | 私たちには旅行を中止するしか選択肢がなかった。
 - adjective | 代わりの、代替の | | Solar power is an {{alternative}} source of energy. | 太陽光発電は代替エネルギー源の一つだ。
 
-@ anxiety | noun | 3000
+@ anxiety | noun | 3000 | B1
 - | 不安、心配 | | Many students feel {{anxiety}} before important exams. | 多くの生徒が大事な試験の前に不安を感じる。
 
-@ approach | noun | 1400 | 多義語
+@ approach | noun | 1400 | 多義語,B1
 - | （問題への）取り組み方、方法 | an approach to A | We need a new {{approach}} to the problem of waste. | ごみ問題には新しい取り組み方が必要だ。
 - verb | ～に近づく | | As we {{approached}} the village, we heard bells ringing. | 村に近づくと鐘の鳴る音が聞こえた。
 
-@ aspect | noun | 2400
+@ aspect | noun | 2400 | B1
 - | 側面、局面 | | Money is only one {{aspect}} of the problem. | お金はその問題の一側面にすぎない。
 
-@ assumption | noun | 3600
+@ assumption | noun | 3600 | B2
 - | 仮定、思い込み、前提とされていること | on the assumption that ... | The plan was based on the {{assumption}} that prices would not rise. | その計画は物価が上がらないという仮定に基づいていた。
 
-@ atmosphere | noun | 2300 | 多義語
+@ atmosphere | noun | 2300 | 多義語,B1
 - | 大気、空気 | | Carbon dioxide traps heat in the {{atmosphere}}. | 二酸化炭素は大気中に熱を閉じ込める。
 - | 雰囲気 | | The café has a relaxed, friendly {{atmosphere}}. | そのカフェはくつろいだ親しみやすい雰囲気だ。
 
-@ attitude | noun | 1900
+@ attitude | noun | 1900 | A2
 - | 態度、考え方 | an attitude toward A | Her {{attitude}} toward studying changed after she met a good teacher. | よい先生に出会ってから、彼女の勉強に対する態度は変わった。
 
-@ authority | noun | 2100 | 多義語
+@ authority | noun | 2100 | 多義語,B1
 - | 権力、権限 | have the authority to do | Only the principal has the {{authority}} to cancel classes. | 授業を休講にする権限を持つのは校長だけだ。
 - | （the authorities で）当局 | | The {{authorities}} closed the beach because of sharks. | 当局はサメのために海岸を閉鎖した。
 - | 権威者、大家 | an authority on A | She is a leading {{authority}} on Japanese gardens. | 彼女は日本庭園研究の第一人者だ。
 
-@ awareness | noun | 3100
+@ awareness | noun | 3100 | B1
 - | 意識、認識 | raise awareness of A | The campaign raised public {{awareness}} of food waste. | その運動は食品ロスに対する人々の意識を高めた。
 
-@ behavior | noun | 1700
+@ behavior | noun | 1700 | A2
 - | 行動、振る舞い | | Scientists study the {{behavior}} of bees in the hive. | 科学者たちは巣の中の蜂の行動を研究している。
 
-@ benefit | noun | 1600
+@ benefit | noun | 1600 | B1
 - | 利益、恩恵、ためになること | for the benefit of A | Regular exercise has many {{benefits}} for older people. | 定期的な運動は高齢者に多くの恩恵をもたらす。
 
-@ bias | noun | 3900
+@ bias | noun | 3900 | B2
 - | 偏り、偏見 | a bias against / toward A | The survey results may contain some {{bias}}. | その調査結果にはいくらかの偏りがあるかもしれない。
 
-@ burden | noun | 3400
+@ burden | noun | 3400 | B1
 - | 重荷、負担 | a burden on A | Rising medical costs place a heavy {{burden}} on young workers. | 医療費の上昇は若い働き手に重い負担をかけている。
 
-@ capacity | noun | 2700 | 多義語
+@ capacity | noun | 2700 | 多義語,B1
 - | （潜在的な）能力 | the capacity to do / for A | Children have a great {{capacity}} for learning languages. | 子どもは言語を習得する大きな能力を持っている。
 - | 収容能力、容量 | | The stadium has a {{capacity}} of 40,000 people. | そのスタジアムは 4 万人を収容できる。
 
-@ circumstance | noun | 2400
+@ circumstance | noun | 2400 | B2
 - | （通例複数形で）状況、事情 | under the circumstances | Under the {{circumstances}}, you made the right decision. | そのような状況では、あなたの判断は正しかった。
 
-@ colleague | noun | 2600
+@ colleague | noun | 2600 | B2
 - | 同僚 | | My mother often has lunch with her {{colleagues}}. | 母はよく同僚と昼食をとる。
 
-@ commitment | noun | 3000 | 多義語
+@ commitment | noun | 3000 | 多義語,A2
 - | 献身、熱意、深い関わり | commitment to A | Her {{commitment}} to her patients is admired by everyone. | 患者に対する彼女の献身ぶりは皆から称賛されている。
 - | 約束、責任 | make a commitment to do | The government made a {{commitment}} to cut emissions by half. | 政府は排出量を半減させると約束した。
 
-@ community | noun | 1300
+@ community | noun | 1300 | B2
 - | 地域社会、共同体 | | The library is an important part of the local {{community}}. | 図書館は地域社会の大切な一部だ。
 
-@ component | noun | 3400
+@ component | noun | 3400 | B2
 - | （構成）要素、部品 | | Trust is an essential {{component}} of any friendship. | 信頼はどんな友情にも欠かせない要素だ。
 
-@ conclusion | noun | 1900
+@ conclusion | noun | 1900 | B1
 - | 結論 | come to the conclusion that ... | After a long discussion, we came to the {{conclusion}} that the plan was too risky. | 長い議論の末、私たちはその計画は危険すぎるという結論に達した。
 
-@ consensus | noun | 4400
+@ consensus | noun | 4400 | B2
 - | （意見の）一致、合意 | reach a consensus | The members failed to reach a {{consensus}} on the issue. | 委員たちはその問題について合意に至らなかった。
 
-@ context | noun | 2300
+@ context | noun | 2300 | A2
 - | 文脈、（事柄の）背景 | in the context of A | You can often guess the meaning of a word from its {{context}}. | 単語の意味はたいてい文脈から推測できる。
 
-@ contrast | noun | 2400
+@ contrast | noun | 2400 | A2
 - | 対照、差異 | in contrast to A / by contrast | In {{contrast}} to her quiet sister, Mari is very talkative. | 物静かな姉とは対照的に、真理はとてもおしゃべりだ。
 
-@ controversy | noun | 4200
+@ controversy | noun | 4200 | B2
 - | 論争、物議 | | The new law caused a great deal of {{controversy}}. | その新しい法律は大きな論争を巻き起こした。
 
-@ criterion | noun | 4900
+@ criterion | noun | 4900 | C1
 - | （判断の）基準 | 複数形 criteria | Price is not the only {{criterion}} for choosing a school. | 学校を選ぶ基準は費用だけではない。
 
-@ crisis | noun | 2500
+@ crisis | noun | 2500 | B1
 - | 危機 | | The country is facing an energy {{crisis}}. | その国はエネルギー危機に直面している。
 
-@ criticism | noun | 2700
+@ criticism | noun | 2700 | B2
 - | 批判、批評 | | The minister faced strong {{criticism}} for his remarks. | 大臣はその発言で強い批判を浴びた。
 
-@ curiosity | noun | 3300
+@ curiosity | noun | 3300 | B1
 - | 好奇心 | out of curiosity | Out of {{curiosity}}, I opened the old box. | 好奇心から私はその古い箱を開けた。
 
-@ debate | noun | 2000
+@ debate | noun | 2000 | A2
 - | 討論、論争 | | There has been a long {{debate}} about the use of nuclear power. | 原子力の利用については長い論争が続いている。
 
-@ democracy | noun | 2700
+@ democracy | noun | 2700 | B1
 - | 民主主義、民主国家 | | Free elections are the foundation of {{democracy}}. | 自由な選挙は民主主義の土台だ。
 
-@ dimension | noun | 3800
+@ dimension | noun | 3800 | B2
 - | 次元、（問題の）側面、（複数形で）寸法 | | The discovery added a new {{dimension}} to the study of history. | その発見は歴史研究に新たな側面を加えた。
 
-@ discrimination | noun | 3500
+@ discrimination | noun | 3500 | B1
 - | 差別 | discrimination against A | The law bans {{discrimination}} against people with disabilities. | その法律は障がいのある人への差別を禁じている。
 
-@ diversity | noun | 3300
+@ diversity | noun | 3300 | C1
 - | 多様性 | | The island is famous for the {{diversity}} of its plant life. | その島は植物の多様性で有名だ。
 
-@ emotion | noun | 2100
+@ emotion | noun | 2100 | B1
 - | 感情、情緒 | | It is not easy to control your {{emotions}} when you are tired. | 疲れているときに感情を抑えるのは簡単ではない。
 
-@ equality | noun | 3400
+@ equality | noun | 3400 | B1
 - | 平等 | | The group campaigns for {{equality}} between men and women. | その団体は男女平等を求める運動をしている。
 
-@ evidence | noun | 1500
+@ evidence | noun | 1500 | A2
 - | 証拠、根拠 | evidence that ... / evidence of A | There is no scientific {{evidence}} that the drink improves memory. | その飲み物が記憶力を高めるという科学的証拠はない。
 
-@ evolution | noun | 2900
+@ evolution | noun | 2900 | B2
 - | 進化、発展 | | Darwin's theory of {{evolution}} changed the way people saw nature. | ダーウィンの進化論は人々の自然観を変えた。
 
-@ exception | noun | 2600
+@ exception | noun | 2600 | B2
 - | 例外 | with the exception of A | Everyone, with the {{exception}} of Ken, passed the test. | 健を除いて全員がテストに合格した。
 
-@ existence | noun | 2400
+@ existence | noun | 2400 | B1
 - | 存在、生存 | come into existence | Nobody has proved the {{existence}} of life on other planets. | ほかの惑星に生命が存在することは誰も証明していない。
 
-@ expertise | noun | 4600
+@ expertise | noun | 4600 | C1
 - | 専門知識、専門技術 | | The project needs people with {{expertise}} in computer science. | その事業にはコンピューター科学の専門知識をもつ人が必要だ。
 
-@ extinction | noun | 4400
+@ extinction | noun | 4400 | B1
 - | 絶滅 | be in danger of extinction | Many species of frogs are in danger of {{extinction}}. | 多くの種類のカエルが絶滅の危機にある。
 
-@ factor | noun | 1800
+@ factor | noun | 1800 | B2
 - | 要因、要素 | | Diet is an important {{factor}} in preventing disease. | 食事は病気を予防するうえで重要な要因だ。
 
-@ framework | noun | 3900
+@ framework | noun | 3900 | B2
 - | 枠組み、構造 | | The agreement provides a {{framework}} for future cooperation. | その合意は今後の協力の枠組みを定めている。
 
-@ gene | noun | 3200
+@ gene | noun | 3200 | B1
 - | 遺伝子 | | Eye color is determined by several {{genes}}. | 目の色はいくつかの遺伝子によって決まる。
 
-@ generation | noun | 1700
+@ generation | noun | 1700 | A2
 - | 世代 | | Stories were passed down from {{generation}} to generation. | 物語は世代から世代へと語り継がれた。
 
-@ habitat | noun | 4300
+@ habitat | noun | 4300 | B1
 - | （動植物の）生息地 | | Building the road destroyed the natural {{habitat}} of the owl. | 道路の建設がフクロウの自然の生息地を破壊した。
 
-@ heritage | noun | 3700
+@ heritage | noun | 3700 | B2
 - | （文化的な）遺産 | World Heritage Site | Kyoto's temples are an important part of Japan's cultural {{heritage}}. | 京都の寺院は日本の文化遺産の重要な一部だ。
 
-@ identity | noun | 2600 | 多義語
+@ identity | noun | 2600 | 多義語,B1
 - | 独自性、アイデンティティー、自分らしさ | a sense of identity | Language is a key part of a nation's cultural {{identity}}. | 言語は国の文化的独自性の重要な一部だ。
 - | 身元、正体 | | The {{identity}} of the writer remains a mystery. | その作家の正体は謎のままだ。
 
-@ implication | noun | 3600
+@ implication | noun | 3600 | B2
 - | （予想される）影響、（言外の）含み | | We must consider the long-term {{implications}} of the new policy. | 私たちは新しい政策の長期的な影響を考えなければならない。
 
-@ impulse | noun | 4300
+@ impulse | noun | 4300 | B2
 - | 衝動 | on impulse | I bought the expensive jacket on {{impulse}}. | 私は衝動的にその高価な上着を買ってしまった。
 
-@ incentive | noun | 4100
+@ incentive | noun | 4100 | B2
 - | 誘因、動機、奨励策 | an incentive to do | Lower prices give people an {{incentive}} to use public transport. | 料金を下げれば、人々が公共交通機関を使う動機になる。
 
-@ income | noun | 2200
+@ income | noun | 2200 | B1
 - | 収入、所得 | | Families on low {{incomes}} can receive financial help. | 低所得の家庭は経済的な援助を受けることができる。
 
-@ individual | noun | 1600 | 多義語
+@ individual | noun | 1600 | 多義語,B2
 - | 個人 | | Every {{individual}} has the right to privacy. | すべての個人にはプライバシーの権利がある。
 - adjective | 個々の、一人ひとりの | | The teacher gives {{individual}} attention to each student. | その先生は生徒一人ひとりに目を配っている。
 
-@ infrastructure | noun | 4300
+@ infrastructure | noun | 4300 | C1
 - | （社会の）基盤設備、インフラ | | The earthquake badly damaged the city's {{infrastructure}}. | 地震で市の基盤設備は大きな被害を受けた。
 
-@ insight | noun | 3500
+@ insight | noun | 3500 | B1
 - | 洞察、見識 | insight into A | The book offers deep {{insight}} into human nature. | その本は人間の本性について深い洞察を与えてくれる。
 
-@ instinct | noun | 3700
+@ instinct | noun | 3700 | B2
 - | 本能、直感的な判断 | | Birds know by {{instinct}} when to fly south. | 鳥はいつ南へ飛ぶべきかを本能で知っている。
 
-@ intuition | noun | 4800
+@ intuition | noun | 4800 | C1
 - | 直感、直観 | | She trusted her {{intuition}} and turned down the offer. | 彼女は自分の直感を信じてその申し出を断った。
 
-@ isolation | noun | 3800
+@ isolation | noun | 3800 | B1
 - | 孤立、隔離 | | Many elderly people living alone suffer from social {{isolation}}. | 一人暮らしの高齢者の多くが社会的な孤立に苦しんでいる。
 
-@ layer | noun | 3500
+@ layer | noun | 3500 | B1
 - | 層 | | A thin {{layer}} of ice covered the pond. | 池は薄い氷の層で覆われていた。
 
-@ legacy | noun | 4200
+@ legacy | noun | 4200 | C1
 - | 遺産、（後世に残した）業績 | | The scientist's greatest {{legacy}} is the students she trained. | その科学者の最大の遺産は、彼女が育てた学生たちだ。
 
-@ literacy | noun | 4500
+@ literacy | noun | 4500 | C1
 - | 読み書きの能力、（ある分野の）活用能力 | | The program aims to improve {{literacy}} among adults. | その計画は成人の読み書きの能力を高めることを目指している。
 
-@ logic | noun | 3300
+@ logic | noun | 3300 | B1
 - | 論理、筋道 | | I can't follow the {{logic}} of his argument. | 彼の議論の筋道が私には追えない。
 
-@ majority | noun | 2100
+@ majority | noun | 2100 | B1
 - | 大多数、過半数 | the majority of A | The {{majority}} of students walk to school. | 生徒の大多数は歩いて通学している。
 
-@ mechanism | noun | 3200
+@ mechanism | noun | 3200 | C1
 - | 仕組み、機構 | | Scientists still do not fully understand the {{mechanism}} of sleep. | 科学者たちは睡眠の仕組みをまだ完全には理解していない。
 
-@ minority | noun | 3100
+@ minority | noun | 3100 | B1
 - | 少数派、少数民族 | | Only a small {{minority}} of people voted against the plan. | その計画に反対票を投じたのはごく少数の人だけだった。
 
-@ motive | noun | 3800
+@ motive | noun | 3800 | B1
 - | 動機、理由 | a motive for A | The police are still looking for a {{motive}} for the crime. | 警察はまだ犯行の動機を探している。
 
-@ myth | noun | 3300 | 多義語
+@ myth | noun | 3300 | 多義語,B1
 - | 神話 | | Greek {{myths}} are full of gods and heroes. | ギリシャ神話には神々や英雄がたくさん登場する。
 - | （根拠のない）通説、作り話 | | It is a {{myth}} that we use only ten percent of our brains. | 人間が脳の 10 パーセントしか使っていないというのは根拠のない俗説だ。
 
-@ norm | noun | 4200
+@ norm | noun | 4200 | C1
 - | 規範、標準、普通のこと | social norms | Working from home has become the {{norm}} for many companies. | 在宅勤務は多くの企業で当たり前になった。
 
-@ obligation | noun | 3700
+@ obligation | noun | 3700 | B2
 - | 義務、責任 | be under an obligation to do | You are under no {{obligation}} to buy anything. | 何かを買う義務はまったくありません。
 
-@ occupation | noun | 3300
+@ occupation | noun | 3300 | A2
 - | 職業 | | Please write your name and {{occupation}} on the form. | 用紙に氏名と職業を書いてください。
 
-@ outcome | noun | 2800
+@ outcome | noun | 2800 | B2
 - | 結果、成果 | | Nobody could predict the {{outcome}} of the election. | 選挙の結果を予想できる人はいなかった。
 
-@ paradox | noun | 4700
+@ paradox | noun | 4700 | B2
 - | 逆説、矛盾 | | It is a {{paradox}} that the more choices we have, the harder it is to choose. | 選択肢が多いほど選ぶのが難しくなるというのは逆説的だ。
 
-@ perspective | noun | 2900
+@ perspective | noun | 2900 | B2
 - | 観点、ものの見方 | from A's perspective | Try to look at the problem from your parents' {{perspective}}. | その問題を両親の立場から見てみなさい。
 
-@ philosophy | noun | 2800
+@ philosophy | noun | 2800 | B1
 - | 哲学、人生観、基本方針 | | My grandfather's {{philosophy}} was to enjoy every day. | 祖父の人生観は毎日を楽しむことだった。
 
-@ policy | noun | 1500
+@ policy | noun | 1500 | B1
 - | 政策、方針 | | The government changed its {{policy}} on immigration. | 政府は移民政策を変更した。
 
-@ poverty | noun | 2900
+@ poverty | noun | 2900 | B1
 - | 貧困 | live in poverty | Millions of children around the world live in {{poverty}}. | 世界中で何百万人もの子どもが貧困の中で暮らしている。
 
-@ prejudice | noun | 3800
+@ prejudice | noun | 3800 | B1
 - | 偏見 | prejudice against A | We should not judge people by {{prejudice}} but by their actions. | 人を偏見ではなく行いで判断すべきだ。
 
-@ premise | noun | 5200
+@ premise | noun | 5200 | C1
 - | 前提 | on the premise that ... | The theory rests on the {{premise}} that people always act rationally. | その理論は人が常に合理的に行動するという前提に立っている。
 
-@ priority | noun | 2800
+@ priority | noun | 2800 | B2
 - | 優先（事項） | give priority to A | Safety is our top {{priority}}. | 安全が私たちの最優先事項だ。
 
-@ prospect | noun | 3200
+@ prospect | noun | 3200 | B2
 - | 見込み、見通し | the prospect of A / doing | There is little {{prospect}} of the rain stopping today. | 今日雨がやむ見込みはほとんどない。
 
-@ proportion | noun | 3000
+@ proportion | noun | 3000 | B1
 - | 割合、比率、つり合い | in proportion to A | A large {{proportion}} of the town's residents are over sixty-five. | その町の住民の大きな割合が 65 歳以上だ。
 
-@ psychology | noun | 3100
+@ psychology | noun | 3100 | B2
 - | 心理学、心理 | | She is studying child {{psychology}} at university. | 彼女は大学で児童心理学を学んでいる。
 
-@ resource | noun | 1900
+@ resource | noun | 1900 | B1
 - | （通例複数形で）資源、資金、資料 | natural resources | Japan has few natural {{resources}} such as oil. | 日本には石油などの天然資源がほとんどない。
 
-@ sample | noun | 2600
+@ sample | noun | 2600 | A2
 - | 見本、標本、試料 | | The doctor took a blood {{sample}} for testing. | 医者は検査のために血液を採取した。
 
-@ shortage | noun | 3200
+@ shortage | noun | 3200 | B1
 - | 不足 | a shortage of A | There is a serious {{shortage}} of nurses in rural areas. | 地方では看護師が深刻に不足している。
 
-@ species | noun | 2600
+@ species | noun | 2600 | B2
 - | （生物の）種 | 単複同形 | Thousands of {{species}} of insects live in this forest. | この森には何千種もの昆虫が生息している。
 
-@ stereotype | noun | 4500
+@ stereotype | noun | 4500 | B2
 - | 固定観念、決まりきった型 | | The film challenges the {{stereotype}} that scientists are cold and unfriendly. | その映画は科学者は冷たく無愛想だという固定観念に異議を唱えている。
 
-@ strategy | noun | 2300
+@ strategy | noun | 2300 | A2
 - | 戦略、方策 | | The team needs a new {{strategy}} to win the next game. | そのチームは次の試合に勝つための新しい戦略が必要だ。
 
-@ structure | noun | 1800
+@ structure | noun | 1800 | A2
 - | 構造、組織、建造物 | | The {{structure}} of the human eye is similar to that of a camera. | 人間の目の構造はカメラの構造に似ている。
 
-@ survey | noun | 2300
+@ survey | noun | 2300 | A1
 - | （アンケートなどによる）調査 | carry out a survey | According to a recent {{survey}}, most teenagers sleep less than seven hours. | 最近の調査によると、10 代の大半は 7 時間未満しか眠っていない。
 
-@ symptom | noun | 3300
+@ symptom | noun | 3300 | B1
 - | 症状、兆候 | | Fever and a sore throat are common {{symptoms}} of a cold. | 発熱とのどの痛みは風邪のよくある症状だ。
 
-@ technique | noun | 2400
+@ technique | noun | 2400 | B1
 - | 技術、技法 | | The painter developed a new {{technique}} for mixing colors. | その画家は色を混ぜる新しい技法を編み出した。
 
-@ territory | noun | 3100
+@ territory | noun | 3100 | B2
 - | 領土、領域、縄張り | | Wolves mark their {{territory}} to keep other wolves away. | オオカミは他のオオカミを近づけないように縄張りに印をつける。
 
-@ theory | noun | 1600
+@ theory | noun | 1600 | B1
 - | 理論、学説 | in theory | In {{theory}}, the plan should work, but in practice it may fail. | 理論上はその計画はうまくいくはずだが、実際には失敗するかもしれない。
 
-@ threat | noun | 2100
+@ threat | noun | 2100 | B1
 - | 脅威、脅し | a threat to A | Rising sea levels are a {{threat}} to many island nations. | 海面上昇は多くの島国にとって脅威だ。
 
-@ tradition | noun | 1900
+@ tradition | noun | 1900 | A2
 - | 伝統、しきたり | | It is a {{tradition}} in our family to eat soba on New Year's Eve. | 大みそかにそばを食べるのが我が家のしきたりだ。
 
-@ trait | noun | 4400
+@ trait | noun | 4400 | B2
 - | 特性、（性格上の）特徴 | | Patience is a {{trait}} that good teachers share. | 忍耐強さは優れた教師に共通する特性だ。
 
-@ trend | noun | 2500
+@ trend | noun | 2500 | B1
 - | 傾向、動向、流行 | | There is a growing {{trend}} toward working from home. | 在宅勤務の傾向が強まっている。
 
-@ welfare | noun | 3600
+@ welfare | noun | 3600 | B2
 - | 福祉、幸福 | | The government spends a lot of money on social {{welfare}}. | 政府は社会福祉に多額の費用を費やしている。
 
-@ wisdom | noun | 3400
+@ wisdom | noun | 3400 | A2
 - | 知恵、賢明さ | | Older people often have {{wisdom}} that comes from experience. | 高齢者はしばしば経験から来る知恵を持っている。

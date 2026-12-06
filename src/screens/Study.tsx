@@ -150,6 +150,7 @@ export default function Study({ settings, onExit }: { settings: Settings; onExit
           ✕
         </button>
         <span className="mode-chip">{question.variant === 'context' ? '文脈で選ぶ' : MODE_LABELS[card.mode]}</span>
+        {word.level && <span className="level-chip">{word.level}</span>}
         <span className="muted small">残り {remaining}</span>
       </header>
 

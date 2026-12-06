@@ -1,16 +1,17 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { parseDataFile, spanHasHeadword, toSeedWords, validateWords, type DataError, type ParsedWord } from '../src/data/parse';
 import { BUILTIN_DATA_VERSION } from '../src/data/version';
 import builtin from '../src/data/builtin.json';
+import { listDataFiles } from '../scripts/data-files';
 
 const dir = join(__dirname, '../src/data/words');
 
 function loadAll() {
   const errors: DataError[] = [];
   const words: ParsedWord[] = [];
-  for (const f of readdirSync(dir).filter((f) => f.endsWith('.txt')).sort()) {
+  for (const f of listDataFiles(dir)) {
     words.push(...parseDataFile(f, readFileSync(join(dir, f), 'utf8'), errors));
   }
   return { words, errors: [...errors, ...validateWords(words)] };
@@ -64,5 +65,43 @@ describe('validator', () => {
     expect(spanHasHeadword('very', 'very')).toBe(true);
     expect(spanHasHeadword('given', 'given')).toBe(true);
     expect(spanHasHeadword('walk', 'talk')).toBe(false);
+  });
+});
+
+describe('levels and basic senses', () => {
+  it('requires exactly one CEFR level tag and accepts only "basic" in the 6th column', () => {
+    const errors: DataError[] = [];
+    const words = parseDataFile(
+      't.txt',
+      [
+        '@ still | adverb | 100 | 多義語,A2',
+        '- | まだ | | It is {{still}} raining. | まだ雨が降っている。 | basic',
+        '- | さらに | | It got {{still}} worse. | さらに悪くなった。',
+        '@ odd | adjective | 100 | B2,C1',
+        '- | 奇妙な | | An {{odd}} man. | 変な人。 | maybe',
+        '@ none | noun | 100',
+        '- | 無 | | {{None}} came. | 誰も来なかった。',
+      ].join('\n'),
+      errors,
+    );
+    const all = errors.map((e) => e.message).join('\n');
+    expect(all).toContain('CEFR レベル（A1〜C2）がちょうど 1 つ必要 (2 個)');
+    expect(all).toContain('CEFR レベル（A1〜C2）がちょうど 1 つ必要 (0 個)');
+    expect(all).toContain('6 列目は basic のみ');
+    expect(words[0].level).toBe('A2');
+    expect(words[0].tags).toEqual(['多義語']);
+    expect(toSeedWords(words)[0].senses.map((s) => !!s.basic)).toEqual([true, false]);
+  });
+
+  it('every built-in word has a level, and middle-school senses are marked basic', () => {
+    const { words } = loadAll();
+    expect(words.every((w) => !!w.level)).toBe(true);
+    const sense = (h: string, i: number) => words.find((w) => w.headword === h)!.senses[i];
+    expect(sense('still', 0).basic).toBe(true); // まだ
+    expect(sense('still', 2).basic).toBeUndefined(); // さらに（比較級の強調）は出題する
+    expect(sense('table', 0).basic).toBe(true);
+    expect(sense('sound', 0).basic).toBe(true);
+    expect(sense('right', 2).basic).toBe(true);
+    expect(sense('hard', 1).basic).toBe(true);
   });
 });

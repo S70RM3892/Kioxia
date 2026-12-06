@@ -4,7 +4,7 @@
  */
 import { getDb } from './db';
 import type { Card, Settings, Star, TestKind, TestRun } from './types';
-import { buildTodayQueue, DEFAULT_USER_RANK, loadStudyData, type StudyData } from './repo';
+import { buildTodayQueue, cardInfoFor, loadStudyData, type StudyData } from './repo';
 import { dayStart, isNewCardUnlocked, spreadByWord } from '../lib/session';
 import { newId } from '../lib/ids';
 
@@ -63,17 +63,7 @@ export interface QueueOptions {
   now?: number;
 }
 
-function cardInfo(data: StudyData) {
-  return (c: Card) => {
-    const siblings = data.sensesByWord.get(c.wordId) ?? [];
-    const idx = siblings.findIndex((s) => s.id === c.senseId);
-    return {
-      rank: data.words.get(c.wordId)?.rank ?? DEFAULT_USER_RANK,
-      senseOrder: data.senses.get(c.senseId)?.order ?? 0,
-      prevSenseId: idx > 0 ? siblings[idx - 1].id : null,
-    };
-  };
-}
+const cardInfo = cardInfoFor;
 
 async function liveCardsOfWords(wordIds: Iterable<string>, data: StudyData): Promise<Card[]> {
   const ids = [...wordIds];
@@ -90,7 +80,7 @@ export async function planQueue(plan: SessionPlan, data: StudyData, settings: Se
   const night = isPastNightCutoff(settings, now);
   const eff: Settings = night ? { ...settings, dailyNewLimit: 0, dailyUnlockLimit: 0 } : settings;
   const listenOk = (c: Card) => opts.allowListen || c.mode !== 'listen';
-  const today = () => buildTodayQueue(data, eff, now).filter(listenOk);
+  const today = () => buildTodayQueue(data, eff, now, opts.allowListen);
 
   if (plan.resume) {
     const cards = (await getDb().cards.bulkGet(plan.resume.queue)).filter(
@@ -191,7 +181,7 @@ export async function triageCandidates(limit = 30, data?: StudyData): Promise<Tr
   const out: TriageItem[] = [];
   const cands = d.cards
     .filter((c) => c.mode === 'en2ja' && c.state === 0 && !c.triage && !studiedWords.has(c.wordId))
-    .filter((c) => (d.sensesByWord.get(c.wordId) ?? [])[0]?.id === c.senseId)
+    .filter((c) => (d.sensesByWord.get(c.wordId) ?? []).find((s) => !s.basic)?.id === c.senseId)
     .sort((a, b) => (d.words.get(a.wordId)?.rank ?? 0) - (d.words.get(b.wordId)?.rank ?? 0));
   for (const c of cands) {
     const w = d.words.get(c.wordId)!;
