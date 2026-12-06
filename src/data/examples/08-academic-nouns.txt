@@ -1,0 +1,318 @@
+@ access
+- Students can gain {{access}} to the online library with their school ID. | 生徒は学生証でオンライン図書館を利用できる。 | The only {{access}} to the island is by boat. | その島へ行く方法は船しかない。
+
+@ advantage
+- You should take {{advantage}} of the summer vacation to read more books. | 夏休みを利用して、もっと本を読むべきだ。 | What are the {{advantages}} and disadvantages of studying online? | オンラインで学ぶことの利点と欠点は何だろうか。
+
+@ agriculture
+- About seventy percent of the world's fresh water is used in {{agriculture}}. | 世界の淡水の約 70 パーセントは農業に使われている。 | The development of {{agriculture}} allowed humans to settle in one place. | 農業の発達によって、人類は一か所に定住できるようになった。
+
+@ alternative
+- Many people are looking for cheaper {{alternatives}} to meat, such as beans and tofu. | 多くの人が、豆や豆腐など肉に代わる安い食品を探している。 | If the train is cancelled, is there any {{alternative}}? | 電車が運休になったら、何か代わりの手段はありますか。
+- Because of the accident, drivers were asked to use an {{alternative}} route. | 事故のため、ドライバーは別の道を使うよう求められた。 | Some patients turn to {{alternative}} medicine when ordinary treatments fail. | 通常の治療がうまくいかないと、代替医療に頼る患者もいる。
+
+@ anxiety
+- Waiting for the test results caused her a great deal of {{anxiety}}. | 検査結果を待つ間、彼女はひどく不安だった。 | Is there a link between social media use and {{anxiety}} in teenagers? | ソーシャルメディアの利用と十代の不安との間には関連があるのだろうか。
+
+@ approach
+- Different teachers take very different {{approaches}} to classroom discipline. | 教師によって、教室の規律に対する取り組み方は大きく異なる。 | A step-by-step {{approach}} works best when you are learning a difficult skill. | 難しい技能を身につけるときは、段階を追った方法が最もうまくいく。
+- A powerful typhoon is {{approaching}} the southern coast of Kyushu. | 強い台風が九州の南岸に近づいている。 | Never {{approach}} a wild bear, even if it seems calm. | 野生のクマには、落ち着いているように見えても決して近づいてはいけない。
+
+@ aspect
+- Smartphones have changed almost every {{aspect}} of our daily lives. | スマートフォンは私たちの日常生活のほぼあらゆる面を変えた。 | Which {{aspects}} of school life do you enjoy the most? | 学校生活のどんな面がいちばん楽しいですか。
+
+@ assumption
+- Don't make {{assumptions}} about people based on their appearance. | 外見から人について勝手な思い込みをしてはいけない。 | On the {{assumption}} that the guests would be hungry, we prepared plenty of food. | 客はおなかをすかせているだろうという前提で、私たちは料理をたっぷり用意した。
+
+@ atmosphere
+- Mars has a very thin {{atmosphere}} made up mostly of carbon dioxide. | 火星には主に二酸化炭素から成るごく薄い大気がある。 | When a meteor enters the earth's {{atmosphere}}, it burns brightly. | 流星は地球の大気に突入すると明るく燃える。
+- There was a tense {{atmosphere}} in the classroom before the results were announced. | 結果が発表される前、教室には張りつめた雰囲気が漂っていた。 | Candles and soft music help create a calm {{atmosphere}}. | ろうそくと静かな音楽は、落ち着いた雰囲気を作るのに役立つ。
+
+@ attitude
+- Public {{attitudes}} toward smoking have changed greatly over the past thirty years. | 過去 30 年で、喫煙に対する世間の考え方は大きく変わった。 | If you keep a positive {{attitude}}, the work will seem easier. | 前向きな態度を保てば、仕事は楽に感じられるだろう。
+
+@ authority
+- Does the police officer have the {{authority}} to search my bag? | その警察官には私のかばんを調べる権限があるのですか。 | The emperor's {{authority}} weakened as powerful families gained control. | 有力な一族が実権を握るにつれて、天皇の権力は弱まった。
+- Local {{authorities}} have warned residents to stay indoors during the storm. | 地元当局は嵐の間、屋内にとどまるよう住民に警告した。 | Suspicious packages should be reported to the {{authorities}} immediately. | 不審な荷物はすぐに当局に通報すべきだ。
+- Professor Tanaka is regarded as an {{authority}} on ancient Chinese poetry. | 田中教授は古代中国の詩の権威とみなされている。 | Even the world's top {{authorities}} on the virus disagreed about how it spread. | そのウイルスの世界的権威たちでさえ、感染の広がり方について意見が分かれた。
+
+@ awareness
+- There is growing {{awareness}} of the dangers of using a phone while walking. | 歩きながら携帯電話を使う危険性への認識が高まっている。 | Posters were put up around the school to raise {{awareness}} of bullying. | いじめへの意識を高めるため、校内のあちこちにポスターが貼られた。
+
+@ behavior
+- Rude {{behavior}} on trains, such as talking loudly on the phone, annoys many passengers. | 電話で大声で話すなど、電車内での無作法な振る舞いは多くの乗客をいらだたせる。 | Can advertising really change the eating {{behavior}} of young children? | 広告は幼い子どもの食行動を本当に変えられるのだろうか。
+
+@ benefit
+- The new park was built for the {{benefit}} of local families. | 新しい公園は地元の家族のために造られた。 | I hope my experience will be of {{benefit}} to younger students. | 私の経験が後輩たちのためになればいいと思う。
+
+@ bias
+- Some employers still show a {{bias}} against older job applicants. | 年配の求職者に対する偏見を今も示す雇用主もいる。 | Because of their own {{biases}}, people often notice only the facts that support their opinions. | 自分自身の偏りのせいで、人は自分の意見を裏付ける事実ばかりに目を向けがちだ。
+
+@ burden
+- My grandmother doesn't want to be a {{burden}} on her children. | 祖母は子どもたちの重荷になりたくないと思っている。 | Heavy school bags are a physical {{burden}} for young children. | 重い通学かばんは、幼い子どもにとって体の負担になる。
+
+@ capacity
+- Humans have a remarkable {{capacity}} to adapt to new environments. | 人間には新しい環境に適応するすばらしい能力がある。 | Does a dog have the {{capacity}} to feel guilt? | 犬には罪悪感を抱く能力があるのだろうか。
+- For the final concert, the hall was filled to {{capacity}}. | 最後のコンサートでは、ホールは満員になった。 | What is the storage {{capacity}} of this memory card? | このメモリーカードの記憶容量はどれくらいですか。
+
+@ circumstance
+- The police are investigating the {{circumstances}} of the man's death. | 警察はその男性が死亡した状況を調べている。 | No one should be denied medical care, whatever their {{circumstances}}. | どんな事情があろうと、医療を受けられない人がいてはならない。
+
+@ colleague
+- She asked a {{colleague}} to check her report before sending it. | 彼女は報告書を送る前に、同僚に確認を頼んだ。 | Dr. Sato and his {{colleagues}} published their findings in a medical journal. | 佐藤医師と同僚たちは、その研究結果を医学雑誌に発表した。
+
+@ commitment
+- Winning a gold medal requires years of hard work and total {{commitment}}. | 金メダルを取るには、何年もの努力と全身全霊の打ち込みが必要だ。 | The company is known for its {{commitment}} to protecting the environment. | その会社は環境保護への熱心な取り組みで知られている。
+- I'd love to join, but I have too many {{commitments}} this month. | 参加したいのですが、今月はほかに約束や用事が多すぎるのです。 | Buying a pet is a long-term {{commitment}} that should not be taken lightly. | ペットを買うことは長期にわたる責任を負うことであり、軽く考えてはならない。
+
+@ community
+- After the flood, the whole {{community}} worked together to clean up the streets. | 洪水の後、地域社会全体が協力して通りを片付けた。 | Online {{communities}} allow people with rare hobbies to meet each other. | オンライン上の共同体のおかげで、珍しい趣味をもつ人どうしが知り合える。
+
+@ component
+- The factory makes electronic {{components}} for cars and smartphones. | その工場は自動車やスマートフォン用の電子部品を作っている。 | Engineers are still trying to find out which {{component}} caused the failure. | 技術者たちは、どの部品が故障の原因になったのかを今も突き止めようとしている。
+
+@ conclusion
+- Don't jump to {{conclusions}} before you know all the facts. | すべての事実が分かる前に、早まった結論を出してはいけない。 | What {{conclusion}} can be drawn from these results? | これらの結果からどんな結論が導けるだろうか。
+
+@ consensus
+- There is a broad scientific {{consensus}} that human activity is warming the planet. | 人間の活動が地球を温暖化させているということについては、科学者の間で幅広い合意がある。 | After hours of discussion, the class finally reached a {{consensus}} on the festival theme. | 何時間も話し合った末、クラスはようやく文化祭のテーマについて意見がまとまった。
+
+@ context
+- His words sound rude when they are taken out of {{context}}. | 彼の言葉は、文脈から切り離されると失礼に聞こえる。 | The novel must be read in the {{context}} of the war that had just ended. | その小説は、終わったばかりの戦争という背景の中で読まれなければならない。
+
+@ contrast
+- The hot days and cold nights of the desert make a striking {{contrast}}. | 砂漠の暑い昼と寒い夜は、際立った対照をなしている。 | Japan's population is shrinking. India's, by {{contrast}}, is still growing. | 日本の人口は減少している。それとは対照的に、インドの人口はまだ増え続けている。
+
+@ controversy
+- There is still {{controversy}} over whether the dam should be built. | ダムを建設すべきかどうかについては、今も論争が続いている。 | Her latest sculpture became the center of a heated {{controversy}}. | 彼女の最新の彫刻は激しい論争の的となった。
+
+@ criterion
+- What {{criteria}} do universities use to select students? | 大学は学生を選ぶのにどんな基準を用いているのだろうか。 | The judges' main {{criterion}} was originality, not technical skill. | 審査員の主な基準は、技術力ではなく独創性だった。
+
+@ crisis
+- In times of {{crisis}}, people often show their true character. | 危機のときには、人はしばしば本当の性格を表す。 | Millions of people lost their jobs during the financial {{crisis}} of 2008. | 2008 年の金融危機の間に、何百万人もの人が職を失った。
+
+@ criticism
+- Learning to accept {{criticism}} is an important part of growing up. | 批判を受け入れられるようになることは、大人になるうえで大切なことだ。 | Literary {{criticism}} helps readers notice hidden meanings in a text. | 文学批評は、読者が文章に隠れた意味に気づく助けとなる。
+
+@ curiosity
+- Children's natural {{curiosity}} drives them to ask endless questions. | 子どもは生まれつきの好奇心から、際限なく質問をする。 | I asked about her job purely out of {{curiosity}}. | 彼女の仕事について尋ねたのは、単なる好奇心からだった。
+
+@ debate
+- Our class held a {{debate}} on whether school uniforms should be required. | 私たちのクラスは、制服を義務にすべきかどうかについて討論会を開いた。 | Whether animals can feel emotions is still a matter of {{debate}} among scientists. | 動物が感情を持つかどうかは、科学者の間で今も議論の的だ。
+
+@ democracy
+- Ancient Athens is often called the birthplace of {{democracy}}. | 古代アテネはしばしば民主主義発祥の地と呼ばれる。 | After decades of military rule, the country finally became a {{democracy}}. | 何十年にも及ぶ軍事政権の後、その国はついに民主国家になった。
+
+@ dimension
+- Please measure the {{dimensions}} of the room before buying furniture. | 家具を買う前に部屋の寸法を測ってください。 | Some scientists believe the universe may have more than three spatial {{dimensions}}. | 宇宙には空間の次元が 3 つより多くあるかもしれないと考える科学者もいる。
+
+@ discrimination
+- Many immigrants still face {{discrimination}} when looking for housing. | 多くの移民は、住む場所を探すときに今も差別に直面している。 | Racial {{discrimination}} was legal in parts of the United States until the 1960s. | 1960 年代まで、アメリカの一部の地域では人種差別が合法だった。
+
+@ diversity
+- Our school values the cultural {{diversity}} of its students. | 私たちの学校は生徒の文化的多様性を大切にしている。 | Why is genetic {{diversity}} important for the survival of a species? | なぜ遺伝的多様性は種の存続にとって重要なのだろうか。
+
+@ emotion
+- Her voice was full of {{emotion}} as she thanked her parents. | 両親に感謝の言葉を述べたとき、彼女の声は感情に満ちていた。 | Fear is one of the most basic human {{emotions}}. | 恐怖は人間の最も基本的な感情の一つだ。
+
+@ equality
+- {{Equality}} before the law is a basic principle of a fair society. | 法の下の平等は、公正な社会の基本原則だ。 | Is true {{equality}} of opportunity possible when some children cannot afford school? | 学校に通う余裕のない子どもがいるのに、本当の機会の平等は可能なのだろうか。
+
+@ evidence
+- Detectives found clear {{evidence}} that someone had broken in through the back door. | 刑事たちは、誰かが裏口から侵入したという明らかな証拠を見つけた。 | Fossils provide {{evidence}} of life on Earth billions of years ago. | 化石は、何十億年も前の地球に生命が存在した証拠となる。
+
+@ evolution
+- The {{evolution}} of the smartphone over the past twenty years has been remarkable. | 過去 20 年間のスマートフォンの発展はめざましい。 | Whales are a fascinating example of {{evolution}}, since their ancestors once lived on land. | クジラは進化の興味深い例だ。その祖先はかつて陸上で暮らしていたのだ。
+
+@ exception
+- Most birds can fly, but penguins are an {{exception}}. | ほとんどの鳥は飛べるが、ペンギンは例外だ。 | I usually don't eat sweets, but I'll make an {{exception}} for your birthday cake. | ふだん甘いものは食べないけれど、あなたの誕生日ケーキは例外にするよ。
+
+@ existence
+- When did the universe first come into {{existence}}? | 宇宙が初めて存在するようになったのはいつだろうか。 | In the wild, animals face a constant struggle for {{existence}}. | 野生では、動物は絶えず生存競争にさらされている。
+
+@ expertise
+- We relied on her {{expertise}} in law when writing the contract. | 契約書を書くとき、私たちは彼女の法律の専門知識に頼った。 | Repairing old clocks requires a great deal of technical {{expertise}}. | 古い時計の修理には、高度な専門技術が必要だ。
+
+@ extinction
+- Scientists believe a huge asteroid caused the {{extinction}} of the dinosaurs. | 巨大な小惑星が恐竜の絶滅を引き起こしたと科学者たちは考えている。 | Without strict protection, the tiger could be hunted to {{extinction}}. | 厳しく保護しなければ、トラは狩り尽くされて絶滅するかもしれない。
+
+@ factor
+- Several {{factors}} contributed to the team's defeat, including injuries and bad weather. | けがや悪天候など、いくつかの要因がチームの敗北につながった。 | Price was the deciding {{factor}} when we chose our hotel. | ホテルを選ぶときの決め手となった要因は値段だった。
+
+@ framework
+- Steel beams form the {{framework}} of the building. | 鉄の梁がその建物の骨組みを形作っている。 | Within the {{framework}} of the law, companies are free to set their own prices. | 法律の枠組みの範囲内であれば、企業は自由に価格を設定できる。
+
+@ gene
+- Scientists have found a {{gene}} that may protect against heart disease. | 科学者たちは、心臓病を防ぐかもしれない遺伝子を発見した。 | Is intelligence determined more by {{genes}} or by environment? | 知能は遺伝子と環境のどちらによってより強く決まるのだろうか。
+
+@ generation
+- My parents' {{generation}} grew up without the Internet. | 両親の世代はインターネットのない環境で育った。 | The farm has been run by the same family for five {{generations}}. | その農場は同じ一家によって 5 世代にわたって営まれてきた。
+
+@ habitat
+- Coral reefs provide a {{habitat}} for thousands of species of fish. | サンゴ礁は何千種もの魚の生息地となっている。 | Many zoo animals live in conditions very different from their natural {{habitats}}. | 動物園の動物の多くは、自然の生息地とはまったく異なる環境で暮らしている。
+
+@ heritage
+- Mount Fuji was registered as a World {{Heritage}} Site in 2013. | 富士山は 2013 年に世界遺産に登録された。 | Immigrant families often work hard to keep their language and {{heritage}} alive. | 移民の家族は、自分たちの言語や受け継いできた文化を守り続けようと努力することが多い。
+
+@ identity
+- Many teenagers struggle to find their own {{identity}}. | 多くの十代の若者は、自分らしさを見つけようと苦労する。 | Living abroad gave her a stronger sense of {{identity}} as a Japanese person. | 海外で暮らしたことで、彼女は日本人としてのアイデンティティーをより強く意識するようになった。
+- You will need to show proof of {{identity}} at the airport. | 空港では身元を証明するものを見せる必要がある。 | Who was Jack the Ripper? His {{identity}} has never been discovered. | 切り裂きジャックとは誰だったのか。その正体はいまだに分かっていない。
+
+@ implication
+- The {{implication}} of her remark was that I was too lazy. | 彼女の発言には、私が怠け者だという含みがあった。 | What are the {{implications}} of artificial intelligence for future jobs? | 人工知能は将来の仕事にどのような影響を及ぼすのだろうか。
+
+@ impulse
+- She felt a sudden {{impulse}} to laugh in the middle of the ceremony. | 式の最中に、彼女は突然笑い出したい衝動に駆られた。 | Supermarkets place sweets near the checkout to encourage {{impulse}} buying. | スーパーは衝動買いを促すために、レジの近くにお菓子を置いている。
+
+@ incentive
+- Tax {{incentives}} encourage companies to invest in clean energy. | 税制上の優遇措置が、企業にクリーンエネルギーへの投資を促している。 | Without any {{incentive}}, few students would study during the holidays. | 何の動機づけもなければ、休み中に勉強する生徒はほとんどいないだろう。
+
+@ income
+- Nearly half of his monthly {{income}} goes on rent. | 彼の月収のほぼ半分が家賃に消える。 | The gap between high and low {{incomes}} has widened in recent years. | 近年、高所得層と低所得層の差が広がっている。
+
+@ individual
+- The rights of the {{individual}} must be balanced against the needs of society. | 個人の権利は、社会の必要と釣り合いがとれていなければならない。 | Each year, the prize is given to an {{individual}} or group that has helped the community. | 毎年、その賞は地域社会に貢献した個人または団体に贈られる。
+- Students can choose courses according to their {{individual}} needs. | 生徒は一人ひとりの必要に応じて講座を選ぶことができる。 | Each {{individual}} snowflake has its own unique shape. | 雪の結晶は、一つひとつが独自の形をしている。
+
+@ infrastructure
+- Much of the country's {{infrastructure}}, such as roads and bridges, is now over fifty years old. | 道路や橋など、その国の基盤設備の多くは今や建設から 50 年以上たっている。 | Developing nations need to invest heavily in {{infrastructure}} like power and water. | 発展途上国は、電力や水道といったインフラに多額の投資をする必要がある。
+
+@ insight
+- Her years as a nurse gave her valuable {{insights}} into the needs of patients. | 看護師として過ごした年月によって、彼女は患者が必要とするものについて貴重な見識を得た。 | Few writers have shown such {{insight}} into the minds of children. | 子どもの心にこれほど深い洞察を示した作家はほとんどいない。
+
+@ instinct
+- My first {{instinct}} was to run, but I stayed calm. | とっさに逃げようと思ったが、私は冷静さを保った。 | Newborn sea turtles follow their {{instincts}} and head straight for the ocean. | 生まれたばかりのウミガメは、本能に従ってまっすぐ海へ向かう。
+
+@ intuition
+- Good doctors combine scientific knowledge with {{intuition}} gained from experience. | 優れた医者は、科学的な知識と経験から得た直観を組み合わせている。 | My {{intuition}} told me that something was wrong. | 何かがおかしいと直感的に感じた。
+
+@ isolation
+- Patients with the disease were kept in {{isolation}} to stop it from spreading. | その病気の患者は、感染が広がるのを防ぐため隔離された。 | The village's {{isolation}} in the mountains helped preserve its unique dialect. | 山の中で孤立していたことが、その村独特の方言を残すのに役立った。
+
+@ layer
+- The ozone {{layer}} protects life on Earth from harmful ultraviolet light. | オゾン層は有害な紫外線から地球上の生命を守っている。 | On cold days, wearing several thin {{layers}} keeps you warmer than one thick coat. | 寒い日には、厚手のコート 1 枚より薄手の服を何枚も重ね着するほうが暖かい。
+
+@ legacy
+- Sadly, the war left a {{legacy}} of hatred that lasted for generations. | 悲しいことに、その戦争は、何世代にもわたって続く憎しみという遺産を残した。 | What kind of {{legacy}} do we want to leave for our grandchildren? | 私たちは孫たちにどんな遺産を残したいのだろうか。
+
+@ literacy
+- In the Edo period, Japan had a relatively high rate of {{literacy}}. | 江戸時代の日本は、読み書きのできる人の割合が比較的高かった。 | Digital {{literacy}} is now as important as the ability to read and write. | 今やデジタル機器の活用能力は、読み書きの能力と同じくらい重要だ。
+
+@ logic
+- There is no {{logic}} in punishing the whole class for one student's mistake. | 一人の生徒の失敗でクラス全体を罰するのは筋が通らない。 | Computers follow strict {{logic}}, but humans often decide based on feelings. | コンピューターは厳密な論理に従うが、人間は感情に基づいて決めることが多い。
+
+@ majority
+- A large {{majority}} of voters supported the new law. | 有権者の大多数がその新しい法律を支持した。 | No party won a {{majority}} in the election, so two parties formed a coalition. | どの政党も選挙で過半数を獲得できなかったので、2 つの政党が連立を組んだ。
+
+@ mechanism
+- The body has several defense {{mechanisms}} against infection. | 体には感染に対するいくつかの防御の仕組みがある。 | A simple {{mechanism}} inside the clock keeps it running without batteries. | 内部の単純な機構によって、その時計は電池なしで動き続ける。
+
+@ minority
+- The rights of ethnic {{minorities}} are protected by the constitution. | 少数民族の権利は憲法によって守られている。 | In the debate, I found myself in the {{minority}}. | その討論で、私は少数派になっていた。
+
+@ motive
+- What was the writer's {{motive}} for telling such a sad story? | 筆者がそんなに悲しい話をした動機は何だったのだろうか。 | Not everyone who gives to charity has pure {{motives}}. | 慈善団体に寄付する人の誰もが純粋な動機をもっているわけではない。
+
+@ myth
+- According to an ancient {{myth}}, the islands of Japan were created by two gods. | 古代の神話によると、日本の島々は二柱の神によって生み出された。 | Many {{myths}} explain natural events such as thunder and earthquakes. | 多くの神話は、雷や地震といった自然現象を説明している。
+- Contrary to popular {{myth}}, bats are not blind. | よく言われるのとは違って、コウモリは目が見えないわけではない。 | The idea that hard work always leads to success is partly a {{myth}}. | 努力すれば必ず成功するという考えは、ある程度は根拠のない通説だ。
+
+@ norm
+- Social {{norms}} about marriage have changed a great deal in recent decades. | 結婚に関する社会規範は、ここ数十年で大きく変わった。 | In this region, heavy snow in winter is the {{norm}} rather than the exception. | この地方では、冬の大雪は例外ではなく普通のことだ。
+
+@ obligation
+- Parents have a legal {{obligation}} to send their children to school. | 親には子どもを学校に通わせる法的義務がある。 | I felt an {{obligation}} to help him, since he had helped me before. | 以前助けてもらったので、彼を助ける義務があると感じた。
+
+@ occupation
+- Farming was the main {{occupation}} of most people in the village. | 農業はその村のほとんどの人の主な職業だった。 | Which {{occupations}} are most likely to be replaced by robots? | どの職業がロボットに取って代わられる可能性が最も高いのだろうか。
+
+@ outcome
+- Whatever the {{outcome}}, I'm proud of how hard we played. | 結果がどうであれ、私たちが懸命にプレーしたことを誇りに思う。 | Studies show that early treatment leads to better {{outcomes}} for patients. | 研究によると、早期の治療は患者にとってよりよい成果につながる。
+
+@ paradox
+- One {{paradox}} of modern life is that we have more ways to connect but feel lonelier. | 現代生活の逆説の一つは、人とつながる手段が増えたのに、かえって孤独を感じることだ。 | Philosophers have discussed this {{paradox}} for more than two thousand years. | 哲学者たちは 2000 年以上にわたってこの逆説を論じてきた。
+
+@ perspective
+- Traveling abroad gave me a new {{perspective}} on my own country. | 海外を旅したことで、自分の国について新しい見方ができるようになった。 | From a scientific {{perspective}}, the claim makes no sense. | 科学的な観点から見ると、その主張は筋が通らない。
+
+@ philosophy
+- She studied {{philosophy}} at university and later became a journalist. | 彼女は大学で哲学を学び、後に記者になった。 | The company's {{philosophy}} is to put customers first. | その会社の基本方針は顧客第一だ。
+
+@ policy
+- Our school has a strict {{policy}} on mobile phones. | 私たちの学校には携帯電話に関する厳しい方針がある。 | Many economists criticized the new energy {{policies}} as too expensive. | 多くの経済学者は、新しいエネルギー政策は費用がかかりすぎると批判した。
+
+@ poverty
+- Education is one of the most effective ways to escape {{poverty}}. | 教育は貧困から抜け出す最も効果的な方法の一つだ。 | He grew up in {{poverty}} but later became a successful businessman. | 彼は貧困の中で育ったが、後に成功した実業家になった。
+
+@ prejudice
+- There is still strong {{prejudice}} against people with mental illness. | 心の病をもつ人に対する偏見は今も根強い。 | Travel can help break down {{prejudices}} about other cultures. | 旅は、他の文化に対する偏見を取り除く助けになりうる。
+
+@ premise
+- If the {{premise}} is false, the conclusion cannot be trusted. | 前提が誤っていれば、結論は信頼できない。 | On the {{premise}} that all students had read the book, the teacher skipped the summary. | 生徒全員がその本を読んだという前提で、先生はあらすじの説明を省いた。
+
+@ priority
+- The city plans to give {{priority}} to buses and bicycles in the center. | 市は中心部でバスと自転車を優先する計画だ。 | When you have too much to do, you need to set clear {{priorities}}. | やることが多すぎるときは、はっきりと優先順位を決める必要がある。
+
+@ prospect
+- The {{prospect}} of a long, cold winter made the villagers anxious. | 長く寒い冬になりそうだという見通しに、村人たちは不安を感じた。 | Graduates with science degrees have good job {{prospects}}. | 理系の学位をもつ卒業生は就職の見通しが明るい。
+
+@ proportion
+- Your feet are small in {{proportion}} to your height. | あなたは身長のわりに足が小さい。 | What {{proportion}} of your income do you spend on food? | 収入のどれくらいの割合を食費に使っていますか。
+
+@ psychology
+- {{Psychology}} tries to explain why people behave as they do. | 心理学は、人がなぜそのように行動するのかを説明しようとする。 | Shop owners understand the {{psychology}} of customers who love a bargain. | 店主たちは、お買い得品に目がない客の心理をよく分かっている。
+
+@ resource
+- The school lacks the {{resources}} to buy new computers. | その学校には新しいコンピューターを買う資金がない。 | Our library offers many online {{resources}} for students preparing for exams. | 私たちの図書館は受験生向けに多くのオンライン資料を提供している。
+
+@ sample
+- A local shop gave out free {{samples}} of its new ice cream. | 地元の店が新しいアイスクリームの試食品を無料で配った。 | Researchers based their results on a random {{sample}} of two thousand adults. | 研究者たちは、無作為に選んだ 2000 人の成人を標本として結果を導いた。
+
+@ shortage
+- Because of the water {{shortage}}, people were asked not to wash their cars. | 水不足のため、人々は洗車を控えるよう求められた。 | Will Japan face a {{shortage}} of workers as its population ages? | 人口の高齢化に伴い、日本は働き手の不足に直面するのだろうか。
+
+@ species
+- The giant panda is no longer classified as an endangered {{species}}. | ジャイアントパンダは、もはや絶滅危惧種には分類されていない。 | Humans are the only {{species}} that cooks its food. | 人間は食べ物を調理する唯一の種だ。
+
+@ stereotype
+- Not all teenagers fit the {{stereotype}} of being lazy and rude. | すべての十代が、怠惰で無礼だという固定観念に当てはまるわけではない。 | Jokes based on national {{stereotypes}} can easily hurt people. | 国民性に関する固定観念に基づいた冗談は、たやすく人を傷つけうる。
+
+@ strategy
+- What {{strategies}} do you use to remember new vocabulary? | 新しい語彙を覚えるのに、どんな方策を使っていますか。 | A clear {{strategy}} is needed to reduce food waste in schools. | 学校での食品ロスを減らすには、明確な方策が必要だ。
+
+@ structure
+- Japanese sentence {{structure}} is very different from that of English. | 日本語の文の構造は英語のものとは大きく異なる。 | Horyuji contains some of the oldest wooden {{structures}} in the world. | 法隆寺には世界最古級の木造建築物がある。
+
+@ survey
+- The city carried out a {{survey}} to find out what residents thought of the new park. | 市は新しい公園について住民がどう思っているかを知るために調査を行った。 | Nearly a third of those who answered the {{survey}} said they had no hobbies. | その調査に回答した人のほぼ 3 分の 1 が、趣味はないと答えた。
+
+@ symptom
+- Losing interest in hobbies can be one of the {{symptoms}} of depression. | 趣味への興味を失うことは、うつ病の症状の一つである場合がある。 | Rising crime is often a {{symptom}} of deeper social problems. | 犯罪の増加は、より根深い社会問題の兆候であることが多い。
+
+@ technique
+- Breathing {{techniques}} can help you stay calm before a speech. | 呼吸法は、スピーチの前に落ち着くのに役立つ。 | This ancient {{technique}} for making paper is still used in some villages. | 紙を作るこの古来の技法は、今でもいくつかの村で使われている。
+
+@ territory
+- The two kingdoms fought for years over a small piece of {{territory}}. | 2 つの王国は、わずかな領土をめぐって何年も争った。 | For most high school students, economics is completely unfamiliar {{territory}}. | 多くの高校生にとって、経済学はまったくなじみのない領域だ。
+
+@ theory
+- Einstein's {{theory}} of relativity changed our understanding of time and space. | アインシュタインの相対性理論は、時間と空間についての私たちの理解を変えた。 | There are several {{theories}} about why the ancient city was abandoned. | その古代都市がなぜ放棄されたのかについては、いくつかの説がある。
+
+@ threat
+- Plastic waste poses a serious {{threat}} to marine life. | プラスチックごみは海洋生物にとって深刻な脅威となっている。 | Despite repeated {{threats}} from the gang, the journalist kept writing. | ギャングから何度も脅されたにもかかわらず、その記者は書き続けた。
+
+@ tradition
+- Many old {{traditions}} are disappearing as young people move to cities. | 若者が都会に移るにつれて、多くの古いしきたりが消えつつある。 | Kabuki is a {{tradition}} that has been handed down for more than four hundred years. | 歌舞伎は 400 年以上にわたって受け継がれてきた伝統だ。
+
+@ trait
+- Curly hair is a genetic {{trait}} that runs in my family. | くせ毛は、我が家に代々伝わる遺伝的な特徴だ。 | Which personality {{traits}} are most useful in a leader? | リーダーにとって最も役立つ性格上の特徴はどれだろうか。
+
+@ trend
+- Young designers are always trying to set new fashion {{trends}}. | 若いデザイナーたちは、常に新しいファッションの流行を生み出そうとしている。 | Since 2010, the downward {{trend}} in crime has continued. | 2010 年以降、犯罪の減少傾向が続いている。
+
+@ welfare
+- Farmers should pay attention to the {{welfare}} of their animals. | 農家は家畜の幸福に配慮すべきだ。 | Is a generous {{welfare}} system good for the economy? | 手厚い福祉制度は経済にとってよいのだろうか。
+
+@ wisdom
+- It takes {{wisdom}} to know when to stay silent. | いつ黙っているべきかを知るには知恵が要る。 | I questioned the {{wisdom}} of hiking in such bad weather. | こんな悪天候の中でハイキングをするのが賢明かどうか疑問に思った。

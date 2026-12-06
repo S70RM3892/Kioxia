@@ -1,0 +1,324 @@
+@ abstract
+- Young children find it hard to understand {{abstract}} concepts like time and justice. | 幼い子どもは、時間や正義のような抽象的な概念を理解するのが難しい。 | Her paintings are so {{abstract}} that it is hard to tell what they show. | 彼女の絵はあまりに抽象的なので、何を描いているのか分かりにくい。
+
+@ concrete
+- The meeting ended without any {{concrete}} plans for the festival. | 会議は文化祭についての具体的な計画が何も決まらないまま終わった。 | Instead of vague promises, voters want {{concrete}} action on rising prices. | 有権者は漠然とした約束ではなく、物価上昇に対する具体的な行動を求めている。
+-
+
+@ accurate
+- Is it possible to give an {{accurate}} picture of history from just a few documents? | わずかな文書だけから、歴史の正確な姿を描くことはできるのだろうか。 | To get {{accurate}} results, measure the temperature at the same time every day. | 正確な結果を得るには、毎日同じ時刻に気温を測りなさい。
+
+@ precise
+- Surgeons must make extremely {{precise}} movements during an operation. | 外科医は手術中、きわめて精密な動きをしなければならない。 | At that {{precise}} moment, the lights went out. | まさにその瞬間、明かりが消えた。
+
+@ adequate
+- Many people in the world still lack {{adequate}} food and clean water. | 世界には、十分な食料や清潔な水をいまだに得られない人が多い。 | Was the hospital's response to the emergency {{adequate}}? | その緊急事態に対する病院の対応は適切だったのだろうか。
+
+@ sufficient
+- Is one hour {{sufficient}} for the exam, or do we need more time? | 試験は 1 時間で足りるのか、それとももっと時間が必要なのか。 | A small amount of salt is {{sufficient}} to bring out the flavor. | 風味を引き出すには、少量の塩で十分だ。
+
+@ appropriate
+- This film contains violent scenes and is not {{appropriate}} for young children. | この映画には暴力的な場面があり、幼い子どもにはふさわしくない。 | Please take {{appropriate}} action if you notice anything unusual. | 何か異常に気づいたら、適切な措置をとってください。
+
+@ ambiguous
+- Because "duck" can be a noun or a verb, "I saw her duck" is {{ambiguous}}. | duck は名詞にも動詞にもなりうるので、「I saw her duck」は 2 通りに解釈できる。 | Politicians often give {{ambiguous}} answers to avoid making promises. | 政治家は約束をするのを避けるため、どちらとも取れるあいまいな答えをすることが多い。
+
+@ vague
+- The instructions were so {{vague}} that nobody knew what to do. | 指示があまりに漠然としていたので、誰も何をすればよいか分からなかった。 | He gave a {{vague}} answer when I asked where he had been. | どこにいたのかと尋ねると、彼はあいまいな答えをした。
+
+@ ancient
+- In {{ancient}} times, people believed that the sun moved around the earth. | 古代の人々は、太陽が地球の周りを回っていると信じていた。 | This village is famous for an {{ancient}} cherry tree said to be over a thousand years old. | この村は、樹齢 1000 年を超えるといわれる古い桜の木で有名だ。
+
+@ apparent
+- For no {{apparent}} reason, the dog started barking at midnight. | これといった理由もなく、犬は真夜中にほえ始めた。 | The effects of climate change are already {{apparent}} in many parts of the world. | 気候変動の影響は、世界の多くの地域ですでに明らかだ。
+- The {{apparent}} simplicity of her poems hides deep meanings. | 彼女の詩は一見単純だが、その裏には深い意味が隠されている。 | Her {{apparent}} lack of interest was actually shyness. | 彼女が興味がなさそうに見えたのは、実は恥ずかしがっていたからだった。
+
+@ obvious
+- The answer seems {{obvious}} now, but nobody thought of it at the time. | 今となっては答えは明らかに思えるが、当時は誰も思いつかなかった。 | For {{obvious}} reasons, the names of the victims have not been made public. | 当然の理由から、被害者の名前は公表されていない。
+
+@ arbitrary
+- In those days, the king could order {{arbitrary}} arrests without any trial. | 当時、国王は裁判なしに恣意的に人を逮捕させることができた。 | Why is the voting age set at eighteen? Isn't that a somewhat {{arbitrary}} line? | なぜ選挙権年齢は 18 歳に定められているのか。それはいくぶん恣意的な線引きではないのか。
+
+@ artificial
+- Thousands of {{artificial}} satellites now orbit the earth. | 今では何千もの人工衛星が地球の周りを回っている。 | The border between the two countries is an {{artificial}} line drawn by colonial powers. | その 2 国間の国境は、植民地支配国が引いた人為的な線だ。
+
+@ aware
+- Few people are {{aware}} that the island was once a volcano. | その島がかつて火山だったことを知っている人はほとんどいない。 | Without being {{aware}} of it, we often copy the gestures of the people we talk to. | 私たちは気づかないうちに、話し相手のしぐさをまねていることが多い。
+
+@ capable
+- Is the human brain {{capable}} of doing two things at once? | 人間の脳には、2 つのことを同時にこなす能力があるのだろうか。 | The team needs a {{capable}} leader who can make quick decisions. | そのチームには、素早く決断できる有能なリーダーが必要だ。
+
+@ characteristic
+- Sudden afternoon showers are {{characteristic}} of summer in Tokyo. | 午後の突然のにわか雨は、東京の夏に特有のものだ。 | The plant has a {{characteristic}} smell that attracts insects. | その植物には虫を引き寄せる特有のにおいがある。
+
+@ cognitive
+- Lack of sleep can slow {{cognitive}} development in young children. | 睡眠不足は、幼い子どもの認知の発達を遅らせることがある。 | {{Cognitive}} psychologists study how people remember, think, and solve problems. | 認知心理学者は、人がどのように記憶し、考え、問題を解決するのかを研究する。
+
+@ complex
+- Of all the organs in the human body, the brain is the most {{complex}}. | 人体のあらゆる器官の中で、脳は最も複雑だ。 | Solving such a {{complex}} problem will take years of research. | これほど複雑な問題を解決するには、何年もの研究が必要だろう。
+
+@ elaborate
+- For their teacher's birthday, the children made an {{elaborate}} surprise plan. | 先生の誕生日のために、子どもたちは手の込んだサプライズを計画した。 | Traditional Japanese wedding kimonos are often covered in {{elaborate}} embroidery. | 伝統的な日本の婚礼衣装は、しばしば精巧な刺しゅうで覆われている。
+
+@ comprehensive
+- Last year, the government carried out a {{comprehensive}} review of its energy policy. | 昨年、政府はエネルギー政策の包括的な見直しを行った。 | Does your insurance offer {{comprehensive}} coverage in case of an accident? | あなたの保険は、事故の際に総合的な補償をしてくれますか。
+
+@ considerable
+- Plans for a new bridge have caused {{considerable}} debate among local residents. | 新しい橋の建設計画は地元住民の間でかなりの議論を呼んでいる。 | With {{considerable}} effort, the climbers finally reached the top. | 相当な努力の末、登山者たちはついに頂上に到達した。
+
+@ conscious
+- The driver was still {{conscious}} when the ambulance arrived. | 救急車が到着したとき、運転手にはまだ意識があった。 | Being too {{conscious}} of what others think can make you nervous. | 他人がどう思うかを意識しすぎると、緊張してしまうことがある。
+
+@ consistent
+- To build good habits, try to be {{consistent}} and study at the same time every day. | よい習慣を身につけるには、一貫性を保ち、毎日同じ時間に勉強するようにしなさい。 | These results are {{consistent}} with earlier studies on sleep and memory. | これらの結果は、睡眠と記憶に関する以前の研究と一致している。
+
+@ conventional
+- Electric cars are much quieter than {{conventional}} cars with gasoline engines. | 電気自動車は、ガソリンエンジンを積んだ従来の車よりずっと静かだ。 | She chose a less {{conventional}} career path and became a professional climber. | 彼女はあまり型にはまらない道を選び、プロの登山家になった。
+
+@ crucial
+- Good communication is {{crucial}} to the success of any team. | よいコミュニケーションは、どんなチームの成功にも決定的に重要だ。 | At the {{crucial}} moment, he missed the penalty kick. | 肝心な瞬間に、彼はペナルティーキックを外した。
+
+@ vital
+- Regular checkups are {{vital}} to catching diseases early. | 病気を早期に発見するには、定期健診がきわめて重要だ。 | The bullet missed his {{vital}} organs, so he survived. | 弾丸は生命の維持に不可欠な臓器をそれたので、彼は助かった。
+
+@ essential
+- Vitamin C is {{essential}} to the human body, but we cannot produce it ourselves. | ビタミン C は人体に不可欠だが、私たちは自分で作り出すことができない。 | What is the {{essential}} difference between a virus and a bacterium? | ウイルスと細菌の本質的な違いは何だろうか。
+
+@ fundamental
+- Freedom of speech is a {{fundamental}} right in a democracy. | 言論の自由は、民主主義における基本的な権利だ。 | The new president promised {{fundamental}} changes to the education system. | 新大統領は教育制度の根本的な改革を約束した。
+
+@ deliberate
+- Police believe the fire was {{deliberate}}, not caused by an electrical fault. | 警察は、その火事は電気系統の故障ではなく故意によるものだと考えている。 | Was it a {{deliberate}} choice to leave the ending of the novel open? | 小説の結末を読者の解釈に委ねたのは、意図的な選択だったのだろうか。
+- She walked across the stage with slow, {{deliberate}} steps. | 彼女はゆっくりと落ち着いた足取りで舞台を横切った。 | The chess player made each move in a calm, {{deliberate}} manner. | そのチェスの棋士は、一手一手を落ち着いて慎重に指した。
+
+@ dense
+- The plane could not land because of {{dense}} fog. | 濃い霧のため、飛行機は着陸できなかった。 | Cities with {{dense}} populations, such as Mumbai, face serious housing problems. | ムンバイのように人口が密集した都市は、深刻な住宅問題を抱えている。
+
+@ distinct
+- There was a {{distinct}} smell of gas in the kitchen. | 台所でははっきりとガスのにおいがした。 | Is the mind {{distinct}} from the brain, or are they the same thing? | 心は脳とは別のものなのか、それとも同じものなのか。
+
+@ diverse
+- Students in this class come from {{diverse}} backgrounds. | このクラスの生徒たちはさまざまな背景をもっている。 | Tropical rainforests are among the most {{diverse}} ecosystems on Earth. | 熱帯雨林は地球上で最も多様な生態系の一つだ。
+
+@ domestic
+- The company sells most of its products in the {{domestic}} market. | その会社は製品の大半を国内市場で販売している。 | Should the government protect {{domestic}} farmers from cheap imports? | 政府は国内の農家を安い輸入品から守るべきだろうか。
+- Robots may soon take over many {{domestic}} chores such as cleaning and laundry. | 掃除や洗濯といった多くの家事を、やがてロボットが引き受けるようになるかもしれない。 | {{Domestic}} violence is a serious problem that often goes unreported. | 家庭内暴力は、しばしば表面化しない深刻な問題だ。
+
+@ dominant
+- In many companies, older men still hold the {{dominant}} positions. | 多くの企業では、今も年配の男性が支配的な地位を占めている。 | Which team was {{dominant}} in the first half of the game? | 試合の前半で優勢だったのはどちらのチームですか。
+
+@ efficient
+- Trains are a more {{efficient}} way to move people than cars. | 電車は車よりも効率的に人を運ぶ手段だ。 | Our new secretary is extremely {{efficient}} and never forgets a deadline. | 新しい秘書はとても有能で、締め切りを決して忘れない。
+
+@ enormous
+- Blue whales are {{enormous}}; they can grow longer than a basketball court. | シロナガスクジラは巨大で、バスケットボールのコートより長くなることもある。 | Over the past thirty years, the Internet has had an {{enormous}} influence on how young people learn. | 過去 30 年間で、インターネットは若者の学び方に非常に大きな影響を与えてきた。
+
+@ vast
+- The {{vast}} majority of students said they enjoyed the trip. | 大多数の生徒が、旅行は楽しかったと答えた。 | Siberia covers a {{vast}} area of northern Asia. | シベリアはアジア北部の広大な地域を占めている。
+
+@ tremendous
+- As a child, the pianist already showed {{tremendous}} talent. | 子どものころから、そのピアニストはすでにとてつもない才能を示していた。 | With a {{tremendous}} roar, the rocket rose into the sky. | ものすごい轟音とともに、ロケットは空へ上昇した。
+
+@ equivalent
+- The prize money was {{equivalent}} to a year's salary. | 賞金は 1 年分の給料に相当した。 | Is there an {{equivalent}} English word for the Japanese "mottainai"? | 日本語の「もったいない」に相当する英単語はあるだろうか。
+
+@ ethical
+- Many consumers prefer to buy from companies with {{ethical}} business practices. | 多くの消費者は、倫理的な商慣行をもつ企業から買うほうを好む。 | Is it {{ethical}} to test new medicines on animals? | 新薬を動物で試験するのは倫理的に許されるのだろうか。
+
+@ excessive
+- The punishment seemed {{excessive}} for such a small mistake. | そんな小さな失敗に対して、その罰は度を越しているように思えた。 | Many health problems are caused by {{excessive}} drinking. | 多くの健康問題は過度の飲酒によって引き起こされる。
+
+@ explicit
+- This law makes {{explicit}} reference to the rights of children. | この法律は子どもの権利について明確に言及している。 | Some song lyrics are too {{explicit}} to be played on the radio. | 歌詞の中には、露骨すぎてラジオで流せないものもある。
+
+@ extensive
+- Our city library has an {{extensive}} collection of old maps. | 私たちの市の図書館には古い地図の大規模なコレクションがある。 | After {{extensive}} research, scientists finally identified the cause of the disease. | 広範囲にわたる研究の末、科学者たちはついにその病気の原因を特定した。
+
+@ genuine
+- Her smile was warm and {{genuine}}, and I liked her at once. | 彼女の笑顔は温かく心からのもので、私はすぐに彼女が好きになった。 | Children can tell whether adults show {{genuine}} interest in them. | 子どもは、大人が自分に本当に関心をもっているかどうかを見抜くことができる。
+
+@ global
+- The {{global}} population passed eight billion in 2022. | 世界の人口は 2022 年に 80 億人を超えた。 | Thanks to the Internet, small companies can now sell their products in {{global}} markets. | インターネットのおかげで、小さな会社も今では世界市場で製品を売ることができる。
+
+@ gradual
+- Learning a language is a {{gradual}} process that requires patience. | 言語の習得は、忍耐を要する段階的な過程だ。 | Doctors recommend a {{gradual}} return to exercise after an injury. | 医師は、けがの後は段階的に運動を再開するよう勧めている。
+
+@ harsh
+- Her coach's {{harsh}} words made her cry, but they also made her stronger. | コーチの厳しい言葉に彼女は泣いたが、その言葉は彼女を強くもした。 | Is it too {{harsh}} to ban a player for a whole year? | 選手を丸 1 年出場停止にするのは厳しすぎるだろうか。
+
+@ rigid
+- Some people are so {{rigid}} in their thinking that they never change their minds. | 考え方があまりに融通がきかず、決して意見を変えない人もいる。 | This box is made of {{rigid}} plastic, so it will not bend. | この箱は硬いプラスチックでできているので曲がらない。
+
+@ hostile
+- Soldiers had to cross {{hostile}} territory to reach the town. | 兵士たちは町にたどり着くために敵地を通らなければならなかった。 | Why was the local newspaper so {{hostile}} to the new mayor? | なぜ地元の新聞は新市長にあれほど敵対的だったのだろうか。
+
+@ identical
+- {{Identical}} twins develop from a single egg and share the same genes. | 一卵性双生児は 1 つの卵子から生まれ、同じ遺伝子をもつ。 | Her answer was {{identical}} to mine, word for word. | 彼女の答えは私の答えと一字一句同じだった。
+
+@ inherent
+- Mountain climbing is an activity with {{inherent}} dangers. | 登山は本来的に危険を伴う活動だ。 | Problems are {{inherent}} in any system run by human beings. | 人間が運営するどんな仕組みにも、問題は本来つきものだ。
+
+@ innate
+- Is musical talent {{innate}}, or can it be developed through practice? | 音楽の才能は生まれつきのものなのか、それとも練習によって伸ばせるのか。 | Babies seem to have an {{innate}} fear of falling. | 赤ん坊には、落ちることに対する生まれつきの恐怖心があるようだ。
+
+@ initial
+- {{Initial}} reports suggested that no one had been injured. | 当初の報道では、けが人はいないとのことだった。 | After some {{initial}} difficulties, the new system worked smoothly. | 最初はいくつか問題があったが、新しいシステムは順調に動いた。
+
+@ intense
+- Two big companies are in {{intense}} competition for young customers. | 2 つの大企業が若い客をめぐって激しい競争を繰り広げている。 | She felt an {{intense}} pain in her knee after the fall. | 転んだ後、彼女はひざに強烈な痛みを感じた。
+
+@ legitimate
+- Is it {{legitimate}} for the government to read private emails? | 政府が個人のメールを読むことは正当と言えるのだろうか。 | The company claims that its business is perfectly {{legitimate}}. | その会社は、自社の事業はまったく合法的だと主張している。
+
+@ literal
+- The {{literal}} meaning of "breakfast" is "to break a fast." | 「breakfast」の文字どおりの意味は「断食を破る」ことだ。 | Children sometimes take jokes in a {{literal}} sense and get confused. | 子どもは冗談を文字どおりの意味に受け取って混乱することがある。
+
+@ mature
+- Wait until the fruit is fully {{mature}} before picking it. | 果物は十分に熟してから摘み取りなさい。 | It was very {{mature}} of him to apologize first. | 先に謝るとは、彼はとても大人だった。
+
+@ moderate
+- The town enjoys a {{moderate}} climate, with mild winters and cool summers. | その町は冬は穏やかで夏は涼しい、温和な気候に恵まれている。 | Voters chose a {{moderate}} candidate over the two extremists. | 有権者は 2 人の過激な候補者よりも穏健な候補者を選んだ。
+
+@ modest
+- "I was just lucky," said the {{modest}} champion. | 「運がよかっただけです」と、その謙虚なチャンピオンは言った。 | Don't be so {{modest}}; your speech was excellent. | そんなに謙遜しないで。あなたのスピーチはすばらしかったよ。
+- Prices rose by a {{modest}} two percent last year. | 昨年、物価はわずか 2 パーセントの上昇にとどまった。 | Even a {{modest}} amount of exercise can improve your mood. | ささやかな量の運動でも気分はよくなる。
+
+@ neutral
+- A good referee must stay {{neutral}} throughout the game. | よい審判は試合中ずっと中立を保たなければならない。 | Reporters should write in a {{neutral}} tone, without showing their own opinions. | 記者は自分の意見を示さず、偏りのない調子で書くべきだ。
+
+@ numerous
+- {{Numerous}} studies have shown the benefits of reading to young children. | 数多くの研究が、幼い子どもに読み聞かせをすることの利点を示している。 | This old castle has been rebuilt {{numerous}} times over the centuries. | この古い城は、何世紀にもわたって何度も再建されてきた。
+
+@ optimistic
+- Despite the bad news, she remained {{optimistic}} and kept looking for work. | 悪い知らせにもかかわらず、彼女は楽観的な気持ちを失わずに仕事を探し続けた。 | Are most economists {{optimistic}} about the economy next year? | ほとんどの経済学者は、来年の経済について楽観的なのだろうか。
+
+@ pessimistic
+- Even the most {{pessimistic}} forecasts did not predict such a sharp fall in sales. | 最も悲観的な予測でさえ、これほどの売上の急落は予想していなかった。 | I'm {{pessimistic}} about our chances of winning, but we'll do our best. | 勝てる見込みについては悲観的だが、全力を尽くすつもりだ。
+
+@ plausible
+- Scientists have proposed several {{plausible}} explanations for the strange lights. | 科学者たちは、その奇妙な光について、妥当と思われる説明をいくつか示している。 | Is it {{plausible}} that a single person built this huge wall? | 一人の人間がこの巨大な壁を築いたというのは、ありうることだろうか。
+
+@ potential
+- The company is trying to attract {{potential}} customers through social media. | その会社は、ソーシャルメディアを通じて見込み客を引きつけようとしている。 | Earthquakes are a {{potential}} danger for anyone living in Japan. | 地震は、日本に住むすべての人にとって潜在的な危険だ。
+- Solar power has the {{potential}} to meet much of the world's energy needs. | 太陽光発電には、世界のエネルギー需要の多くを満たす可能性がある。 | Every child should be given the chance to reach their full {{potential}}. | どの子どもにも、潜在能力を最大限に発揮する機会が与えられるべきだ。
+
+@ primary
+- Lack of exercise is a {{primary}} cause of weight gain. | 運動不足は体重増加の主な原因だ。 | In Japan, children start {{primary}} school at the age of six. | 日本では、子どもは 6 歳で小学校に入学する。
+
+@ primitive
+- Early humans lived in {{primitive}} shelters made of branches and leaves. | 初期の人類は、枝や葉で作った原始的な住まいで暮らしていた。 | Compared with today's phones, the computers of the 1970s seem very {{primitive}}. | 今日の電話と比べると、1970 年代のコンピューターはとても原始的に思える。
+
+@ profound
+- Printing brought {{profound}} changes to European society in the fifteenth and sixteenth centuries. | 印刷技術は、15 世紀から 16 世紀にかけてヨーロッパ社会に重大な変化をもたらした。 | Do you think the pandemic will have a {{profound}} impact on how we work? | 感染症の世界的流行は、私たちの働き方に深い影響を及ぼすと思いますか。
+
+@ superficial
+- Luckily, the cut on his arm was only {{superficial}}. | 幸い、彼の腕の切り傷は表面だけの浅いものだった。 | Judging people only by their looks is a very {{superficial}} way of thinking. | 外見だけで人を判断するのは、とても表面的な考え方だ。
+
+@ prominent
+- The castle stands in a {{prominent}} position on top of the hill. | その城は丘の上の目立つ場所に建っている。 | Several {{prominent}} writers signed a letter against the war. | 何人かの著名な作家が、戦争に反対する書簡に署名した。
+
+@ rational
+- Humans are not always {{rational}}; we often act on feelings. | 人間は常に理性的なわけではなく、感情で行動することも多い。 | Is there a {{rational}} explanation for the strange noises in the house? | 家の中の奇妙な物音には、合理的な説明がつくのだろうか。
+
+@ reasonable
+- Her request for a day off seemed perfectly {{reasonable}}. | 休みを 1 日ほしいという彼女の頼みは、まったくもっともなものに思えた。 | Any {{reasonable}} person would agree that the rule is unfair. | 道理をわきまえた人なら誰でも、その規則が不公平だと認めるだろう。
+- Clean, comfortable, and quite {{reasonable}}, the hotel was perfect for students. | 清潔で快適、しかも値段もかなり手ごろで、そのホテルは学生にぴったりだった。 | Are there any {{reasonable}} apartments near the university? | 大学の近くに手ごろな値段のアパートはありますか。
+
+@ relevant
+- Please include only {{relevant}} information in your report. | レポートには関連のある情報だけを入れてください。 | Is the story of Romeo and Juliet still {{relevant}} to young people today? | ロミオとジュリエットの物語は、今日の若者にもまだ関わりのある話だろうか。
+
+@ reliable
+- My old car is slow but very {{reliable}}. | 私の古い車は遅いが、とても頼りになる。 | We need more {{reliable}} data before we can draw any conclusions. | 結論を出す前に、もっと信頼できるデータが必要だ。
+
+@ remarkable
+- It is {{remarkable}} that the old temple survived so many wars. | その古い寺が数多くの戦争を生き延びたのは、注目すべきことだ。 | Japan achieved {{remarkable}} economic growth in the 1960s. | 日本は 1960 年代に著しい経済成長を遂げた。
+
+@ rural
+- Life in {{rural}} Japan is quieter but less convenient than in Tokyo. | 日本の田舎の生活は、東京より静かだが不便だ。 | Hospitals in {{rural}} areas often have trouble finding doctors. | 農村部の病院は、医師を確保するのに苦労することが多い。
+
+@ urban
+- More than half of the world's population now lives in {{urban}} areas. | 現在、世界の人口の半分以上が都市部に住んでいる。 | Rapid {{urban}} growth has caused traffic jams and housing shortages. | 急速な都市の拡大によって、交通渋滞や住宅不足が起きている。
+
+@ scarce
+- During the war, food was so {{scarce}} that many people went hungry. | 戦時中は食べ物が非常に乏しく、多くの人が飢えた。 | As oil becomes {{scarcer}}, its price is likely to rise. | 石油が乏しくなるにつれて、その価格は上がりそうだ。
+
+@ secure
+- Keep your passport in a {{secure}} place while traveling. | 旅行中は、パスポートを安全な場所に保管しなさい。 | With a stable job, he finally felt financially {{secure}}. | 安定した仕事を得て、彼はようやくお金の心配をしなくて済むようになった。
+- After months of effort, the charity has finally {{secured}} enough funding to build a new school. | 何か月も努力した末に、その慈善団体はようやく新しい学校を建てるのに十分な資金を確保した。 | Arrive early if you want to {{secure}} a good seat. | よい席を確保したいなら早めに来なさい。
+
+@ sensitive
+- Dogs are much more {{sensitive}} to sound than humans are. | 犬は人間よりはるかに音に敏感だ。 | Be careful what you say; he is very {{sensitive}} about his height. | 言うことに気をつけて。彼は身長のことをとても気にしているから。
+- The documents contain {{sensitive}} information and must be kept secret. | その書類には取り扱いに注意を要する情報が含まれており、秘密にしておかなければならない。 | Doctors must handle such {{sensitive}} issues with great care. | 医師はそのような微妙な問題を細心の注意を払って扱わなければならない。
+
+@ vulnerable
+- Old wooden houses are particularly {{vulnerable}} to fire. | 古い木造家屋は特に火事に弱い。 | The government must protect the most {{vulnerable}} members of society. | 政府は、社会で最も弱い立場にある人々を守らなければならない。
+
+@ sophisticated
+- Paris has long been seen as a {{sophisticated}} city of art and fashion. | パリは昔から、芸術とファッションの洗練された都市とみなされてきた。 | Criminals are using increasingly {{sophisticated}} methods to steal personal data. | 犯罪者たちは、個人情報を盗むためにますます高度な手口を使っている。
+
+@ spontaneous
+- Children's {{spontaneous}} questions often reveal how they really think. | 子どもが自然に口にする質問から、彼らの本当の考え方が分かることが多い。 | Nobody had organized the protest; it was completely {{spontaneous}}. | 誰かがその抗議行動を組織したわけではなく、まったく自然発生的なものだった。
+
+@ stable
+- Many young people want a {{stable}} job rather than a high salary. | 多くの若者は、高い給料よりも安定した仕事を望んでいる。 | Is the ladder {{stable}} enough to stand on? | そのはしごは、上に乗っても大丈夫なくらい安定していますか。
+
+@ steady
+- Hold the camera {{steady}} while you take the picture. | 写真を撮る間は、カメラを動かないようにしっかり持っていなさい。 | Slow and {{steady}} progress is better than no progress at all. | ゆっくりでも着実に進歩するほうが、まったく進歩しないよりよい。
+
+@ temporary
+- After the earthquake, families lived in {{temporary}} housing for years. | 地震の後、多くの家族が何年も仮設住宅で暮らした。 | Don't worry; the side effects of this medicine are only {{temporary}}. | 心配いりません。この薬の副作用は一時的なものにすぎません。
+
+@ ultimate
+- Who should take {{ultimate}} responsibility for the accident? | その事故の最終的な責任は誰が負うべきだろうか。 | For many climbers, Mount Everest is the {{ultimate}} challenge. | 多くの登山家にとって、エベレストは究極の挑戦だ。
+
+@ universal
+- The desire to be loved seems to be {{universal}} among human beings. | 愛されたいという願望は、人間に普遍的なもののようだ。 | Japan introduced {{universal}} health insurance, covering every citizen, in 1961. | 日本は 1961 年に、すべての国民を対象とする国民皆保険を導入した。
+
+@ valid
+- Is fear of failure a {{valid}} reason for not trying? | 失敗への恐れは、挑戦しないことの妥当な理由になるだろうか。 | Both sides of the debate raised {{valid}} concerns. | 討論では双方が根拠のある懸念を示した。
+- Your passport must be {{valid}} for at least six months after you enter the country. | パスポートは入国後少なくとも 6 か月有効でなければならない。 | Is this coupon still {{valid}}, or has it expired? | このクーポンはまだ有効ですか、それとも期限切れですか。
+
+@ visible
+- Stars are not {{visible}} in the city because of the bright lights. | 都会では明るい照明のせいで星が見えない。 | Climate change is having {{visible}} effects on mountain glaciers. | 気候変動は山岳氷河に目に見える影響を及ぼしている。
+
+@ widespread
+- Smartphone use became {{widespread}} in the early 2010s. | スマートフォンの使用は 2010 年代初めに広く普及した。 | Heavy rain caused {{widespread}} flooding across western Japan. | 大雨によって、西日本の広い範囲で洪水が起きた。
+
+@ accordingly
+- Rice prices rose, and restaurants raised their prices {{accordingly}}. | 米の値段が上がり、飲食店もそれに応じて値上げした。 | You are now adults, so please act {{accordingly}}. | 君たちはもう大人なのだから、それにふさわしく振る舞ってください。
+
+@ approximately
+- {{Approximately}} seventy percent of Japan is covered by forest. | 日本の約 70 パーセントは森林に覆われている。 | Built over five years, the bridge is {{approximately}} two kilometers long. | 5 年かけて建設されたその橋は、全長およそ 2 キロメートルだ。
+
+@ consequently
+- The factory closed. {{Consequently}}, hundreds of workers lost their jobs. | 工場が閉鎖された。その結果、何百人もの労働者が職を失った。 | Few young people live in the village; the school has {{consequently}} closed. | その村に住む若者はほとんどおらず、したがって学校は閉校になった。
+
+@ hence
+- This new phone is thinner and lighter, and {{hence}} easier to carry. | この新しい電話はより薄く軽く、したがって持ち運びやすい。 | Few people in the town own cars; {{hence}} the bus service is very important. | その町で車を持っている人はほとんどいない。それゆえバスの運行がとても重要なのだ。
+
+@ eventually
+- The lost dog {{eventually}} found its way home after three days. | 迷子の犬は 3 日後、ついに自力で家に戻ってきた。 | {{Eventually}}, all stars run out of fuel and stop shining. | 最終的には、すべての恒星は燃料を使い果たして輝きを失う。
+
+@ merely
+- Success is not {{merely}} a matter of luck. | 成功は単に運の問題ではない。 | The shop's founder was {{merely}} sixteen when she opened it. | その店の創業者は、店を開いたときわずか 16 歳にすぎなかった。
+
+@ nevertheless
+- This plan has some weak points. It is, {{nevertheless}}, the best we have. | この計画にはいくつか弱点がある。それでもなお、手元にある中では最善の案だ。 | Small and old, the hotel was {{nevertheless}} very popular with tourists. | 小さく古かったが、そのホテルはそれでも観光客にとても人気があった。
+
+@ presumably
+- {{Presumably}}, the meeting will be cancelled if the typhoon hits. | おそらく、台風が来れば会議は中止になるだろう。 | Although the letter is unsigned, it was {{presumably}} written by a student. | その手紙には署名がないが、おそらく生徒が書いたものだろう。
+
+@ seldom
+- {{Seldom}} have I seen such a beautiful sunset. | これほど美しい夕日はめったに見たことがない。 | In this desert, it {{seldom}} rains more than twice a year. | この砂漠では、雨が年に 2 回より多く降ることはめったにない。
+
+@ somewhat
+- The results of the experiment were {{somewhat}} different from what we expected. | 実験の結果は、私たちが予想していたものとはいくぶん違っていた。 | Vegetable prices have fallen {{somewhat}} since the end of last summer. | 野菜の値段は、昨年の夏の終わりからやや下がった。
+
+@ thereby
+- Trees absorb carbon dioxide and {{thereby}} help slow global warming. | 木は二酸化炭素を吸収し、それによって地球温暖化を遅らせるのに役立つ。 | The law was changed, and the voting age was {{thereby}} lowered to eighteen. | 法律が改正され、それによって選挙権年齢が 18 歳に引き下げられた。
+
+@ virtually
+- It is {{virtually}} impossible to find a parking space downtown on weekends. | 週末に繁華街で駐車場所を見つけるのは事実上不可能だ。 | The village was {{virtually}} destroyed by the flood. | その村は洪水でほとんど壊滅した。
+
+@ whereas
+- {{Whereas}} cats are often independent, dogs usually depend more on their owners. | 猫は独立心が強いことが多いのに対して、犬はたいてい飼い主により頼る。 | Japanese uses three writing systems, {{whereas}} English uses only one. | 日本語は 3 種類の文字体系を使うのに対して、英語は 1 種類しか使わない。

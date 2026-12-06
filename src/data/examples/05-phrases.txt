@@ -1,0 +1,137 @@
+@ if anything
+- Her speech did not calm the protesters; {{if anything}}, it made them even angrier. | 彼女の演説は抗議者たちを落ち着かせなかった。むしろ一層怒らせた。 | Retirement hasn't slowed my grandmother down. {{If anything}}, she is busier than ever. | 引退しても祖母のペースは落ちていない。どちらかと言えば、以前より忙しいくらいだ。
+
+@ as it were
+- For many immigrants, the language barrier is, {{as it were}}, an invisible wall. | 多くの移民にとって、言葉の壁はいわば目に見えない壁だ。 | Reading my grandfather's old letters, I felt I had stepped back in time, {{as it were}}. | 祖父の古い手紙を読んでいると、言ってみれば時間をさかのぼったような気がした。
+
+@ let alone
+- Most of us have never seen a wild wolf, {{let alone}} touched one. | 私たちの大半は野生のオオカミを見たことすらなく、まして触ったことなどない。 | In those days, few villagers could read, {{let alone}} write a letter to the government. | 当時、字を読める村人はほとんどおらず、まして政府に手紙を書ける者などいなかった。
+
+@ for all
+- The city, {{for all}} its noise and crowds, still feels like home to me. | あれほど騒がしく人も多いにもかかわらず、この街は今でも私にとって故郷のように感じられる。 | Medicine has made huge progress, yet {{for all}} its achievements, it still cannot cure the common cold. | 医学は大きく進歩したが、その成果にもかかわらず、いまだに風邪を治すことはできない。
+
+@ as such
+- Voting is a right, and young people should value it {{as such}}. | 投票は権利であり、若者はそれを権利として大切にすべきだ。 | This document is a legal contract and, {{as such}}, must be signed by both parties. | この文書は法的な契約であり、契約である以上、両者の署名が必要だ。
+- Technology {{as such}} is neither good nor bad; it depends on how we use it. | 科学技術それ自体は善でも悪でもなく、どう使うか次第だ。 | In some languages, there is no word for "privacy" {{as such}}. | 言語によっては、厳密な意味での「プライバシー」に当たる語がない。
+
+@ if not
+- Hundreds, {{if not}} thousands, of people lined the streets to welcome the team home. | 何千人とは言わないまでも何百人もの人々が、チームの帰りを迎えるために沿道に並んだ。 | Her painting was one of the best, {{if not}} the best, in the whole exhibition. | 彼女の絵は、展覧会全体で最高とは言わないまでも、最も優れたものの一つだった。
+
+@ not to mention
+- Learning a musical instrument takes patience, {{not to mention}} hours of daily practice. | 楽器を習うには忍耐が必要だ。毎日何時間もの練習が必要なのは言うまでもない。 | Plastic waste harms sea birds and fish, {{not to mention}} the damage it does to tourism. | プラスチックごみは海鳥や魚に害を及ぼす。観光業への打撃は言うまでもない。
+
+@ so to speak
+- After years abroad, she was a stranger in her own country, {{so to speak}}. | 何年も海外にいたので、彼女は言うなれば自国の中のよそ者だった。 | Forests are, {{so to speak}}, the lungs of our planet. | 森林は、いわば地球の肺だ。
+
+@ at best
+- {{At best}}, the new medicine slows the disease; it cannot cure it. | その新薬はよくても病気の進行を遅らせるだけで、治すことはできない。 | Weather forecasts more than ten days ahead are rough guesses {{at best}}. | 10 日以上先の天気予報は、せいぜい大まかな推測にすぎない。
+
+@ by no means
+- Winning a scholarship is {{by no means}} the only way to study abroad. | 奨学金を得ることが留学する唯一の方法というわけでは決してない。 | {{By no means}} should you open the door to strangers late at night. | 夜遅くに見知らぬ人にドアを開けることは決してしてはならない。
+
+@ anything but
+- Life in the big city turned out to be {{anything but}} easy for the young couple. | 都会での生活は、その若い夫婦にとって決して楽なものではなかった。 | Although his explanation was long, it was {{anything but}} clear. | 彼の説明は長かったが、分かりやすいとはほど遠かった。
+
+@ all but
+- The ancient language had {{all but}} disappeared by the nineteenth century. | その古代語は 19 世紀までにほぼ消滅していた。 | When the rescue team arrived, the climbers had {{all but}} given up hope. | 救助隊が到着したとき、登山者たちは希望を捨てたも同然だった。
+
+@ nothing but
+- For three days the sailors had {{nothing but}} biscuits and rainwater to live on. | 3 日間、船員たちはビスケットと雨水だけで食いつないだ。 | Complaining will bring you {{nothing but}} more stress. | 文句を言っても、ストレスがたまるだけだ。
+
+@ no longer
+- Many young people {{no longer}} get their news from television. | 多くの若者は、もはやテレビからニュースを得ていない。 | Once a fishing village, the town is {{no longer}} dependent on the sea. | かつて漁村だったその町は、もはや海に頼ってはいない。
+
+@ as far as A is concerned
+- The new timetable causes no problems {{as far as the students are concerned}}. | 生徒に関する限り、新しい時間割に問題はない。 | This car is excellent {{as far as fuel economy is concerned}}, but it is too small for our family. | この車は燃費に関する限りすばらしいが、私たち家族には小さすぎる。
+
+@ in terms of
+- The two cities are similar {{in terms of}} population but very different in culture. | その 2 つの都市は人口の点では似ているが、文化は大きく異なる。 | Was the school trip a success {{in terms of}} what the students actually learned? | 生徒が実際に学んだことという観点から見て、その修学旅行は成功だったのだろうか。
+
+@ on the contrary
+- Exercise does not make you tired; {{on the contrary}}, it gives you more energy. | 運動をすると疲れるわけではない。それどころか、元気が出るのだ。 | "You must be tired of studying." "Not at all. {{On the contrary}}, I'm enjoying it." | 「勉強に飽きたでしょう」「全然。それどころか楽しんでいるよ」
+
+@ in itself
+- Winning the prize was an honor {{in itself}}, but the money was also welcome. | 受賞そのものが名誉だったが、賞金もありがたかった。 | Is social media harmful {{in itself}}, or only when people use it too much? | ソーシャルメディアはそれ自体が有害なのか、それとも使いすぎたときだけなのか。
+
+@ not so much A as B
+- The real problem is {{not so much the cost as}} the time it takes. | 本当の問題は、費用というよりむしろ時間がかかることだ。 | Success depends {{not so much on talent as}} on steady effort. | 成功は才能というよりむしろ地道な努力にかかっている。
+
+@ only to do
+- The explorers crossed the desert, {{only to discover}} that the well had dried up. | 探検家たちは砂漠を越えたが、結局井戸が干上がっているのを知っただけだった。 | She studied hard for weeks, {{only to be told}} that the exam had been cancelled. | 彼女は何週間も一生懸命勉強したが、結局試験は中止になったと告げられただけだった。
+
+@ It is not until A that B
+- Historians note that {{it was not until the 1960s that}} most Japanese homes had a television. | 歴史家によれば、日本のほとんどの家庭にテレビが普及したのは 1960 年代になってからだった。 | Sadly, {{it is not until we lose our health that}} we realize how precious it is. | 残念ながら、人は健康を失って初めてそのありがたさに気づくものだ。
+
+@ what is more
+- Solar power is clean and, {{what is more}}, it is becoming cheaper every year. | 太陽光発電はクリーンであり、さらに年々安くなっている。 | He forgot my birthday. {{What is more}}, he didn't even apologize. | 彼は私の誕生日を忘れた。その上、謝りもしなかった。
+
+@ much less
+- Most people cannot name the planets in order, {{much less}} explain how they formed. | ほとんどの人は惑星を順番に挙げることもできず、ましてやそれがどのようにできたかを説明することなどできない。 | I had no time to eat lunch, {{much less}} take a nap. | 昼食をとる時間もなく、ましてや昼寝などできなかった。
+
+@ as is often the case with
+- The meeting started twenty minutes late, {{as is often the case with}} our club. | 私たちの部ではよくあることだが、会議は 20 分遅れて始まった。 | Unfortunately, {{as is often the case with}} big projects, the bridge cost twice the original budget. | 残念ながら、大規模な事業にはよくあることだが、その橋には当初の予算の 2 倍の費用がかかった。
+
+@ in that
+- Japanese and Korean are similar {{in that}} both put the verb at the end of the sentence. | 日本語と韓国語は、どちらも動詞を文末に置くという点で似ている。 | I was lucky {{in that}} my parents never forced me to choose a particular career. | 両親が特定の職業を選ぶよう決して強制しなかったという点で、私は幸運だった。
+
+@ now that
+- Shouldn't we start preparing, {{now that}} the exam is only a month away? | 試験まであと 1 か月しかないのだから、準備を始めるべきではないか。 | Plastic bags are rarely used here {{now that}} shops charge for them. | 店が有料にしたので、今ではこの辺りでレジ袋はめったに使われない。
+
+@ once
+- The decision cannot be changed {{once}} it has been made. | その決定は、いったん下されると変えられない。 | Pour the batter into the pan {{once}} the oven is hot. | オーブンが熱くなったらすぐに生地を型に流し入れなさい。
+-
+
+@ no sooner than
+- Unfortunately, {{no sooner had we sat down than}} the fire alarm went off. | あいにく、私たちが座るとすぐに火災報知器が鳴った。 | We had {{no sooner left the house than}} it began to pour. | 家を出るとすぐに土砂降りになった。
+
+@ at the expense of
+- Some factories grew rich {{at the expense of}} the local environment. | 地域の環境を犠牲にして豊かになった工場もあった。 | Is it wise to focus on test scores {{at the expense of}} creativity? | 創造性を犠牲にしてまで試験の点数を重視するのは賢明だろうか。
+
+@ owe
+- How much money do you still {{owe}} the bank? | あなたはまだ銀行にいくら借りているのですか。 | When the company closed, it {{owed}} millions of dollars to its suppliers. | その会社は閉鎖したとき、取引先に何百万ドルもの借金を抱えていた。
+- The town {{owed}} its early wealth to the silver mines nearby. | その町が初期に繁栄したのは、近くの銀山のおかげだった。 | We {{owe}} much of our knowledge of ancient Egypt to a few dedicated scholars. | 古代エジプトに関する私たちの知識の多くは、少数の熱心な学者のおかげである。
+
+@ make up for
+- Nothing can {{make up for}} the loss of a loved one. | 愛する人を失ったことの埋め合わせになるものは何もない。 | The players lacked height, but they {{made up for}} it with speed and teamwork. | 選手たちは背が低かったが、スピードとチームワークでそれを補った。
+
+@ take A for granted
+- Until the earthquake, I had {{taken electricity for granted}}. | 地震が起きるまで、私は電気があるのを当たり前のことだと思っていた。 | Freedom of speech should never be {{taken for granted}}. | 言論の自由を決して当然のものと思ってはならない。
+
+@ stand for
+- In many cultures, the white dove {{stands for}} peace. | 多くの文化で、白いハトは平和を象徴している。 | Do you know what the letters "SDGs" {{stand for}}? | 「SDGs」という文字が何を表しているか知っていますか。
+
+@ come up with
+- Scientists have {{come up with}} a new theory to explain the strange signals. | 科学者たちはその奇妙な信号を説明する新しい理論を考え出した。 | If you can't {{come up with}} a good title, ask your classmates for ideas. | よい題名が思いつかなければ、クラスメートにアイデアを求めなさい。
+
+@ make out
+- The handwriting was so poor that nobody could {{make out}} the address. | 字があまりにひどかったので、誰も住所を判読できなかった。 | Even after reading the report twice, I couldn't {{make out}} what the author meant. | 報告書を 2 回読んでも、筆者の言いたいことが理解できなかった。
+
+@ put up with
+- Early settlers had to {{put up with}} cold winters and food shortages. | 初期の入植者たちは寒い冬と食料不足に耐えなければならなかった。 | How long has she {{put up with}} her neighbor's barking dog? | 彼女はどれくらい長い間、隣の家の犬の鳴き声を我慢してきたのだろうか。
+
+@ look down on
+- In the past, manual labor was often {{looked down on}} by the upper classes. | 昔は、肉体労働はしばしば上流階級から見下されていた。 | Although he was famous, he never {{looked down on}} the people who worked for him. | 有名だったにもかかわらず、彼は自分のもとで働く人々を決して見下さなかった。
+
+@ do without
+- If the shop has no milk, we'll just have to {{do without}}. | 店に牛乳がないなら、なしで済ませるしかない。 | During the war, families learned to {{do without}} sugar and meat. | 戦時中、人々は砂糖や肉なしでやっていくすべを身につけた。
+
+@ turn out
+- It {{turned out}} that the missing wallet had been in my bag all along. | なくした財布は、実はずっと私のかばんの中にあったと分かった。 | Sometimes the simplest answer {{turns out}} to be the right one. | 最も単純な答えが結局は正しいと分かることもある。
+
+@ bring about
+- Can a single law {{bring about}} real social change? | 一つの法律が本当の社会変化をもたらすことができるのだろうか。 | Last summer's drought was {{brought about}} by a sharp drop in rainfall. | 昨年の夏の干ばつは、降雨量の急激な減少によって引き起こされた。
+
+@ call for
+- Many citizens are {{calling for}} stricter rules on plastic packaging. | 多くの市民がプラスチック包装に対する規制の強化を求めている。 | Baking good bread {{calls for}} patience as well as skill. | おいしいパンを焼くには、技術だけでなく忍耐も必要だ。
+
+@ give way to
+- As the hours passed, her anger slowly {{gave way to}} sadness. | 時間がたつにつれて、彼女の怒りはしだいに悲しみへと変わっていった。 | The government finally {{gave way to}} public pressure and cancelled the plan. | 政府はついに世論の圧力に屈し、その計画を中止した。
+
+@ by and large
+- Japanese trains are, {{by and large}}, clean and punctual. | 日本の電車は概して清潔で時間に正確だ。 | Although there were a few problems, the trip went well {{by and large}}. | いくつか問題はあったが、旅行は全体的に見てうまくいった。
+
+@ in vain
+- Doctors tried {{in vain}} to save the injured climber. | 医師たちはけがをした登山者を救おうと手を尽くしたが、むだだった。 | All our efforts to persuade him were {{in vain}}. | 彼を説得しようとした私たちの努力は、すべてむだに終わった。
+
+@ at stake
+- With the championship {{at stake}}, both teams played very carefully. | 優勝がかかっていたので、両チームとも非常に慎重にプレーした。 | Thousands of jobs are {{at stake}} in the talks over the factory's future. | 工場の存続をめぐる協議には、何千もの雇用がかかっている。

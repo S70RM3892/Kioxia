@@ -1,0 +1,204 @@
+@ accomplish
+- What can one person {{accomplish}} in a single lifetime? | 一人の人間が一生のうちに何を成し遂げられるだろうか。 | The mission was {{accomplished}} with the help of hundreds of volunteers. | その任務は何百人ものボランティアの助けを借りて達成された。
+
+@ adapt
+- Polar bears have {{adapted}} to life in an extremely cold climate. | ホッキョクグマは極寒の気候での生活に適応してきた。 | The novel was {{adapted}} for television and became a popular drama. | その小説はテレビ向けに脚色され、人気ドラマになった。
+
+@ adopt
+- Many countries have {{adopted}} policies to reduce carbon emissions. | 多くの国が二酸化炭素の排出を減らす政策を採用している。 | Should Japanese companies {{adopt}} a four-day working week like some European firms? | 日本の企業は、一部のヨーロッパ企業のように週 4 日勤務制を採用すべきだろうか。
+- Having no children of their own, they decided to {{adopt}}. | 自分たちの子どもがいなかったので、彼らは養子を迎えることにした。 | Steve Jobs was {{adopted}} as a baby by a couple in California. | スティーブ・ジョブズは赤ん坊のとき、カリフォルニアの夫婦の養子になった。
+
+@ advocate
+- She has long {{advocated}} equal pay for men and women. | 彼女は長年、男女の同一賃金を提唱してきた。 | Those who {{advocate}} nuclear power argue that it produces little carbon dioxide. | 原子力発電を支持する人々は、それが二酸化炭素をほとんど出さないと主張する。
+
+@ allocate
+- Each student is {{allocated}} ten minutes to present their research. | 各生徒には研究を発表する時間が 10 分ずつ割り当てられている。 | During a crisis, governments must decide how to {{allocate}} vaccines to different age groups. | 危機の際、政府はワクチンを各年齢層にどう配分するかを決めなければならない。
+
+@ analyze
+- The coach carefully {{analyzes}} videos of each game to find the team's weaknesses. | コーチはチームの弱点を見つけるため、各試合の映像を注意深く分析する。 | Data from millions of online purchases is being {{analyzed}} to predict consumer trends. | 消費者の動向を予測するため、何百万件ものオンライン購入のデータが分析されている。
+
+@ anticipate
+- Good drivers {{anticipate}} the actions of other people on the road. | よいドライバーは路上の他の人々の動きを予測する。 | The concert drew a much larger crowd than the organizers had {{anticipated}}. | そのコンサートには、主催者が予想していたよりはるかに多くの観客が集まった。
+
+@ approve
+- The city council {{approved}} the plan to build a new stadium. | 市議会は新しい競技場を建設する計画を承認した。 | Do you {{approve}} of the government's decision to raise the consumption tax? | 消費税を上げるという政府の決定に賛成ですか。
+
+@ assess
+- Engineers were sent to {{assess}} the damage caused by the flood. | 洪水による被害を査定するため、技術者たちが派遣された。 | Students' speaking skills are {{assessed}} through short interviews with a teacher. | 生徒の話す力は、教師との短い面接で評価される。
+
+@ attain
+- She {{attained}} the rank of professor at the age of thirty-five. | 彼女は 35 歳で教授の地位に達した。 | Only through years of practice can a musician {{attain}} true mastery. | 長年の練習によってのみ、音楽家は真の熟達の域に到達できる。
+
+@ attribute
+- The rise in global temperatures is largely {{attributed}} to human activity. | 世界の気温上昇は、主に人間の活動に起因するとされている。 | To whom is this famous quotation usually {{attributed}}? | この有名な言葉は、ふつう誰の言葉だとされていますか。
+
+@ cease
+- It never {{ceases}} to amaze me how quickly children learn languages. | 子どもがいかに早く言語を覚えるかには、いつも驚かされる。 | When the war ended, the two countries {{ceased}} fighting and began to rebuild. | 戦争が終わると、両国は戦闘をやめて復興を始めた。
+
+@ cite
+- Lack of time is the reason most often {{cited}} for not exercising. | 運動しない理由として最もよく挙げられるのは、時間がないことだ。 | When you {{cite}} a book in your report, include the page number. | レポートで本を引用するときは、ページ番号も書きなさい。
+
+@ coincide
+- My birthday {{coincides}} with the start of the summer vacation this year. | 今年は私の誕生日が夏休みの始まりと重なる。 | Her account of the accident did not {{coincide}} with what the other witnesses said. | 事故に関する彼女の説明は、他の目撃者の証言と一致しなかった。
+
+@ collapse
+- After running the marathon, he {{collapsed}} at the finish line. | マラソンを走り終えると、彼はゴールで倒れ込んだ。 | Historians still argue about what caused the Roman Empire to {{collapse}}. | 何がローマ帝国を崩壊させたのかについて、歴史家たちは今も議論している。
+
+@ compensate
+- People who lose their sight often {{compensate}} by relying more on hearing and touch. | 視力を失った人は、聴覚や触覚により頼ることでそれを補うことが多い。 | The airline {{compensated}} passengers whose flights had been cancelled. | その航空会社は、便が欠航になった乗客に補償をした。
+
+@ comprise
+- Japan is {{comprised}} of four main islands and thousands of smaller ones. | 日本は 4 つの主要な島と何千もの小さな島から成る。 | Women {{comprise}} nearly half of the country's workforce. | その国の労働力のほぼ半分を女性が占めている。
+
+@ conceive
+- Tim Berners-Lee {{conceived}} the World Wide Web while working at a research center in Switzerland. | ティム・バーナーズ＝リーは、スイスの研究所で働いていたときにワールド・ワイド・ウェブを考え出した。 | Though cleverly {{conceived}}, the plan failed because of a lack of money. | その計画は巧みに考え出されたものだったが、資金不足のために失敗した。
+- Ancient people {{conceived}} of the earth as a flat disk floating on water. | 古代の人々は、地球を水に浮かぶ平らな円盤として思い描いていた。 | I can't {{conceive}} how anyone could treat an animal so cruelly. | 動物をそんなに残酷に扱える人がいるなんて想像もできない。
+
+@ confine
+- The fire was {{confined}} to the kitchen, so the rest of the house was saved. | 火事は台所だけで収まったので、家の他の部分は無事だった。 | Large animals should not be kept {{confined}} in small cages. | 大型の動物を小さなおりに閉じ込めておくべきではない。
+
+@ confirm
+- Please {{confirm}} your reservation by email at least two days in advance. | 少なくとも 2 日前までに、メールで予約の確認をしてください。 | Has the news been {{confirmed}} by any official source? | そのニュースは公式な情報源によって裏付けられていますか。
+
+@ conform
+- All new cars must {{conform}} to strict safety standards. | すべての新車は厳しい安全基準に適合しなければならない。 | Teenagers often feel pressure to {{conform}} to what their friends wear and say. | 十代の若者は、友人の服装や話し方に合わせなければという圧力を感じることが多い。
+
+@ consult
+- If you are unsure of a word's meaning, {{consult}} a dictionary. | 単語の意味がはっきりしなければ、辞書を調べなさい。 | Before making the final decision, the mayor {{consulted}} experts on flood control. | 最終決定を下す前に、市長は治水の専門家に相談した。
+
+@ consume
+- Rice is {{consumed}} daily by more than half of the world's population. | 米は世界の人口の半分以上の人々によって毎日食べられている。 | Data centers {{consume}} huge amounts of electricity to keep their computers cool. | データセンターはコンピューターを冷やしておくために膨大な量の電力を消費する。
+
+@ contradict
+- The new evidence {{contradicts}} the theory that dinosaurs were cold-blooded. | 新たな証拠は、恐竜が冷血動物だったという説と矛盾する。 | I didn't want to {{contradict}} my teacher in front of the whole class. | クラス全員の前で先生に反論したくなかった。
+
+@ convert
+- Solar panels {{convert}} sunlight directly into electricity without producing noise or smoke. | 太陽光パネルは、騒音や煙を出さずに太陽光を直接電気に変える。 | How many yen will I get if I {{convert}} one hundred dollars? | 100 ドルを両替すると何円になりますか。
+
+@ convey
+- It is difficult to {{convey}} the humor of a joke in another language. | 冗談のおかしさを別の言語で伝えるのは難しい。 | The pipeline {{conveys}} natural gas from the coast to cities inland. | そのパイプラインは天然ガスを沿岸部から内陸の都市へ運ぶ。
+
+@ cooperate
+- Police asked local residents to {{cooperate}} with the investigation. | 警察は地域住民に捜査への協力を求めた。 | If everyone {{cooperates}}, we can finish cleaning the classroom in ten minutes. | みんなが協力すれば、10 分で教室の掃除を終えられる。
+
+@ correspond
+- Each color on the map {{corresponds}} to a different type of soil. | 地図上の各色は、異なる種類の土壌に対応している。 | His fingerprints {{corresponded}} exactly with those found on the broken window. | 彼の指紋は、割れた窓で見つかった指紋と完全に一致した。
+- For years the two scientists {{corresponded}} by letter but never met in person. | その 2 人の科学者は何年も手紙をやり取りしたが、直接会うことは一度もなかった。 | Do you still {{correspond}} with the family you stayed with in Australia? | オーストラリアでお世話になった家族と今も文通していますか。
+
+@ decline
+- As we grow older, our ability to hear high sounds slowly {{declines}}. | 年をとるにつれて、高い音を聞き取る能力は徐々に衰える。 | Birth rates are {{declining}} in many developed countries, including Japan and South Korea. | 日本や韓国を含む多くの先進国で、出生率が低下している。
+- The minister {{declined}} to comment on the rumors about his resignation. | 大臣は自身の辞任をめぐるうわさについてコメントを控えた。 | I'm afraid I must {{decline}} your kind offer of help. | せっかくお手伝いを申し出ていただいたのに、申し訳ありませんがお断りしなければなりません。
+
+@ deduce
+- Can we {{deduce}} anything about the writer's age from the style of the letter? | 手紙の文体から、書き手の年齢について何か推論できるだろうか。 | Ancient Greek thinkers {{deduced}} that the earth was round from the curved shadow it cast on the moon. | 古代ギリシャの思想家たちは、月に映る丸い影から地球が丸いと推論した。
+
+@ define
+- How would you {{define}} success: as wealth, as fame, or as happiness? | あなたは成功をどう定義しますか。富ですか、名声ですか、それとも幸福ですか。 | Before starting the project, the team needs to clearly {{define}} its goals. | 計画を始める前に、チームは目標を明確にする必要がある。
+
+@ demonstrate
+- Our science teacher {{demonstrated}} how to use the microscope before letting us try. | 理科の先生は、私たちに試させる前に顕微鏡の使い方を実際にやって見せた。 | Research has {{demonstrated}} that regular exercise improves memory. | 定期的な運動が記憶力を高めることが、研究で示されている。
+- Students gathered in front of the parliament to {{demonstrate}} against the new law. | 学生たちは新しい法律に反対するデモをするため、議会の前に集まった。 | Every Friday, young people around the world were {{demonstrating}} for action on climate change. | 毎週金曜日、世界中の若者が気候変動対策を求めてデモをしていた。
+
+@ deny
+- The company {{denies}} that its products are harmful to health. | その会社は自社製品が健康に有害であることを否定している。 | There is no {{denying}} that smartphones have changed the way we live. | スマートフォンが私たちの生活様式を変えたことは否定できない。
+- For centuries, women were {{denied}} the right to vote. | 何世紀もの間、女性は選挙権を与えられなかった。 | The guards {{denied}} the journalists access to the prison. | 看守たちは記者たちに刑務所への立ち入りを認めなかった。
+
+@ derive
+- The name "Tokyo" is {{derived}} from words meaning "eastern capital." | 「東京」という名前は「東の都」を意味する言葉に由来する。 | Some retired people {{derive}} great satisfaction from volunteer work. | 退職した人の中には、ボランティア活動から大きな満足を得る人もいる。
+
+@ detect
+- Dogs can {{detect}} smells that humans cannot notice at all. | 犬は人間がまったく気づかないにおいを感じ取ることができる。 | Small amounts of mercury were {{detected}} in fish caught near the factory. | 工場の近くでとれた魚から微量の水銀が検出された。
+
+@ deteriorate
+- Relations between the two countries have {{deteriorated}} since the trade dispute began. | 貿易摩擦が始まって以来、両国の関係は悪化している。 | Without proper care, old photographs and paper documents slowly {{deteriorate}}. | 適切に手入れしないと、古い写真や紙の文書は徐々に劣化する。
+
+@ diminish
+- In the digital age, the importance of handwriting has {{diminished}}. | デジタル時代になって、手書きの重要性は低下した。 | Not even repeated failure could {{diminish}} her enthusiasm for science. | 何度失敗しても、彼女の科学への情熱が弱まることはなかった。
+
+@ discard
+- Tons of edible food are {{discarded}} by supermarkets every day. | 毎日、何トンもの食べられる食品がスーパーで捨てられている。 | Scientists must be willing to {{discard}} a theory when the evidence no longer supports it. | 科学者は、証拠がもはや裏付けなくなった理論は捨てる覚悟がなければならない。
+
+@ disclose
+- Until the ceremony, the winner's name will not be {{disclosed}}. | 受賞者の名前は式典まで明らかにされない。 | Doctors may not {{disclose}} a patient's information without permission. | 医師は許可なく患者の情報を開示してはならない。
+
+@ dispose
+- Hospitals must {{dispose}} of used needles in special containers. | 病院は使用済みの注射針を専用の容器で処分しなければならない。 | Much of the city's waste is {{disposed}} of by burning. | その市のごみの多くは焼却によって処分されている。
+
+@ distort
+- A curved mirror {{distorts}} your reflection and can make you look very tall. | 曲面鏡は映った姿をゆがめ、背がとても高く見えるようにすることもある。 | Politicians are often accused of {{distorting}} statistics to win votes. | 政治家は票を得るために統計をゆがめていると非難されることが多い。
+
+@ dominate
+- Men have long {{dominated}} the fields of science and engineering. | 科学や工学の分野では、長い間男性が優位を占めてきた。 | Talk of the election is {{dominating}} the news this week. | 今週は選挙の話題がニュースの大半を占めている。
+
+@ eliminate
+- Smallpox was completely {{eliminated}} from the world in 1980. | 天然痘は 1980 年に世界から完全に根絶された。 | Regular exercise cannot {{eliminate}} stress, but it can reduce it. | 定期的な運動でストレスをなくすことはできないが、減らすことはできる。
+
+@ embrace
+- Young people tend to {{embrace}} new technology faster than older generations. | 若者は年配の世代よりも早く新しい技術を受け入れる傾向がある。 | Rather than fearing change, we should {{embrace}} it. | 変化を恐れるのではなく、受け入れるべきだ。
+- After twenty years apart, the two old friends {{embraced}} warmly. | 20 年ぶりに再会した 2 人の旧友は、固く抱き合った。 | Crying with joy, the little girl ran across the field to {{embrace}} her father. | うれし泣きしながら、少女は野原を駆けていって父親を抱きしめた。
+
+@ emerge
+- After the storm, the sun finally {{emerged}} from behind the dark clouds. | 嵐の後、ついに太陽が暗い雲の後ろから現れた。 | It later {{emerged}} that the minister had known about the problem for months. | 大臣が何か月も前からその問題を知っていたことが、後に明らかになった。
+
+@ enable
+- Smartphones {{enable}} us to communicate instantly with people all over the world. | スマートフォンのおかげで、私たちは世界中の人と即座に連絡を取ることができる。 | What {{enables}} migrating birds to find their way over such long distances? | 渡り鳥がそれほど長い距離を迷わずに飛べるのは、何のおかげなのだろうか。
+
+@ encounter
+- Every scientist {{encounters}} failure many times before making a discovery. | どの科学者も、発見に至るまでに何度も失敗に直面する。 | Hikers in these mountains occasionally {{encounter}} wild bears and deer. | この山では、ハイカーがときおり野生のクマやシカに出くわす。
+
+@ endure
+- Prisoners in the camp {{endured}} years of hunger and hard labor. | 収容所の囚人たちは何年もの飢えと重労働に耐えた。 | Some friendships {{endure}} for a lifetime, even when people live far apart. | 離れて暮らしていても、一生続く友情もある。
+
+@ enhance
+- Studying abroad can greatly {{enhance}} your career prospects. | 留学は将来の仕事の可能性を大きく高めうる。 | The flavor of the soup is {{enhanced}} by a pinch of salt. | ひとつまみの塩でスープの風味が引き立つ。
+
+@ ensure
+- The new law {{ensures}} that all children receive free school lunches. | 新しい法律により、すべての子どもが無料の給食を受けられることが保証される。 | To {{ensure}} accurate results, the experiment was repeated three times. | 正確な結果を確実に得るため、実験は 3 回繰り返された。
+
+@ establish
+- Her research {{established}} a clear link between air pollution and asthma. | 彼女の研究は、大気汚染とぜんそくの明確な関連を確立した。 | It takes time to {{establish}} trust between new teammates. | 新しいチームメイトの間に信頼関係を築くには時間がかかる。
+
+@ estimate
+- The age of the universe is {{estimated}} at about 13.8 billion years. | 宇宙の年齢は約 138 億年と推定されている。 | Can you {{estimate}} how long the job will take? | その仕事にどのくらい時間がかかるか見積もれますか。
+
+@ evaluate
+- Before buying a used car, it is wise to have a mechanic {{evaluate}} it. | 中古車を買う前に、整備士に状態を評価してもらうのが賢明だ。 | The effects of the new policy will be {{evaluated}} after one year. | 新しい政策の効果は 1 年後に評価される。
+
+@ evolve
+- Over the years, the small family shop {{evolved}} into a national chain. | 長年の間に、その小さな家族経営の店は全国チェーンへと発展した。 | Languages constantly {{evolve}} as new words are created and old ones disappear. | 新しい単語が生まれ古い単語が消えていくにつれて、言語は絶えず変化していく。
+
+@ exaggerate
+- Don't {{exaggerate}}; it was only a small scratch. | 大げさに言わないで。ほんのかすり傷だったんだから。 | The risks of the vaccine were greatly {{exaggerated}} on social media. | そのワクチンの危険性は、ソーシャルメディア上で大いに誇張された。
+
+@ exceed
+- Drivers who {{exceed}} the speed limit will be fined. | 制限速度を超えたドライバーには罰金が科される。 | In the final, her performance far {{exceeded}} everyone's expectations, including her own. | 決勝での彼女の演技は、本人も含め全員の予想をはるかに上回った。
+
+@ exclude
+- Why were women {{excluded}} from the Olympic marathon until 1984? | なぜ女性は 1984 年までオリンピックのマラソンから締め出されていたのだろうか。 | The survey {{excluded}} people under eighteen, so its results may be misleading. | その調査は 18 歳未満の人を対象から外していたので、結果は誤解を招くおそれがある。
+
+@ exhibit
+- The museum is {{exhibiting}} rare photographs of Kyoto from the Meiji era. | その博物館では、明治時代の京都の珍しい写真を展示している。 | Local artists will {{exhibit}} their work at the city hall next month. | 来月、地元の芸術家たちが市役所で作品を展示する。
+- Some children {{exhibit}} a talent for music from a very early age. | ごく幼いころから音楽の才能を示す子どももいる。 | Within a week, several villagers were {{exhibiting}} the same unusual symptoms. | 1 週間のうちに、何人もの村人に同じ珍しい症状が現れていた。
+
+@ expand
+- Most metals {{expand}} when they are heated and contract when they are cooled. | ほとんどの金属は熱すると膨張し、冷やすと収縮する。 | Reading widely is the best way to {{expand}} your vocabulary. | 幅広く読むことが語彙を広げる最良の方法だ。
+
+@ exploit
+- Smart players {{exploit}} every weakness in their opponent's defense. | 賢い選手は、相手の守備のあらゆる弱点を利用する。 | Oil deposits in the region were first {{exploited}} in the early 1900s. | その地域の石油資源の開発が始まったのは、1900 年代初めのことだった。
+- Some factories {{exploit}} children by making them work long hours for little pay. | 子どもに安い賃金で長時間働かせ、搾取している工場もある。 | Scammers often {{exploit}} elderly people who live alone and trust strangers easily. | 詐欺師は、一人暮らしで見知らぬ人をすぐ信用するお年寄りを食い物にすることが多い。
+
+@ expose
+- Workers in the mine were {{exposed}} to dangerous levels of dust. | その鉱山の労働者たちは、危険な量の粉じんにさらされていた。 | Leaving food uncovered {{exposes}} it to bacteria in the air. | 食べ物を覆わずに置いておくと、空気中の細菌にさらすことになる。
+- It was a young journalist working alone who {{exposed}} the scandal. | そのスキャンダルを暴いたのは、単独で取材していた若い記者だった。 | Whistleblowers who {{expose}} wrongdoing at work need legal protection. | 職場の不正を暴露する内部告発者には、法的な保護が必要だ。
+
+@ facilitate
+- Clear rules and roles {{facilitate}} cooperation among the members of a group. | 明確なルールと役割があると、グループのメンバー間の協力が促進される。 | Learning is {{facilitated}} when students feel safe to make mistakes. | 生徒が安心して間違えられると感じるとき、学習は促進される。
+
+@ flourish
+- Tomatoes {{flourish}} in warm, sunny places with plenty of water. | トマトは、水が十分にある暖かく日当たりのよい場所でよく育つ。 | Under the new ruler, the arts and sciences began to {{flourish}}. | 新しい統治者のもとで、芸術と科学が栄え始めた。
+
+@ foster
+- Team sports help {{foster}} a sense of responsibility and cooperation. | チームスポーツは責任感と協調性を育むのに役立つ。 | How can schools {{foster}} better understanding between students from different backgrounds? | 学校は、異なる背景をもつ生徒どうしの理解をどうすれば深められるだろうか。
+
+@ generate
+- The new factory is expected to {{generate}} hundreds of jobs. | 新しい工場は何百もの雇用を生み出すと期待されている。 | A huge amount of heat is {{generated}} when the engine is running. | エンジンが動いている間、大量の熱が発生する。

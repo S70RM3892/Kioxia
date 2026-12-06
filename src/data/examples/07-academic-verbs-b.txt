@@ -1,0 +1,218 @@
+@ highlight
+- Recent floods have {{highlighted}} the need for better river management. | 最近の洪水によって、河川管理を改善する必要性が浮き彫りになった。 | Important words in the textbook are {{highlighted}} in yellow. | 教科書の重要な語は黄色で目立たせてある。
+
+@ identify
+- Scientists have {{identified}} a gene linked to the disease. | 科学者たちはその病気に関係する遺伝子を特定した。 | Can you {{identify}} the man in this photograph? | この写真の男性が誰なのか確認できますか。
+- Teenagers often {{identify}} with singers who write about their own worries. | 十代の若者は、自分の悩みを歌にする歌手に共感することが多い。 | It was hard for me to {{identify}} with such a selfish character. | あれほど自分勝手な登場人物に自分を重ねるのは難しかった。
+
+@ illustrate
+- This graph {{illustrates}} how the population has changed over the past fifty years. | このグラフは、過去 50 年で人口がどのように変化したかを図で示している。 | To {{illustrate}} his argument, the author gives several examples from history. | 筆者は自分の主張を説明するために、歴史からいくつか例を挙げている。
+
+@ impose
+- Parents should not {{impose}} their own dreams on their children. | 親は自分の夢を子どもに押しつけるべきではない。 | Strict limits on fishing have been {{imposed}} to protect the species. | その種を保護するため、漁獲に厳しい制限が課されている。
+
+@ imply
+- Are you {{implying}} that I lied to you? | 私があなたにうそをついたとでも言いたいのですか。 | A high price does not necessarily {{imply}} high quality. | 値段が高いからといって、必ずしも品質が高いことを示すわけではない。
+
+@ incorporate
+- Many Japanese words, such as "tsunami" and "emoji," have been {{incorporated}} into English. | 「津波」や「絵文字」のように、多くの日本語が英語に取り入れられている。 | Try to {{incorporate}} some exercise into your daily routine. | 毎日の生活習慣に運動を取り入れるようにしなさい。
+
+@ induce
+- Some medicines can {{induce}} sleepiness, so do not drive after taking them. | 眠気を引き起こす薬もあるので、服用後は運転してはいけない。 | What {{induced}} her to leave a well-paid job and become a farmer? | 何が彼女に高給の仕事を辞めさせ、農業の道に進ませたのだろうか。
+
+@ infer
+- From the dark clouds, we {{inferred}} that a storm was coming. | 黒い雲から、私たちは嵐が近づいていると推測した。 | Readers are expected to {{infer}} the character's feelings from her actions. | 読者は、登場人物の行動からその気持ちを推測することが求められる。
+
+@ inhabit
+- Humans first {{inhabited}} these islands thousands of years ago. | 人類は何千年も前に初めてこれらの島に住みついた。 | The deep sea is {{inhabited}} by strange creatures that live without sunlight. | 深海には、日光なしで生きる奇妙な生き物が生息している。
+
+@ inherit
+- When his uncle died, he {{inherited}} a small farm in Hokkaido. | おじが亡くなったとき、彼は北海道の小さな農場を相続した。 | Eye color is a trait that children {{inherit}} from their parents. | 目の色は、子どもが親から受け継ぐ特徴だ。
+
+@ inhibit
+- Cold temperatures {{inhibit}} the growth of bacteria in food. | 低温は食品中の細菌の増殖を抑制する。 | Is creativity {{inhibited}} when schools have too many strict rules? | 学校に厳しい規則が多すぎると、創造性が抑えられてしまうのだろうか。
+
+@ insist
+- The doctor {{insists}} that I rest for at least a week. | 医者は、少なくとも 1 週間は安静にするよう強く求めている。 | Why do you always {{insist}} on sitting in the front row? | どうしていつも最前列に座ると言い張るの？
+
+@ inspire
+- The film was {{inspired}} by a true story about a rescue at sea. | その映画は、海難救助の実話に着想を得たものだ。 | What {{inspires}} you to keep painting every day? | 毎日絵を描き続ける原動力になっているのは何ですか。
+
+@ integrate
+- This new app {{integrates}} maps, timetables, and ticket booking in one place. | この新しいアプリは、地図、時刻表、切符の予約を一か所に統合している。 | It takes time for immigrants to become fully {{integrated}} into a new society. | 移民が新しい社会に完全に溶け込むには時間がかかる。
+
+@ interfere
+- No country should {{interfere}} in the internal affairs of another. | どの国も他国の内政に干渉すべきではない。 | Using a phone late at night can {{interfere}} with your sleep. | 夜遅くに携帯電話を使うと、睡眠が妨げられることがある。
+
+@ interrupt
+- The game was {{interrupted}} by heavy rain in the third inning. | 3 回に激しい雨が降り、試合が中断された。 | It is rude to {{interrupt}} people while they are speaking. | 人が話している最中に口を挟むのは失礼だ。
+
+@ investigate
+- Police {{investigated}} the case for years without finding the culprit. | 警察は何年もその事件を捜査したが、犯人は見つからなかった。 | This study {{investigates}} how social media affects teenagers' sleep. | この研究は、ソーシャルメディアが十代の睡眠にどう影響するかを調査している。
+
+@ justify
+- How can the government {{justify}} spending so much on a new stadium? | 政府は新しい競技場にそれほどの費用をかけることをどう正当化できるのか。 | Her fears that the bridge was unsafe proved to be completely {{justified}}. | 橋が危険だという彼女の懸念は、まったくもっともだったと分かった。
+
+@ manipulate
+- Surgeons can now {{manipulate}} tiny instruments using robotic arms. | 外科医は今や、ロボットアームを使って極小の器具を巧みに操作できる。 | The results of the election were {{manipulated}} by those in power. | 選挙結果は権力者によって不正に操作された。
+
+@ modify
+- Over thousands of years, farmers {{modified}} wild plants into the crops we eat today. | 何千年もかけて、農民たちは野生の植物を今日私たちが食べている作物へと改良した。 | If the plan doesn't work, we can always {{modify}} it later. | 計画がうまくいかなくても、後でいつでも修正できる。
+
+@ monitor
+- Satellites are used to {{monitor}} changes in the Arctic ice. | 北極の氷の変化を観測し続けるために、人工衛星が使われている。 | Should parents {{monitor}} what their children do online? | 親は子どもがネット上で何をしているかを監視すべきだろうか。
+
+@ neglect
+- The house had been {{neglected}} for years and was full of dust. | その家は何年も放っておかれ、ほこりだらけだった。 | Many people {{neglect}} to back up their data until it is too late. | 手遅れになるまでデータのバックアップを怠る人は多い。
+
+@ obtain
+- Information {{obtained}} from the survey was used to improve the service. | 調査から得られた情報は、サービスの改善に使われた。 | Where did the museum {{obtain}} such a rare painting? | その美術館は、どこでそんなに珍しい絵を手に入れたのだろうか。
+
+@ occupy
+- Every seat on the train was {{occupied}}, so I stood all the way. | 電車の座席はすべて埋まっていたので、ずっと立っていた。 | Forests {{occupy}} about two-thirds of Japan's land area. | 森林が日本の国土の約 3 分の 2 を占めている。
+- After the war, Japan was {{occupied}} by Allied forces until 1952. | 戦後、日本は 1952 年まで連合国軍に占領された。 | Students protesting the fee increase have been {{occupying}} the main building since Monday. | 授業料の値上げに抗議する学生たちが、月曜日から本館を占拠している。
+
+@ oppose
+- My parents are strongly {{opposed}} to my studying abroad. | 両親は私の留学に強く反対している。 | Anyone who {{opposed}} the king was sent to prison. | 王に反対した者は誰でも投獄された。
+
+@ overcome
+- How can we {{overcome}} the language barrier when traveling abroad? | 海外を旅するとき、言葉の壁をどうすれば乗り越えられるだろうか。 | Many difficulties had to be {{overcome}} before the tunnel was finally completed. | トンネルがついに完成するまでには、多くの困難を克服しなければならなかった。
+
+@ overlook
+- It is easy to {{overlook}} small details when you are in a hurry. | 急いでいるときは細かい点を見落としやすい。 | Just this once, I'll {{overlook}} your being late. | 今回だけは遅刻を大目に見よう。
+- We stayed in a hotel room {{overlooking}} the harbor. | 私たちは港を見渡せるホテルの部屋に泊まった。 | The old castle, which {{overlooks}} the whole town, was built in the 1600s. | 町全体を見下ろすその古い城は、1600 年代に建てられた。
+
+@ participate
+- Everyone is encouraged to {{participate}} actively in class discussions. | 全員が授業の話し合いに積極的に参加するよう奨励されている。 | Athletes from more than two hundred countries and regions {{participate}} in the Olympic Games. | 200 を超える国と地域の選手がオリンピックに参加する。
+
+@ persist
+- Despite repeated warnings, he {{persisted}} in driving too fast. | 何度も警告されたにもかかわらず、彼はスピードの出しすぎをやめなかった。 | The belief that cracking your knuckles causes arthritis still {{persists}}. | 指の関節を鳴らすと関節炎になるという考えは、今も根強く残っている。
+
+@ persuade
+- Nobody could {{persuade}} the stubborn old man to leave his house during the flood. | 洪水の間、誰もその頑固な老人を説得して家から避難させることはできなかった。 | Scientists are trying to {{persuade}} the public that the vaccine is safe. | 科学者たちは、そのワクチンが安全だと国民を説得しようとしている。
+
+@ possess
+- In those days, few families {{possessed}} a car. | 当時、車を所有している家庭はほとんどなかった。 | Octopuses are believed to {{possess}} a high level of intelligence. | タコは高い知能を持っていると考えられている。
+
+@ predict
+- Nobody could have {{predicted}} how popular the game would become. | そのゲームがこれほど人気になるとは、誰も予測できなかっただろう。 | Heavy snow is {{predicted}} for northern areas over the weekend. | 週末にかけて、北部では大雪が予想されている。
+
+@ presume
+- In court, a person is {{presumed}} innocent until proven guilty. | 法廷では、人は有罪が証明されるまで無罪と推定される。 | Since the lights were off, we {{presumed}} that nobody was home. | 明かりが消えていたので、私たちは誰も家にいないものと思った。
+
+@ prevail
+- A spirit of cooperation {{prevailed}} throughout the meeting. | 会議の間じゅう、協力的な雰囲気が行き渡っていた。 | Wasteful attitudes toward food still {{prevail}} in many wealthy nations. | 多くの豊かな国では、食べ物を粗末にする態度が今も広く見られる。
+- Our team finally {{prevailed}} over a much stronger opponent. | 私たちのチームは、ついにはるかに強い相手に打ち勝った。 | Let us hope that common sense will {{prevail}} in the end. | 最後には良識が勝つことを願おう。
+
+@ prohibit
+- The law {{prohibits}} shops from selling alcohol to people under twenty. | その法律は、店が 20 歳未満の人に酒を売ることを禁じている。 | Why do some schools {{prohibit}} students from using phones during breaks? | なぜ休み時間に生徒が携帯電話を使うのを禁止する学校があるのだろうか。
+
+@ promote
+- Regular exercise {{promotes}} better sleep and helps reduce stress. | 定期的な運動はよりよい睡眠を促し、ストレスの軽減に役立つ。 | International exchange programs are designed to {{promote}} understanding between cultures. | 国際交流プログラムは、文化間の理解を促進するためのものだ。
+- The company {{promotes}} employees based on ability, not age. | その会社は年齢ではなく能力に基づいて社員を昇進させる。 | After the victory, the young officer was quickly {{promoted}} to captain. | 勝利の後、その若い士官はすぐに大尉に昇進した。
+
+@ pursue
+- Few people have the courage to {{pursue}} their dreams to the end. | 夢を最後まで追い求める勇気をもつ人はほとんどいない。 | After graduating, she {{pursued}} research on marine plants in Okinawa. | 卒業後、彼女は沖縄で海洋植物の研究に従事した。
+
+@ recall
+- Do you {{recall}} meeting him at the party last year? | 去年のパーティーで彼に会ったことを思い出せますか。 | The old man {{recalled}} how the town had looked before the war. | その老人は、戦前に町がどんな様子だったかを思い出した。
+
+@ recognize
+- Crows can {{recognize}} individual human faces and remember them for years. | カラスは人間の顔を一人一人見分け、何年も覚えていることができる。 | Would you {{recognize}} the thief if you saw him again? | もう一度見たら、その泥棒だと分かりますか。
+- Her contribution to the project was finally {{recognized}} with an award. | その計画に対する彼女の貢献は、ついに賞という形で認められた。 | It is widely {{recognized}} that sleep plays a key role in learning. | 睡眠が学習に重要な役割を果たすことは広く認められている。
+
+@ reinforce
+- Reviewing new words the next day {{reinforces}} your memory of them. | 新しい単語を翌日に復習すると、その記憶が強化される。 | That incident only {{reinforced}} her belief that the system was unfair. | その出来事は、制度が不公平だという彼女の確信を強めただけだった。
+
+@ reject
+- My first novel was {{rejected}} by twelve publishers. | 私の最初の小説は 12 の出版社に断られた。 | Why would anyone {{reject}} such a generous offer? | どうしてそんなに気前のいい申し出を断る人がいるのだろうか。
+
+@ rely
+- You can always {{rely}} on her to keep a secret. | 彼女なら必ず秘密を守ってくれるので、頼りにしていい。 | Japan {{relies}} heavily on other countries for its oil and natural gas. | 日本は石油や天然ガスを他国に大きく依存している。
+
+@ remove
+- Vinegar mixed with water can {{remove}} most coffee stains. | 水で薄めた酢で、たいていのコーヒーのしみは取り除ける。 | Workers {{removed}} the fallen trees from the road after the storm. | 嵐の後、作業員たちが倒れた木を道路から撤去した。
+
+@ replace
+- Do you think e-books will ever completely {{replace}} paper books? | 電子書籍が紙の本に完全に取って代わる日が来ると思いますか。 | The old windows were {{replaced}} with double glass to keep out the cold. | 寒さを防ぐため、古い窓は二重ガラスに取り替えられた。
+
+@ resemble
+- From a distance, the rock {{resembles}} a sleeping lion. | 遠くから見ると、その岩は眠っているライオンに似ている。 | In many ways, the new disease {{resembled}} the flu. | 多くの点で、その新しい病気はインフルエンザに似ていた。
+
+@ resist
+- Some bacteria can now {{resist}} the antibiotics that once killed them. | かつては自分たちを死滅させていた抗生物質に、今では抵抗できる細菌もいる。 | People often {{resist}} change, even when it is good for them. | 人は、自分のためになる場合でも変化に逆らうことが多い。
+- When she saw the puppy, she simply couldn't {{resist}} picking it up. | その子犬を見たとき、彼女は抱き上げずにはいられなかった。 | Few children can {{resist}} the smell of freshly baked cookies. | 焼きたてのクッキーのにおいに逆らえる子どもはほとんどいない。
+
+@ resolve
+- After months of negotiation, the dispute was finally {{resolved}}. | 何か月もの交渉の末、その紛争はついに解決した。 | Can technology alone {{resolve}} the problem of food shortages? | 技術だけで食料不足の問題を解決できるのだろうか。
+- After the accident, he {{resolved}} never to drive after drinking again. | 事故の後、彼は二度と飲酒運転はしないと決心した。 | Every New Year, many people {{resolve}} to exercise more, but few actually do. | 毎年正月に、多くの人がもっと運動しようと決心するが、実際にする人はほとんどいない。
+
+@ restore
+- Soon after taking power, the new government promised to {{restore}} order in the capital. | 政権を握ってまもなく、新政府は首都の秩序を回復すると約束した。 | A week of rest by the sea {{restored}} her health. | 海辺で 1 週間休んだことで、彼女は健康を取り戻した。
+
+@ restrict
+- Some parents {{restrict}} their children's screen time to one hour a day. | 子どもが画面を見る時間を 1 日 1 時間に制限している親もいる。 | Freedom of the press was severely {{restricted}} under the military government. | 軍事政権のもとで、報道の自由は厳しく制限された。
+
+@ reveal
+- Lifting the cloth, the magician {{revealed}} an empty box. | 手品師は布を持ち上げて、空っぽの箱を見せた。 | Even in interviews, the actor has never {{revealed}} his real age. | インタビューでさえ、その俳優は本当の年齢を明らかにしたことがない。
+
+@ revise
+- After reading the teacher's comments, I {{revised}} my essay twice. | 先生のコメントを読んで、私は作文を 2 回書き直した。 | Economists have {{revised}} their growth forecast for next year downward. | 経済学者たちは来年の成長予測を下方修正した。
+
+@ sacrifice
+- Should economic growth be {{sacrificed}} for the sake of the environment? | 環境のために経済成長を犠牲にすべきだろうか。 | She {{sacrificed}} her weekends to train for the national championship. | 全国大会に向けて練習するため、彼女は週末を犠牲にした。
+
+@ specify
+- Please {{specify}} your preferred delivery time on the order form. | 注文書にご希望の配達時間を指定してください。 | Unless otherwise {{specified}}, all prices on this list include tax. | 特に明記されていない限り、この一覧の価格はすべて税込みです。
+
+@ stimulate
+- Good questions {{stimulate}} students to think for themselves. | よい質問は、生徒が自分で考えるよう刺激する。 | Spicy food is said to {{stimulate}} the appetite. | 辛い食べ物は食欲を刺激すると言われている。
+
+@ submit
+- More than five hundred essays were {{submitted}} to the contest this year. | 今年はそのコンテストに 500 を超える作文が提出された。 | All applicants must {{submit}} a copy of their passport. | 応募者は全員、パスポートのコピーを提出しなければならない。
+- In the end, the small kingdom {{submitted}} to the powerful empire. | 結局、その小さな王国は強大な帝国に屈した。 | Why should we {{submit}} to rules that nobody can explain? | 誰も説明できない規則に、なぜ従わなければならないのか。
+
+@ substitute
+- Some restaurants {{substitute}} cheaper fish for tuna without telling customers. | 客に告げずに、マグロの代わりに安い魚を使う飲食店もある。 | In the experiment, salt water was {{substituted}} for fresh water. | その実験では、真水の代わりに塩水が使われた。
+
+@ suppress
+- The army was sent to {{suppress}} the rebellion. | 反乱を鎮圧するために軍が派遣された。 | Some medicines {{suppress}} coughing but do not cure the cause. | せきを抑えても、原因を治すわけではない薬もある。
+
+@ surpass
+- China {{surpassed}} Japan as the world's second-largest economy in 2010. | 2010 年、中国は日本を抜いて世界第 2 位の経済大国になった。 | Will artificial intelligence one day {{surpass}} human intelligence? | 人工知能はいつか人間の知能を上回るのだろうか。
+
+@ survive
+- How do animals {{survive}} the long, freezing winters in the Arctic? | 動物たちは北極の長く凍える冬をどうやって生き延びるのだろうか。 | Small businesses that cannot adapt are unlikely to {{survive}}. | 適応できない小さな会社が生き残る見込みは低い。
+- He was {{survived}} by his wife and three children. | 彼の死後、妻と 3 人の子どもが遺された。 | Because women tend to live longer than men, many wives {{survive}} their husbands. | 女性は男性より長生きする傾向があるため、夫より長生きする妻が多い。
+
+@ suspend
+- Three students were {{suspended}} from school for cheating on the exam. | 3 人の生徒が試験でカンニングをして停学処分になった。 | The company has {{suspended}} production until the safety problem is solved. | その会社は、安全上の問題が解決するまで生産を一時停止している。
+- Workers {{suspended}} a huge banner between the two buildings. | 作業員たちは 2 つの建物の間に巨大な横断幕をつるした。 | Bridges like this one are {{suspended}} from steel cables attached to tall towers. | このような橋は、高い塔に取り付けられた鋼鉄のケーブルからつり下げられている。
+
+@ sustain
+- It is hard to {{sustain}} students' interest during a long lecture. | 長い講義の間、学生の興味を持続させるのは難しい。 | Fish from the river {{sustained}} the villagers through the long winter. | 川の魚が、長い冬の間村人たちの命を支えた。
+
+@ transform
+- In just ten years, the fishing village was {{transformed}} into a busy resort. | わずか 10 年で、その漁村はにぎやかな行楽地へと一変した。 | Can art {{transform}} the way people see the world? | 芸術は人々の世界の見方を一変させることができるのだろうか。
+
+@ transmit
+- The spacecraft {{transmitted}} images of Pluto back to Earth. | その宇宙探査機は冥王星の画像を地球に送信した。 | Parents unconsciously {{transmit}} their values to their children. | 親は無意識のうちに自分の価値観を子どもに伝えている。
+
+@ undergo
+- The city is {{undergoing}} major changes as new apartments are built. | 新しいマンションが次々に建てられ、その都市は大きな変化を経験している。 | All new medicines must {{undergo}} careful testing before they are sold. | すべての新薬は、販売される前に慎重な試験を受けなければならない。
+
+@ undermine
+- Scandals have seriously {{undermined}} public trust in the government. | 不祥事によって、政府に対する国民の信頼は大きく損なわれた。 | Lack of sleep {{undermines}} both memory and concentration. | 睡眠不足は記憶力と集中力の両方を低下させる。
+
+@ utilize
+- Students are encouraged to {{utilize}} the library's online resources. | 生徒は図書館のオンライン資料を活用するよう勧められている。 | Waste heat from the factory is {{utilized}} to warm a nearby swimming pool. | 工場の廃熱は、近くのプールを温めるのに利用されている。
+
+@ verify
+- Your identity must be {{verified}} before you can open a bank account. | 銀行口座を開設するには、本人であることが確認されなければならない。 | Other scientists were unable to {{verify}} his surprising results. | 他の科学者たちは、彼の驚くべき結果を立証することができなかった。
+
+@ violate
+- Taking photos of people without permission may {{violate}} their privacy. | 許可なく人の写真を撮ることは、プライバシーの侵害になりうる。 | Any player who {{violates}} the rules will be sent off. | 規則に違反した選手は退場させられる。
+
+@ withdraw
+- How much money can I {{withdraw}} from the account in one day? | 1 日にその口座からいくら引き出せますか。 | Customers rushed to {{withdraw}} their savings when the bank's troubles became public. | その銀行の経営難が明るみに出ると、預金者は貯金を引き出そうと殺到した。
+- Foreign troops began to {{withdraw}} from the region last month. | 先月、外国の軍隊がその地域から撤退し始めた。 | Since losing the election, she has {{withdrawn}} from public life. | 選挙に敗れて以来、彼女は公の場から身を引いている。
