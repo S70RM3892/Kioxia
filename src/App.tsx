@@ -16,8 +16,27 @@ const TABS: { id: Screen; label: string; icon: string }[] = [
   { id: 'settings', label: '設定', icon: '⚙' },
 ];
 
+const SCREENS: Screen[] = ['home', 'study', 'words', 'import', 'settings'];
+
+/** URL のハッシュ（#/settings など）と画面を対応させる。GitHub Pages のサブパスでも再読み込みで同じ画面に戻れる */
+function screenFromHash(): Screen {
+  const h = location.hash.replace(/^#\/?/, '') as Screen;
+  // 学習途中の再読み込みはホームから（中断した学習は「続きから」で再開できる）
+  return SCREENS.includes(h) && h !== 'study' ? h : 'home';
+}
+
 export default function App() {
-  const [screen, setScreen] = useState<Screen>('home');
+  const [screen, setScreenState] = useState<Screen>(screenFromHash);
+  const setScreen = useCallback((s: Screen) => {
+    setScreenState(s);
+    const hash = s === 'home' ? '' : `#/${s}`;
+    if (location.hash !== hash) history.replaceState(null, '', hash || location.pathname + location.search);
+  }, []);
+  useEffect(() => {
+    const onHash = () => setScreenState(screenFromHash());
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, []);
   const [settings, setSettings] = useState<Settings | null>(null);
   const [error, setError] = useState<string | null>(null);
 

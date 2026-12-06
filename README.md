@@ -17,6 +17,15 @@ npm run preview   # ビルド結果を確認
 
 アイコンは `public/favicon.svg` から `npm run icons`（Playwright が必要）で再生成できる。
 
+## 公開（GitHub Pages）
+
+https://s70rm3892.github.io/Kioxia/ で公開する。`.github/workflows/deploy.yml` が `ccr-8e626920-p2qoem` への push ごとに
+テスト → ビルド → Pages へのデプロイを行う（リポジトリの Settings → Pages → Source を「GitHub Actions」にしておく必要がある）。
+
+- Vite の `base`、マニフェストの `start_url`・`scope`、Service Worker のスコープはすべて `/Kioxia/`。
+- 画面は URL のハッシュ（`#/settings` など）で表すので、どの画面で再読み込みしても 404 にならない。
+  念のため `dist/404.html`（`index.html` の複製）もビルド時に作る。
+
 ## 画面
 
 - ホーム: 復習数・新規数・連続日数、学習開始

@@ -7,7 +7,7 @@
     "dev": "vite",
     "data": "node scripts/build-data.ts",
     "prebuild": "node scripts/build-data.ts --check",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node -e \"require('fs').copyFileSync('dist/index.html','dist/404.html')\"",
     "preview": "vite preview",
     "test": "vitest run",
     "icons": "NODE_PATH=$(npm root -g) node scripts/gen-icons.mjs"
