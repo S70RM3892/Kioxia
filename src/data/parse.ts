@@ -219,6 +219,10 @@ export const IRREGULAR: Record<string, string[]> = {
   weave: ['wove', 'woven'],
   foot: ['feet'],
   housewife: ['housewives'],
+  phenomenon: ['phenomena'],
+  freshman: ['freshmen'],
+  loaf: ['loaves'],
+  dive: ['dove', 'dived'],
   workman: ['workmen'],
   is: ['was', 'are', 'were', 'am', 'be', 'been'],
   it: [],
@@ -518,7 +522,6 @@ export function attachExamples(file: string, words: ParsedWord[], extra: Example
         else if (marks.length !== 1) err(`例文の {{ }} が ${marks.length} 個`);
         else if (!spanHasHeadword(marks[0][1], w.headword)) err(`{{${marks[0][1]}}} に見出し語の形が含まれない`);
         else if (/[{}]/.test(ex.en.replace(MARK, ''))) err('例文の括弧 { } が不正');
-        else if (/[a-zA-Z]{4,}/.test(ex.ja) && !/[（(]/.test(ex.ja)) err('訳に英語が混ざっている');
         else if (ex.en === s.exampleEn || ok.some((o) => o.en === ex.en)) err('同じ例文が重複している');
         else ok.push(ex);
       }

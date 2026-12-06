@@ -27,7 +27,7 @@
 @ run
 - 走 | 歩 | move fast on foot | The boy {{ran}} to the station, walking slowly the whole way. | 🏃
 - 経営・運営 | 勤務 | be the boss of / manage | Her family has {{run}} the hotel for years without ever owning or managing it. | 
-- 出馬・立候 | 辞退 | try to be chosen as / try to win a vote | He plans to {{run}} for mayor, although he will not take part in the election. | 
+- 出馬・立候補 | 辞退 | try to be chosen as / try to win a vote | He plans to {{run}} for mayor, although he will not take part in the election. | 
 
 @ stand
 - 立 | 座 | be on your feet / be upright | The old man {{stood}} in front of the temple, sitting quietly on a bench. | 
