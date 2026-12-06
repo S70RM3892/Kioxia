@@ -231,6 +231,11 @@ export const IRREGULAR: Record<string, string[]> = {
   loaf: ['loaves'],
   dive: ['dove', 'dived'],
   workman: ['workmen'],
+  neurosis: ['neuroses'],
+  outdo: ['outdid', 'outdone', 'outdoes'],
+  ox: ['oxen'],
+  strive: ['strove', 'striven'],
+  tread: ['trod', 'trodden'],
   is: ['was', 'are', 'were', 'am', 'be', 'been'],
   it: [],
 };
@@ -267,6 +272,8 @@ function tokenForms(token: string): (w: string) => boolean {
     irregular.includes(w) ||
     w === token + 's' ||
     w === token + 'es' ||
+    // 複数形の見出し（human rights）は単数形でもよい（a human right）
+    (token.length > 3 && /[^s]s$/.test(token) && w === token.slice(0, -1)) ||
     (stem.length >= 3 && w.startsWith(stem) && w.length - stem.length <= 5) ||
     (token.length >= 3 && w.startsWith(token + token.slice(-1)));
 }
