@@ -609,6 +609,8 @@ export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.
     newRemaining: batch,
     unlockRemaining: batch,
     introducedWordsToday: introduced,
+    answeredSensesToday: data.today.answeredSenses,
+    queuedSenses: new Set((opts.queued ?? []).map((c) => c.senseId)),
     allowListen: opts.allowListen ?? true,
     inStage: stageFilter(data, settings.stage),
   });

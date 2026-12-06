@@ -299,8 +299,8 @@ describe('session through the repository', () => {
     const mine = nextDay.filter((c) => c.wordId === first.wordId);
     const sense1 = data.sensesByWord.get(first.wordId)![1];
     expect(mine.map((c) => `${c.senseId === first.senseId ? 's0' : c.senseId === sense1?.id ? 's1' : '?'}:${c.mode}`).sort()).toEqual(
-      // s0:en2ja は復習（学習中カードの期日）、s0 の ja2en / cloze と s1 の en2ja が新規
-      ['s0:cloze', 's0:en2ja', 's0:ja2en', 's0:listen', 's1:en2ja'].filter((x) => sense1 || !x.startsWith('s1')),
+      // s0:en2ja は復習（学習中カードの期日）。同じ語義は 1 日 1 形式なので s0 の別形式は今日は出ない。s1 の en2ja が新規
+      ['s0:en2ja', 's1:en2ja'].filter((x) => sense1 || !x.startsWith('s1')),
     );
   });
 

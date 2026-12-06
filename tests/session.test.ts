@@ -31,7 +31,7 @@ const info = (c: Card) => {
 const YESTERDAY = dayStart(NOW) - 1000;
 const TODAY = dayStart(NOW) + 1000;
 
-function q(cards: Card[], opts: Partial<{ firstCorrect: Map<string, number>; newRemaining: number; unlockRemaining: number; introduced: Set<string> }> = {}) {
+function q(cards: Card[], opts: Partial<{ firstCorrect: Map<string, number>; newRemaining: number; unlockRemaining: number; introduced: Set<string>; answeredSensesToday: Map<string, Set<string>>; queuedSenses: Set<string> }> = {}) {
   return buildQueue({
     cards,
     info,
@@ -40,6 +40,8 @@ function q(cards: Card[], opts: Partial<{ firstCorrect: Map<string, number>; new
     newRemaining: opts.newRemaining ?? 20,
     unlockRemaining: opts.unlockRemaining ?? 20,
     introducedWordsToday: opts.introduced,
+    answeredSensesToday: opts.answeredSensesToday,
+    queuedSenses: opts.queuedSenses,
   });
 }
 
@@ -73,10 +75,15 @@ describe('buildQueue', () => {
     expect(q(cards).map((c) => c.mode)).toEqual(['en2ja']);
   });
 
-  it('unlocks ja2en/cloze only after en2ja was answered correctly on an earlier day', () => {
+  it('unlocks ja2en/cloze only after en2ja was answered correctly on an earlier day, one format per day', () => {
     const cards = [card('a', '0', 'ja2en'), card('a', '0', 'cloze')];
     expect(q(cards, { firstCorrect: new Map([['a/0', TODAY]]) })).toHaveLength(0);
-    expect(q(cards, { firstCorrect: new Map([['a/0', YESTERDAY]]) }).map((c) => c.mode)).toEqual(['ja2en', 'cloze']);
+    // 同じ語義は 1 日 1 形式まで: 2 つ同時には解放しない
+    expect(q(cards, { firstCorrect: new Map([['a/0', YESTERDAY]]) }).map((c) => c.mode)).toEqual(['ja2en']);
+    // 今日すでに別の形式に答えた語義は、新しい形式を解放しない
+    expect(
+      q(cards, { firstCorrect: new Map([['a/0', YESTERDAY]]), answeredSensesToday: new Map([['a/0', new Set(['a/0:en2ja'])]]) }),
+    ).toHaveLength(0);
     expect(q(cards)).toHaveLength(0);
   });
 
@@ -121,7 +128,7 @@ describe('buildQueue', () => {
     // 解放枠が大きくても新しい語義の枠は食わない
     const out2 = q(cards, { firstCorrect: fc, newRemaining: 2, unlockRemaining: 100 });
     expect(out2.filter((c) => c.mode === 'en2ja')).toHaveLength(2);
-    expect(out2.filter((c) => c.mode !== 'en2ja')).toHaveLength(6);
+    expect(out2.filter((c) => c.mode !== 'en2ja')).toHaveLength(3); // 1 語義 1 形式
   });
 
   it('never places two cards of the same word back to back when avoidable', () => {
@@ -133,8 +140,22 @@ describe('buildQueue', () => {
       review('c', '0', 'en2ja', NOW - 800),
     ];
     const out = q(cards, { newRemaining: 0 });
-    expect(out).toHaveLength(5);
+    // a/0 の 2 形式は同じ日に重ねない（期日が早い方だけ）
+    expect(out).toHaveLength(4);
+    expect(out.filter((c) => c.senseId === 'a/0').map((c) => c.mode)).toEqual(['en2ja']);
     for (let i = 1; i < out.length; i++) expect(out[i].wordId).not.toBe(out[i - 1].wordId);
+  });
+
+  it('同じ語義の別形式は 1 日 1 つ: 今日ほかの形式に答えたら復習は翌日以降、学習ステップ中は例外', () => {
+    const answered = new Map([['a/0', new Set(['a/0:en2ja'])]]);
+    const sib = review('a', '0', 'ja2en', NOW - 2000);
+    expect(q([sib], { newRemaining: 0, answeredSensesToday: answered })).toHaveLength(0);
+    // 自分自身に答えただけなら止めない
+    expect(q([sib], { newRemaining: 0, answeredSensesToday: new Map([['a/0', new Set([sib.id])]]) })).toHaveLength(1);
+    // 学習ステップ中（10 分後の再出題など）は止めない
+    expect(q([{ ...sib, state: 1 }], { newRemaining: 0, answeredSensesToday: answered })).toHaveLength(1);
+    // 手元の束にすでに同じ語義があるときも重ねない
+    expect(q([sib], { newRemaining: 0, queuedSenses: new Set(['a/0']) })).toHaveLength(0);
   });
 });
 

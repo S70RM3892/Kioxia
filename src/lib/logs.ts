@@ -20,6 +20,8 @@ export interface TodayCounts {
   introducedWords: Set<string>;
   /** 今日の解答数（訂正は数えない） */
   answers: number;
+  /** 今日解答した語義 id → 解答したカード id（同じ語義を 1 日に別の形式で出さないために使う） */
+  answeredSenses: Map<string, Set<string>>;
 }
 
 export function countToday(todayLogs: ReviewLog[]): TodayCounts {
@@ -35,5 +37,11 @@ export function countToday(todayLogs: ReviewLog[]): TodayCounts {
       introducedWords.add(l.wordId);
     } else unlocked++;
   }
-  return { newSenses, unlocked, introducedWords, answers: logs.length };
+  const answeredSenses = new Map<string, Set<string>>();
+  for (const l of logs) {
+    const set = answeredSenses.get(l.senseId) ?? new Set<string>();
+    set.add(l.cardId);
+    answeredSenses.set(l.senseId, set);
+  }
+  return { newSenses, unlocked, introducedWords, answers: logs.length, answeredSenses };
 }

@@ -178,14 +178,26 @@ describe('session kinds', () => {
   });
 
   it('リスニングは音声が使えない端末では出ない', async () => {
-    await answer(en2ja(0), true, DAY);
-    const t = 3 * DAY;
-    const data = await loadStudyData(t);
+    const sense = builtinSenseId(wid(0), 0);
     const s = await getSettings();
-    const withAudio = await planQueue({ kind: 'normal' }, data, s, { allowListen: true, now: t });
-    const without = await planQueue({ kind: 'normal' }, data, s, { allowListen: false, now: t });
-    expect(withAudio.some((c) => c.mode === 'listen')).toBe(true);
-    expect(without.some((c) => c.mode === 'listen')).toBe(false);
+    let sawListen = false;
+    // 同じ語義は 1 日 1 形式ずつ解放されるので、数日かけてリスニングまで進める
+    for (let d = 1; d <= 12 && !sawListen; d++) {
+      const t = d * DAY;
+      const data = await loadStudyData(t);
+      const withAudio = await planQueue({ kind: 'normal' }, data, s, { allowListen: true, now: t });
+      const without = await planQueue({ kind: 'normal' }, data, s, { allowListen: false, now: t });
+      expect(without.some((c) => c.mode === 'listen')).toBe(false);
+      const mine = withAudio.filter((c) => c.senseId === sense);
+      expect(mine.length).toBeLessThanOrEqual(1);
+      if (mine.some((c) => c.mode === 'listen')) sawListen = true;
+      const id = mine[0]?.id ?? (d === 1 ? en2ja(0) : null);
+      if (id) {
+        await answer(id, true, t);
+        await answer(id, true, t + 11 * 60_000); // 学習ステップを卒業させる
+      }
+    }
+    expect(sawListen).toBe(true);
   });
 
   it('night cutoff: after the cutoff, no new cards are offered but reviews still are', async () => {
@@ -272,8 +284,13 @@ describe('endless study stream', () => {
     await runStream(settings, t0, () => true);
     const t1 = new Date(2026, 0, 21, 10).getTime();
     const { shown } = await runStream(settings, t1, () => true, 200);
-    const modes = new Set(shown.map((c) => c.mode));
-    expect(modes.has('ja2en')).toBe(true);
+    const sensesByMode = new Map<string, Set<string>>();
+    for (const c of shown) {
+      if (!sensesByMode.has(c.senseId)) sensesByMode.set(c.senseId, new Set());
+      sensesByMode.get(c.senseId)!.add(c.mode);
+    }
+    // 同じ語義を 1 日に 2 つ以上の形式では出さない
+    expect([...sensesByMode.values()].every((m) => m.size === 1)).toBe(true);
     const newSecond = shown.filter((c) => c.state === 0 && c.mode === 'en2ja');
     expect(newSecond.length).toBe(30);
     expect(newSecond.every((c) => c.senseId === builtinSenseId(c.wordId, 1))).toBe(true);

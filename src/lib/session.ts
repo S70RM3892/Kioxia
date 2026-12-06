@@ -53,6 +53,10 @@ export interface QueueInput {
   unlockRemaining: number;
   /** 今日すでに新しい語義を導入した単語 */
   introducedWordsToday?: Set<string>;
+  /** 今日すでに解答した語義 id → 解答したカード id。同じ語義を同じ日に別の形式で出さない */
+  answeredSensesToday?: Map<string, Set<string>>;
+  /** すでにこの回の列にある語義（別の形式を重ねない） */
+  queuedSenses?: Set<string>;
   /** リスニング問題を出せるか（音声合成が使えるか）。既定 true */
   allowListen?: boolean;
   /** 新しい語義として出してよいか（学習段階の絞り込み）。既定はすべて可 */
@@ -87,9 +91,29 @@ export function buildQueue(input: QueueInput): Card[] {
   const introduced = input.introducedWordsToday ?? new Set<string>();
   const cards = input.allowListen === false ? input.cards.filter((c) => c.mode !== 'listen') : input.cards;
 
-  const due = cards
+  // 同じ語義は 1 日に 1 つの形式だけ。
+  // 英→日・日→英・穴埋め・リスニングは同じ記憶を確かめているのに、形式ごとに別々の復習日程を持つ。
+  // 重ねて出すと、忘却曲線が求める回数の何倍も同じ語を見ることになる（Anki が「きょうだいカード」を翌日に回すのと同じ考え）。
+  // 例外: 覚え始め・覚え直しの途中（10 分後の再確認など）は、そのカード自身の続きなので出す
+  const answeredToday = input.answeredSensesToday ?? new Map<string, Set<string>>();
+  const claimed = new Set(input.queuedSenses ?? []);
+  const midStep = (c: Card) => c.state === 1 || c.state === 3;
+  const siblingDoneToday = (c: Card) => {
+    const set = answeredToday.get(c.senseId);
+    if (!set) return false;
+    for (const id of set) if (id !== c.id) return true;
+    return false;
+  };
+  const allDue = cards
     .filter((c) => c.state !== 0 && c.due <= now)
-    .sort((a, b) => a.due - b.due || a.id.localeCompare(b.id));
+    .sort((a, b) => Number(midStep(b)) - Number(midStep(a)) || a.due - b.due || a.id.localeCompare(b.id));
+  const due: Card[] = [];
+  for (const c of allDue) {
+    if (!midStep(c) && (siblingDoneToday(c) || claimed.has(c.senseId))) continue;
+    claimed.add(c.senseId);
+    due.push(c);
+  }
+  due.sort((a, b) => a.due - b.due || a.id.localeCompare(b.id));
 
   const byRank = (a: Card, b: Card) => {
     const ia = info(a);
@@ -135,7 +159,14 @@ export function buildQueue(input: QueueInput): Card[] {
     }
   }
   // 新しい出題形式（別枠）
-  const unlocked = fresh.filter((c) => c.mode !== 'en2ja').slice(0, Math.max(0, input.unlockRemaining));
+  const unlocked: Card[] = [];
+  for (const c of fresh) {
+    if (c.mode === 'en2ja') continue;
+    if (unlocked.length >= Math.max(0, input.unlockRemaining)) break;
+    if (claimed.has(c.senseId) || answeredToday.has(c.senseId)) continue;
+    claimed.add(c.senseId);
+    unlocked.push(c);
+  }
 
   return spreadByWord([...due, ...verify, ...[...newSenses, ...unlocked].sort(byRank)]);
 }
