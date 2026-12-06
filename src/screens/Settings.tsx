@@ -322,7 +322,7 @@ export default function SettingsScreen({
             <span>
               正解・不正解で音を鳴らす
               <span className="muted small block">
-                見た目ごとに音が変わります（モノ: 斬る音、ベントー: 木琴、グラス: ガラスの鈴）。端末が消音だと鳴りません
+                見た目ごとに音が変わります（モノ: 連続で斬る音、ベントー: 木琴、グラス: ガラスの鈴）。端末が消音だと鳴りません
               </span>
             </span>
           </label>
