@@ -1,0 +1,150 @@
+/**
+ * データモデル。
+ *
+ * 同期対応のための共通規約（Phase 3 で Supabase 同期を追加する前提）:
+ * - すべての同期対象レコードは UUID 文字列の `id`、最終更新時刻 `updatedAt`（ms）、
+ *   論理削除フラグ `deleted` を持つ。物理削除はしない（墓石を残す）。
+ * - 競合は `updatedAt` による Last-Write-Wins で解決できる形にしてある。
+ * - ReviewLog は追記専用（更新・削除しない）。
+ */
+
+export type PartOfSpeech =
+  | 'noun'
+  | 'verb'
+  | 'adjective'
+  | 'adverb'
+  | 'preposition'
+  | 'conjunction'
+  | 'phrase'
+  | 'other';
+
+export const POS_LABELS: Record<PartOfSpeech, string> = {
+  noun: '名詞',
+  verb: '動詞',
+  adjective: '形容詞',
+  adverb: '副詞',
+  preposition: '前置詞',
+  conjunction: '接続詞',
+  phrase: '熟語',
+  other: 'その他',
+};
+
+export const ALL_POS = Object.keys(POS_LABELS) as PartOfSpeech[];
+
+export interface SyncFields {
+  id: string;
+  updatedAt: number;
+  deleted: boolean;
+}
+
+export interface Word extends SyncFields {
+  /** 見出し。1 語とは限らない（熟語 "account for" など）。 */
+  headword: string;
+  /** 代表品詞。Sense 側に pos があればそちらを優先する。 */
+  pos: PartOfSpeech;
+  pronunciation?: string;
+  /** 頻度順位（小さいほど高頻度）。誤答選択肢の近さ判定に使う。 */
+  rank: number;
+  tags: string[];
+  source: 'builtin' | 'user';
+  createdAt: number;
+}
+
+export interface Sense extends SyncFields {
+  wordId: string;
+  /** 単語内での表示順 */
+  order: number;
+  /** 品詞が単語の代表品詞と異なる場合のみ設定（例: sound の「健全な」は形容詞） */
+  pos?: PartOfSpeech;
+  /** 日本語の意味（1 つの語義） */
+  meaning: string;
+  /** 語法（例: deprive A of B） */
+  usage?: string;
+  /** 英語例文。対象語は {{ }} で囲む（例: "She {{addressed}} the audience."） */
+  exampleEn?: string;
+  exampleJa?: string;
+}
+
+export type CardMode = 'en2ja' | 'ja2en' | 'cloze';
+
+export const MODE_LABELS: Record<CardMode, string> = {
+  en2ja: '英→日',
+  ja2en: '日→英',
+  cloze: '穴埋め',
+};
+
+/** 語義ごとに作るカードの向き（cloze は例文にマークがあるときだけ） */
+export const ALL_MODES: CardMode[] = ['en2ja', 'ja2en', 'cloze'];
+
+/** FSRS の State に対応（0=New,1=Learning,2=Review,3=Relearning） */
+export type FsrsState = 0 | 1 | 2 | 3;
+
+export interface Card extends SyncFields {
+  senseId: string;
+  wordId: string;
+  mode: CardMode;
+  // --- FSRS 状態（ts-fsrs の Card を平坦化し、日時は ms で保持） ---
+  due: number;
+  stability: number;
+  difficulty: number;
+  elapsedDays: number;
+  scheduledDays: number;
+  learningSteps: number;
+  reps: number;
+  lapses: number;
+  state: FsrsState;
+  lastReview: number | null;
+  /** 初めて正解した時刻。en2ja のこれが ja2en / cloze の解放条件になる。 */
+  firstCorrectAt: number | null;
+}
+
+/** 1=Again 2=Hard 3=Good 4=Easy（ts-fsrs の Rating と同じ値） */
+export type RatingValue = 1 | 2 | 3 | 4;
+
+/** 追記専用。updatedAt は reviewedAt と同じ、deleted は常に false。 */
+export interface ReviewLog extends SyncFields {
+  cardId: string;
+  senseId: string;
+  wordId: string;
+  mode: CardMode;
+  reviewedAt: number;
+  rating: RatingValue;
+  responseMs: number;
+  /** 選んだ選択肢の文字列 */
+  chosen: string;
+  correct: boolean;
+  /** このレビューの時点でカードが New だったか（1 日の新規枚数カウント用） */
+  wasNew: boolean;
+  // FSRS ログのスナップショット（将来のパラメータ最適化・統計用）
+  stateBefore: FsrsState;
+  stabilityAfter: number;
+  difficultyAfter: number;
+  scheduledDays: number;
+}
+
+export type Theme = 'dark' | 'light';
+
+/** 設定はシングルトン（id 固定）。同期対象。 */
+export interface Settings extends SyncFields {
+  desiredRetention: number;
+  dailyNewLimit: number;
+  recallFirst: boolean;
+  theme: Theme;
+}
+
+export const SETTINGS_ID = 'settings';
+
+export const DEFAULT_SETTINGS: Omit<Settings, 'updatedAt'> = {
+  id: SETTINGS_ID,
+  deleted: false,
+  desiredRetention: 0.9,
+  dailyNewLimit: 20,
+  recallFirst: true,
+  theme: 'dark',
+};
+
+/** 端末ローカルのみのメタ情報（同期しない） */
+export interface Meta {
+  key: string;
+  value: unknown;
+}
