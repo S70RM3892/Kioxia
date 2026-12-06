@@ -262,11 +262,19 @@ export interface SeedFile {
 }
 
 /** 組み込みデータが古ければ（初回・アプリ更新後）投入・更新する */
-export async function ensureSeedIfNeeded(): Promise<void> {
+/** 組み込みデータの投入が必要か（必要なら投入する）。onProgress は区切りごとに (済み語数, 全語数) を受け取る */
+export async function ensureSeedIfNeeded(onProgress?: SeedProgress): Promise<void> {
   const done = (await getDb().meta.get('seedVersion'))?.value as number | undefined;
   if (done !== undefined && done >= BUILTIN_DATA_VERSION) return;
-  await ensureSeed(await loadBuiltinSeed());
+  await ensureSeed(await loadBuiltinSeed(), Date.now(), { onProgress });
 }
+
+export type SeedProgress = (done: number, total: number) => void;
+
+/** 一度に投入する語数。1 回のトランザクションを短くして、投入中も画面の読み込みを待たせない */
+export const SEED_CHUNK = 400;
+
+const LEVEL_ORDER: Record<string, number> = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4, C2: 5 };
 
 /** 組み込みデータを読み込む（別チャンクなので必要なときだけ取得される） */
 export async function loadBuiltinSeed(): Promise<SeedFile> {
@@ -307,14 +315,38 @@ function sameWord(a: Word, b: Word): boolean {
  * - 内容が変わった行だけ書き込む（同期の無駄な差分を出さない）。
  * - データから消えた語義は墓石化する。語義の順番は変えない前提（変えると進み具合が別の語義に付く）。
  */
-export async function ensureSeed(seed: SeedFile, now = Date.now()): Promise<{ added: number; updated: number }> {
+export async function ensureSeed(
+  seed: SeedFile,
+  now = Date.now(),
+  opts: { onProgress?: SeedProgress; chunk?: number } = {},
+): Promise<{ added: number; updated: number }> {
   const db = getDb();
   const done = (await db.meta.get('seedVersion'))?.value as number | undefined;
   if (done !== undefined && done >= seed.version) return { added: 0, updated: 0 };
+  // 新しく出す順（レベル → 頻度）に投入する。最初の区切りが終われば学習を始められる。
+  // 処理はすべて語単位なので、区切って別々のトランザクションにしても結果は同じ（途中で閉じても次回やり直せる）。
+  const ordered = [...seed.words].sort(
+    (a, b) => (LEVEL_ORDER[a.level ?? ''] ?? 9) - (LEVEL_ORDER[b.level ?? ''] ?? 9) || a.rank - b.rank,
+  );
+  const size = opts.chunk ?? SEED_CHUNK;
   let added = 0;
   let updated = 0;
-  await db.transaction('rw', [db.words, db.senses, db.cards, db.meta], async () => {
-    const wordIds = seed.words.map((w) => builtinWordId(w.headword));
+  for (let i = 0; i < ordered.length; i += size) {
+    const r = await seedChunk(ordered.slice(i, i + size), now);
+    added += r.added;
+    updated += r.updated;
+    opts.onProgress?.(Math.min(i + size, ordered.length), ordered.length);
+  }
+  await db.meta.put({ key: 'seedVersion', value: seed.version });
+  return { added, updated };
+}
+
+async function seedChunk(seedWords: SeedFile['words'], now: number): Promise<{ added: number; updated: number }> {
+  const db = getDb();
+  let added = 0;
+  let updated = 0;
+  await db.transaction('rw', [db.words, db.senses, db.cards], async () => {
+    const wordIds = seedWords.map((w) => builtinWordId(w.headword));
     const existingWords = await db.words.bulkGet(wordIds);
     const putWords: Word[] = [];
     const putSenses: Sense[] = [];
@@ -323,7 +355,7 @@ export async function ensureSeed(seed: SeedFile, now = Date.now()): Promise<{ ad
     const senseIds: string[] = [];
     const seedSenses: Sense[] = [];
 
-    seed.words.forEach((w, wi) => {
+    seedWords.forEach((w, wi) => {
       const id = wordIds[wi];
       const ex = existingWords[wi];
       if (ex && (ex.deleted || ex.userEdited)) return;
@@ -404,7 +436,6 @@ export async function ensureSeed(seed: SeedFile, now = Date.now()): Promise<{ ad
     await db.words.bulkPut(putWords);
     await db.senses.bulkPut(putSenses);
     await db.cards.bulkPut(putCards);
-    await db.meta.put({ key: 'seedVersion', value: seed.version });
   });
   return { added, updated };
 }

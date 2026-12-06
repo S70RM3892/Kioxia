@@ -620,9 +620,13 @@ input[type='range'] {
   display: flex;
   flex-direction: column;
 }
-/* 「選択肢を表示」は選択肢 4 つと同じ高さ: 押した後も位置が動かない */
+/* 「選択肢を表示」は隠した選択肢の上に重ねる: 押した後も位置が動かない */
+.choices-wrap {
+  position: relative;
+}
 .reveal-btn {
-  height: calc(4 * 56px + 3 * 0.5rem);
+  position: absolute;
+  inset: 0;
   border: 1px dashed var(--border);
   border-radius: 14px;
   background: var(--surface);

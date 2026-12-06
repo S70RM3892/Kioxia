@@ -11,7 +11,9 @@ export default function Home({
   onSettings,
   onTriage,
   onTest,
+  seeding = null,
 }: {
+  seeding?: { done: number; total: number } | null;
   settings: Settings;
   onStart: (plan: SessionPlan) => void;
   onSettings: (patch: Partial<Settings>) => void;
@@ -107,6 +109,12 @@ export default function Home({
           <span className="muted small">夜の区切り（{settings.nightCutoff}）を過ぎました。新しい語は明日に。復習だけならできます。</span>
         </div>
       ) : null}
+
+      {seeding && (
+        <p className="seeding-note muted small" role="status">
+          単語データを準備中（{seeding.done} / {seeding.total} 語）。準備できた語から学習できます。
+        </p>
+      )}
 
       <div className="stat-grid">
         <div className="stat">

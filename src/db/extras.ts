@@ -8,6 +8,8 @@ import { buildTodayQueue, cardInfoFor, loadStudyData, stageFilter, type StudyDat
 import { dayStart, isNewCardUnlocked, spreadByWord } from '../lib/session';
 import { newId } from '../lib/ids';
 
+const DAY_MS = 24 * 3600 * 1000;
+
 // ---------------- スター ----------------
 
 export async function liveStarIds(): Promise<Set<string>> {
@@ -105,8 +107,8 @@ export async function planQueue(plan: SessionPlan, data: StudyData, settings: Se
       return spreadByWord([...fromToday, ...extra].slice(0, Math.max(CUSTOM_LIMIT, fromToday.length)));
     }
     case 'weak': {
-      const weak = await weakestCards(CUSTOM_LIMIT, data);
-      return spreadByWord(weak.filter(listenOk));
+      const weak = await weakestCards(CUSTOM_LIMIT, data, now);
+      return spreadByWord(weak.map(({ misses: _m, ...c }) => c as Card).filter(listenOk));
     }
     case 'word': {
       if (!plan.wordId) return [];
@@ -121,13 +123,26 @@ export async function planQueue(plan: SessionPlan, data: StudyData, settings: Se
 }
 
 /** 苦手なカード（忘れた回数が多い順） */
-export async function weakestCards(limit: number, data?: StudyData): Promise<Card[]> {
-  const d = data ?? (await loadStudyData());
-  const cards = await getDb().cards.where('lapses').above(0).toArray();
+/**
+ * 苦手なカード: 直近 30 日の不正解の回数（＋FSRS の lapses）が多い順。
+ * lapses は「復習段階で忘れた」回数なので、覚えはじめで何度も間違えた語も拾えるよう解答記録も数える。
+ * 最後の解答で正解しているかに関係なく、間違えた回数で並べる（同数なら期日の近い順）。
+ */
+export async function weakestCards(limit: number, data?: StudyData, now = Date.now()): Promise<(Card & { misses: number })[]> {
+  const d = data ?? (await loadStudyData(now));
+  const db = getDb();
+  const wrong = new Map<string, number>();
+  const logs = await db.reviewLogs.where('reviewedAt').aboveOrEqual(now - 30 * DAY_MS).toArray();
+  for (const l of logs) if (!l.correct && !l.deleted) wrong.set(l.cardId, (wrong.get(l.cardId) ?? 0) + 1);
+  const ids = new Set(wrong.keys());
+  const lapsed = await db.cards.where('lapses').above(0).toArray();
+  for (const c of lapsed) ids.add(c.id);
+  const cards = (await db.cards.bulkGet([...ids])).filter((c): c is Card => !!c && !c.deleted && d.senses.has(c.senseId));
+  const score = (c: Card) => (wrong.get(c.id) ?? 0) + c.lapses;
   return cards
-    .filter((c) => !c.deleted && d.senses.has(c.senseId))
-    .sort((a, b) => b.lapses - a.lapses || a.due - b.due)
-    .slice(0, limit);
+    .sort((a, b) => score(b) - score(a) || a.due - b.due)
+    .slice(0, limit)
+    .map((c) => ({ ...c, misses: score(c) }));
 }
 
 // ---------------- 中断したセッション ----------------

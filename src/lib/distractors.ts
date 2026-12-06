@@ -66,11 +66,62 @@ export function normalizeText(s: string): string {
 }
 
 /** 2 つの意味が重なるか（断片が 1 つでも一致すれば重なりとみなす） */
+// 意味の断片は何度も使うので文字列ごとに覚えておく（数千語のプールで毎回正規表現を回さない）
+const partsCache = new Map<string, Set<string>>();
+function partsOf(meaning: string): Set<string> {
+  let p = partsCache.get(meaning);
+  if (!p) {
+    if (partsCache.size > 50_000) partsCache.clear();
+    p = new Set(meaningParts(meaning));
+    partsCache.set(meaning, p);
+  }
+  return p;
+}
+
 export function meaningsOverlap(a: string, b: string): boolean {
-  const pa = meaningParts(a);
-  const pb = new Set(meaningParts(b));
   if (normalizeText(a) === normalizeText(b)) return true;
-  return pa.some((p) => pb.has(p));
+  const pa = partsOf(a);
+  const pb = partsOf(b);
+  for (const p of pa) if (pb.has(p)) return true;
+  return false;
+}
+
+// プールを頻度順に並べたもの（プールの配列ごとに 1 回だけ作る）
+const sortedPools = new WeakMap<Candidate[], Candidate[]>();
+function byRank(pool: Candidate[]): Candidate[] {
+  let s = sortedPools.get(pool);
+  if (!s) {
+    s = [...pool].sort((a, b) => a.rank - b.rank || a.senseId.localeCompare(b.senseId));
+    sortedPools.set(pool, s);
+  }
+  return s;
+}
+
+/**
+ * 頻度が answerRank に近い順に、条件を満たす候補を返す（全件を並べ替えず、近いところから外へ広げる）。
+ * 同じ距離の候補は senseId 順。
+ */
+function* nearest(sorted: Candidate[], answerRank: number, ok: (c: Candidate) => boolean): Generator<Candidate> {
+  let lo = 0;
+  let hi = sorted.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >> 1;
+    if (sorted[mid].rank < answerRank) lo = mid + 1;
+    else hi = mid;
+  }
+  let l = lo - 1;
+  let r = lo;
+  while (l >= 0 || r < sorted.length) {
+    const dl = l >= 0 ? answerRank - sorted[l].rank : Infinity;
+    const dr = r < sorted.length ? sorted[r].rank - answerRank : Infinity;
+    const d = Math.min(dl, dr);
+    // 同じ距離の候補をまとめて取り出し、senseId 順に並べる
+    const group: Candidate[] = [];
+    while (l >= 0 && answerRank - sorted[l].rank === d) group.push(sorted[l--]);
+    while (r < sorted.length && sorted[r].rank - answerRank === d) group.push(sorted[r++]);
+    group.sort((a, b) => a.senseId.localeCompare(b.senseId));
+    for (const c of group) if (ok(c)) yield c;
+  }
 }
 
 export function selectDistractors(input: DistractorInput): Candidate[] {
@@ -83,40 +134,35 @@ export function selectDistractors(input: DistractorInput): Candidate[] {
   const answerHead = normalizeText(answer.headword);
   const meanings = [answer.meaning, ...answerWordMeanings];
 
-  const usable = pool.filter((c) => {
+  const usable = (c: Candidate) => {
     if (c.wordId === answer.wordId) return false;
     if (normalizeText(c.headword) === answerHead) return false;
     if (normalizeText(choiceText(c, mode)) === answerText) return false;
     // 意味が正解語のどれかの語義と重なる → 正解が 2 つになるので除外
     if (meanings.some((m) => meaningsOverlap(m, c.meaning))) return false;
     return true;
-  });
-
-  const tiers = [usable.filter((c) => c.pos === answer.pos), usable.filter((c) => c.pos !== answer.pos)];
+  };
+  const sorted = byRank(pool);
+  const tiers = [(c: Candidate) => c.pos === answer.pos && usable(c), (c: Candidate) => c.pos !== answer.pos && usable(c)];
 
   const chosen: Candidate[] = [];
   const usedTexts = new Set<string>([answerText]);
   const usedWords = new Set<string>([answer.wordId]);
 
-  const pickFrom = (group: Candidate[]) => {
-    // 頻度の近い順
-    const sorted = [...group].sort(
-      (a, b) =>
-        Math.abs(a.rank - answer.rank) - Math.abs(b.rank - answer.rank) ||
-        a.senseId.localeCompare(b.senseId),
-    );
-    // 重複を除いた上で、近い nearWindow 件からランダムに選ぶ
-    const deduped: Candidate[] = [];
+  const pickFrom = (ok: (c: Candidate) => boolean) => {
+    // 頻度の近い順に、重複を除いて nearWindow 件まで集め、その中からランダムに選ぶ
+    const size = Math.max(nearWindow, count);
+    const window: Candidate[] = [];
     const seenText = new Set(usedTexts);
     const seenWord = new Set(usedWords);
-    for (const c of sorted) {
+    for (const c of nearest(sorted, answer.rank, ok)) {
       const t = normalizeText(choiceText(c, mode));
       if (seenText.has(t) || seenWord.has(c.wordId)) continue;
       seenText.add(t);
       seenWord.add(c.wordId);
-      deduped.push(c);
+      window.push(c);
+      if (window.length >= size) break;
     }
-    const window = deduped.slice(0, Math.max(nearWindow, count));
     while (chosen.length < count && window.length > 0) {
       const i = Math.floor(rng() * window.length);
       const [c] = window.splice(i, 1);

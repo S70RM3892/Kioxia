@@ -48,6 +48,7 @@ export default function Study({
   const [saving, setSaving] = useState(false);
   const [autoNext, setAutoNext] = useState(false);
   const recorded = useRef<RecordedReview | null>(null);
+  const pendingNext = useRef<{ override?: RatingOverride } | null>(null);
   const shownAt = useRef(0);
   const autoTimer = useRef<number | null>(null);
   const rate = settings.speechRate ?? 1;
@@ -113,8 +114,14 @@ export default function Study({
   const next = useCallback(
     async (override?: RatingOverride) => {
       cancelAuto();
+      if (phase !== 'answered' || !question || chosen === null || !session) return;
       const r = recorded.current;
-      if (phase !== 'answered' || !question || chosen === null || !session || saving || !r) return;
+      if (!r) {
+        // 保存が終わる前の操作（すばやいキー・スワイプ）は捨てずに、保存後に実行する
+        pendingNext.current = { override };
+        return;
+      }
+      recorded.current = null; // 二重に進まない
       const correct = r.log.correct;
       if (correct && override) {
         setSaving(true);
@@ -125,10 +132,9 @@ export default function Study({
           setSaving(false);
         }
       }
-      recorded.current = null;
       setSession(advanceSession(session, correct, (id) => cardsRef.current.get(id)?.wordId ?? ''));
     },
-    [phase, question, chosen, session, saving, settings.desiredRetention, cancelAuto],
+    [phase, question, chosen, session, settings.desiredRetention, cancelAuto],
   );
   const nextRef = useRef(next);
   nextRef.current = next;
@@ -140,6 +146,7 @@ export default function Study({
       const responseMs = performance.now() - shownAt.current;
       setChosen(i);
       setPhase('answered');
+      pendingNext.current = null;
       setSaving(true);
       const correct = i === question.answerIndex;
       try {
@@ -155,6 +162,13 @@ export default function Study({
         cardsRef.current.set(r.card.id, r.card);
       } finally {
         setSaving(false);
+      }
+      // 保存中に「次へ」が押されていたら（await の間に書き換わるので型の絞り込みを外して読む）
+      const p = pendingNext.current as { override?: RatingOverride } | null;
+      if (p) {
+        pendingNext.current = null;
+        void nextRef.current(p.override);
+        return;
       }
       if (settings.autoPlay && question.card.mode !== 'en2ja' && question.card.mode !== 'listen') speak(question.word.headword, rate);
       if (correct && settings.autoAdvanceMs > 0) {
@@ -310,13 +324,9 @@ export default function Study({
       </div>
 
       <div className="dock">
-        {phase === 'prompt' ? (
-          <button className="reveal-btn" onClick={() => setPhase('choices')}>
-            <span>選択肢を表示</span>
-            <span className="muted small">まず頭の中で答えを思い出してから</span>
-          </button>
-        ) : (
-          <div className="choices">
+        {/* 選択肢は常に描画し、思い出す段階では上に「選択肢を表示」を重ねる（押した後も高さ・位置が変わらない） */}
+        <div className="choices-wrap">
+          <div className="choices" aria-hidden={phase === 'prompt'} style={phase === 'prompt' ? { visibility: 'hidden' } : undefined}>
             {question.choices.map((c, i) => {
               let cls = 'choice';
               if (answered) {
@@ -325,14 +335,20 @@ export default function Study({
                 else cls += ' dim';
               }
               return (
-                <button key={i} className={cls} onClick={() => void choose(i)} disabled={answered}>
+                <button key={i} className={cls} onClick={() => void choose(i)} disabled={answered || phase === 'prompt'}>
                   <span className="choice-num">{i + 1}</span>
                   <span>{c}</span>
                 </button>
               );
             })}
           </div>
-        )}
+          {phase === 'prompt' && (
+            <button className="reveal-btn" onClick={() => setPhase('choices')}>
+              <span>選択肢を表示</span>
+              <span className="muted small">まず頭の中で答えを思い出してから</span>
+            </button>
+          )}
+        </div>
         <div className={answered ? 'next-bar' : 'next-bar placeholder'} aria-hidden={!answered}>
           {answered && autoNext && <div className="auto-bar" style={{ animationDuration: `${settings.autoAdvanceMs}ms` }} />}
           {answeredCorrect ? (

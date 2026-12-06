@@ -135,6 +135,18 @@ describe('session kinds', () => {
     expect(q.map((c) => c.id)).toContain(en2ja(1));
   });
 
+  it('苦手だけ also includes senses missed while still being learned (no lapses yet)', async () => {
+    const t = DAY;
+    await answer(en2ja(4), false, t);
+    await answer(en2ja(4), false, t + 60_000);
+    await answer(en2ja(5), false, t + 120_000);
+    await answer(en2ja(6), true, t + 180_000);
+    expect((await getDb().cards.get(en2ja(4)))!.lapses).toBe(0);
+    const data = await loadStudyData(t + DAY);
+    const q = await planQueue({ kind: 'weak' }, data, await getSettings(), { allowListen: true, now: t + DAY });
+    expect(q.map((c) => c.id)).toEqual([en2ja(4), en2ja(5)]);
+  });
+
   it('リスニングは音声が使えない端末では出ない', async () => {
     await answer(en2ja(0), true, DAY);
     const t = 3 * DAY;
@@ -298,5 +310,43 @@ describe('voice choice', () => {
     const best = pickVoice([v('Kyoko', 'ja-JP'), v('Daniel', 'en-GB'), v('Fred', 'en-US'), v('Google US English', 'en-US', false)]);
     expect(best?.name).toBe('Google US English');
     expect(pickVoice([v('Kyoko', 'ja-JP')])).toBeNull();
+  });
+});
+
+describe('chunked first-run seeding', () => {
+  it('seeds in level-then-rank order chunk by chunk, marks the version only at the end, and resumes after an interruption', async () => {
+    const mixed: SeedFile = {
+      version: 1,
+      words: [word('late', 5, ['遅い'], 'B2'), ...SEED.words.slice(0, 5), word('early', 999, ['早い'], 'B1')],
+    };
+    const progress: number[] = [];
+    const firstChunkWords: string[][] = [];
+    await ensureSeed(mixed, 0, {
+      chunk: 3,
+      onProgress: (done) => {
+        progress.push(done);
+        if (progress.length === 1) void getDb().words.toArray().then((ws) => firstChunkWords.push(ws.map((w) => w.headword).sort()));
+      },
+    });
+    expect(progress).toEqual([3, 6, 7]);
+    // B1 が先（頻度順）、B2 の late は最後の区切り
+    expect(firstChunkWords[0]).toEqual(['word00', 'word01', 'word02']);
+    expect((await getDb().meta.get('seedVersion'))?.value).toBe(1);
+    const counts = async () => [await getDb().words.count(), await getDb().senses.count(), await getDb().cards.count()];
+    const chunked = await counts();
+
+    // 一括で入れた場合と同じ結果
+    setDb(new AppDB(`p3-${n++}`));
+    await ensureSeed(mixed, 0, { chunk: 1000 });
+    expect(await counts()).toEqual(chunked);
+
+    // 途中で止まった（版が記録されていない）→ 次回の起動でやり直して完成する。学習記録は保たれる
+    setDb(new AppDB(`p3-${n++}`));
+    await ensureSeed({ ...mixed, words: mixed.words.slice(0, 2) }, 0, { chunk: 1 });
+    await getDb().meta.delete('seedVersion');
+    const studied = await answer(cardId(builtinSenseId(builtinWordId('word00'), 0), 'en2ja'), true, DAY);
+    await ensureSeed(mixed, 0, { chunk: 3 });
+    expect(await counts()).toEqual(chunked);
+    expect((await getDb().cards.get(studied.id))!.lastReview).toBe(studied.lastReview);
   });
 });

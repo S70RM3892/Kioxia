@@ -41,6 +41,8 @@ export default function App() {
   const [settings, setSettings] = useState<Settings | null>(null);
   const [onboarding, setOnboarding] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  /** 組み込みデータの投入状況。null = 完了。最初の区切りが済むまでは学習画面を出さない */
+  const [seeding, setSeeding] = useState<{ done: number; total: number } | null>({ done: 0, total: 0 });
 
   const setScreen = useCallback((s: Screen) => {
     setScreenState(s);
@@ -56,9 +58,11 @@ export default function App() {
   useEffect(() => {
     (async () => {
       try {
-        await ensureSeedIfNeeded();
         setSettings(await getSettings());
         setOnboarding(!(await getDb().meta.get('onboarded')));
+        // 初回は数千語を投入するので裏で区切りながら進める（はじめにの画面はその間に見られる）
+        await ensureSeedIfNeeded((done, total) => setSeeding({ done, total }));
+        setSeeding(null);
         installSyncTriggers();
       } catch (e) {
         setError(String(e));
@@ -103,6 +107,8 @@ export default function App() {
     );
   }
 
+  if (seeding && seeding.done === 0) return <div className="boot">単語データを準備中…</div>;
+
   if (screen === 'study') return <Study key={JSON.stringify(plan)} settings={settings} plan={plan} onExit={backHome} />;
   if (screen === 'triage') return <Triage settings={settings} onExit={backHome} onStudy={() => startStudy({ kind: 'normal' })} />;
   if (screen === 'test')
@@ -117,6 +123,8 @@ export default function App() {
       <main className="main">
         {screen === 'home' && (
           <Home
+            key={seeding ? 'seeding' : 'ready'}
+            seeding={seeding}
             settings={settings}
             onStart={startStudy}
             onSettings={updateSettings}

@@ -199,6 +199,20 @@ export const IRREGULAR: Record<string, string[]> = {
   uphold: ['upheld'],
   wake: ['woke', 'woken'],
   withhold: ['withheld'],
+  foresee: ['foresaw', 'foreseen'],
+  kneel: ['knelt'],
+  outshine: ['outshone'],
+  overtake: ['overtook', 'overtaken'],
+  shrink: ['shrank', 'shrunk'],
+  spin: ['spun'],
+  stink: ['stank', 'stunk'],
+  stride: ['strode', 'stridden'],
+  sweep: ['swept'],
+  swing: ['swung'],
+  weave: ['wove', 'woven'],
+  foot: ['feet'],
+  housewife: ['housewives'],
+  workman: ['workmen'],
   is: ['was', 'are', 'were', 'am', 'be', 'been'],
   it: [],
 };
@@ -210,7 +224,7 @@ export function headwordTokens(headword: string): string[] {
   return headword
     .toLowerCase()
     .replace(/[()（）]/g, ' ')
-    .split(/\s+/)
+    .split(/[\s-]+/) // 例文側もハイフンで区切るので揃える（father-in-law など）
     .filter((t) => t && !PLACEHOLDERS.has(t));
 }
 
@@ -222,6 +236,8 @@ function tokenForms(token: string): (w: string) => boolean {
   return (w: string) =>
     w === token ||
     irregular.includes(w) ||
+    w === token + 's' ||
+    w === token + 'es' ||
     (stem.length >= 3 && w.startsWith(stem) && w.length - stem.length <= 5) ||
     (token.length >= 3 && w.startsWith(token + token.slice(-1)));
 }
@@ -233,6 +249,9 @@ export function spanHasHeadword(span: string, headword: string): boolean {
     .replace(/[^a-z'\s-]/g, ' ')
     .split(/[\s-]+/)
     .filter(Boolean);
+  // 綴りの揺れ（wornout ↔ worn-out / worn out）: 空白とハイフンを除いて一致すればよい
+  const compact = (x: string) => x.toLowerCase().replace(/[\s-]+/g, '');
+  if (compact(span) === compact(headword)) return true;
   const tokens = headwordTokens(headword);
   if (tokens.length === 0) return false;
   let from = 0;

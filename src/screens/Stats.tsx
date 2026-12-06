@@ -19,6 +19,7 @@ interface Weak {
   card: Card;
   word: Word;
   sense: Sense;
+  misses: number;
 }
 
 export default function StatsScreen({ onStudyWeak }: { onStudyWeak: () => void }) {
@@ -38,7 +39,7 @@ export default function StatsScreen({ onStudyWeak }: { onStudyWeak: () => void }
         seen.add(c.senseId);
         const word = data.words.get(c.wordId);
         const sense = data.senses.get(c.senseId);
-        if (word && sense) w.push({ card: c, word, sense });
+        if (word && sense) w.push({ card: c, word, sense, misses: c.misses });
         if (w.length >= 10) break;
       }
       setWeak(w);
@@ -175,7 +176,7 @@ export default function StatsScreen({ onStudyWeak }: { onStudyWeak: () => void }
                   <strong>{w.word.headword}</strong> {w.sense.meaning}
                   <span className="muted small">
                     {' '}
-                    — {MODE_LABELS[w.card.mode]}で {w.card.lapses} 回
+                    — {MODE_LABELS[w.card.mode]}で {w.misses} 回まちがい
                   </span>
                 </li>
               ))}
