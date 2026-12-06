@@ -296,11 +296,11 @@ export default function Study({
     return () => window.removeEventListener('keydown', onKey);
   }, [phase, choose, next, question, rate, answeredCorrect, cancelAuto]);
 
-  if (!data || !session) return <div className="boot">準備中…</div>;
+  if (!data || !session) return <div className="boot late">準備中…</div>;
 
   // 補充の途中（または補充をまだ試していない）なら、終わりではなく読み込み中
   const streamEnded = !stream || (!refilling && refillTriedAt.current === session.answered);
-  if (!currentId && !streamEnded) return <div className="boot">次の問題を準備中…</div>;
+  if (!currentId && !streamEnded) return <div className="boot late">次の問題を準備中…</div>;
 
   if (!currentId || !question) {
     const night = stream && isPastNightCutoff(settings);
@@ -377,7 +377,7 @@ export default function Study({
         style={dx ? { transform: `translateX(${dx * 0.6}px) rotate(${dx * 0.02}deg)` } : undefined}
       >
         {swipeHint && <div className={dx < 0 ? 'swipe-hint left' : 'swipe-hint right'}>{swipeHint}</div>}
-        <section className="prompt" aria-live="polite">
+        <section className="prompt" aria-live="polite" key={`${currentId}:${session.answered}`}>
           {(card.mode === 'en2ja' || isListen) && (
             <>
               {/* つづりを隠すとき（リスニング・発音のみ）は再生ボタン。解答後につづりを見せる */}
@@ -485,7 +485,7 @@ export default function Study({
           </div>
         ) : (
         <div className="choices-wrap">
-          <div className={`choices style-${question.style} layout-${settings.choiceLayout ?? 'auto'}${answered && (!answeredCorrect || !autoNext) ? ' reviewing' : ''}`} aria-hidden={phase === 'prompt'} style={phase === 'prompt' ? { visibility: 'hidden' } : undefined}>
+          <div key={`${currentId}:${session.answered}`} className={`choices style-${question.style} layout-${settings.choiceLayout ?? 'auto'}${phase === 'prompt' ? '' : ' revealed'}${answered && (!answeredCorrect || !autoNext) ? ' reviewing' : ''}`} aria-hidden={phase === 'prompt'} style={phase === 'prompt' ? { visibility: 'hidden' } : undefined}>
             {question.choices.map((c, i) => {
               let cls = 'choice';
               if (answered) {

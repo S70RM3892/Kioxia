@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useRef, useState, type CSSProperties } from 'react';
 import { skinOf, type Settings } from './db/types';
 import { ensureSeedIfNeeded, getSettings, saveSettings } from './db/repo';
 import { getDb } from './db/db';
@@ -116,12 +116,63 @@ export default function App() {
     setSettings(await saveSettings(patch));
   }, []);
 
+  /**
+   * 画面の切り替えの演出。押した位置から幕が広がり（cover）、画面を入れ替えてから幕が引く（reveal）。
+   * 見た目はスキンごとに CSS で変える。「動きを減らす」設定ではすぐ切り替える。
+   */
+  const [curtain, setCurtain] = useState<{ kind: 'start' | 'exit'; phase: 'cover' | 'reveal'; x: number; y: number } | null>(null);
+  const pointer = useRef({ x: window.innerWidth / 2, y: window.innerHeight * 0.8 });
+  const busy = useRef(false);
+  useEffect(() => {
+    const onDown = (e: PointerEvent) => {
+      pointer.current = { x: e.clientX, y: e.clientY };
+      // 押した位置を要素に伝える（グラスの波紋など）
+      const el = (e.target as HTMLElement | null)?.closest?.<HTMLElement>('.choice, .btn, .seg, .tab, .reveal-btn, .kind, .skin-opt');
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      el.style.setProperty('--rx', `${e.clientX - r.left}px`);
+      el.style.setProperty('--ry', `${e.clientY - r.top}px`);
+      el.removeAttribute('data-ripple');
+      void el.offsetWidth;
+      el.setAttribute('data-ripple', '');
+    };
+    window.addEventListener('pointerdown', onDown, { passive: true });
+    return () => window.removeEventListener('pointerdown', onDown);
+  }, []);
+  const withCurtain = useCallback((kind: 'start' | 'exit', swap: () => void) => {
+    if (busy.current || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      swap();
+      return;
+    }
+    busy.current = true;
+    const { x, y } = pointer.current;
+    const cover = kind === 'start' ? 300 : 200;
+    setCurtain({ kind, phase: 'cover', x, y });
+    window.setTimeout(() => {
+      swap();
+      setCurtain({ kind, phase: 'reveal', x, y });
+      window.setTimeout(() => {
+        setCurtain(null);
+        busy.current = false;
+      }, 380);
+    }, cover);
+  }, []);
+  const curtainEl = curtain && (
+    <div
+      className={`curtain ${curtain.kind} ${curtain.phase}`}
+      style={{ '--lx': `${curtain.x}px`, '--ly': `${curtain.y}px` } as CSSProperties}
+      aria-hidden="true"
+    />
+  );
+
   const startStudy = useCallback(
     (p: SessionPlan) => {
-      setPlan(p);
-      setScreen('study');
+      withCurtain('start', () => {
+        setPlan(p);
+        setScreen('study');
+      });
     },
-    [setScreen],
+    [setScreen, withCurtain],
   );
   /** 設定の「同期」欄を開く */
   const openSync = useCallback(() => {
@@ -129,9 +180,11 @@ export default function App() {
     requestAnimationFrame(() => document.getElementById('sync')?.scrollIntoView({ block: 'start' }));
   }, [setScreen]);
   const backHome = useCallback(() => {
-    setScreen('home');
-    void requestSync('session-end');
-  }, [setScreen]);
+    withCurtain('exit', () => {
+      setScreen('home');
+      void requestSync('session-end');
+    });
+  }, [setScreen, withCurtain]);
 
   if (error) return <div className="boot">データベースを開けませんでした: {error}</div>;
   if (!settings) return <div className="boot">読み込み中…</div>;
@@ -154,9 +207,16 @@ export default function App() {
       <>
         <Study key={JSON.stringify(plan)} settings={settings} plan={plan} onExit={backHome} onFeedback={(context) => setFeedback({ screen: 'study', context })} />
         {feedbackSheet}
+        {curtainEl}
       </>
     );
-  if (screen === 'triage') return <Triage settings={settings} onExit={backHome} onStudy={() => startStudy({ kind: 'normal' })} />;
+  if (screen === 'triage')
+    return (
+      <>
+        <Triage settings={settings} onExit={backHome} onStudy={() => startStudy({ kind: 'normal' })} />
+        {curtainEl}
+      </>
+    );
   if (screen === 'test')
     return (
       <Suspense fallback={<div className="boot">読み込み中…</div>}>
@@ -211,6 +271,7 @@ export default function App() {
         ))}
       </nav>
       {feedbackSheet}
+      {curtainEl}
     </div>
   );
 }

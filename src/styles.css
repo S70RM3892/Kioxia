@@ -2983,3 +2983,422 @@ h2 {
 .study-bar .muted + .flag-btn {
   margin-left: 0;
 }
+
+/* =====================================================================
+   動き: 画面の入れ替え（幕）・問題の出入り・押したときの手ごたえ。
+   スキンごとに性格を変える。モノ = 直線で速い / ベントー = 弾む / グラス = 光がにじむ。
+   動かすのは transform・opacity・clip-path が中心。「動きを減らす」設定では
+   上のまとめ規則で止まり、幕は App 側で出さない。
+   ===================================================================== */
+.curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  pointer-events: all;
+  background: var(--accent);
+  will-change: transform, opacity, clip-path;
+}
+
+/* ---- モノ: ライムの面が下からせり上がり、そのまま上へ抜ける（終わるときは逆向き） ---- */
+[data-skin='mono'] .curtain.start.cover {
+  animation: mono-up-in 0.3s cubic-bezier(0.7, 0, 0.2, 1) both;
+}
+[data-skin='mono'] .curtain.start.reveal {
+  animation: mono-up-out 0.36s cubic-bezier(0.7, 0, 0.2, 1) both;
+}
+[data-skin='mono'] .curtain.exit {
+  background: var(--surface-2);
+}
+[data-skin='mono'] .curtain.exit.cover {
+  animation: mono-down-in 0.2s cubic-bezier(0.7, 0, 0.2, 1) both;
+}
+[data-skin='mono'] .curtain.exit.reveal {
+  animation: mono-down-out 0.36s cubic-bezier(0.7, 0, 0.2, 1) both;
+}
+@keyframes mono-up-in {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes mono-up-out {
+  to {
+    transform: translateY(-100%);
+  }
+}
+@keyframes mono-down-in {
+  from {
+    transform: translateY(-100%);
+  }
+}
+@keyframes mono-down-out {
+  to {
+    transform: translateY(100%);
+  }
+}
+
+/* ---- ベントー: 押した場所から丸く広がり、ふわっと消える ---- */
+[data-skin='bento'] .curtain.cover {
+  animation: iris-in 0.3s cubic-bezier(0.5, 0, 0.2, 1) both;
+}
+[data-skin='bento'] .curtain.reveal {
+  animation: soft-out 0.36s ease-out both;
+}
+[data-skin='bento'] .curtain.exit {
+  background: var(--bg);
+}
+[data-skin='bento'] .curtain.exit.cover {
+  animation-duration: 0.2s;
+}
+@keyframes iris-in {
+  from {
+    clip-path: circle(0 at var(--lx) var(--ly));
+  }
+  to {
+    clip-path: circle(150vmax at var(--lx) var(--ly));
+  }
+}
+@keyframes soft-out {
+  to {
+    opacity: 0;
+    transform: scale(1.06);
+  }
+}
+
+/* ---- グラス: 押した場所から光がにじんで全体を包み、ほどける ---- */
+[data-skin='glass'] .curtain {
+  background:
+    radial-gradient(circle at var(--lx) var(--ly), rgb(255 255 255 / 0.9), transparent 28%),
+    var(--grad);
+}
+[data-skin='glass'] .curtain.cover {
+  animation: bloom-in 0.3s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+[data-skin='glass'] .curtain.reveal {
+  animation: bloom-out 0.38s ease-out both;
+}
+[data-skin='glass'] .curtain.exit {
+  background: radial-gradient(circle at var(--lx) var(--ly), rgb(123 92 255 / 0.9), #0c0a1c 70%);
+}
+[data-skin='glass'] .curtain.exit.cover {
+  animation-duration: 0.2s;
+}
+@keyframes bloom-in {
+  from {
+    opacity: 0;
+    clip-path: circle(0 at var(--lx) var(--ly));
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    clip-path: circle(150vmax at var(--lx) var(--ly));
+  }
+}
+@keyframes bloom-out {
+  to {
+    opacity: 0;
+  }
+}
+
+/* ---- 画面の入り: 上から順に少しずつ現れる ---- */
+.screen > *:not(.sheet-backdrop) {
+  animation: rise 0.26s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+.screen > *:nth-child(2):not(.sheet-backdrop) {
+  animation-delay: 0.03s;
+}
+.screen > *:nth-child(3):not(.sheet-backdrop) {
+  animation-delay: 0.06s;
+}
+.screen > *:nth-child(4):not(.sheet-backdrop) {
+  animation-delay: 0.09s;
+}
+.screen > *:nth-child(5):not(.sheet-backdrop) {
+  animation-delay: 0.12s;
+}
+.screen > *:nth-child(n + 6):not(.sheet-backdrop) {
+  animation-delay: 0.15s;
+}
+.study-bar {
+  animation: fade 0.3s ease-out backwards;
+}
+
+/* 学習から戻ったとき、増えた解答数を目立たせる */
+.hero-num {
+  transform-origin: left bottom;
+}
+.hero-num.bump {
+  animation: num-bump 0.5s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+@keyframes num-bump {
+  from {
+    transform: scale(0.86);
+    color: var(--accent);
+  }
+  60% {
+    color: var(--accent);
+  }
+}
+.hero-bar > b {
+  transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* ---- 問題の入り（1 問ごと。0.2 秒以内に終える） ---- */
+[data-skin='mono'] .prompt {
+  animation: q-slide 0.16s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+[data-skin='bento'] .prompt {
+  animation: q-spring 0.24s cubic-bezier(0.3, 1.5, 0.5, 1) backwards;
+}
+[data-skin='glass'] .prompt {
+  animation: q-focus 0.22s ease-out backwards;
+}
+@keyframes q-slide {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+}
+@keyframes q-spring {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+}
+@keyframes q-focus {
+  from {
+    opacity: 0;
+    filter: blur(8px);
+    transform: scale(1.03);
+  }
+}
+
+/* 選択肢は見せた瞬間に 1 つずつ入る（押せる状態は最初から。待たせない） */
+.choices.revealed .choice {
+  animation: rise 0.18s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+[data-skin='mono'] .choices.revealed .choice {
+  animation-name: q-slide;
+  animation-duration: 0.14s;
+}
+[data-skin='bento'] .choices.revealed .choice {
+  animation-name: q-spring;
+  animation-duration: 0.24s;
+  animation-timing-function: cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+.choices.revealed .choice:nth-child(2) {
+  animation-delay: 0.025s;
+}
+.choices.revealed .choice:nth-child(3) {
+  animation-delay: 0.05s;
+}
+.choices.revealed .choice:nth-child(4) {
+  animation-delay: 0.075s;
+}
+.reveal-btn {
+  animation: fade 0.2s ease-out backwards;
+}
+
+/* ---- 押したとき・正誤 ---- */
+/* モノ: 縮まない。押した瞬間に色が反転し、正解は左から塗りが走る */
+[data-skin='mono'] .btn:active:not(:disabled),
+[data-skin='mono'] .choice:active:not(:disabled),
+[data-skin='mono'] .tab:active,
+[data-skin='mono'] .seg:active {
+  transform: none;
+}
+[data-skin='mono'] .choice:active:not(:disabled),
+[data-skin='mono'] .reveal-btn:active {
+  background: var(--accent-soft);
+  transition-duration: 0s;
+}
+[data-skin='mono'] .btn.primary:active:not(:disabled) {
+  filter: invert(1);
+  transition-duration: 0s;
+}
+[data-skin='mono'] .choices.revealed .choice.right {
+  background: linear-gradient(var(--accent), var(--accent)) no-repeat left / 100% 100%;
+  animation: mono-wipe 0.2s cubic-bezier(0.7, 0, 0.2, 1) backwards;
+}
+@keyframes mono-wipe {
+  from {
+    background-size: 0% 100%;
+    color: var(--text);
+  }
+  55% {
+    color: var(--text);
+  }
+}
+[data-skin='mono'] .choices.revealed .choice.wrong {
+  animation: mono-jolt 0.2s steps(4, end);
+}
+@keyframes mono-jolt {
+  25% {
+    transform: translateX(-6px);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+  75% {
+    transform: translateX(-2px);
+  }
+}
+
+/* ベントー: 深く沈んで弾んで戻る。正解は跳ね、不正解は首を振る */
+[data-skin='bento'] .btn,
+[data-skin='bento'] .choice,
+[data-skin='bento'] .seg,
+[data-skin='bento'] .tab {
+  transition:
+    transform 0.32s cubic-bezier(0.3, 1.8, 0.5, 1),
+    background-color 0.12s,
+    border-color 0.12s,
+    opacity 0.12s;
+}
+[data-skin='bento'] .btn:active:not(:disabled),
+[data-skin='bento'] .choice:active:not(:disabled),
+[data-skin='bento'] .seg:active,
+[data-skin='bento'] .tab:active {
+  transform: scale(0.93);
+  transition-duration: 0.06s;
+  transition-timing-function: ease-out;
+}
+[data-skin='bento'] .choices.revealed .choice.right {
+  animation: bento-bounce 0.42s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+@keyframes bento-bounce {
+  30% {
+    transform: scale(1.06) translateY(-4px);
+  }
+  60% {
+    transform: scale(0.98);
+  }
+}
+[data-skin='bento'] .choices.revealed .choice.wrong {
+  animation: bento-wobble 0.36s ease-out;
+}
+@keyframes bento-wobble {
+  20% {
+    transform: rotate(-2deg) translateX(-4px);
+  }
+  50% {
+    transform: rotate(1.5deg) translateX(3px);
+  }
+  80% {
+    transform: rotate(-0.5deg);
+  }
+}
+[data-skin='bento'] .tab.active .tab-icon {
+  animation: bento-bounce 0.4s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+
+/* グラス: 触れた点から光の輪が広がる。正解は縁が光り、不正解は赤くにじむ */
+[data-skin='glass'] .choice,
+[data-skin='glass'] .btn,
+[data-skin='glass'] .seg,
+[data-skin='glass'] .reveal-btn,
+[data-skin='glass'] .kind,
+[data-skin='glass'] .skin-opt {
+  position: relative;
+  overflow: hidden;
+}
+[data-skin='glass'] [data-ripple]::after {
+  content: '';
+  position: absolute;
+  left: var(--rx, 50%);
+  top: var(--ry, 50%);
+  width: 12px;
+  height: 12px;
+  margin: -6px 0 0 -6px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(255 255 255 / 0.55), rgb(255 255 255 / 0) 70%);
+  pointer-events: none;
+  animation: ripple 0.5s ease-out forwards;
+}
+@keyframes ripple {
+  from {
+    transform: scale(0.5);
+    opacity: 1;
+  }
+  to {
+    transform: scale(34);
+    opacity: 0;
+  }
+}
+[data-skin='glass'] .btn:active:not(:disabled),
+[data-skin='glass'] .choice:active:not(:disabled) {
+  transform: scale(0.985);
+}
+[data-skin='glass'] .choices.revealed .choice.right {
+  animation: glass-glow 0.6s ease-out;
+}
+@keyframes glass-glow {
+  from {
+    box-shadow:
+      0 0 0 1px var(--ok),
+      0 0 0 0 rgb(134 240 182 / 0.7);
+  }
+  40% {
+    box-shadow:
+      0 0 0 1px var(--ok),
+      0 0 28px 6px rgb(134 240 182 / 0.55);
+    transform: scale(1.015);
+  }
+}
+[data-skin='glass'] .choices.revealed .choice.wrong {
+  animation: glass-bleed 0.5s ease-out;
+}
+@keyframes glass-bleed {
+  20% {
+    transform: translateX(-4px);
+    box-shadow: 0 0 26px 4px rgb(255 90 110 / 0.6);
+  }
+  50% {
+    transform: translateX(3px);
+  }
+}
+
+/* 判定と解説の出方もスキンに合わせる */
+[data-skin='mono'] .verdict {
+  animation: q-slide 0.14s ease-out;
+}
+[data-skin='bento'] .verdict {
+  animation: q-spring 0.3s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+[data-skin='glass'] .verdict {
+  animation: q-focus 0.26s ease-out;
+}
+.next-bar:not(.placeholder) .btn {
+  animation: fade 0.16s ease-out backwards;
+}
+
+/* 目安を超えた知らせは、混み合う上部バーから出して下に浮かせる */
+.study-bar {
+  position: relative;
+}
+.study-bar .pace-chip {
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  left: 50%;
+  z-index: 5;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 0.74rem;
+  animation: chip-drop 0.24s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  pointer-events: none;
+}
+@keyframes chip-drop {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -8px);
+  }
+}
+
+/* 読み込みの文言は、長引いたときだけ見せる（一瞬のちらつきを出さない） */
+.boot.late {
+  animation: fade 0.2s ease-out 0.45s backwards;
+}

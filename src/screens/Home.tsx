@@ -6,6 +6,41 @@ import { speechSupported } from '../lib/speech';
 import { searchWords } from '../lib/search';
 import { WordEntry } from '../components/WordEntry';
 
+/** 前に見せた「今日の解答」。学習から戻ったとき、増えた分を数え上げて見せる */
+let lastShownAnswered: number | null = null;
+/** 前に読んだ集計。戻ってきた瞬間に「–」へ戻さず、前の数字から続ける */
+let lastStats: HomeStats | null = null;
+
+function useCountUp(target: number | null): { value: number | null; bumped: boolean } {
+  const [value, setValue] = useState<number | null>(target);
+  const [bumped, setBumped] = useState(false);
+  useEffect(() => {
+    if (target === null) return;
+    const from = lastShownAnswered ?? target;
+    lastShownAnswered = target;
+    if (from >= target || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setValue(target);
+      return;
+    }
+    setBumped(true);
+    const t0 = performance.now();
+    const dur = Math.min(900, 350 + (target - from) * 12);
+    let raf = 0;
+    const tick = (now: number) => {
+      const k = Math.min(1, (now - t0) / dur);
+      setValue(Math.round(from + (target - from) * (1 - Math.pow(1 - k, 3))));
+      if (k < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    const off = window.setTimeout(() => setBumped(false), dur + 400);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.clearTimeout(off);
+    };
+  }, [target]);
+  return { value, bumped };
+}
+
 export default function Home({
   settings,
   onStart,
@@ -23,7 +58,7 @@ export default function Home({
   onTest: () => void;
   onFeedback: () => void;
 }) {
-  const [stats, setStats] = useState<HomeStats | null>(null);
+  const [stats, setStats] = useState<HomeStats | null>(lastStats);
   const [stars, setStars] = useState(0);
   const [verify, setVerify] = useState(0);
   const [query, setQuery] = useState('');
@@ -33,7 +68,10 @@ export default function Home({
   const night = isPastNightCutoff(settings);
 
   useEffect(() => {
-    getHomeStats(settings, Date.now(), { reviewsOnly: night, allowListen: speechSupported() && !settings.audioOnly }).then(setStats);
+    getHomeStats(settings, Date.now(), { reviewsOnly: night, allowListen: speechSupported() && !settings.audioOnly }).then((st) => {
+      lastStats = st;
+      setStats(st);
+    });
     liveStarIds().then((s) => setStars(s.size));
     pendingVerificationCount().then(setVerify);
   }, [settings, night]);
@@ -67,6 +105,8 @@ export default function Home({
 
   const guide = settings.dailyNewLimit;
   const stage = settings.stage ?? 'all';
+
+  const count = useCountUp(stats ? stats.answeredToday : null);
 
   return (
     <div className="screen home">
@@ -119,7 +159,7 @@ export default function Home({
       <section className="hero" aria-label="今日の学習">
         <div className="hero-main">
           <div className="hero-label">今日の解答</div>
-          <div className="hero-num">{stats ? stats.answeredToday : '–'}</div>
+          <div className={count.bumped ? 'hero-num bump' : 'hero-num'}>{count.value ?? '–'}</div>
           {/* 今日の新しい語義 / 1 日の目安（目安を超えても満杯で止める） */}
           <div className="hero-bar" aria-hidden="true">
             <b style={{ transform: `scaleX(${stats ? Math.min(1, stats.newToday / Math.max(1, guide)) : 0})` }} />
