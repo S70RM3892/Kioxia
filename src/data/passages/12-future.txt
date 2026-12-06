@@ -1,0 +1,108 @@
+# 書式は src/data/passageParse.ts の先頭を参照
+id: p12
+title: 未来の重さを測る
+field: 環境と経済
+level: 3
+
+> Economists have long observed that people tend to value a benefit received today more highly than the same benefit promised for some distant date.
+S | Economists | 経済学者は
+V | have long observed | 以前から気づいていた
+接s | that people | 人々が
+vo | tend to value a benefit | 利益を評価しがちであることに
+m | received today | 今日受け取る
+m | more highly | より高く
+m | than the same benefit | 同じ利益よりも
+m | promised for some distant date. | 遠い先の日付に約束された
+= 経済学者は以前から、人が今日受け取る利益を、遠い先に約束された同じ利益よりも高く評価しがちであることに気づいていた。
+
+> Within a single life, this preference is easy to understand: the future is uncertain, and a reward that may never arrive is reasonably worth less than one already in hand.
+M | Within a single life, | 一人の人生の中では
+SVC | this preference is easy to understand: | この好みは理解しやすい
+SVC | the future is uncertain, | 未来は不確かであり
+接S | and a reward | 報酬は
+sv | that may never arrive | 決して届かないかもしれない
+VC | is reasonably worth less | 価値が低いのも当然である
+M | than one already in hand. | すでに手にしているものより
+= 一人の人生の中であれば、この好みは理解しやすい。未来は不確かであり、届かないかもしれない報酬が、すでに手にしているものより価値が低いのは当然だからである。
+
+> Difficulties arise, however, when the same reasoning is extended to decisions whose effects will be felt mainly by people not yet born.
+SV | Difficulties arise, | 難しさが生じる
+M | however, | しかし
+接sv | when the same reasoning is extended | 同じ推論が広げられるとき
+m | to decisions | 決定に
+sv | whose effects will be felt | その影響が感じられる
+m | mainly by people not yet born. | 主にまだ生まれていない人々によって
+= しかし、その影響を主に受けるのがまだ生まれていない人々であるような決定にまで同じ推論を広げると、難しさが生じる。
+
+--
+
+> If a harm that will fall on later generations is counted as smaller merely because it lies far ahead, then the present is, in effect, granting itself a privilege that it could never justify to those who will bear the cost.
+接s | If a harm | もし害が
+sv | that will fall on later generations | 後の世代に降りかかる
+v | is counted as smaller | より小さいと見積もられるなら
+接 | merely because | 単に〜という理由で
+sv | it lies far ahead, | それが遠い先にある
+M | then | その場合
+SV | the present is, | 現在は〜している
+M | in effect, | 事実上
+VOO | granting itself a privilege | 自らに特権を与えて
+osv | that it could never justify | 決して正当化できない
+m | to those who will bear the cost. | その代償を負う人々に対して
+= 後の世代に降りかかる害が、単に遠い先にあるというだけの理由で小さく見積もられるなら、現在は事実上、その代償を負う人々に対して決して正当化できない特権を自らに与えていることになる。
+
+> For unlike the uncertainty of a single person's future, the mere distance of a generation from us does not make its suffering any less real once it arrives.
+接 | For | というのも
+M | unlike the uncertainty of a single person's future, | 一人の人の未来の不確かさとは違って
+S | the mere distance of a generation | ある世代の距離そのものは
+m | from us | 私たちからの
+VO | does not make its suffering | その苦しみを〜にはしない
+C | any less real | 少しも現実味の薄いものに
+接sv | once it arrives. | それがいったん訪れれば
+= というのも、一人の人の未来の不確かさとは違って、ある世代が私たちから遠く離れているというだけでは、その苦しみが訪れたときの現実味は少しも薄れないからだ。
+
+> Nor can the people affected take part in the decisions that shape their world; they are, by the nature of the case, absent from every meeting at which their interests are weighed.
+接 | Nor | また〜ない
+SV | can the people affected take part | 影響を受ける人々は参加できない
+M | in the decisions | 決定に
+svo | that shape their world; | 自分たちの世界を形づくる
+SV | they are, | 彼らは〜である
+M | by the nature of the case, | 事の性質上
+C | absent from every meeting | あらゆる会議に不在
+msv | at which their interests are weighed. | 自分たちの利害がはかりにかけられる
+= また、影響を受ける人々は、自分たちの世界を形づくる決定に加わることもできない。彼らは事の性質上、自分たちの利害がはかりにかけられるあらゆる会議の場に不在なのである。
+
+--
+
+> None of this implies that the present owes the future everything.
+SV | None of this implies | このどれも意味しない
+接svoo | that the present owes the future everything. | 現在が未来にすべてを負っているということを
+= だからといって、現在が未来にすべてを負っているということにはならない。
+
+> A generation that sacrificed all its own needs for the sake of distant descendants would be acting no more wisely than one that ignored them entirely, and it would, moreover, be imposing on itself a burden that no later generation could reasonably demand.
+S | A generation | 世代は
+svo | that sacrificed all its own needs | 自らの必要をすべて犠牲にする
+m | for the sake of distant descendants | 遠い子孫のために
+VM | would be acting no more wisely | 賢明に振る舞っていないという点では変わらないだろう
+M | than one | 世代と
+svo | that ignored them entirely, | 子孫をまったく無視する
+接SV | and it would, | そしてそれは〜だろう
+M | moreover, | さらに
+VMO | be imposing on itself a burden | 自らに重荷を課して
+osv | that no later generation could reasonably demand. | 後のどの世代も正当には求めえない
+= 遠い子孫のために自らの必要をすべて犠牲にする世代は、子孫をまったく無視する世代と同様に賢明とは言えず、さらに、後のどの世代も正当には求めえない重荷を自らに課していることになるだろう。
+
+> What the argument does suggest is that the question of how much weight to give the future is not a technical one, to be settled by choosing a convenient number, but a moral one, about what we owe to people whose faces we will never see.
+S | What the argument does suggest | この議論が実際に示しているのは
+V | is | 〜ということだ
+接s | that the question | 問いは
+m | of how much weight to give the future | 未来にどれだけの重みを与えるかという
+vc | is not a technical one, | 技術的な問いではなく
+m | to be settled by choosing a convenient number, | 都合のよい数字を選べば決着がつくような
+c | but a moral one, | 道徳的な問いである
+m | about what we owe to people | 人々に何を負っているかについての
+osv | whose faces we will never see. | 決して顔を見ることのない
+= この議論が実際に示しているのは、未来にどれだけの重みを与えるかという問いが、都合のよい数字を選べば決着がつく技術的な問いではなく、決して顔を見ることのない人々に私たちが何を負っているかをめぐる道徳的な問いだということである。
+
+? T | 一人の人生の中であれば、目先の利益を重んじるのは不確実性を考えればある程度理解できる。 | 第1段落の内容と一致する。
+? F | 筆者は、現在の世代は遠い子孫のためにあらゆる必要を犠牲にすべきだと主張している。 | 第3段落で、それは子孫を無視するのと同様に賢明でないと述べている。
+? T | 筆者は、未来をどれだけ重視するかは技術的な問題ではなく道徳的な問題だと考えている。 | 最終文の内容と一致する。

@@ -1,0 +1,96 @@
+# 書式は src/data/passageParse.ts の先頭を参照
+id: p03
+title: 直して使うということ
+field: 環境と経済
+level: 1
+
+> When a cheap machine stops working, the easiest choice is usually to buy a new one.
+接sv | When a cheap machine stops working, | 安い機械が動かなくなると
+S | the easiest choice | いちばん簡単な選択は
+VC | is usually to buy a new one. | たいてい新しいものを買うことだ
+= 安い機械が動かなくなったとき、いちばん簡単なのはたいてい新しいものを買うことだ。
+
+> Repairing it often costs more than replacing it, and many products are designed in ways that make them difficult to open.
+S | Repairing it | それを直すことは
+VO | often costs more | しばしばより費用がかかる
+M | than replacing it, | 買い替えるよりも
+接S | and many products | また多くの製品は
+V | are designed | 作られている
+M | in ways | 方法で
+svoc | that make them difficult to open. | 開けにくくするような
+= 直すほうが買い替えるより高くつくことが多く、また多くの製品は開けにくい作りになっている。
+
+> As a result, objects that could have lasted for years end up as waste after a short life.
+M | As a result, | その結果
+S | objects | 物が
+sv | that could have lasted for years | 何年ももったかもしれない
+VM | end up as waste | ごみになってしまう
+M | after a short life. | 短い寿命のあとで
+= その結果、何年ももったかもしれない物が、短い寿命のあとでごみになってしまう。
+
+--
+
+> This pattern has a cost that does not appear on the price tag.
+SVO | This pattern has a cost | この流れにはコストがある
+sv | that does not appear on the price tag. | 値札には表れない
+= この流れには、値札には表れないコストがある。
+
+> Every new product requires materials and energy, and every discarded one must go somewhere.
+S | Every new product | どの新製品も
+VO | requires materials and energy, | 材料とエネルギーを必要とし
+接S | and every discarded one | そして捨てられた製品はどれも
+VM | must go somewhere. | どこかへ行かなければならない
+= どの新製品にも材料とエネルギーが必要で、捨てられた製品はどれもどこかへ行き着かなければならない。
+
+> When we replace instead of repair, we are not only spending money but also using up resources that are shared by everyone.
+接sv | When we replace instead of repair, | 直す代わりに買い替えるとき
+SVO | we are not only spending money | 私たちはお金を使っているだけでなく
+VO | but also using up resources | 資源も使い果たしている
+sv | that are shared by everyone. | みんなで共有している
+= 直す代わりに買い替えるとき、私たちはお金を使っているだけでなく、みんなで共有している資源も使い果たしているのだ。
+
+--
+
+> In recent years, more people have started to ask for the right to fix the things they own.
+M | In recent years, | 近年
+S | more people | より多くの人が
+V | have started to ask for | 求め始めた
+O | the right | 権利を
+m | to fix the things | 物を直す
+sv | they own. | 自分が持っている
+= 近年、自分の持ち物を直す権利を求める人が増えてきた。
+
+> They want spare parts to be available, instructions to be public, and designs that allow a careful owner to replace a battery or a screen.
+SV | They want | 彼らは望んでいる
+O | spare parts to be available, | 交換部品が手に入ること
+O | instructions to be public, | 説明書が公開されること
+接O | and designs | そして設計を
+svo | that allow a careful owner | 注意深い持ち主が〜できるような
+o | to replace a battery or a screen. | 電池や画面を交換することが
+= 彼らは、交換部品が手に入ること、説明書が公開されること、そして注意深い持ち主なら電池や画面を交換できるような設計を望んでいる。
+
+> Repair also teaches something.
+SVO | Repair also teaches something. | 修理はまた何かを教えてくれる
+= 修理はまた、何かを教えてくれる。
+
+> A person who has opened a machine and understood how it works sees it differently afterward, not as a mystery but as something that can be cared for.
+S | A person | 人は
+sv | who has opened a machine | 機械を開けて
+接vo | and understood how it works | その仕組みを理解した
+VOM | sees it differently afterward, | その後それを違ったふうに見る
+M | not as a mystery | 謎としてではなく
+M | but as something | ものとして
+sv | that can be cared for. | 手入れのできる
+= 機械を開けて仕組みを理解した人は、その後それを謎としてではなく、手入れのできるものとして見るようになる。
+
+> In this sense, fixing a broken object is also a way of changing our relationship with the things around us.
+M | In this sense, | この意味で
+S | fixing a broken object | 壊れた物を直すことは
+VC | is also a way | ひとつの方法でもある
+m | of changing our relationship | 関係を変える
+m | with the things around us. | 身の回りの物との
+= この意味で、壊れた物を直すことは、身の回りの物との関係を変えるひとつの方法でもある。
+
+? F | 筆者によれば、修理は買い替えよりも常に安く済む。 | 第1段落で、直すほうが買い替えより高くつくことが多いと述べている。
+? T | 買い替えには、値札に表れない資源の負担がともなう。 | 第2段落で、値札に表れないコストとして材料・エネルギー・廃棄を挙げている。
+? T | 機械の仕組みを理解した人は、それを手入れのできるものとして見るようになる。 | 第3段落の内容と一致する。

@@ -1,0 +1,113 @@
+# 書式は src/data/passageParse.ts の先頭を参照
+id: p10
+title: 単純化という技術
+field: 科学と方法
+level: 3
+
+> Every scientific model leaves something out, and it is tempting to treat this as a weakness to be overcome as research advances.
+S | Every scientific model | どんな科学の模型も
+VO | leaves something out, | 何かを省いている
+接SVC | and it is tempting | そして〜したくなる
+S | to treat this as a weakness | これを弱点とみなし
+m | to be overcome | 克服されるべき
+接sv | as research advances. | 研究が進むにつれて
+= どんな科学の模型も何かを省いており、それを研究の進展とともに克服されるべき弱点とみなしたくなる。
+
+> A model of the weather that ignored nothing, however, would be no more useful than the weather itself; it would simply reproduce, at enormous cost, the complexity it was meant to make understandable.
+S | A model of the weather | 天気の模型は
+svo | that ignored nothing, | 何も無視しない
+M | however, | しかし
+VC | would be no more useful | 少しも役に立たないだろう
+M | than the weather itself; | 天気そのものと同様に
+SV | it would simply reproduce, | それは単に再現するだけだろう
+M | at enormous cost, | 莫大な費用をかけて
+O | the complexity | 複雑さを
+sv | it was meant to make understandable. | それが理解できるものにするはずだった
+= しかし、何ひとつ無視しない天気の模型は、天気そのものと同様に少しも役に立たないだろう。それは、理解できるものにするはずだった複雑さを、莫大な費用をかけてそのまま再現するだけだろう。
+
+> What makes a model valuable is not how much of the world it includes but how wisely it chooses what to exclude.
+S | What makes a model valuable | 模型を価値あるものにするのは
+VC | is not how much of the world it includes | 世界をどれだけ含むかではなく
+C | but how wisely it chooses what to exclude. | 何を除くかをいかに賢く選ぶかである
+= 模型を価値あるものにするのは、世界をどれだけ含むかではなく、何を除くかをいかに賢く選ぶかである。
+
+--
+
+> Such choices are never made in a vacuum.
+SV | Such choices are never made | そうした選択が行われることは決してない
+M | in a vacuum. | 何もないところで
+= そうした選択が何もないところで行われることは決してない。
+
+> To decide that friction can be neglected, or that individual differences among the members of a population may be averaged away, is already to have taken a position on which features of a situation matter for the question being asked.
+S | To decide | 決めることは
+接sv | that friction can be neglected, | 摩擦は無視できると
+接 | or that | あるいは
+s | individual differences | 個体差は
+m | among the members of a population | ある集団の成員の間の
+v | may be averaged away, | 平均して消してよいと
+VC | is already to have taken a position | すでにある立場をとったことになる
+M | on which features of a situation | 状況のどの特徴が〜かについて
+v | matter | 重要であるか
+m | for the question being asked. | 問われている問いにとって
+= 摩擦は無視できるとか、集団の成員の個体差は平均して消してよいとか決めることは、問われている問いにとって状況のどの特徴が重要かについて、すでにある立場をとったことになるのである。
+
+> The danger lies not in simplifying, which is unavoidable, but in forgetting that one has simplified.
+SV | The danger lies | 危険はある
+M | not in simplifying, | 単純化することにではなく
+svc | which is unavoidable, | それは避けられないのだが
+M | but in forgetting | 忘れることに
+接sv | that one has simplified. | 自分が単純化したことを
+= 危険は、避けようのない単純化そのものにではなく、自分が単純化したことを忘れることにある。
+
+> A model that has served well for many years can come to seem like a description of reality itself, so that its omissions, once deliberate and openly acknowledged, quietly harden into assumptions no one thinks to question.
+S | A model | 模型は
+sv | that has served well for many years | 長年よく役立ってきた
+V | can come to seem | 〜のように見えてくることがある
+C | like a description of reality itself, | 現実そのものの記述のように
+接 | so that | その結果
+s | its omissions, | その省略は
+m | once deliberate and openly acknowledged, | かつては意図的で公然と認められていた
+v | quietly harden into assumptions | 静かに前提へと固まってしまう
+sv | no one thinks to question. | 誰も疑おうとは思わない
+= 長年よく役立ってきた模型は、現実そのものの記述のように見えてくることがある。その結果、かつては意図的で公然と認められていたその省略が、誰も疑おうとは思わない前提へと静かに固まってしまう。
+
+--
+
+> Only when a prediction fails in some unexpected way does the forgotten choice come back into view.
+M | Only when a prediction fails | 予測が外れたときになって初めて
+m | in some unexpected way | 何か予想外の形で
+SV | does the forgotten choice come back | 忘れられた選択が戻ってくる
+M | into view. | 視界に
+= 予測が何か予想外の形で外れたときになって初めて、忘れられていた選択が再び目に入ってくる。
+
+> At such moments, the researcher who remembers that her model was built, rather than discovered, is in a far better position than one who has mistaken it for the world.
+M | At such moments, | そのようなとき
+S | the researcher | 研究者は
+sv | who remembers | 覚えている
+接sv | that her model was built, | 自分の模型が作られたものであって
+m | rather than discovered, | 発見されたものではないことを
+VM | is in a far better position | はるかによい立場にある
+M | than one | 研究者よりも
+svo | who has mistaken it for the world. | それを世界と取り違えた
+= そのようなとき、自分の模型は発見されたのではなく作られたのだと覚えている研究者は、それを世界そのものと取り違えた研究者よりもはるかによい立場にある。
+
+> She can ask which of her exclusions has stopped being harmless, and rebuild accordingly.
+SV | She can ask | その研究者は問うことができる
+O | which of her exclusions has stopped being harmless, | 自分の除外のどれが無害でなくなったのかを
+接VM | and rebuild accordingly. | そしてそれに応じて作り直すことが
+= その研究者は、自分が除外したもののどれが無害でなくなったのかを問い、それに応じて作り直すことができる。
+
+> Simplicity, in other words, is not the opposite of truth; it is a tool whose usefulness depends on our never confusing it with the thing it helps us to see.
+S | Simplicity, | 単純さは
+M | in other words, | 言い換えれば
+VC | is not the opposite of truth; | 真理の反対ではない
+SVC | it is a tool | それは道具である
+sv | whose usefulness depends | その有用性は〜にかかっている
+m | on our never confusing it | 私たちがそれを決して混同しないことに
+m | with the thing | ものと
+svoc | it helps us to see. | それが私たちに見えるようにしてくれる
+= 言い換えれば、単純さは真理の反対ではない。それは、それが見せてくれるものとそれ自体を決して混同しないかぎりにおいて役に立つ、道具なのである。
+
+? F | 筆者は、研究が進めば模型は何も省かない完全なものに近づくべきだと考えている。 | 第1段落で、何も無視しない模型は天気そのもの以上に役立たないと述べている。
+? T | 筆者によれば、危険なのは単純化そのものより、単純化したことを忘れることである。 | 第2段落の内容と一致する。
+? T | 予測が予想外の形で外れたとき、忘れられていた省略の選択が再び意識される。 | 第3段落冒頭の倒置の文の内容と一致する。

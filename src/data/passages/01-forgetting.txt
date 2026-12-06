@@ -1,0 +1,105 @@
+# 書式は src/data/passageParse.ts の先頭を参照
+id: p01
+title: 忘れることの効用
+field: 記憶と学習
+level: 1
+
+> Most students regard forgetting as the enemy of learning.
+SVO | Most students regard forgetting | 多くの生徒は忘れることをみなしている
+M | as the enemy of learning. | 学習の敵だと
+= 多くの生徒は、忘れることを学習の敵だとみなしている。
+
+> They read a page, close the book, and feel disappointed when the details slip away a few days later.
+SVO | They read a page, | 彼らはページを読み
+VO | close the book, | 本を閉じ
+接VC | and feel disappointed | そしてがっかりする
+接sv | when the details slip away | 細かい内容が抜け落ちていくと
+M | a few days later. | 数日後に
+= 彼らはページを読んで本を閉じ、数日後に細かい内容が抜け落ちていくとがっかりする。
+
+> However, forgetting may be less of a problem than it seems.
+接 | However, | しかし
+SVC | forgetting may be less of a problem | 忘れることはそれほど問題ではないのかもしれない
+M | than it seems. | 見かけほどには
+= しかし、忘れることは見かけほど問題ではないのかもしれない。
+
+> In fact, it may even be a necessary part of remembering well.
+M | In fact, | 実際
+SVC | it may even be a necessary part | それは必要な一部でさえあるかもしれない
+M | of remembering well. | よく覚えることの
+= 実際、忘れることは、よく覚えるために必要な一部でさえあるのかもしれない。
+
+--
+
+> Think about what happens when you try to recall something you have half forgotten.
+V | Think about | 考えてみよう
+O | what happens | 何が起こるかを
+接sv | when you try to recall something | 何かを思い出そうとするときに
+sv | you have half forgotten. | 半分忘れかけた
+= 半分忘れかけたことを思い出そうとするとき、何が起こるかを考えてみよう。
+
+> You search your mind, follow small clues, and finally bring the answer back.
+SVO | You search your mind, | 頭の中を探し
+VO | follow small clues, | 小さな手がかりをたどり
+接VO | and finally bring the answer back. | そしてついに答えを呼び戻す
+= 頭の中を探り、小さな手がかりをたどって、ついに答えを呼び戻す。
+
+> This effort is not wasted.
+S | This effort | この努力は
+V | is not wasted. | 無駄にはならない
+= この努力は無駄にはならない。
+
+> Each time a memory is pulled back from the edge of forgetting, it becomes a little stronger and easier to find the next time.
+接 | Each time | 〜するたびに
+sv | a memory is pulled back | 記憶が引き戻される
+m | from the edge of forgetting, | 忘却の縁から
+SVC | it becomes a little stronger | その記憶は少し強くなり
+接C | and easier to find | 見つけやすくもなる
+M | the next time. | 次のときに
+= 記憶が忘却の縁から引き戻されるたびに、その記憶は少し強くなり、次に見つけやすくなる。
+
+> Reading the same page again and again feels productive, but it asks very little of the brain.
+S | Reading the same page again and again | 同じページを何度も読むことは
+VC | feels productive, | はかどっているように感じられる
+接SVO | but it asks very little | しかしほとんど何も求めない
+M | of the brain. | 脳に
+= 同じページを何度も読み返すと、はかどっている気がするが、脳にはほとんど何も求めていない。
+
+--
+
+> For this reason, a short break before reviewing can be useful.
+M | For this reason, | こういうわけで
+S | a short break | 少し間を置くことは
+M | before reviewing | 復習の前に
+VC | can be useful. | 役に立ちうる
+= こういうわけで、復習の前に少し間を置くことは役に立ちうる。
+
+> If you wait until the material has begun to fade, the work of recalling it will leave a deeper mark.
+接sv | If you wait | 待つならば
+接sv | until the material has begun to fade, | 内容が薄れ始めるまで
+S | the work of recalling it | それを思い出す作業は
+VO | will leave a deeper mark. | より深い跡を残すだろう
+= 内容が薄れ始めるまで待ってから思い出すと、その作業はより深い跡を残すだろう。
+
+> The goal is not to avoid forgetting but to work with it.
+SVC | The goal is not to avoid forgetting | 目標は忘れることを避けることではなく
+C | but to work with it. | それとうまく付き合うことだ
+= 目指すべきは、忘れることを避けることではなく、忘れることとうまく付き合うことだ。
+
+> Forgetting, then, is not simply a loss.
+S | Forgetting, | 忘れることは
+M | then, | つまり
+VC | is not simply a loss. | 単なる損失ではない
+= つまり、忘れることは単なる損失ではない。
+
+> It gives us the chance to rebuild what we know, and every rebuilding makes our knowledge more firmly our own.
+SVOO | It gives us the chance | それは私たちに機会を与えてくれる
+M | to rebuild what we know, | 知っていることを組み立て直す
+接S | and every rebuilding | そして組み立て直すたびに
+VO | makes our knowledge | 私たちの知識は
+C | more firmly our own. | よりしっかりと自分のものになる
+= 忘れることは、知っていることを組み立て直す機会を与えてくれ、組み立て直すたびに、知識はよりしっかりと自分のものになる。
+
+? T | 思い出そうと努力するたびに、記憶は次に見つけやすくなる。 | 第2段落で、記憶は引き戻されるたびに強くなり、次に見つけやすくなると述べている。
+? F | 同じページを繰り返し読むことは、脳を最もよく働かせる学習法である。 | 第2段落で、繰り返し読むのは、はかどる気がするだけで脳にはほとんど何も求めないと述べている。
+? F | 筆者は、復習は内容を忘れないうちにできるだけ早く行うべきだと主張している。 | 第3段落で、内容が薄れ始めるまで待つと思い出す作業がより深い跡を残すと述べている。

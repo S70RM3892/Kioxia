@@ -158,6 +158,19 @@ describe('two-device sync', () => {
     expect(server.pushes).toBe(0);
   });
 
+  it('長文読解の記録は端末内だけ: 同期しても送らず、同期は壊れない', async () => {
+    const { saveReadingRun } = await import('../src/db/reading');
+    await on(devA, () => saveReadingRun({ passageId: 'p01', kind: 'flow', startedAt: 1, finishedAt: 2, wpm: 120, quizCorrect: 3, quizTotal: 3 }));
+    await review(devA, cardId(run0, 'en2ja'), true, 10 * DAY);
+    const r = await sync(devA);
+    expect(r.pushed).toBeGreaterThan(0);
+    expect([...server.rows.keys()].some((k) => k.includes('reading'))).toBe(false);
+    await sync(devB);
+    expect(await on(devB, () => getDb().readingRuns.count())).toBe(0);
+    expect(await on(devB, () => getDb().reviewLogs.count())).toBe(1);
+    expect(await on(devA, () => getDb().readingRuns.count())).toBe(1);
+  });
+
   it('a review on A reaches B with its log; B does not double the log after syncing back', async () => {
     const t = 10 * DAY;
     await review(devA, cardId(run0, 'en2ja'), true, t);

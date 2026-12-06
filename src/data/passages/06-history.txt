@@ -1,0 +1,109 @@
+# 書式は src/data/passageParse.ts の先頭を参照
+id: p06
+title: 現在から書かれる歴史
+field: 歴史の見方
+level: 2
+
+> It is tempting to think of history as a fixed record of what happened, waiting to be read like a finished book.
+SVC | It is tempting | 〜したくなる
+S | to think of history | 歴史を考え
+M | as a fixed record of what happened, | 起こったことの固定された記録として
+M | waiting to be read | 読まれるのを待っている
+M | like a finished book. | 完成した本のように
+= 歴史を、起こったことの固定された記録、つまり完成した本のように読まれるのを待っているものだと考えたくなる。
+
+> But every account of the past is written by someone standing in a particular present, with particular questions in mind.
+接S | But every account of the past | しかし過去についてのどんな記述も
+V | is written | 書かれる
+M | by someone | 誰かによって
+m | standing in a particular present, | 特定の現在に立つ
+M | with particular questions in mind. | 特定の問いを心に抱いて
+= しかし、過去についてのどんな記述も、特定の現在に立ち、特定の問いを心に抱いた誰かによって書かれる。
+
+> What a historian chooses to look at, and what she decides to leave out, depends partly on the concerns of her own time.
+S | What a historian chooses to look at, | 歴史家が何に目を向けることを選ぶか
+接S | and what she decides to leave out, | そして何を省くと決めるかは
+V | depends partly | 部分的に左右される
+M | on the concerns of her own time. | その人自身の時代の関心事に
+= 歴史家が何に目を向け、何を省くかは、部分的にはその人自身の時代の関心事に左右される。
+
+--
+
+> Consider how differently a single event can be told.
+V | Consider | 考えてみよう
+O | how differently a single event can be told. | ひとつの出来事がどれほど違ったふうに語られうるかを
+= ひとつの出来事がどれほど違ったふうに語られうるかを考えてみよう。
+
+> One generation may describe a period mainly through the decisions of its rulers; a later generation, interested in ordinary lives, may return to the same period and ask what people ate, how they worked, and what they feared.
+S | One generation | ある世代は
+VO | may describe a period | ある時代を描くかもしれない
+M | mainly through the decisions of its rulers; | 主に支配者の決定を通して
+S | a later generation, | 後の世代は
+M | interested in ordinary lives, | ふつうの人々の暮らしに関心を持つ
+VM | may return to the same period | 同じ時代に立ち返り
+接V | and ask | 問うかもしれない
+O | what people ate, | 人々が何を食べたか
+O | how they worked, | どのように働いたか
+接O | and what they feared. | そして何を恐れたかを
+= ある世代はある時代を主に支配者の決定を通して描くかもしれない。ふつうの人々の暮らしに関心を持つ後の世代は、同じ時代に立ち返って、人々が何を食べ、どう働き、何を恐れたかを問うかもしれない。
+
+> Neither version is simply false.
+SVC | Neither version is simply false. | どちらの版も単に誤りというわけではない
+= どちらの描き方も、単に誤りだというわけではない。
+
+> Each brings into view something that the other left in shadow.
+SV | Each brings into view | それぞれが視野に入れる
+O | something | 何かを
+osv | that the other left in shadow. | もう一方が影に残した
+= それぞれが、もう一方が影に残したものを明るみに出すのだ。
+
+> In many cases, the questions we ask of the past tell us as much about ourselves as about the people we study.
+M | In many cases, | 多くの場合
+S | the questions | 問いは
+sv | we ask of the past | 私たちが過去に投げかける
+VOO | tell us as much about ourselves | 私たち自身について同じくらい多くを語る
+M | as about the people we study. | 研究対象の人々についてと
+= 多くの場合、私たちが過去に投げかける問いは、研究対象の人々についてと同じくらい、私たち自身について多くを語る。
+
+--
+
+> This does not mean that history is merely opinion.
+SV | This does not mean | これは意味しない
+接svc | that history is merely opinion. | 歴史が単なる意見だということを
+= だからといって、歴史が単なる意見だというわけではない。
+
+> Documents, objects, and buildings set limits on what can reasonably be claimed, and a good historian respects those limits even when they are inconvenient.
+S | Documents, objects, and buildings | 文書や物や建物は
+VO | set limits | 限界を設ける
+M | on what can reasonably be claimed, | 無理なく主張できることに
+接S | and a good historian | そして優れた歴史家は
+VO | respects those limits | その限界を尊重する
+接svc | even when they are inconvenient. | たとえ都合が悪くても
+= 文書や物や建物は、無理なく主張できることに限界を設けるし、優れた歴史家はたとえ都合が悪くてもその限界を尊重する。
+
+> The point is rather that the past is not exhausted by any one telling.
+SVC | The point is rather | 要点はむしろ〜ということだ
+接s | that the past | 過去は
+v | is not exhausted | 汲み尽くされない
+m | by any one telling. | どれかひとつの語りによって
+= 要点はむしろ、過去はどれかひとつの語りで汲み尽くされるものではない、ということだ。
+
+> As our present changes, new questions arise, and the same evidence begins to say things it had not been asked to say before.
+接sv | As our present changes, | 私たちの現在が変わるにつれて
+SV | new questions arise, | 新しい問いが生まれ
+接S | and the same evidence | そして同じ証拠が
+VO | begins to say things | 物事を語り始める
+sv | it had not been asked to say before. | 以前には語るよう求められていなかった
+= 私たちの現在が変わるにつれて新しい問いが生まれ、同じ証拠が、以前には求められていなかったことを語り始める。
+
+> To read history well, then, is to read both the past and the position from which it is being viewed.
+S | To read history well, | 歴史をうまく読むことは
+M | then, | つまり
+VC | is to read both the past | 過去と〜の両方を読むことだ
+接C | and the position | 立場との
+m | from which it is being viewed. | それが眺められている
+= つまり、歴史をうまく読むとは、過去と、過去を眺めている立場の両方を読むことなのである。
+
+? F | 筆者は、歴史は結局のところ個人の意見にすぎないと述べている。 | 第3段落冒頭で、歴史は単なる意見ではないと明言している。
+? T | 後の世代が新しい問いを持つと、同じ史料から新たなことが読み取られうる。 | 第3段落で、同じ証拠が以前は求められなかったことを語り始めると述べている。
+? T | 優れた歴史家は、都合が悪くても史料が示す限界を尊重する。 | 第3段落の内容と一致する。

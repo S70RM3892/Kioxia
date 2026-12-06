@@ -48,6 +48,7 @@ export default function Home({
   onSettings,
   onTriage,
   onTest,
+  onReading,
   onFeedback,
   seeding = null,
 }: {
@@ -57,6 +58,7 @@ export default function Home({
   onSettings: (patch: Partial<Settings>) => void;
   onTriage: () => void;
   onTest: () => void;
+  onReading: () => void;
   onFeedback: () => void;
 }) {
   const [stats, setStats] = useState<HomeStats | null>(lastStats);
@@ -222,7 +224,7 @@ export default function Home({
             {stats && stats.canStudy && stats.due > 0 && <span className="cta-sub">復習 {stats.due}</span>}
           </button>
         </div>
-        <div className="tile-row">
+        <div className="tile-row tiles-4">
           <button className="btn tile" onClick={() => onStart({ kind: 'starred' })} disabled={stars === 0}>
             <span className="tile-icon" aria-hidden>★</span>
             <span>スター{stars ? ` ${stars}` : ''}</span>
@@ -234,6 +236,10 @@ export default function Home({
           <button className="btn tile" onClick={onTest}>
             <span className="tile-icon" aria-hidden>✓</span>
             <span>テスト</span>
+          </button>
+          <button className="btn tile" onClick={onReading}>
+            <span className="tile-icon" aria-hidden>¶</span>
+            <span>長文</span>
           </button>
         </div>
       </div>

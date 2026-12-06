@@ -1,5 +1,5 @@
 import Dexie, { type Table, type Transaction } from 'dexie';
-import type { Card, Meta, ReviewLog, Sense, Settings, Star, TestRun, Word } from './types';
+import type { Card, Meta, ReadingRun, ReviewLog, Sense, Settings, Star, TestRun, Word } from './types';
 
 export const SYNC_TABLES = ['words', 'senses', 'cards', 'reviewLogs', 'settings', 'stars', 'testRuns'] as const;
 export type SyncTable = (typeof SYNC_TABLES)[number];
@@ -14,6 +14,8 @@ export class AppDB extends Dexie {
   testRuns!: Table<TestRun, string>;
   /** 端末ローカルのメタ情報（同期しない） */
   meta!: Table<Meta, string>;
+  /** 長文読解の記録（端末ローカル。同期しない） */
+  readingRuns!: Table<ReadingRun, string>;
 
   constructor(name = 'tango-dojo') {
     super(name);
@@ -45,6 +47,10 @@ export class AppDB extends Dexie {
         'id, senseId, wordId, due, [state+due], [state+mode], firstCorrectAt, deleted, updatedAt, triage, lapses',
       stars: 'id, deleted, updatedAt',
       testRuns: 'id, kind, finishedAt, updatedAt',
+    });
+    // v4: 長文読解の記録（新しい表を足すだけ。既存の表は変えないので移行処理は不要）
+    this.version(4).stores({
+      readingRuns: 'id, passageId, finishedAt',
     });
   }
 }

@@ -1,0 +1,88 @@
+# 書式は src/data/passageParse.ts の先頭を参照
+id: p04
+title: 外国語が見せてくれるもの
+field: 言語と思考
+level: 1
+
+> Learning a foreign language is usually described as adding new words to the ones we already know.
+S | Learning a foreign language | 外国語を学ぶことは
+V | is usually described | ふつう説明される
+M | as adding new words | 新しい単語を加えることとして
+M | to the ones we already know. | すでに知っている単語に
+= 外国語を学ぶことは、ふつう、すでに知っている単語に新しい単語を加えることだと説明される。
+
+> But anyone who has studied another language seriously knows that it is more than that.
+接S | But anyone | しかし誰でも
+sv | who has studied another language seriously | 別の言語を真剣に学んだことのある人なら
+V | knows | 知っている
+接svc | that it is more than that. | それがそれ以上のものだということを
+= しかし、別の言語を真剣に学んだことのある人なら誰でも、それがそれ以上のものだと知っている。
+
+> A new language also changes what we notice in the world.
+SV | A new language also changes | 新しい言語はまた変える
+O | what we notice in the world. | 私たちが世界の中で気づくものを
+= 新しい言語は、私たちが世界の中で何に気づくかも変えるのだ。
+
+--
+
+> For example, some languages require speakers to say whether they saw an event themselves or only heard about it from others.
+M | For example, | たとえば
+S | some languages | いくつかの言語は
+VO | require speakers | 話し手に求める
+O | to say | 言うことを
+接sv | whether they saw an event themselves | 出来事を自分で見たのか
+接sv | or only heard about it from others. | それとも他人から聞いただけなのかを
+= たとえば、出来事を自分で見たのか、それとも人から聞いただけなのかを言い分けるよう話し手に求める言語がある。
+
+> People who grow up with such a language must pay close attention to where their information comes from.
+S | People | 人々は
+sv | who grow up with such a language | そのような言語とともに育つ
+VO | must pay close attention | よく注意を払わなければならない
+M | to where their information comes from. | 自分の情報がどこから来たのかに
+= そのような言語で育つ人は、自分の情報の出どころによく注意を払わなければならない。
+
+> Speakers of such languages are not forced to think in only one way, but their habits of attention are shaped by what their grammar asks them to mark.
+S | Speakers of such languages | そうした言語の話し手は
+V | are not forced to think | 考えるよう強いられるわけではない
+M | in only one way, | ひとつのやり方でしか
+接S | but their habits of attention | しかし彼らの注意の習慣は
+V | are shaped | 形づくられる
+M | by what their grammar asks them to mark. | 文法が区別するよう求めるものによって
+= そうした言語の話し手が一通りの考え方しかできないわけではないが、何に注意を向けるかという習慣は、文法が区別を求めるものによって形づくられる。
+
+> Other languages divide colors, family members, or directions in ways that may seem strange at first.
+S | Other languages | ほかの言語は
+VO | divide colors, family members, or directions | 色や家族や方向を分ける
+M | in ways | やり方で
+svc | that may seem strange at first. | 最初は奇妙に見えるかもしれない
+= またほかの言語は、色や家族や方向を、最初は奇妙に思えるかもしれないやり方で分ける。
+
+--
+
+> When we meet these differences, we begin to see that our own language is only one way of cutting up experience.
+接svo | When we meet these differences, | こうした違いに出会うと
+SV | we begin to see | 私たちはわかり始める
+接svc | that our own language is only one way | 自分の言語がひとつの方法にすぎないことが
+m | of cutting up experience. | 経験を切り分ける
+= こうした違いに出会うと、自分の言語は経験を切り分けるひとつの方法にすぎないとわかり始める。
+
+> Things we once thought were natural turn out to be choices.
+S | Things | 物事が
+sv | we once thought were natural | かつて自然だと思っていた
+VC | turn out to be choices. | 選択だったとわかる
+= かつて自然だと思っていた物事が、実はひとつの選択だったとわかるのだ。
+
+> This is perhaps the greatest gift of learning another language.
+SVC | This is perhaps the greatest gift | これはおそらく最大の贈り物だ
+M | of learning another language. | 別の言語を学ぶことの
+= これはおそらく、別の言語を学ぶことの最大の贈り物だろう。
+
+> It does not just give us a second voice; it lets us hear our first voice from the outside.
+SVOO | It does not just give us a second voice; | それは私たちに第二の声を与えるだけではない
+SVO | it lets us hear our first voice | それは自分の第一の声を聞かせてくれる
+M | from the outside. | 外側から
+= それは私たちに第二の声を与えるだけではない。自分の第一の声を外側から聞かせてくれるのだ。
+
+? T | ある言語では、出来事を自分で見たのか人から聞いたのかを言い分ける必要がある。 | 第2段落の例と一致する。
+? F | 筆者は、外国語を学ぶことは単語を増やすことにすぎないと考えている。 | 第1段落で、それ以上のものだと述べている。
+? T | 外国語を学ぶと、自分の母語を外から見る視点が得られる。 | 最終文で、第一の声を外側から聞かせてくれると述べている。

@@ -1,0 +1,118 @@
+# 書式は src/data/passageParse.ts の先頭を参照
+id: p07
+title: 見る人が完成させるもの
+field: 芸術
+level: 2
+
+> A painting hanging on a museum wall appears complete.
+S | A painting | 絵は
+m | hanging on a museum wall | 美術館の壁に掛かった
+VC | appears complete. | 完成しているように見える
+= 美術館の壁に掛かった絵は、完成しているように見える。
+
+> The artist has put down the brush, the frame has been chosen, and nothing on the canvas will change again.
+SVO | The artist has put down the brush, | 画家は筆を置き
+SV | the frame has been chosen, | 額縁は選ばれ
+接S | and nothing on the canvas | そしてキャンバスの上の何ものも
+V | will change again. | 二度と変わらない
+= 画家は筆を置き、額縁も選ばれ、キャンバスの上のものはもう何も変わらない。
+
+> Yet in another sense, the work is not finished until someone stands in front of it and looks.
+接 | Yet | しかし
+M | in another sense, | 別の意味では
+SVC | the work is not finished | 作品は完成していない
+接sv | until someone stands in front of it | 誰かがその前に立って
+接v | and looks. | 見るまでは
+= しかし別の意味では、誰かがその前に立って見るまで、作品は完成していないのだ。
+
+--
+
+> Looking is not as passive as it sounds.
+SVC | Looking is not as passive | 見ることはそれほど受け身ではない
+M | as it sounds. | 聞こえるほど
+= 見ることは、聞こえるほど受け身の行為ではない。
+
+> The eye does not simply receive an image; it moves, pauses, returns to certain areas, and quietly ignores others.
+S | The eye | 目は
+VO | does not simply receive an image; | 単に像を受け取るのではない
+SV | it moves, pauses, | 動き、止まり
+VM | returns to certain areas, | 特定の部分に戻り
+接VO | and quietly ignores others. | そしてほかの部分を静かに無視する
+= 目は単に像を受け取るのではない。動き、止まり、特定の部分に戻り、ほかの部分はそっと素通りする。
+
+> A viewer brings memories, expectations, and a whole life of seeing other things, and these shape what the painting seems to say.
+S | A viewer | 見る人は
+VO | brings memories, expectations, | 記憶や期待を持ち込む
+接O | and a whole life of seeing other things, | そしてほかの物を見てきた人生全体を
+接S | and these | そしてこれらが
+VO | shape what the painting seems to say. | 絵が語っているように見えることを形づくる
+= 見る人は、記憶や期待、そしてほかの物を見てきた人生のすべてを持ち込み、それらが、絵が語っているように見えることを形づくる。
+
+> Two people may stand before the same landscape, and one may feel calm while the other feels a strange loneliness.
+S | Two people | 二人の人が
+VM | may stand before the same landscape, | 同じ風景画の前に立つかもしれない
+接S | and one | そして一方は
+VO | may feel calm | 穏やかさを感じ
+接s | while the other | もう一方は
+vo | feels a strange loneliness. | 奇妙な寂しさを感じるかもしれない
+= 二人が同じ風景画の前に立ち、一方は穏やかさを感じ、もう一方は奇妙な寂しさを感じることがある。
+
+> Neither of them is making a mistake.
+SVO | Neither of them is making a mistake. | どちらも間違えているわけではない
+= どちらも間違えているわけではない。
+
+> The painting has left room for both responses, and it is in that room that the work actually lives.
+SVO | The painting has left room | 絵は余地を残している
+M | for both responses, | 両方の反応のための
+接SV | and it is | そして〜のだ
+M | in that room | その余地の中でこそ
+接sv | that the work actually lives. | 作品が実際に生きている
+= 絵は両方の反応の余地を残しており、作品が実際に生きているのは、まさにその余地の中なのである。
+
+--
+
+> Some artists deliberately increase this room by leaving parts of a work rough, blank, or unclear.
+S | Some artists | 芸術家の中には
+M | deliberately | 意図的に
+VO | increase this room | この余地を広げる者もいる
+M | by leaving parts of a work | 作品の一部を〜にしておくことで
+c | rough, blank, or unclear. | 粗いまま、空白のまま、あるいは不明瞭なまま
+= 芸術家の中には、作品の一部を粗いまま、空白のまま、あるいは不明瞭なままにしておくことで、意図的にこの余地を広げる者もいる。
+
+> A face only half drawn can feel more alive than one in which every detail is fixed, because the viewer's eye must complete it.
+S | A face only half drawn | 半分しか描かれていない顔は
+VC | can feel more alive | より生き生きと感じられることがある
+M | than one | 顔よりも
+m | in which every detail is fixed, | あらゆる細部が決められた
+接 | because | なぜなら
+s | the viewer's eye | 見る人の目が
+vo | must complete it. | それを完成させなければならないからだ
+= 半分しか描かれていない顔のほうが、細部まですべて決められた顔より生き生きと感じられることがある。見る人の目がそれを完成させなければならないからだ。
+
+> What is missing becomes an invitation rather than a defect.
+S | What is missing | 欠けているものは
+VC | becomes an invitation | 誘いになる
+M | rather than a defect. | 欠陥というよりも
+= 欠けているものは、欠陥というよりも誘いになるのだ。
+
+> Seen in this way, a work of art is less an object than an event: something that happens, each time differently, between a made thing and a person paying attention.
+M | Seen in this way, | このように見ると
+S | a work of art | 芸術作品は
+VC | is less an object | 物というよりは
+C | than an event: | 出来事である
+C | something that happens, | 起こる何かであり
+M | each time differently, | そのたびに違ったふうに
+M | between a made thing | 作られた物と
+M | and a person paying attention. | 注意を向ける人との間で
+= このように見ると、芸術作品は物というよりも出来事である。作られた物と、注意を向ける人とのあいだで、そのたびに違ったふうに起こる何かなのだ。
+
+> The museum keeps the object safe, but only the visitor can complete the event.
+S | The museum | 美術館は
+VOC | keeps the object safe, | 物を安全に保つ
+接S | but only the visitor | しかし訪れる人だけが
+VO | can complete the event. | 出来事を完成させることができる
+= 美術館は物を安全に保管するが、出来事を完成させられるのは訪れる人だけである。
+
+? T | 筆者によれば、見る人の記憶や経験が、絵の意味の受け取り方を形づくる。 | 第2段落の内容と一致する。
+? F | 同じ風景画に違う感情を抱いた場合、どちらかが見方を誤っている。 | 第2段落で、どちらも間違えていないと述べている。
+? F | 筆者は、細部まで描き込まれた作品ほど生き生きと感じられると述べている。 | 第3段落では、半分しか描かれていない顔のほうが生き生きと感じられることがあると述べている。

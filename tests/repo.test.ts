@@ -171,7 +171,7 @@ describe('basic senses and stages', () => {
   });
 });
 
-describe('Dexie v1 → v3 migration', () => {
+describe('Dexie v1 → v4 migration', () => {
   it('converts boolean tombstones to 0/1, rebuilds correctCount, and keeps data', async () => {
     const name = `migrate-${n++}`;
     const old = new Dexie(name);
@@ -200,7 +200,8 @@ describe('Dexie v1 → v3 migration', () => {
     const db = new AppDB(name);
     setDb(db);
     await db.open();
-    expect(db.verno).toBe(3); // v1 → v2 → v3 と順に移行される
+    expect(db.verno).toBe(4); // v1 → v2 → v3 → v4 と順に移行される
+    expect(await db.readingRuns.count()).toBe(0); // v4 で足した長文読解の記録（空で作られる）
     expect((await db.words.get('w1'))?.deleted).toBe(0);
     expect((await db.words.get('w2'))?.deleted).toBe(1);
     expect(await db.words.where('deleted').equals(0).count()).toBe(1);

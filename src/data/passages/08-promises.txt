@@ -1,0 +1,101 @@
+# 書式は src/data/passageParse.ts の先頭を参照
+id: p08
+title: 約束と未来の自分
+field: 倫理
+level: 2
+
+> When we make a promise, we bind a future self whom we do not yet fully know.
+接svo | When we make a promise, | 約束をするとき
+SVO | we bind a future self | 私たちは未来の自分を縛る
+osv | whom we do not yet fully know. | まだ十分には知らない
+= 約束をするとき、私たちはまだ十分には知らない未来の自分を縛っている。
+
+> The person who agrees today to help a friend next month may, by the time that month arrives, be tired, busy, or simply less willing than before.
+S | The person who agrees today | 今日引き受けた人は
+o | to help a friend next month | 来月友人を手伝うことを
+V | may, | 〜かもしれない
+M | by the time that month arrives, | その月が来るころには
+VC | be tired, busy, | 疲れていたり忙しかったり
+C | or simply less willing than before. | あるいは単に以前ほど乗り気でなくなっている
+= 来月友人を手伝うと今日引き受けた人も、その月が来るころには、疲れていたり、忙しかったり、あるいは単に以前ほど乗り気でなくなっていたりするかもしれない。
+
+> Why, then, should the earlier decision have authority over the later one?
+M | Why, then, | それではなぜ
+SVO | should the earlier decision have authority | 先の決定が権威を持つべきなのか
+M | over the later one? | 後の決定に対して
+= それではなぜ、先の決定が後の決定より優先されるべきなのだろうか。
+
+--
+
+> One answer focuses on the person who receives the promise.
+SV | One answer focuses | ひとつの答えは焦点を当てる
+M | on the person | 人に
+svo | who receives the promise. | 約束を受ける
+= ひとつの答えは、約束を受ける側の人に目を向ける。
+
+> Having been promised help, a friend may make plans that depend on it, turning down other offers and arranging her time around our word.
+M | Having been promised help, | 手伝いを約束されたので
+S | a friend | 友人は
+VO | may make plans | 計画を立てるかもしれない
+sv | that depend on it, | それを当てにした
+M | turning down other offers | ほかの誘いを断り
+M | and arranging her time around our word. | 私たちの言葉に合わせて時間を組んで
+= 手伝いを約束された友人は、ほかの誘いを断り、こちらの言葉に合わせて時間を組んで、それを当てにした計画を立てるかもしれない。
+
+> To break the promise is not merely to change our mind; it is to leave someone standing on a floor we have removed.
+S | To break the promise | 約束を破ることは
+VC | is not merely to change our mind; | 単に気が変わることではない
+SVC | it is to leave someone standing | それは誰かを立たせたままにすることだ
+M | on a floor | 床の上に
+sv | we have removed. | 自分が取り払ってしまった
+= 約束を破ることは、単に気が変わることではない。それは、自分が取り払ってしまった床の上に誰かを立たせたままにすることなのだ。
+
+--
+
+> A second answer looks inward.
+SV | A second answer looks inward. | 二つ目の答えは内側に目を向ける
+= 二つ目の答えは、自分の内側に目を向ける。
+
+> If every commitment could be cancelled whenever our feelings shifted, we would have no stable self at all, only a series of moods each replacing the last.
+接s | If every commitment | もしあらゆる約束が
+v | could be cancelled | 取り消せるとしたら
+接sv | whenever our feelings shifted, | 気持ちが変わるたびに
+SVO | we would have no stable self at all, | 私たちには安定した自己がまったくなくなり
+O | only a series of moods | 気分の連なりだけが残るだろう
+M | each replacing the last. | それぞれが前のものに取って代わる
+= 気持ちが変わるたびにどんな約束も取り消せるとしたら、私たちには安定した自己などまったくなく、前の気分に次の気分が取って代わる連なりがあるだけになるだろう。
+
+> Keeping a promise, especially when it has become inconvenient, is one way in which we make ourselves into the kind of person who can be relied on, both by others and by ourselves.
+S | Keeping a promise, | 約束を守ることは
+M | especially when it has become inconvenient, | 特にそれが不都合になったときに
+VC | is one way | ひとつの方法である
+msvo | in which we make ourselves | 自分自身を〜にする
+m | into the kind of person | 種類の人間に
+sv | who can be relied on, | 頼りにされうる
+M | both by others and by ourselves. | 他人からも自分自身からも
+= 約束を守ること、特にそれが不都合になったときに守ることは、他人からも自分自身からも頼りにされる人間に自分をしていくひとつの方法である。
+
+> This does not mean that every promise must be kept no matter what.
+SV | This does not mean | これは意味しない
+接sv | that every promise must be kept | あらゆる約束が守られなければならないということを
+M | no matter what. | 何があっても
+= だからといって、どんな約束も何があっても守らなければならないというわけではない。
+
+> Circumstances can change in ways that no one could have foreseen.
+SV | Circumstances can change | 状況は変わりうる
+M | in ways | 形で
+osv | that no one could have foreseen. | 誰も予見できなかった
+= 状況は、誰も予見できなかった形で変わることがある。
+
+> But the weight we feel when we consider breaking our word is not a mere habit; it is the trace of a self that extends across time.
+接S | But the weight | しかし重みは
+sv | we feel | 私たちが感じる
+接svo | when we consider breaking our word | 約束を破ろうかと考えるときに
+VC | is not a mere habit; | 単なる習慣ではない
+SVC | it is the trace of a self | それは自己の痕跡である
+sv | that extends across time. | 時間を越えて広がる
+= しかし、約束を破ろうかと考えるときに感じる重みは、単なる習慣ではない。それは、時間を越えて続いていく自己の痕跡なのである。
+
+? T | 約束を受けた人は、その約束を前提にして自分の予定を組むことがある。 | 第2段落の内容と一致する。
+? F | 筆者は、どんな事情があっても約束は必ず守らなければならないと主張している。 | 第3段落で、何があっても守らねばならないという意味ではないと述べている。
+? T | 筆者は、約束を守ることが時間を通じて一貫した自己を形づくると考えている。 | 第3段落で、約束を守ることは頼りにされる人間に自分をしていく方法だと述べている。

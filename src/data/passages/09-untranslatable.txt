@@ -1,0 +1,104 @@
+# 書式は src/data/passageParse.ts の先頭を参照
+id: p09
+title: 翻訳できないもの
+field: 言語と思考
+level: 3
+
+> It is often said that certain words cannot be translated, as though each language kept a small collection of treasures that no outsider could ever fully possess.
+SV | It is often said | よく言われる
+接sv | that certain words cannot be translated, | ある種の語は翻訳できないと
+接 | as though | まるで〜かのように
+s | each language | 各言語が
+vo | kept a small collection of treasures | 宝物の小さな収集品を持っている
+osv | that no outsider could ever fully possess. | どんな部外者も完全には手にできない
+= ある種の語は翻訳できないとよく言われる。まるで各言語が、外の者には決して完全には手にできない小さな宝物を蔵しているかのようにである。
+
+> The claim, attractive as it is, rests on a confusion between two quite different things: the lack of a single matching word, and the impossibility of conveying a meaning at all.
+S | The claim, | その主張は
+M | attractive as it is, | 魅力的ではあるが
+VM | rests on a confusion | 混同の上に成り立っている
+M | between two quite different things: | まったく異なる二つのものの
+M | the lack of a single matching word, | 一語で対応する語がないことと
+M | and the impossibility of conveying a meaning at all. | 意味をそもそも伝えられないこととの
+= その主張は、魅力的ではあるものの、まったく異なる二つのもの、すなわち一語で対応する語がないことと、意味をそもそも伝えられないこととの混同の上に成り立っている。
+
+> That a language has no one word for an idea tells us very little about whether its speakers can grasp or express that idea.
+S | That a language has no one word for an idea | ある言語にある考えを表す一語がないということは
+VOO | tells us very little | ほとんど何も教えてくれない
+M | about whether its speakers | その話し手が〜かどうかについて
+vo | can grasp or express that idea. | その考えをつかんだり表したりできる
+= ある言語にある考えを表す一語がないということは、その話し手がその考えをつかんだり表したりできるかどうかについて、ほとんど何も教えてくれない。
+
+--
+
+> What a translator actually confronts is rarely a gap in vocabulary alone.
+S | What a translator actually confronts | 翻訳者が実際に直面するものは
+VC | is rarely a gap in vocabulary alone. | 語彙の欠落だけであることはめったにない
+= 翻訳者が実際に直面するのは、語彙の欠落だけであることはめったにない。
+
+> Far harder to carry across are the associations a word has gathered over centuries of use, the rhythm of a sentence that makes one reading seem inevitable, and the silences, the things a writer could leave unsaid because every reader in her culture would supply them without effort.
+C | Far harder to carry across | はるかに移しにくいのは
+VS | are the associations | 連想である
+sv | a word has gathered over centuries of use, | ある語が何世紀もの使用を通じて身につけてきた
+S | the rhythm of a sentence | 文のリズム
+svoc | that makes one reading seem inevitable, | ある読み方を必然だと思わせる
+接S | and the silences, | そして沈黙
+S | the things | つまり事柄
+svc | a writer could leave unsaid | 書き手が言わずにおけた
+接 | because | なぜなら
+s | every reader in her culture | その文化のどの読者も
+vo | would supply them without effort. | 苦もなくそれを補うだろうから
+= はるかに移しにくいのは、ある語が何世紀もの使用を通じて身につけてきた連想であり、ある読み方を必然と思わせる文のリズムであり、そして沈黙、すなわち、その文化の読者なら誰でも苦もなく補うがゆえに書き手が言わずにおけた事柄である。
+
+> A translation that reproduces every word faithfully may, for precisely this reason, betray the original more seriously than one that takes visible liberties.
+S | A translation | 翻訳は
+svo | that reproduces every word faithfully | あらゆる語を忠実に再現する
+V | may, | 〜かもしれない
+M | for precisely this reason, | まさにこの理由で
+VO | betray the original more seriously | 原文をより深刻に裏切る
+M | than one | 翻訳よりも
+svo | that takes visible liberties. | 目に見える形で自由に訳す
+= あらゆる語を忠実に再現する翻訳は、まさにこの理由で、目に見える形で自由に訳した翻訳よりも深刻に原文を裏切るかもしれない。
+
+--
+
+> None of this makes translation hopeless.
+SVOC | None of this makes translation hopeless. | このどれも翻訳を望みのないものにはしない
+= だからといって、翻訳が望みのないものになるわけではない。
+
+> On the contrary, it is precisely because languages do not line up neatly that translation becomes an act of thought rather than a mechanical exchange of parts.
+M | On the contrary, | それどころか
+SV | it is precisely | まさに〜だからこそ
+接sv | because languages do not line up neatly | 言語がきれいに対応しない
+接s | that translation | 翻訳は
+vc | becomes an act of thought | 思考の行為になる
+m | rather than a mechanical exchange of parts. | 部品の機械的な交換ではなく
+= それどころか、言語どうしがきれいに対応しないからこそ、翻訳は部品の機械的な交換ではなく、思考の営みになるのである。
+
+> The translator, forced to decide what in a sentence matters most, must interpret before she can rewrite, and in doing so she often discovers things in the original that its own readers, too close to their language to notice, had passed over.
+S | The translator, | 翻訳者は
+M | forced to decide | 決めることを迫られて
+o | what in a sentence matters most, | 文の中で何が最も重要かを
+V | must interpret | 解釈しなければならない
+接sv | before she can rewrite, | 書き直せるようになる前に
+接M | and in doing so | そしてそうする中で
+SVOM | she often discovers things in the original | 翻訳者はしばしば原文の中に物事を見いだす
+os | that its own readers, | その原文自身の読者が
+m | too close to their language to notice, | 自分の言語に近すぎて気づかずに
+v | had passed over. | 見過ごしてきた
+= 翻訳者は、文の中で何が最も重要かを決めることを迫られ、書き直す前に解釈しなければならない。そしてそうする中で、自分の言語に近すぎて気づかなかった原文の読者たちが見過ごしてきたものを、原文の中にしばしば見いだすのである。
+
+> Seen this way, the untranslatable is not a wall at the border of a language but a place where two ways of thinking are made to meet, and where each is seen more clearly in the light of the other.
+M | Seen this way, | このように見ると
+S | the untranslatable | 翻訳できないものは
+VC | is not a wall | 壁ではなく
+M | at the border of a language | 言語の境界にある
+C | but a place | 場所である
+接sv | where two ways of thinking are made to meet, | 二つの考え方が出会わされる
+接sv | and where each is seen more clearly | そしてそれぞれがよりはっきり見える
+m | in the light of the other. | もう一方に照らして
+= このように見ると、翻訳できないものとは、言語の境界に立つ壁ではなく、二つの考え方が出会わされ、それぞれがもう一方に照らされてよりはっきりと見えてくる場所なのである。
+
+? F | 筆者は、ある言語に一語で対応する語がなければ、その考えは伝えられないと考えている。 | 第1段落で、一語がないことと意味を伝えられないことは別だと述べている。
+? T | 筆者によれば、語を一つ残らず忠実に再現した翻訳が、かえって原文を損なうことがある。 | 第2段落の内容と一致する。
+? T | 翻訳者は、原文の読者が見過ごしてきたことに気づくことがある。 | 第3段落の内容と一致する。

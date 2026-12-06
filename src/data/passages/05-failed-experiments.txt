@@ -1,0 +1,125 @@
+# 書式は src/data/passageParse.ts の先頭を参照
+id: p05
+title: うまくいかなかった実験の価値
+field: 科学と方法
+level: 2
+
+> Scientific journals are full of experiments that worked.
+S | Scientific journals | 科学雑誌は
+VC | are full of experiments | 実験であふれている
+sv | that worked. | うまくいった
+= 科学雑誌は、うまくいった実験であふれている。
+
+> Far less often do we read about the ones that did not, even though failed attempts make up a large part of any researcher's daily life.
+M | Far less often | はるかにまれにしか
+SVO | do we read about the ones | 実験について読むことはない
+sv | that did not, | うまくいかなかった
+接 | even though | 〜にもかかわらず
+s | failed attempts | 失敗した試みが
+v | make up | 占めている
+o | a large part of any researcher's daily life. | どの研究者の日常でも大部分を
+= 失敗した試みはどの研究者の日常でも大部分を占めているのに、うまくいかなかった実験について読む機会ははるかに少ない。
+
+> This imbalance is understandable: a result that confirms an idea feels like news, while a result that shows nothing feels like a waste of time.
+S | This imbalance | この偏りは
+VC | is understandable: | 無理もない
+S | a result | 結果は
+sv | that confirms an idea | ある考えを裏づける
+VC | feels like news, | ニュースのように感じられ
+接s | while a result | 一方で結果は
+sv | that shows nothing | 何も示さない
+vc | feels like a waste of time. | 時間の無駄のように感じられる
+= この偏りは無理もない。考えを裏づける結果はニュースのように感じられるが、何も示さない結果は時間の無駄のように感じられるからだ。
+
+--
+
+> Yet a negative result can carry real information.
+接 | Yet | だが
+S | a negative result | 否定的な結果も
+VO | can carry real information. | 本物の情報を運びうる
+= だが、否定的な結果も本物の情報を含みうる。
+
+> If a careful test shows that a promising treatment has no effect, other researchers can avoid repeating the same path.
+接s | If a careful test | 慎重な検証が
+v | shows | 示せば
+接sv | that a promising treatment has no effect, | 有望な治療法に効果がないことを
+S | other researchers | ほかの研究者は
+VO | can avoid repeating the same path. | 同じ道をくり返すのを避けられる
+= 有望に見えた治療法に効果がないことを慎重な検証が示せば、ほかの研究者は同じ道をくり返さずにすむ。
+
+> When such results stay hidden in drawers, the picture that reaches the public becomes distorted.
+接svc | When such results stay hidden in drawers, | そうした結果が引き出しにしまわれたままだと
+S | the picture | 像は
+sv | that reaches the public | 世間に届く
+VC | becomes distorted. | ゆがんだものになる
+= そうした結果が引き出しにしまわれたままだと、世間に届く像はゆがんだものになる。
+
+> An idea may look stronger than it is, simply because the evidence against it was never written down.
+S | An idea | ある考えが
+VC | may look stronger | より強固に見えるかもしれない
+M | than it is, | 実際よりも
+接 | simply because | 単に〜という理由で
+sv | the evidence against it was never written down. | それに反する証拠が書き残されなかった
+= ある考えが、それに反する証拠が書き残されなかったというだけの理由で、実際より強固に見えることがある。
+
+> Publishing what did not work is therefore not an admission of weakness but a service to the whole field.
+S | Publishing what did not work | うまくいかなかったことを公表するのは
+VC | is therefore not an admission of weakness | したがって弱さを認めることではなく
+C | but a service to the whole field. | 分野全体への貢献である
+= したがって、うまくいかなかったことを公表するのは、弱さを認めることではなく、分野全体への貢献なのである。
+
+--
+
+> There is also a quieter lesson in failure.
+SV | There is also a quieter lesson | もっと目立たない教訓もある
+M | in failure. | 失敗の中には
+= 失敗には、もっと目立たない教訓もある。
+
+> An experiment that does not work forces the researcher to ask what was assumed without being noticed.
+S | An experiment | 実験は
+sv | that does not work | うまくいかない
+VO | forces the researcher | 研究者に強いる
+O | to ask | 問うことを
+o | what was assumed | 何が前提とされていたのかを
+m | without being noticed. | 気づかれないまま
+= うまくいかない実験は、気づかれないまま何が前提とされていたのかを、研究者に問わせる。
+
+> Perhaps the equipment was not measuring what everyone believed it measured, or perhaps the question itself was badly framed.
+M | Perhaps | もしかすると
+S | the equipment | 装置は
+V | was not measuring | 測っていなかった
+O | what everyone believed it measured, | 誰もが測っていると信じていたものを
+接M | or perhaps | あるいはもしかすると
+S | the question itself | 問いそのものが
+V | was badly framed. | まずい立て方をされていた
+= もしかすると装置は、誰もが測っていると信じていたものを測っていなかったのかもしれないし、あるいは問いそのものの立て方がまずかったのかもしれない。
+
+> A success rarely invites this kind of reflection, because it seems to prove that everything was done correctly.
+S | A success | 成功は
+V | rarely invites | めったに招かない
+O | this kind of reflection, | この種の振り返りを
+接 | because | なぜなら
+sv | it seems to prove | 成功は証明しているように見える
+接sv | that everything was done correctly. | すべてが正しく行われたことを
+= 成功はこの種の振り返りをめったに促さない。すべてが正しく行われたことを証明しているように見えるからだ。
+
+> In this sense, the experiment that fails may teach the scientist more about the method than the one that succeeds.
+M | In this sense, | この意味で
+S | the experiment that fails | 失敗する実験は
+VOO | may teach the scientist more | 科学者により多くを教えるかもしれない
+M | about the method | 方法について
+M | than the one that succeeds. | 成功する実験よりも
+= この意味で、失敗する実験は、成功する実験よりも多くのことを方法について科学者に教えてくれるのかもしれない。
+
+> A laboratory that learns to value its failures, rather than to hide them, is likely to become better at asking questions worth answering.
+S | A laboratory | 研究室は
+sv | that learns to value its failures, | 自らの失敗を大切にするようになった
+m | rather than to hide them, | それを隠すのではなく
+VC | is likely to become better | より上手になる可能性が高い
+M | at asking questions | 問いを立てることが
+m | worth answering. | 答える価値のある
+= 失敗を隠すのではなく大切にするようになった研究室は、答える価値のある問いを立てるのがうまくなっていく可能性が高い。
+
+? F | 筆者は、否定的な結果には情報としての価値がほとんどないと考えている。 | 第2段落で、否定的な結果も本物の情報を含みうると述べている。
+? T | 否定的な結果が公表されないと、ある考えが実際以上に強固に見えることがある。 | 第2段落で、反する証拠が書き残されないために実際より強固に見えると述べている。
+? T | 失敗は、気づかないうちに置いていた前提を問い直すきっかけになる。 | 第3段落の内容と一致する。

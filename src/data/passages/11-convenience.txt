@@ -1,0 +1,109 @@
+# 書式は src/data/passageParse.ts の先頭を参照
+id: p11
+title: 便利さが持ち去るもの
+field: 技術と社会
+level: 3
+
+> Each new convenience presents itself as a gift of time: a task that once demanded our effort is handed over to a machine, and the minutes saved are ours to spend as we like.
+S | Each new convenience | 新しい便利さはどれも
+VO | presents itself | 自らを差し出す
+M | as a gift of time: | 時間の贈り物として
+S | a task | 作業が
+svo | that once demanded our effort | かつて私たちの労力を要した
+VM | is handed over to a machine, | 機械に委ねられ
+接S | and the minutes saved | 浮いた時間は
+VC | are ours | 私たちのものとなる
+m | to spend as we like. | 好きなように使える
+= 新しい便利さはどれも、時間の贈り物として姿を現す。かつて労力を要した作業が機械に委ねられ、浮いた時間は好きなように使える自分のものになるのだ。
+
+> Rarely, however, do we ask what else is handed over along with the task.
+M | Rarely, | めったに〜ない
+M | however, | しかし
+SV | do we ask | 私たちは問う
+O | what else is handed over | ほかに何が委ねられるのかを
+m | along with the task. | その作業とともに
+= しかし、その作業とともにほかに何が手渡されるのかを、私たちはめったに問わない。
+
+> The effort that a task required was not always mere waste; it was often the means by which we came to understand the materials we worked with, the people we dealt with, and the limits of our own skill.
+S | The effort | 労力は
+osv | that a task required | 作業が求めた
+VC | was not always mere waste; | 必ずしも単なる無駄ではなかった
+SVC | it was often the means | それはしばしば手段だった
+msv | by which we came to understand | 私たちが理解するようになる
+o | the materials we worked with, | 扱う素材を
+o | the people we dealt with, | 関わる人々を
+o | and the limits of our own skill. | そして自分の技能の限界を
+= 作業が求めた労力は、必ずしも単なる無駄ではなかった。それはしばしば、扱う素材や、関わる人々や、自分の技能の限界を理解するようになるための手段だったのである。
+
+--
+
+> Consider the difference between finding a word in a printed dictionary and having it appear instantly on a screen.
+VO | Consider the difference | 違いを考えてみよう
+M | between finding a word in a printed dictionary | 紙の辞書で語を探すことと
+M | and having it appear instantly on a screen. | 画面に即座に表示させることとの
+= 紙の辞書で語を探すことと、画面に即座に表示させることの違いを考えてみよう。
+
+> The second is undeniably faster, yet the first, by obliging the reader to pass through neighboring entries, to notice related forms, and to hold the word in mind while searching, left behind a richer trace than the bare answer ever could.
+S | The second | 後者は
+VC | is undeniably faster, | 間違いなくより速い
+接S | yet the first, | しかし前者は
+M | by obliging the reader | 読み手に強いることで
+o | to pass through neighboring entries, | 近くの項目を通り過ぎ
+o | to notice related forms, | 関連する形に気づき
+o | and to hold the word in mind | その語を心にとどめておくことを
+m | while searching, | 探している間
+VO | left behind a richer trace | より豊かな痕跡を残した
+M | than the bare answer ever could. | むき出しの答えがなしうる以上に
+= 後者のほうが間違いなく速い。しかし前者は、読み手に近くの項目を通り過ぎさせ、関連する形に気づかせ、探す間その語を心にとどめさせることで、むき出しの答えには決して残せない豊かな痕跡を残したのである。
+
+> It would be foolish to conclude from this that every inconvenience is secretly valuable.
+SVC | It would be foolish | 愚かだろう
+S | to conclude from this | ここから結論づけるのは
+接svc | that every inconvenience is secretly valuable. | あらゆる不便がひそかに価値あるものだと
+= ここから、あらゆる不便がひそかに価値を持つと結論づけるのは愚かだろう。
+
+> Much effort is simply effort, and few people would wish to return to washing clothes by hand.
+SVC | Much effort is simply effort, | 多くの労力はただの労力であり
+接S | and few people | ほとんどの人は〜ない
+V | would wish to return | 戻りたいとは思わないだろう
+M | to washing clothes by hand. | 手で服を洗うことに
+= 多くの労力はただの労力にすぎず、手で服を洗う暮らしに戻りたいと思う人はほとんどいないだろう。
+
+--
+
+> The point is rather that the value of an effort is not always visible in advance, and that what we lose by removing it may become apparent only after the capacity it sustained has already weakened.
+SVC | The point is rather | 要点はむしろ〜ということだ
+接s | that the value of an effort | 労力の価値は
+vc | is not always visible in advance, | 必ずしも前もって見えるわけではなく
+接s | and that what we lose | そして私たちが失うものは
+m | by removing it | それを取り除くことで
+vc | may become apparent | 明らかになるのかもしれない
+接 | only after | 〜した後になって初めて
+s | the capacity it sustained | それが支えていた能力が
+v | has already weakened. | すでに衰えて
+= 要点はむしろ、労力の価値は必ずしも前もって見えるわけではなく、それを取り除くことで失うものは、それが支えていた能力がすでに衰えた後になって初めて明らかになるのかもしれない、ということである。
+
+> A society that measures every tool solely by the time it saves will, almost by definition, be unable to see such losses, for they do not appear in the measurement it has chosen.
+S | A society | 社会は
+svo | that measures every tool | あらゆる道具を測る
+m | solely by the time it saves | それが節約する時間だけで
+V | will, | 〜だろう
+M | almost by definition, | ほとんど定義上
+VC | be unable to see such losses, | そうした損失を見ることができない
+接 | for | というのも
+sv | they do not appear | それらは現れないからだ
+m | in the measurement it has chosen. | その社会が選んだ測り方には
+= あらゆる道具を節約できる時間だけで測る社会は、ほとんど定義上、そうした損失を見ることができないだろう。その社会が選んだ測り方には、それらは現れないからである。
+
+> What is needed is not a refusal of convenience but a habit of asking, before a task is given away, what part of ourselves it was quietly keeping in shape.
+S | What is needed | 必要なのは
+VC | is not a refusal of convenience | 便利さを拒むことではなく
+C | but a habit of asking, | 問う習慣である
+接sv | before a task is given away, | 作業を手放す前に
+o | what part of ourselves | 私たち自身のどの部分を
+svc | it was quietly keeping in shape. | それがひそかに鍛えていたのかを
+= 必要なのは便利さを拒むことではなく、作業を手放す前に、それが自分のどの部分をひそかに鍛えていたのかを問う習慣なのである。
+
+? T | 筆者は、作業に必要だった労力が、素材や人や自分の技能を理解する手段だったことがあると述べている。 | 第1段落の内容と一致する。
+? F | 筆者は、あらゆる不便には隠れた価値があるので残すべきだと主張している。 | 第2段落で、そう結論づけるのは愚かだと述べている。
+? T | 道具を節約できる時間だけで評価する社会は、労力を手放すことによる損失に気づきにくい。 | 第3段落の内容と一致する。

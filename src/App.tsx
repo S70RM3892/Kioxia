@@ -18,8 +18,10 @@ import { installSyncTriggers, onSyncApplied, requestSync } from './sync/controll
 const StatsScreen = lazy(() => import('./screens/Stats'));
 const RankingScreen = lazy(() => import('./screens/Ranking'));
 const TestMode = lazy(() => import('./screens/TestMode'));
+// 長文読解（本文データごと、開いたときに読み込む）
+const Reading = lazy(() => import('./screens/Reading'));
 
-export type Screen = 'home' | 'study' | 'words' | 'stats' | 'ranking' | 'import' | 'settings' | 'triage' | 'test';
+export type Screen = 'home' | 'study' | 'words' | 'stats' | 'ranking' | 'import' | 'settings' | 'triage' | 'test' | 'reading';
 
 /** タブのアイコン（24px の線画。色は currentColor） */
 const ICON_PATHS: Record<string, string[]> = {
@@ -174,6 +176,10 @@ export default function App() {
     },
     [setScreen, withCurtain],
   );
+  /** 長文読解を開く（学習の開始と同じ幕） */
+  const openReading = useCallback(() => {
+    withCurtain('start', () => setScreen('reading'));
+  }, [setScreen, withCurtain]);
   /** 設定の「同期」欄を開く */
   const openSync = useCallback(() => {
     setScreen('settings');
@@ -217,6 +223,15 @@ export default function App() {
         {curtainEl}
       </>
     );
+  if (screen === 'reading')
+    return (
+      <>
+        <Suspense fallback={<div className="boot">読み込み中…</div>}>
+          <Reading settings={settings} onExit={backHome} onStudyWord={(wordId) => startStudy({ kind: 'word', wordId })} />
+        </Suspense>
+        {curtainEl}
+      </>
+    );
   if (screen === 'test')
     return (
       <Suspense fallback={<div className="boot">読み込み中…</div>}>
@@ -236,6 +251,7 @@ export default function App() {
             onSettings={updateSettings}
             onTriage={() => setScreen('triage')}
             onTest={() => setScreen('test')}
+            onReading={openReading}
             onFeedback={() => setFeedback({ screen: 'home' })}
           />
         )}

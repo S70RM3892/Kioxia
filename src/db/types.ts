@@ -322,3 +322,31 @@ export interface Meta {
   key: string;
   value: unknown;
 }
+
+/**
+ * 長文読解の記録（端末ローカルのみ。同期しない＝SYNC_TABLES に入れない）。
+ * flow: 流し読みを読み終えた記録、parse: 分解の記録。どちらも 1 回ごとに 1 行。
+ */
+export interface ReadingRun {
+  id: string;
+  passageId: string;
+  kind: 'flow' | 'parse';
+  startedAt: number;
+  finishedAt: number;
+  // ---- flow ----
+  /** 本文の語数 */
+  words?: number;
+  /** 語/分 */
+  wpm?: number;
+  quizCorrect?: number;
+  quizTotal?: number;
+  /** わからなかった語（本文のままの形） */
+  unknownWords?: string[];
+  // ---- parse ----
+  /** 分解した文の数 */
+  sentences?: number;
+  /** 分解の点数（文ごとの平均、0〜100） */
+  parseScore?: number;
+  /** 全文訳の自己採点（できた・惜しい・できなかった の数） */
+  selfGrades?: { good: number; close: number; miss: number };
+}

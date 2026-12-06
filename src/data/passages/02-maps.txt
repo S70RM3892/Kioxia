@@ -1,0 +1,92 @@
+# 書式は src/data/passageParse.ts の先頭を参照
+id: p02
+title: 地図アプリと場所の感覚
+field: 技術と社会
+level: 1
+
+> Not long ago, finding your way in a new city required a paper map and a certain amount of courage.
+M | Not long ago, | 少し前まで
+S | finding your way in a new city | 知らない街で道を見つけることは
+V | required | 必要とした
+O | a paper map and a certain amount of courage. | 紙の地図とある程度の勇気を
+= 少し前まで、知らない街で道を見つけるには、紙の地図とある程度の勇気が必要だった。
+
+> Today, a phone in your pocket tells you where to turn, how long the trip will take, and which streets to avoid.
+M | Today, | 今では
+S | a phone in your pocket | ポケットの中の電話が
+VOO | tells you where to turn, | どこで曲がるかを教えてくれる
+O | how long the trip will take, | 移動にどれくらいかかるか
+接O | and which streets to avoid. | そしてどの通りを避けるべきかも
+= 今では、ポケットの中の電話が、どこで曲がるか、どれくらい時間がかかるか、どの通りを避けるべきかを教えてくれる。
+
+> It is hard to argue against such convenience.
+SVC | It is hard | 難しい
+S | to argue against such convenience. | そのような便利さに反対するのは
+= そのような便利さに異を唱えるのは難しい。
+
+> Yet some people have begun to notice that something is missing.
+接 | Yet | それでも
+SV | some people have begun to notice | 気づき始めた人たちがいる
+接sv | that something is missing. | 何かが欠けていることに
+= それでも、何かが欠けていることに気づき始めた人たちがいる。
+
+--
+
+> When we follow instructions step by step, our attention stays on the screen rather than on the streets around us.
+接sv | When we follow instructions | 指示に従っていると
+M | step by step, | 一歩ずつ
+S | our attention | 私たちの注意は
+VM | stays on the screen | 画面にとどまる
+M | rather than on the streets around us. | 周りの通りではなく
+= 一歩ずつ指示に従っていると、注意は周りの通りではなく画面に向いたままになる。
+
+> We arrive at the right place, but we could not draw the route we took or describe what we passed on the way.
+SVM | We arrive at the right place, | 正しい場所には着く
+接SVO | but we could not draw the route | しかし道筋を描くことはできないだろう
+sv | we took | 自分がたどった
+接VO | or describe what we passed | 通り過ぎたものを説明することも
+M | on the way. | 途中で
+= 正しい場所には着くが、たどった道を描くことも、途中で何を通り過ぎたかを説明することもできないだろう。
+
+> The city becomes a series of points connected by arrows, not a place we know.
+S | The city | 街は
+VC | becomes a series of points | 点の連なりになる
+M | connected by arrows, | 矢印でつながれた
+C | not a place we know. | 自分の知っている場所ではなく
+= 街は、自分の知っている場所ではなく、矢印でつながれた点の連なりになってしまう。
+
+> Getting lost, on the other hand, forces us to look around, to compare what we see with what we expected, and to build a rough picture of the area in our heads.
+S | Getting lost, | 道に迷うことは
+M | on the other hand, | 一方
+VO | forces us to look around, | 私たちに周りを見回させ
+O | to compare what we see | 目に見えるものを比べさせ
+M | with what we expected, | 予想していたものと
+接O | and to build a rough picture of the area | その地域のおおまかな図を作らせる
+M | in our heads. | 頭の中に
+= 一方、道に迷うと、私たちは周りを見回し、目に見えるものを予想と比べ、その地域のおおまかな地図を頭の中に作らざるをえない。
+
+--
+
+> This does not mean we should throw away our phones.
+SV | This does not mean | これは意味しない
+sv | we should throw away our phones. | 電話を捨てるべきだということを
+= だからといって、電話を捨てるべきだというわけではない。
+
+> But it may be worth turning the map off now and then, especially in a neighborhood we plan to visit often.
+接SVC | But it may be worth | しかし価値があるかもしれない
+O | turning the map off | 地図を消してみる
+M | now and then, | 時々
+M | especially in a neighborhood | 特に地域では
+sv | we plan to visit often. | よく訪れるつもりの
+= しかし、特によく訪れるつもりの地域では、時々地図を消してみる価値があるかもしれない。
+
+> A little confusion is the price we pay for really knowing where we are.
+S | A little confusion | 少し戸惑うことは
+VC | is the price | 代償だ
+sv | we pay | 私たちが払う
+M | for really knowing where we are. | 自分がどこにいるのかを本当に知るために
+= 少し戸惑うことは、自分がどこにいるのかを本当に知るために払う代償なのだ。
+
+? T | 地図アプリに従っていると、注意が周囲の街並みより画面に向きやすい。 | 第2段落で、注意は通りではなく画面にとどまると述べている。
+? F | 筆者は、地図アプリは有害なので使うのをやめるべきだと主張している。 | 第3段落で、電話を捨てるべきだという意味ではないと明言している。
+? T | 道に迷うことで、その地域のおおまかな姿を頭の中に描くようになる。 | 第2段落で、迷うと周りを見回し、頭の中におおまかな図を作ると述べている。
