@@ -238,7 +238,7 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
         </section>
       </div>
       <div className="dock">
-        <div className="choices">
+        <div className={`choices style-ja4 layout-${settings.choiceLayout ?? 'auto'}`}>
           {question.choices.map((c, i) => {
             let cls = 'choice';
             if (answered) cls += i === question.answerIndex ? ' right' : i === chosen ? ' wrong' : ' dim';

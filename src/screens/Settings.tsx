@@ -1,5 +1,5 @@
 import { lazy, Suspense, useState } from 'react';
-import { ALL_STYLES, STYLE_LABELS, type AnswerStyle, type Settings } from '../db/types';
+import { ALL_STYLES, STYLE_LABELS, type AnswerStyle, type Settings, LAYOUT_LABELS, SKIN_HELP, SKIN_LABELS, skinOf, type ChoiceLayout, type Skin } from '../db/types';
 import { exportAll, importAll } from '../db/repo';
 import { speak, speechSupported } from '../lib/speech';
 
@@ -52,6 +52,45 @@ export default function SettingsScreen({
   return (
     <div className="screen settings">
       <h2>設定</h2>
+      <section className="group">
+      <h3>見た目</h3>
+      <div className="skin-picker" role="radiogroup" aria-label="スキン">
+        {(Object.keys(SKIN_LABELS) as Skin[]).map((k) => (
+          <button
+            key={k}
+            role="radio"
+            aria-checked={skinOf(settings) === k}
+            className={skinOf(settings) === k ? `skin-opt on sw-${k}` : `skin-opt sw-${k}`}
+            onClick={() => onChange({ skin: k, theme: k === 'bento' ? 'light' : 'dark' })}
+          >
+            <span className="skin-swatch" aria-hidden>
+              <i />
+              <i />
+              <i />
+            </span>
+            <span className="skin-name">{SKIN_LABELS[k]}</span>
+          </button>
+        ))}
+      </div>
+      <p className="muted small">{SKIN_HELP[skinOf(settings)]}</p>
+      <div className="field">
+        <span>選択肢の並べ方</span>
+        <div className="segmented" role="radiogroup" aria-label="選択肢の並べ方">
+          {(Object.keys(LAYOUT_LABELS) as ChoiceLayout[]).map((k) => (
+            <button
+              key={k}
+              role="radio"
+              aria-checked={(settings.choiceLayout ?? 'auto') === k}
+              className={(settings.choiceLayout ?? 'auto') === k ? 'seg on' : 'seg'}
+              onClick={() => onChange({ choiceLayout: k })}
+            >
+              {LAYOUT_LABELS[k]}
+            </button>
+          ))}
+        </div>
+        <span className="muted small">おまかせ: 文の選択肢は縦、漢字ラベル・絵文字は 2×2。二択と ○× はいつも横並び</span>
+      </div>
+      </section>
       <section className="group">
       <h3>学習量</h3>
 
@@ -254,15 +293,6 @@ export default function SettingsScreen({
           夜の区切りを無効にする
         </button>
       )}
-
-      <label className="toggle">
-        <input
-          type="checkbox"
-          checked={settings.theme === 'light'}
-          onChange={(e) => onChange({ theme: e.target.checked ? 'light' : 'dark' })}
-        />
-        <span>ライトテーマ</span>
-      </label>
 
       <button className="btn ghost small" onClick={onShowOnboarding}>
         はじめにの案内をもう一度見る

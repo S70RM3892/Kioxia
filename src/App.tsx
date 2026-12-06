@@ -1,5 +1,5 @@
 import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
-import type { Settings } from './db/types';
+import { skinOf, type Settings } from './db/types';
 import { ensureSeedIfNeeded, getSettings, saveSettings } from './db/repo';
 import { getDb } from './db/db';
 import type { SessionPlan } from './db/extras';
@@ -92,8 +92,12 @@ export default function App() {
   useEffect(() => onSyncApplied(() => void getSettings().then(setSettings)), []);
 
   useEffect(() => {
-    if (settings) document.documentElement.dataset.theme = settings.theme;
-  }, [settings?.theme]);
+    if (!settings) return;
+    const skin = skinOf(settings);
+    document.documentElement.dataset.skin = skin;
+    document.documentElement.dataset.theme = skin === 'bento' ? 'light' : 'dark';
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', skin === 'bento' ? '#f2f2f7' : skin === 'glass' ? '#0b0b14' : '#000000');
+  }, [settings?.skin, settings?.theme]);
 
   const updateSettings = useCallback(async (patch: Partial<Settings>) => {
     setSettings(await saveSettings(patch));

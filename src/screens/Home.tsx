@@ -119,18 +119,13 @@ export default function Home({
       {(() => {
         const doneToday = stats?.reviewedToday ?? 0;
         const frac = stats ? doneToday / Math.max(1, doneToday + total) : 0;
-        const R = 88;
-        const C = 2 * Math.PI * R;
         return (
           <section className="hero" aria-label="今日の学習">
-            <div className="hero-ring">
-              <svg viewBox="0 0 200 200" aria-hidden="true">
-                <circle className="ring-track" cx="100" cy="100" r={R} />
-                <circle className="ring-fill" cx="100" cy="100" r={R} strokeDasharray={C} strokeDashoffset={C * (1 - frac)} />
-              </svg>
-              <div className="hero-center">
-                <div className="hero-num">{stats ? total : '–'}</div>
-                <div className="hero-label">{stats && total === 0 ? '今日は完了' : '今日の残り'}</div>
+            <div className="hero-main">
+              <div className="hero-label">{stats && total === 0 ? '今日は完了' : '今日の残り'}</div>
+              <div className="hero-num">{stats ? total : '–'}</div>
+              <div className="hero-bar" aria-hidden="true">
+                <b style={{ transform: `scaleX(${frac})` }} />
               </div>
             </div>
             <dl className="hero-break">

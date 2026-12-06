@@ -417,7 +417,7 @@ export default function Study({
           </div>
         ) : (
         <div className="choices-wrap">
-          <div className={`choices style-${question.style}${answered && (!answeredCorrect || !autoNext) ? ' reviewing' : ''}`} aria-hidden={phase === 'prompt'} style={phase === 'prompt' ? { visibility: 'hidden' } : undefined}>
+          <div className={`choices style-${question.style} layout-${settings.choiceLayout ?? 'auto'}${answered && (!answeredCorrect || !autoNext) ? ' reviewing' : ''}`} aria-hidden={phase === 'prompt'} style={phase === 'prompt' ? { visibility: 'hidden' } : undefined}>
             {question.choices.map((c, i) => {
               let cls = 'choice';
               if (answered) {

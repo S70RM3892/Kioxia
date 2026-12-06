@@ -257,6 +257,23 @@ export interface Settings extends SyncFields {
    * 解答後につづりを見せる。音声が使えない端末では効かない。ON の間はリスニング問題を別には出さない
    */
   audioOnly: boolean;
+  /** 見た目（スキン）。未設定なら theme から決める */
+  skin?: Skin;
+  /** 選択肢の並べ方 */
+  choiceLayout?: ChoiceLayout;
+}
+
+export type Skin = 'mono' | 'bento' | 'glass';
+export const SKIN_LABELS: Record<Skin, string> = { mono: 'モノ', bento: 'ベントー', glass: 'グラス' };
+export const SKIN_HELP: Record<Skin, string> = {
+  mono: '真っ黒の地に大きな文字と線だけ。夜向き',
+  bento: '明るい地に白い角丸カード',
+  glass: '暗い地にぼかした光と半透明の面',
+};
+export type ChoiceLayout = 'auto' | 'list' | 'grid' | 'row';
+export const LAYOUT_LABELS: Record<ChoiceLayout, string> = { auto: 'おまかせ', list: '縦', grid: '2×2', row: '横' };
+export function skinOf(s: { skin?: Skin; theme?: string }): Skin {
+  return s.skin ?? (s.theme === 'light' ? 'bento' : 'mono');
 }
 
 export const SETTINGS_ID = 'settings';
