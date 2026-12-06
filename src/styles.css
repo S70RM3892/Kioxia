@@ -3753,3 +3753,65 @@ h2 {
     animation: none;
   }
 }
+
+/* ───────── 炎（ランキング上位の名前・学習中の連続正解） ───────── */
+.flame {
+  position: relative;
+  display: inline-block;
+}
+.flame.lit {
+  isolation: isolate;
+  font-style: italic;
+  font-weight: 800;
+  padding-right: 2px;
+}
+.flame-canvas {
+  position: absolute;
+  bottom: -4px;
+  z-index: -1;
+  max-width: none;
+  pointer-events: none;
+}
+html[data-skin='mono'] .flame.lit {
+  color: #000;
+}
+html[data-skin='bento'] .flame.lit {
+  color: #111;
+  -webkit-text-stroke: 3px #fff;
+  paint-order: stroke fill;
+}
+html[data-skin='glass'] .flame.lit {
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(40, 0, 20, 0.75);
+}
+html[data-skin='glass'] .flame-canvas {
+  filter: drop-shadow(0 0 6px rgba(255, 120, 120, 0.45));
+}
+/* 炎がはみ出しても切れないようにし、上位の行は少し高くする。数字は炎より手前に出す */
+.ranking-table tr.top td {
+  overflow: visible;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+.ranking-table tr.top td.num {
+  position: relative;
+  z-index: 1;
+  paint-order: stroke fill;
+}
+/* 炎が数字の下まで伸びても読めるように、数字を縁取る */
+html[data-skin='mono'] .ranking-table tr.top td.num {
+  -webkit-text-stroke: 3px #000;
+}
+html[data-skin='bento'] .ranking-table tr.top td.num {
+  -webkit-text-stroke: 3px #fff;
+}
+html[data-skin='glass'] .ranking-table tr.top td.num {
+  text-shadow: 0 1px 3px rgba(40, 0, 20, 0.8);
+}
+.study-bar .flag-btn {
+  position: relative;
+  z-index: 1;
+}
+.heat-count {
+  color: var(--text);
+}

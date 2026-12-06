@@ -9,6 +9,8 @@
  * 「学習をはじめる」は終わりのない流れ: キューが残り少なくなったら次のまとまりを補充して続ける。
  * 終わるのは出せるカードが本当になくなったときだけ（夜の区切り後は復習がなくなったとき）。
  */
+import { Flame } from '../components/Flame';
+import { NO_HEAT, nextHeat, type Heat } from '../lib/heat';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { AnswerStyle, Card, Settings } from '../db/types';
 import { MODE_LABELS, POS_LABELS, STYLE_LABELS } from '../db/types';
@@ -41,6 +43,9 @@ const PLAN_TITLES: Record<SessionPlan['kind'], string> = {
   word: 'この単語',
 };
 
+/** 炎の状態。学習画面を出入りしても続くよう、画面の外に置く */
+let heatMemo: Heat = NO_HEAT;
+
 export default function Study({
   settings,
   plan,
@@ -57,6 +62,7 @@ export default function Study({
   const [phase, setPhase] = useState<Phase>('prompt');
   const [chosen, setChosen] = useState<number | null>(null);
   const [lastCorrect, setLastCorrect] = useState(false);
+  const [heat, setHeat] = useState<Heat>(heatMemo);
   const [saveError, setSaveError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
   const [autoNext, setAutoNext] = useState(false);
@@ -203,6 +209,8 @@ export default function Study({
       const responseMs = performance.now() - shownAt.current;
       // 自己判定: 0 = 覚えてた、1 = 忘れてた
       const correct = self ? i === 0 : i === question.answerIndex;
+      heatMemo = nextHeat(heatMemo, correct, settings.desiredRetention);
+      setHeat(heatMemo);
       setChosen(i);
       setLastCorrect(correct);
       setPhase('answered');
@@ -354,7 +362,13 @@ export default function Study({
             今日の目安 {settings.dailyNewLimit} 語を超えました
           </span>
         )}
-        {today && <span className="muted small today-count">今日 {today.answers}</span>}
+        {heat.level > 0 ? (
+          <span className="small today-count heat-count" role="status">
+            <Flame level={heat.level} short>{heat.streak > 1 ? `${heat.streak} 連続` : `今日 ${today?.answers ?? 0}`}</Flame>
+          </span>
+        ) : (
+          today && <span className="muted small today-count">今日 {today.answers}</span>
+        )}
         {onFeedback && (
           <button
             className="btn ghost flag-btn"

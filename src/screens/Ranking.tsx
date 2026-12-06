@@ -3,6 +3,7 @@
  * 数は同期済みの解答記録からサーバーで数えるので、読む前に同期する。自動で読み直さない。
  * supabase-js はサインイン済みで読むときだけ読み込む。
  */
+import { Flame } from '../components/Flame';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { hasStoredSession, requestSync } from '../sync/controller';
 import {
@@ -30,9 +31,12 @@ function pct(v: number | null): string {
 /** retention: 定着率の列があるサーバー（正答率の代わりに正解数と定着率を出す） */
 function Row({ r, own, retention }: { r: RankedRow; own: boolean; retention: boolean }) {
   return (
-    <tr className={own ? 'own' : undefined} aria-current={own ? 'true' : undefined}>
+    <tr className={`${own ? 'own' : ''}${r.rank && r.rank <= 3 ? ' top' : ''}` || undefined} aria-current={own ? 'true' : undefined}>
       <td className="num">{r.rank ?? '–'}</td>
-      <td>{r.name}</td>
+      <td>
+        {/* いまの並び順の上位 3 人は名前が燃える（1 位 = 強、2 位 = 中、3 位 = 弱） */}
+        <Flame level={r.rank && r.rank <= 3 ? 4 - r.rank : 0}>{r.name}</Flame>
+      </td>
       <td className="num">{r.answers}</td>
       {retention ? (
         <>
