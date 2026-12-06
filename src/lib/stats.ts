@@ -48,6 +48,12 @@ export interface Stats {
   maturity: MaturityCounts;
   /** 今日から 14 日の期日予報（今日は期日超過分を含む） */
   forecast: { day: number; due: number }[];
+  /** 過去 12 週（月曜はじまり、古い順、今日まで）の 1 日ごとの解答数 */
+  calendar: { day: number; reviews: number }[];
+  /** 時刻（0〜23 時）ごとの解答数と正答数、過去 30 日 */
+  byHour: { reviews: number; correct: number }[];
+  /** 過去 30 日（古い順）の、その日までに学習を始めた語義の累計（英→日） */
+  learned: { day: number; total: number; added: number }[];
 }
 
 function period(logs: ReviewLog[]): PeriodStats {
@@ -107,7 +113,40 @@ export function computeStats(rawLogs: ReviewLog[], cards: Card[], now = Date.now
     if (slot) slot.due++;
   }
 
+  // 12 週のカレンダー: 11 週前の月曜から今日まで
+  const mondayOffset = (new Date(today).getDay() + 6) % 7;
+  const calDays = 11 * 7 + mondayOffset + 1;
+  const calCount = new Map<number, number>();
+  for (const l of inRange(dayStart(today - (calDays - 1) * DAY + DAY / 2))) {
+    const d = dayStart(l.reviewedAt);
+    calCount.set(d, (calCount.get(d) ?? 0) + 1);
+  }
+  const calendar: Stats['calendar'] = [];
+  for (let i = calDays - 1; i >= 0; i--) {
+    const d = dayStart(today - i * DAY + DAY / 2);
+    calendar.push({ day: d, reviews: calCount.get(d) ?? 0 });
+  }
+
+  const byHour: Stats['byHour'] = Array.from({ length: 24 }, () => ({ reviews: 0, correct: 0 }));
+  for (const l of inRange(since(30))) {
+    const h = byHour[new Date(l.reviewedAt).getHours()];
+    h.reviews++;
+    if (l.correct) h.correct++;
+  }
+
+  const firsts = logs.filter((l) => l.wasNew && l.mode === 'en2ja');
+  const from30 = daily[0].day;
+  let total = firsts.filter((l) => l.reviewedAt < from30).length;
+  const learned: Stats['learned'] = daily.map((d) => {
+    const added = firsts.filter((l) => dayStart(l.reviewedAt) === d.day).length;
+    total += added;
+    return { day: d.day, total, added };
+  });
+
   return {
+    calendar,
+    byHour,
+    learned,
     today: period(inRange(today)),
     week: period(inRange(since(7))),
     month: period(inRange(since(30))),

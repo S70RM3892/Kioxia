@@ -7,13 +7,17 @@ import { loadStudyData } from '../db/repo';
 import { weakestCards } from '../db/extras';
 import { computeStats, MATURE_DAYS, RETENTION_LABELS, type PeriodStats, type RetentionKey, type Stats } from '../lib/stats';
 import { ALL_STYLES, MODE_LABELS, STYLE_LABELS, type Card, type Sense, type Word } from '../db/types';
-import { BarChart } from '../components/BarChart';
+import { Columns, Heatmap, Legend, Line, Meters, Ring, Stack } from '../components/Charts';
+import type { AnswerStyle } from '../db/types';
 
 const pct = (p: PeriodStats) => (p.accuracy === null ? '–' : `${Math.round(p.accuracy * 100)}%`);
 const md = (t: number) => {
   const d = new Date(t);
   return `${d.getMonth() + 1}/${d.getDate()}`;
 };
+
+/** 当て推量で当たる割合（縦線で示す） */
+const CHANCE: Partial<Record<AnswerStyle, number>> = { ja4: 0.25, kanji: 0.25, paraphrase: 0.25, emoji: 0.25, binary: 0.5, judge: 0.5 };
 
 interface Weak {
   card: Card;
@@ -25,7 +29,6 @@ interface Weak {
 export default function StatsScreen({ onStudyWeak }: { onStudyWeak: () => void }) {
   const [stats, setStats] = useState<Stats | null>(null);
   const [weak, setWeak] = useState<Weak[]>([]);
-  const [table, setTable] = useState(false);
 
   useEffect(() => {
     (async () => {
@@ -50,6 +53,14 @@ export default function StatsScreen({ onStudyWeak }: { onStudyWeak: () => void }
   const m = stats.maturity;
   const totalSenses = m.new + m.learning + m.young + m.mature;
 
+  const acc = (p: PeriodStats) => (p.accuracy === null ? '–' : `${Math.round(p.accuracy * 100)}%`);
+  const active = stats.calendar.filter((d) => d.reviews > 0).length;
+  const peakHour = stats.byHour.reduce((best, h, i) => (h.reviews > stats.byHour[best].reviews ? i : best), 0);
+  const lateNight = stats.byHour.reduce((a, h, i) => (i >= 23 || i < 5 ? a + h.reviews : a), 0);
+  const dueSoon = stats.forecast.reduce((a, f) => a + f.due, 0);
+  const lastLearned = stats.learned[stats.learned.length - 1];
+  const gained = lastLearned.total - (stats.learned[0].total - stats.learned[0].added);
+
   return (
     <div className="screen stats">
       <h2>統計</h2>
@@ -63,128 +74,160 @@ export default function StatsScreen({ onStudyWeak }: { onStudyWeak: () => void }
           ] as const
         ).map(([label, p]) => (
           <div className="stat" key={label}>
+            <div className="stat-label">{label}</div>
             <div className="stat-num">{p.reviews}</div>
-            <div className="stat-label">{label}の解答</div>
-            <div className="stat-sub">正答率 {pct(p)}</div>
+            <div className="stat-ring">
+              <Ring ratio={p.accuracy} size={30} />
+              <span>正答 {acc(p)}</span>
+            </div>
           </div>
         ))}
       </div>
 
       <section>
-        <h3>1 日ごとの解答数（過去 30 日）</h3>
-        <BarChart
-          yLabel="解答数（回）"
-          xLabel="日付"
-          bars={stats.daily.map((d, i) => ({
-            label: md(d.day),
-            tick: i % 7 === 2 || i === 29,
-            value: d.reviews,
-            title: `${md(d.day)}: ${d.reviews} 回（正解 ${d.correct}）`,
+        <h3>毎日の解答</h3>
+        <p className="chart-sub">過去 30 日・1 日ごとの回数</p>
+        <Legend
+          items={[
+            { cls: 'k-main', label: '正解' },
+            { cls: 'k-alt', label: '不正解' },
+          ]}
+        />
+        <Columns
+          label="過去 30 日の 1 日ごとの解答数（正解と不正解の積み上げ）"
+          hint={`30 日で ${stats.month.reviews} 回。棒を押すとその日の数`}
+          cols={stats.daily.map((d, i) => ({
+            label: i === 29 ? '今日' : md(d.day),
+            tick: i % 7 === 1 || i === 29,
+            value: d.correct,
+            extra: d.reviews - d.correct,
+            mark: i === 29,
+            readout: `${md(d.day)}　${d.reviews} 回（正解 ${d.correct}・不正解 ${d.reviews - d.correct}）`,
           }))}
         />
       </section>
 
       <section>
-        <h3>今後 14 日の復習予定</h3>
-        <BarChart
-          yLabel="期日が来るカード（枚）"
-          xLabel="日付（左端は今日、期日超過分を含む）"
-          bars={stats.forecast.map((f, i) => ({
+        <h3>正答率の動き</h3>
+        <p className="chart-sub">過去 30 日・解答した日だけ</p>
+        <Line
+          label="過去 30 日の 1 日ごとの正答率"
+          hint={`30 日の正答率 ${acc(stats.month)}。点を押すとその日の値`}
+          yMax={100}
+          unit="%"
+          points={stats.daily.map((d, i) => ({
+            label: i === 29 ? '今日' : md(d.day),
+            tick: i % 7 === 1 || i === 29,
+            value: d.reviews ? Math.round((d.correct / d.reviews) * 100) : null,
+            readout: d.reviews ? `${md(d.day)}　${Math.round((d.correct / d.reviews) * 100)}%（${d.correct} / ${d.reviews}）` : `${md(d.day)}　解答なし`,
+          }))}
+        />
+      </section>
+
+      <section>
+        <h3>学習を始めた語義の累計</h3>
+        <p className="chart-sub">過去 30 日・英→日で初めて解いた語義</p>
+        <Line
+          label="学習を始めた語義の累計（過去 30 日）"
+          hint={`いま ${lastLearned.total} 語義。30 日で +${gained}`}
+          area
+          points={stats.learned.map((d, i) => ({
+            label: i === 29 ? '今日' : md(d.day),
+            tick: i % 7 === 1 || i === 29,
+            value: d.total,
+            readout: `${md(d.day)}　累計 ${d.total} 語義（この日 +${d.added}）`,
+          }))}
+        />
+      </section>
+
+      <section>
+        <h3>続けた日</h3>
+        <p className="chart-sub">過去 12 週・濃いほど解答が多い</p>
+        <Heatmap
+          hint={`${stats.calendar.length} 日のうち ${active} 日学習。マスを押すとその日の数`}
+          days={stats.calendar.map((d) => ({ label: md(d.day), value: d.reviews, readout: `${md(d.day)}　${d.reviews} 回` }))}
+        />
+      </section>
+
+      <section className="hours">
+        <h3>学習した時刻</h3>
+        <p className="chart-sub">過去 30 日・時刻ごとの解答数</p>
+        <Columns
+          height={130}
+          label="時刻ごとの解答数（過去 30 日）"
+          hint={
+            stats.month.reviews === 0
+              ? 'まだ記録がありません'
+              : `いちばん多いのは ${peakHour} 時台${lateNight > 0 ? `。23〜5 時に ${lateNight} 回（睡眠を削っている）` : ''}`
+          }
+          cols={stats.byHour.map((h, i) => ({
+            label: `${i}時`,
+            tick: i % 6 === 0 || i === 23,
+            value: h.reviews,
+            mark: i >= 23 || i < 5,
+            readout: `${i} 時台　${h.reviews} 回${h.reviews ? `（正答 ${Math.round((h.correct / h.reviews) * 100)}%）` : ''}`,
+          }))}
+        />
+        <p className="muted small">色の違う棒は 23〜5 時。寝る直前に覚えた内容は残りやすいが、睡眠を削ると定着そのものが落ちる。</p>
+      </section>
+
+      <section>
+        <h3>これからの復習</h3>
+        <p className="chart-sub">今後 14 日・期日が来るカード（今日は超過分を含む）</p>
+        <Columns
+          height={130}
+          label="今後 14 日の復習予定"
+          hint={`14 日で ${dueSoon} 枚。今日は ${stats.forecast[0].due} 枚`}
+          cols={stats.forecast.map((f, i) => ({
             label: i === 0 ? '今日' : md(f.day),
-            tick: i === 0 || i % 4 === 0 || i === 13,
+            tick: i % 4 === 0,
             value: f.due,
-            title: `${i === 0 ? '今日' : md(f.day)}: ${f.due} 枚`,
+            mark: i === 0,
+            readout: `${i === 0 ? '今日' : md(f.day)}　${f.due} 枚`,
           }))}
         />
-        <button className="btn ghost small" onClick={() => setTable((v) => !v)}>
-          {table ? '表を閉じる' : '数値を表で見る'}
-        </button>
-        {table && (
-          <table className="data-table">
-            <thead>
-              <tr>
-                <th>日付</th>
-                <th>復習予定</th>
-              </tr>
-            </thead>
-            <tbody>
-              {stats.forecast.map((f, i) => (
-                <tr key={f.day}>
-                  <td>{i === 0 ? '今日' : md(f.day)}</td>
-                  <td>{f.due}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        )}
       </section>
 
       <section>
-        <h3>形式ごとの定着率（過去 30 日の復習）</h3>
-        <table className="data-table">
-          <thead>
-            <tr>
-              <th>形式</th>
-              <th>復習</th>
-              <th>正答率</th>
-            </tr>
-          </thead>
-          <tbody>
-            {(Object.keys(RETENTION_LABELS) as RetentionKey[]).map((k) => (
-              <tr key={k}>
-                <td>{RETENTION_LABELS[k]}</td>
-                <td>{stats.retention[k].reviews}</td>
-                <td>{pct(stats.retention[k])}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </section>
-
-      <section>
-        <h3>回答方式ごとの正答率（英→日、過去 30 日）</h3>
-        <table className="data-table">
-          <thead>
-            <tr>
-              <th>回答方式</th>
-              <th>解答</th>
-              <th>正答率</th>
-            </tr>
-          </thead>
-          <tbody>
-            {ALL_STYLES.filter((st) => stats.byStyle[st].reviews > 0 || st === 'ja4').map((st) => (
-              <tr key={st}>
-                <td>{STYLE_LABELS[st]}</td>
-                <td>{stats.byStyle[st].reviews}</td>
-                <td>{pct(stats.byStyle[st])}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-        <p className="muted small">二択・○× は当て推量でも半分は当たります。自己判定は自分でつけた結果です。</p>
-      </section>
-
-      <section>
-        <h3>語義の状態（英→日）</h3>
-        <div className="maturity" role="img" aria-label={`未学習 ${m.new}、学習中 ${m.learning}、若い ${m.young}、定着 ${m.mature}`}>
-          {(
-            [
-              ['未学習', m.new, 'm-new'],
-              ['学習中', m.learning, 'm-learning'],
-              ['若い', m.young, 'm-young'],
-              ['定着', m.mature, 'm-mature'],
-            ] as const
-          ).map(([label, n, cls]) => (
-            <div key={label} className="maturity-row">
-              <span className="maturity-label">{label}</span>
-              <span className="maturity-track">
-                <span className={`maturity-bar ${cls}`} style={{ width: `${totalSenses ? (n / totalSenses) * 100 : 0}%` }} />
-              </span>
-              <span className="maturity-num">{n}</span>
-            </div>
-          ))}
-        </div>
+        <h3>語義の状態</h3>
+        <p className="chart-sub">英→日・全 {totalSenses} 語義</p>
+        <Stack
+          parts={[
+            { label: '定着', value: m.mature, cls: 's4' },
+            { label: '若い', value: m.young, cls: 's3' },
+            { label: '学習中', value: m.learning, cls: 's2' },
+            { label: '未学習', value: m.new, cls: 's1' },
+          ]}
+        />
         <p className="muted small">若い: 復習間隔 {MATURE_DAYS} 日未満、定着: {MATURE_DAYS} 日以上</p>
+      </section>
+
+      <section>
+        <h3>形式ごとの定着率</h3>
+        <p className="chart-sub">過去 30 日・復習での正答率</p>
+        <Meters
+          rows={(Object.keys(RETENTION_LABELS) as RetentionKey[]).map((k) => ({
+            label: RETENTION_LABELS[k],
+            ratio: stats.retention[k].accuracy,
+            value: pct(stats.retention[k]),
+            sub: `${stats.retention[k].reviews} 回`,
+          }))}
+        />
+      </section>
+
+      <section>
+        <h3>回答方式ごとの正答率</h3>
+        <p className="chart-sub">過去 30 日・英→日。縦線は当て推量で当たる割合</p>
+        <Meters
+          rows={ALL_STYLES.filter((st) => stats.byStyle[st].reviews > 0 || st === 'ja4').map((st) => ({
+            label: STYLE_LABELS[st],
+            ratio: stats.byStyle[st].accuracy,
+            value: pct(stats.byStyle[st]),
+            sub: `${stats.byStyle[st].reviews} 回`,
+            chance: CHANCE[st],
+          }))}
+        />
+        <p className="muted small">自己判定は自分でつけた結果なので、他と単純には比べられない。</p>
       </section>
 
       <section>
@@ -196,11 +239,14 @@ export default function StatsScreen({ onStudyWeak }: { onStudyWeak: () => void }
             <ol className="weak-list">
               {weak.map((w) => (
                 <li key={w.sense.id}>
-                  <strong>{w.word.headword}</strong> {w.sense.meaning}
-                  <span className="muted small">
-                    {' '}
-                    — {MODE_LABELS[w.card.mode]}で {w.misses} 回まちがい
+                  <span className="weak-text">
+                    <strong>{w.word.headword}</strong> {w.sense.meaning}
+                    <span className="muted small"> — {MODE_LABELS[w.card.mode]}</span>
                   </span>
+                  <span className="weak-bar" aria-hidden>
+                    <b style={{ width: `${(w.misses / Math.max(1, weak[0].misses)) * 100}%` }} />
+                  </span>
+                  <span className="weak-num">{w.misses} 回</span>
                 </li>
               ))}
             </ol>
