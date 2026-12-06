@@ -31,6 +31,10 @@ export interface CardInfo {
   level?: number;
 }
 
+/** やさしい語（A1 = 0, A2 = 1）とみなすレベルの上限と、新しい語義の枠に占める割合の上限 */
+export const EASY_MAX_LEVEL = 1;
+export const EASY_SHARE = 0.25;
+
 const MODE_ORDER: Record<CardMode, number> = { en2ja: 0, ja2en: 1, cloze: 2, listen: 3 };
 
 export interface QueueInput {
@@ -108,15 +112,27 @@ export function buildQueue(input: QueueInput): Card[] {
   const wordsTaken = new Set(introduced);
   for (const c of verify) wordsTaken.add(c.wordId);
 
-  // 新しい語義: 1 単語 1 日 1 語義まで
+  // 新しい語義: 1 単語 1 日 1 語義まで。
+  // やさしい語（A1・A2）の難しい語義は、1 回の枠の EASY_SHARE までにする。
+  // レベル順に上から詰めるだけだと、最初の何日も very・run・work… のような基本語の多義ばかりになるため。
+  // 残りはその上のレベル（と自分で追加した語）から取り、足りなければやさしい語で埋める
+  const candidates = fresh.filter((c) => c.mode === 'en2ja' && c.triage !== 'known' && (!input.inStage || input.inStage(c)));
+  const isEasy = (c: Card) => {
+    const l = info(c).level;
+    return l !== undefined && l <= EASY_MAX_LEVEL;
+  };
+  const easyCap = Math.ceil(input.newRemaining * EASY_SHARE);
   const newSenses: Card[] = [];
-  for (const c of fresh) {
-    if (c.mode !== 'en2ja' || c.triage === 'known') continue;
-    if (input.inStage && !input.inStage(c)) continue;
-    if (newSenses.length >= input.newRemaining) break;
-    if (wordsTaken.has(c.wordId)) continue;
-    wordsTaken.add(c.wordId);
-    newSenses.push(c);
+  let easy = 0;
+  for (const capped of [true, false]) {
+    for (const c of candidates) {
+      if (newSenses.length >= input.newRemaining) break;
+      if (wordsTaken.has(c.wordId)) continue;
+      if (capped && isEasy(c) && easy >= easyCap) continue;
+      if (isEasy(c)) easy++;
+      wordsTaken.add(c.wordId);
+      newSenses.push(c);
+    }
   }
   // 新しい出題形式（別枠）
   const unlocked = fresh.filter((c) => c.mode !== 'en2ja').slice(0, Math.max(0, input.unlockRemaining));

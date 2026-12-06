@@ -196,3 +196,26 @@ describe('spreadByWord window', () => {
     expect(pos[2] - pos[1]).toBeGreaterThan(3);
   });
 });
+
+describe('新しい語義の枠: やさしい語（A1・A2）の割合', () => {
+  // e0〜e9 = A1（やさしい語の多義）、m0〜m19 = B1
+  const lv = (c: Card) => ({ rank: Number(c.wordId.slice(1)), senseOrder: 0, prevSenseId: null, level: c.wordId[0] === 'e' ? 0 : 2 });
+  const easy = Array.from({ length: 10 }, (_, i) => card(`e${i}`, '0', 'en2ja'));
+  const main = Array.from({ length: 20 }, (_, i) => card(`m${i}`, '0', 'en2ja'));
+  const run = (cards: Card[], newRemaining: number) =>
+    buildQueue({ cards, info: lv, now: NOW, firstCorrect: new Map(), newRemaining, unlockRemaining: 0 });
+
+  it('やさしい語は枠の 4 分の 1 まで。残りは上のレベルから取る', () => {
+    const out = run([...easy, ...main], 20);
+    expect(out).toHaveLength(20);
+    expect(out.filter((c) => c.wordId[0] === 'e')).toHaveLength(5);
+  });
+  it('上のレベルが足りなければ、やさしい語で埋める', () => {
+    const out = run([...easy, ...main.slice(0, 3)], 10);
+    expect(out).toHaveLength(10);
+    expect(out.filter((c) => c.wordId[0] === 'm')).toHaveLength(3);
+  });
+  it('やさしい語しか無ければ、そのまま枠いっぱい出す', () => {
+    expect(run(easy, 8)).toHaveLength(8);
+  });
+});
