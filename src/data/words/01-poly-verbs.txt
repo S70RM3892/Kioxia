@@ -1,0 +1,234 @@
+# 多義語（基本動詞）: 2 番目以降の意味が読解・和訳でつまずきやすいもの
+# 書式: @ 見出し | 品詞 | 頻度順位 | タグ   /   - 品詞 | 意味 | 語法 | 例文 | 訳
+
+@ afford | verb | 1400 | 多義語
+- | （can afford で）～する余裕がある | can afford A / can afford to do | Few students can {{afford}} to buy a new computer every year. | 毎年新しいコンピューターを買う余裕のある学生はほとんどいない。
+- | 〈機会・喜びなど〉を与える、もたらす | afford A B / afford B to A | The hill {{affords}} a fine view of the whole city. | その丘からは街全体がよく見渡せる。
+
+@ develop | verb | 700 | 多義語
+- | ～を発達させる、開発する | | The company spent years {{developing}} the new engine. | その会社は新しいエンジンの開発に何年も費やした。
+- | 〈病気〉にかかる、〈習慣・関心など〉を身につける | | He {{developed}} a serious illness after the trip. | 彼は旅行の後で重い病気にかかった。
+- | 〈写真〉を現像する | | In those days it took a week to have your film {{developed}}. | 当時はフィルムを現像してもらうのに 1 週間かかった。
+
+@ retain | verb | 3300 | 多義語
+- | ～を保持する、持ち続ける | | The village has {{retained}} its traditional way of life. | その村は伝統的な暮らし方を保ち続けている。
+- | ～を記憶にとどめる | | Students {{retain}} more when they explain the lesson to a friend. | 生徒は授業の内容を友人に説明すると、より多くを覚えていられる。
+
+@ command | noun | 2100 | 多義語
+- | 命令、指令 | | The soldiers waited for the {{command}} to move forward. | 兵士たちは前進の命令を待った。
+- | （言語などを）自在に使いこなす力 | have a good command of A | She has an excellent {{command}} of both French and German. | 彼女はフランス語とドイツ語の両方を見事に使いこなす。
+- verb | 〈景色〉を見渡す、〈尊敬など〉を集める | | The castle {{commands}} a view of the entire valley. | その城からは谷全体が見渡せる。
+
+@ fail | verb | 900 | 多義語
+- | 失敗する、〈試験〉に落ちる | | He {{failed}} the driving test twice before he passed. | 彼は合格するまでに運転免許試験に 2 回落ちた。
+- | （fail to do で）～しない、～できない | fail to do / never fail to do（必ず～する） | The letter {{failed}} to arrive in time for the meeting. | その手紙は会議に間に合うように届かなかった。
+
+@ miss | verb | 800 | 多義語
+- | ～を逃す、～に乗り遅れる | | If we don't leave now, we'll {{miss}} the last train. | 今出発しないと終電に乗り遅れるだろう。
+- | ～がいなくて寂しく思う | | I {{miss}} my grandmother, who moved back to Okinawa. | 沖縄に戻ってしまった祖母がいなくて寂しい。
+
+@ run | verb | 300 | 多義語
+- | 走る | | The boy {{ran}} all the way to the station. | その少年は駅までずっと走った。
+- | ～を経営する、運営する | | Her family has {{run}} a small hotel for three generations. | 彼女の家族は 3 代にわたって小さなホテルを経営している。
+- | （run for で）～に立候補する | run for A | He plans to {{run}} for mayor next year. | 彼は来年市長に立候補するつもりだ。
+
+@ stand | verb | 500 | 多義語
+- | 立つ、立っている | | An old pine tree {{stands}} in front of the temple. | 寺の前に古い松の木が立っている。
+- | （否定文・疑問文で）～を我慢する | can't stand A / doing | I can't {{stand}} people who talk loudly on the train. | 電車の中で大声で話す人には我慢できない。
+
+@ leave | verb | 400 | 多義語
+- | ～を去る、出発する | | We {{left}} Kyoto early in the morning. | 私たちは朝早く京都を出発した。
+- | ～を（ある状態の）ままにしておく | leave A + 形容詞 / doing | Someone {{left}} the window open all night. | 誰かが一晩中窓を開けたままにしていた。
+- noun | 休暇 | on leave | My father is on {{leave}} from work for two weeks. | 父は 2 週間、仕事の休暇をとっている。
+
+@ cover | verb | 900 | 多義語
+- | ～を覆う | | Snow {{covered}} the mountains until late April. | 4 月下旬まで山々は雪に覆われていた。
+- | 〈費用〉をまかなう | | The scholarship {{covers}} tuition but not living costs. | その奨学金で授業料はまかなえるが、生活費はまかなえない。
+- | 〈範囲・話題〉を扱う、報道する | | This chapter {{covers}} the history of the Meiji era. | この章は明治時代の歴史を扱っている。
+
+@ raise | verb | 800 | 多義語
+- | ～を上げる | | {{Raise}} your hand if you have a question. | 質問があれば手を挙げてください。
+- | 〈子ども〉を育てる | | She was {{raised}} by her grandparents in a small town. | 彼女は小さな町で祖父母に育てられた。
+- | 〈問題・疑問〉を提起する | | The report {{raises}} serious questions about safety. | その報告書は安全性について重大な疑問を投げかけている。
+
+@ charge | verb | 1300 | 多義語
+- | 〈料金〉を請求する | charge A for B | The museum doesn't {{charge}} children for admission. | その博物館は子どもからは入館料を取らない。
+- | ～を告発する、非難する | charge A with B | The man was {{charged}} with stealing a car. | その男は自動車窃盗の罪で起訴された。
+- noun | 責任、管理 | in charge of A | Ms. Ito is in {{charge}} of the science club. | 伊藤先生が科学部の担当だ。
+
+@ last | adjective | 400 | 多義語
+- | 最後の、この前の | | The {{last}} train leaves at midnight. | 終電は午前 0 時に出る。
+- verb | 続く、長持ちする | | The meeting {{lasted}} for three hours. | 会議は 3 時間続いた。
+- | （the last ... to do で）最も～しそうにない | the last A to do | He is the {{last}} person to tell a lie. | 彼は決してうそをつくような人ではない。
+
+@ mean | verb | 400 | 多義語
+- | ～を意味する | | A red light {{means}} that you must stop. | 赤信号は止まらなければならないことを意味する。
+- | （mean to do で）～するつもりである | mean to do | I didn't {{mean}} to hurt your feelings. | 君の気持ちを傷つけるつもりはなかった。
+- adjective | 意地の悪い | be mean to A | It was {{mean}} of him to laugh at her mistake. | 彼女の間違いを笑うなんて彼は意地が悪かった。
+
+@ spare | verb | 3000 | 多義語
+- | 〈時間・お金など〉を割く | spare A B / spare A for B | Could you {{spare}} me a few minutes? | 少しお時間をいただけますか。
+- adjective | 予備の、余分な | | Always carry a {{spare}} key when you go hiking. | ハイキングに行くときはいつも予備の鍵を持っていきなさい。
+- | 〈人〉に～（苦労など）をかけずに済ませる | spare A B | Thank you for {{sparing}} me the trouble of going there myself. | 自分でそこへ行く手間を省いてくれてありがとう。
+
+@ conduct | verb | 2300 | 多義語
+- | 〈調査・実験など〉を行う | | The team {{conducted}} a survey of 500 high school students. | そのチームは高校生 500 人を対象に調査を行った。
+- | 〈熱・電気〉を伝える | | Copper {{conducts}} electricity very well. | 銅は電気をとてもよく通す。
+- noun | 行い、振る舞い | | The player was punished for his {{conduct}} during the match. | その選手は試合中の振る舞いのために処分を受けた。
+
+@ deliver | verb | 1600 | 多義語
+- | ～を配達する、届ける | | The package was {{delivered}} to the wrong address. | その小包は間違った住所に配達された。
+- | 〈演説・講義〉をする | | The Nobel winner {{delivered}} a lecture to the students. | そのノーベル賞受賞者は学生たちに講演を行った。
+- | 〈約束・成果〉を果たす、もたらす | deliver on a promise | The new government failed to {{deliver}} on its promises. | 新政府は公約を果たせなかった。
+
+@ hold | verb | 500 | 多義語
+- | ～を手に持つ、抱える | | She {{held}} the baby carefully in her arms. | 彼女は赤ちゃんをそっと腕に抱いた。
+- | 〈会・行事〉を開く、催す | | The festival is {{held}} every July. | その祭りは毎年 7 月に開かれる。
+- | ～と考える、主張する | hold that ... | Some scientists {{hold}} that the universe will expand forever. | 宇宙は永遠に膨張し続けると考える科学者もいる。
+
+@ treat | verb | 1100 | 多義語
+- | ～を扱う、待遇する | treat A as B | Please don't {{treat}} me like a child. | 私を子ども扱いしないでください。
+- | ～を治療する | | The doctor {{treated}} her for a broken arm. | 医者は彼女の腕の骨折を治療した。
+- | ～にごちそうする、おごる | treat A to B | My uncle {{treated}} us to dinner at a sushi restaurant. | おじが寿司屋で夕食をごちそうしてくれた。
+
+@ reflect | verb | 2000 | 多義語
+- | 〈光・音〉を反射する、〈姿〉を映す | | The calm lake {{reflected}} the snowy mountains. | 静かな湖面が雪山を映していた。
+- | ～を反映する、表す | | Language {{reflects}} the culture of the people who speak it. | 言語はそれを話す人々の文化を反映する。
+- | （reflect on で）～をよく考える、熟考する | reflect on A | Take some time to {{reflect}} on what went wrong. | 何がうまくいかなかったのか、少し時間をとってよく考えなさい。
+
+@ claim | verb | 1200 | 多義語
+- | ～だと主張する | claim that ... / claim to do | He {{claims}} to have seen a ghost in the old school. | 彼は古い校舎で幽霊を見たと言い張っている。
+- | 〈命〉を奪う | | The earthquake {{claimed}} more than a thousand lives. | その地震で千人を超える命が奪われた。
+- | 〈権利として〉～を要求する、受け取る | | You can {{claim}} your baggage at the counter on the first floor. | 手荷物は 1 階のカウンターで受け取れます。
+
+@ apply | verb | 1200 | 多義語
+- | （apply for で）～に申し込む、応募する | apply for A | She {{applied}} for a job at a publishing company. | 彼女は出版社の仕事に応募した。
+- | （apply to で）～に当てはまる | apply to A | The same rule {{applies}} to teachers as well as students. | 同じ規則が生徒だけでなく教師にも当てはまる。
+- | 〈規則・技術など〉を適用する、応用する | apply A to B | Engineers {{applied}} the new technology to farming. | 技術者たちはその新技術を農業に応用した。
+
+@ concern | verb | 1300 | 多義語
+- noun | 心配、懸念 | | There is growing {{concern}} about the safety of the bridge. | その橋の安全性について懸念が高まっている。
+- | ～に関係する、関わる | be concerned with A / as far as A is concerned | This problem {{concerns}} everyone who uses the internet. | この問題はインターネットを使うすべての人に関わる。
+- | ～を心配させる | be concerned about A | Her silence {{concerned}} her parents. | 彼女が黙り込んでいることが両親を心配させた。
+
+@ lie | verb | 1000 | 多義語
+- | 横たわる、横になる | | The cat was {{lying}} in the sun by the window. | 猫は窓辺で日なたに寝そべっていた。
+- | うそをつく | lie to A | He {{lied}} to his parents about where he had been. | 彼はどこにいたのかについて両親にうそをついた。
+- | （lie in で）〈問題・原因などが〉～にある | lie in A | The difficulty {{lies}} in finding enough volunteers. | 難しさは十分なボランティアを見つけることにある。
+
+@ note | verb | 1100 | 多義語
+- noun | メモ、覚え書き | take notes | She took {{notes}} during the lecture. | 彼女は講義中にメモを取った。
+- | ～に注目する、～に気づく | note that ... | Please {{note}} that the library closes early today. | 本日は図書館が早く閉まることにご注意ください。
+- noun | 紙幣 | | He paid with a ten-thousand-yen {{note}}. | 彼は 1 万円札で支払った。
+
+@ engage | verb | 2600 | 多義語
+- | （be engaged in で）～に従事する、携わる | be engaged in A / engage in A | Many people in the town are {{engaged}} in fishing. | その町の多くの人が漁業に従事している。
+- | 〈注意・関心〉を引きつける | | The teacher used puzzles to {{engage}} the students' interest. | その先生はパズルを使って生徒の関心を引きつけた。
+- | （be engaged to で）～と婚約している | be engaged to A | My sister is {{engaged}} to a doctor. | 姉は医者と婚約している。
+
+@ measure | verb | 1500 | 多義語
+- | ～を測る、計る | | The nurse {{measured}} my height and weight. | 看護師が私の身長と体重を測った。
+- noun | 対策、手段 | take measures to do | The city took {{measures}} to reduce traffic accidents. | 市は交通事故を減らすための対策を講じた。
+
+@ count | verb | 1300 | 多義語
+- | ～を数える | | The child {{counted}} the coins on the table. | その子はテーブルの上の硬貨を数えた。
+- | 重要である、価値がある | | What {{counts}} is not how fast you finish but how well. | 大切なのはどれだけ早く終えるかではなく、どれだけうまくやるかだ。
+- | （count on で）～を頼りにする | count on A | You can {{count}} on me to keep the secret. | 秘密は守るから、私を頼りにしていいよ。
+
+@ work | verb | 300 | 多義語
+- | 働く | | My mother {{works}} at a hospital. | 母は病院で働いている。
+- | うまくいく、効果がある | | The medicine didn't {{work}}, so I went back to the doctor. | 薬が効かなかったので、私はまた医者に行った。
+- noun | 作品 | | This museum has several {{works}} by Hokusai. | この美術館には北斎の作品がいくつかある。
+
+@ attend | verb | 1700 | 多義語
+- | ～に出席する、〈学校〉に通う | | About two hundred people {{attended}} the meeting. | 約 200 人がその会合に出席した。
+- | （attend to で）～に注意を払う、～に対処する | attend to A | I have some urgent business to {{attend}} to this afternoon. | 今日の午後は片付けなければならない急ぎの用がある。
+
+@ pass | verb | 600 | 多義語
+- | 通り過ぎる、〈時が〉過ぎる | | Three years have {{passed}} since we moved here. | ここに引っ越してから 3 年が過ぎた。
+- | 〈試験〉に合格する | | She {{passed}} the entrance exam on her first try. | 彼女は 1 回目の受験で入学試験に合格した。
+- | 〈法案〉を可決する | | The new law was {{passed}} by a large majority. | その新しい法律は大差で可決された。
+
+@ settle | verb | 1800 | 多義語
+- | 定住する、住みつく | settle in A | His grandparents {{settled}} in Brazil in the 1930s. | 彼の祖父母は 1930 年代にブラジルに移り住んだ。
+- | 〈問題・争い〉を解決する、決着をつける | | The two companies {{settled}} the dispute out of court. | 2 社は法廷外でその争いを解決した。
+
+@ meet | verb | 400 | 多義語
+- | ～に会う、出会う | | I first {{met}} her at a summer camp. | 私は彼女にサマーキャンプで初めて会った。
+- | 〈要求・基準など〉を満たす | | The factory could not {{meet}} the growing demand. | その工場は増え続ける需要に応えられなかった。
+
+@ follow | verb | 500 | 多義語
+- | ～の後について行く、～に続く | | The dog {{followed}} me all the way home. | その犬は家までずっと私の後をついてきた。
+- | 〈規則・助言など〉に従う | | If you had {{followed}} my advice, you wouldn't be in trouble now. | 私の忠告に従っていたら、今ごろ困っていないだろうに。
+- | 〈話・議論〉を理解する、ついていく | | Sorry, I don't quite {{follow}} your argument. | すみません、あなたの議論がよく分からないのですが。
+
+@ save | verb | 700 | 多義語
+- | ～を救う | | The firefighters {{saved}} three people from the burning house. | 消防士たちは燃えている家から 3 人を救出した。
+- | ～を蓄える、貯金する | save up for A | He is {{saving}} money to buy a guitar. | 彼はギターを買うためにお金を貯めている。
+- | 〈手間・時間など〉を省く | save A B | Online shopping {{saves}} us a lot of time. | ネットで買い物をすると多くの時間が省ける。
+
+@ serve | verb | 900 | 多義語
+- | 〈食事など〉を出す | | Breakfast is {{served}} from seven to nine. | 朝食は 7 時から 9 時まで提供される。
+- | （serve as で）～として役立つ、～の役目を果たす | serve as A | The old school now {{serves}} as a community center. | その古い学校は今では公民館の役目を果たしている。
+- | ～に仕える、～のために働く | | He {{served}} the town as mayor for twelve years. | 彼は 12 年間市長として町のために働いた。
+
+@ succeed | verb | 1500 | 多義語
+- | 成功する | succeed in A / doing | She {{succeeded}} in climbing the mountain alone. | 彼女はその山の単独登頂に成功した。
+- | ～の後を継ぐ | succeed A / succeed to A | When the king died, his eldest son {{succeeded}} him. | 王が亡くなると、長男が王位を継いだ。
+
+@ lose | verb | 500 | 多義語
+- | ～を失う、なくす | | I {{lost}} my umbrella on the bus. | バスの中で傘をなくした。
+- | 〈試合など〉に負ける | | Our team {{lost}} the final by one point. | 私たちのチームは 1 点差で決勝に負けた。
+- | 〈時計が〉遅れる | | My old watch {{loses}} two minutes a day. | 私の古い腕時計は 1 日に 2 分遅れる。
+
+@ become | verb | 300 | 多義語
+- | ～になる | | She {{became}} a nurse after graduating. | 彼女は卒業後に看護師になった。
+- | 〈服・振る舞いなどが〉～に似合う、ふさわしい | | Such rude language does not {{become}} a teacher. | そんな乱暴な言葉づかいは教師にふさわしくない。
+
+@ help | verb | 300 | 多義語
+- | ～を手伝う、助ける | help A (to) do | Could you {{help}} me carry these boxes? | この箱を運ぶのを手伝ってくれませんか。
+- | （cannot help doing で）～せずにはいられない | cannot help doing / cannot help but do | I couldn't {{help}} laughing when I saw his face. | 彼の顔を見て笑わずにはいられなかった。
+
+@ manage | verb | 1000 | 多義語
+- | ～を管理する、経営する | | She {{manages}} a team of twenty engineers. | 彼女は 20 人の技術者のチームを管理している。
+- | （manage to do で）どうにか～する | manage to do | We {{managed}} to catch the last bus. | 私たちはどうにか最終バスに間に合った。
+
+@ tend | verb | 1600 | 多義語
+- | （tend to do で）～する傾向がある、～しがちである | tend to do | People {{tend}} to remember bad news longer than good news. | 人はよい知らせより悪い知らせのほうを長く覚えている傾向がある。
+- | ～の世話をする、手入れをする | | The old man {{tends}} his garden every morning. | その老人は毎朝庭の手入れをしている。
+
+@ exercise | noun | 1500 | 多義語
+- | 運動 | | Regular {{exercise}} is good for both body and mind. | 定期的な運動は心身両方によい。
+- | 練習問題 | | Do the {{exercises}} at the end of the chapter for homework. | 宿題として章末の練習問題をやりなさい。
+- verb | 〈権利・権力〉を行使する | | Every citizen should {{exercise}} the right to vote. | すべての市民が選挙権を行使すべきだ。
+
+@ grant | verb | 2500 | 多義語
+- | 〈許可・権利など〉を与える | grant A B | The school {{granted}} him permission to leave early. | 学校は彼に早退の許可を与えた。
+- | ～を（事実だと）認める | grant that ... / granted that ... | I {{grant}} that the plan has some weak points. | その計画にいくつか弱点があることは認めます。
+- noun | 助成金、補助金 | | She received a {{grant}} to study marine plants. | 彼女は海洋植物を研究するための助成金を受けた。
+
+@ strike | verb | 1400 | 多義語
+- | ～を打つ、～にぶつかる | | The ship {{struck}} a rock in the fog. | 船は霧の中で岩にぶつかった。
+- | 〈考えが〉～の心に浮かぶ、～に印象を与える | It strikes A that ... / strike A as B | It {{struck}} me that I had never asked her name. | 彼女の名前を一度も聞いていなかったことにふと気づいた。
+- noun | ストライキ | go on strike | The bus drivers went on {{strike}} for higher pay. | バスの運転手たちは賃上げを求めてストライキをした。
+
+@ stick | verb | 1500 | 多義語
+- | くっつく、～を貼る | | The wet leaves {{stuck}} to my shoes. | ぬれた葉が靴にくっついた。
+- | （stick to で）〈計画・主張など〉を貫く、守り通す | stick to A | Once you make a plan, {{stick}} to it. | いったん計画を立てたら、それを貫きなさい。
+- noun | 棒、杖 | | The old man walked slowly with a {{stick}}. | 老人は杖をついてゆっくり歩いた。
+
+@ lead | verb | 600 | 多義語
+- | ～を導く、率いる | | She {{led}} the team to its first championship. | 彼女はチームを初優勝に導いた。
+- | （lead to で）～につながる、～を引き起こす | lead to A | Lack of sleep can {{lead}} to serious health problems. | 睡眠不足は深刻な健康問題につながりうる。
+- | 〈生活〉を送る | lead a ~ life | My grandfather {{leads}} a quiet life in the country. | 祖父は田舎で静かな生活を送っている。
+
+@ face | verb | 600 | 多義語
+- noun | 顔 | | She washed her {{face}} with cold water. | 彼女は冷たい水で顔を洗った。
+- | 〈困難など〉に直面する、立ち向かう | be faced with A | Many towns {{face}} a shortage of doctors. | 多くの町が医師不足に直面している。
+- | 〈建物などが〉～に面している | | Our hotel room {{faced}} the sea. | 私たちのホテルの部屋は海に面していた。
+
+@ head | verb | 700 | 多義語
+- noun | 頭 | | He hit his {{head}} on the low ceiling. | 彼は低い天井に頭をぶつけた。
+- | （head for で）～に向かう | head for A | After school we {{headed}} for the library. | 放課後、私たちは図書館に向かった。
+- noun | 長、責任者 | | She is the {{head}} of the science department. | 彼女は理科の主任だ。
+

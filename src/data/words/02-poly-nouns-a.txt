@@ -1,0 +1,175 @@
+# 多義語（名詞中心 その 1）
+
+@ matter | noun | 600 | 多義語
+- | 事柄、問題 | | Let's discuss the {{matter}} again tomorrow. | その件については明日また話し合いましょう。
+- | 物質 | | All {{matter}} is made up of tiny particles called atoms. | すべての物質は原子と呼ばれる小さな粒子でできている。
+- verb | 重要である、問題となる | It doesn't matter (to A) wh- ... | It doesn't {{matter}} to me whether we win or lose. | 勝っても負けても私にはどうでもいい。
+
+@ shape | noun | 1100 | 多義語
+- | 形、形状 | | The cloud had the {{shape}} of a rabbit. | その雲はウサギの形をしていた。
+- | （体などの）状態、調子 | in good shape / out of shape | I've been out of {{shape}} since I stopped running. | ランニングをやめてから体の調子が悪い。
+- verb | ～を形作る、～に（大きな）影響を与える | | Our early experiences {{shape}} the way we see the world. | 幼い頃の経験は、私たちの世界の見方を形作る。
+
+@ character | noun | 1300 | 多義語
+- | 性格、人柄 | | She has a cheerful and generous {{character}}. | 彼女は明るく寛大な性格だ。
+- | 登場人物 | | The main {{character}} of the novel is a young detective. | その小説の主人公は若い探偵だ。
+- | 文字 | | Chinese {{characters}} came to Japan more than 1,500 years ago. | 漢字は 1500 年以上前に日本に伝わった。
+
+@ present | adjective | 900 | 多義語
+- | 出席している、存在している | be present at A | Twenty members were {{present}} at the meeting. | 会合には 20 人の会員が出席していた。
+- | 現在の | | The {{present}} system was introduced ten years ago. | 現在の制度は 10 年前に導入された。
+- verb | ～を提示する、発表する、贈呈する | present A with B / present B to A | The students {{presented}} their research to the class. | 生徒たちはクラスで自分たちの研究を発表した。
+
+@ due | adjective | 1300 | 多義語
+- | （due to で）～が原因で、～のために | due to A | The game was cancelled {{due}} to heavy rain. | 大雨のため試合は中止された。
+- | 〈支払い・提出が〉期限で、～する予定で | be due / be due to do | The report is {{due}} next Friday. | レポートの提出期限は来週の金曜日だ。
+- | 当然の、しかるべき | with due respect | The plan was approved after {{due}} consideration. | その計画はしかるべき検討を経て承認された。
+
+@ otherwise | adverb | 1700 | 多義語
+- | さもなければ | | Take a taxi; {{otherwise}} you'll be late. | タクシーに乗りなさい。そうしないと遅れますよ。
+- | その他の点では | | The soup was a little salty, but {{otherwise}} the meal was excellent. | スープは少ししょっぱかったが、それ以外の点では食事は素晴らしかった。
+- | 違ったふうに、別のやり方で | think otherwise | Most people believed the rumor, but she thought {{otherwise}}. | ほとんどの人はそのうわさを信じたが、彼女は違う考えだった。
+
+@ order | noun | 500 | 多義語
+- | 順序、順番 | in alphabetical order | The names are listed in alphabetical {{order}}. | 名前はアルファベット順に並んでいる。
+- | 秩序、治安 | law and order | The police were sent to restore {{order}} in the city. | 市の秩序を回復するために警察が派遣された。
+- | 注文 | place an order | I placed an {{order}} for three books online. | ネットで本を 3 冊注文した。
+
+@ means | noun | 1200 | 多義語
+- | 手段、方法 | a means of A / by means of A | The bicycle is a cheap {{means}} of transport. | 自転車は安上がりな交通手段だ。
+- | 収入、資力 | live beyond one's means | They live within their {{means}} and never borrow money. | 彼らは収入の範囲内で暮らし、決してお金を借りない。
+
+@ interest | noun | 600 | 多義語
+- | 興味、関心 | take an interest in A | He has shown a strong {{interest}} in astronomy since childhood. | 彼は子どもの頃から天文学に強い関心を示してきた。
+- | 利子、利息 | | The bank pays very little {{interest}} on savings. | その銀行は預金にほとんど利子をつけない。
+- | 利益、利害 | in the interest(s) of A | The decision was made in the {{interests}} of public safety. | その決定は公共の安全のためになされた。
+
+@ capital | noun | 1800 | 多義語
+- | 首都 | | Canberra is the {{capital}} of Australia. | キャンベラはオーストラリアの首都だ。
+- | 資本、資金 | | They need more {{capital}} to open a second shop. | 2 号店を開くにはもっと資金が必要だ。
+- | 大文字 | | Write your name in {{capital}} letters. | 名前を大文字で書いてください。
+
+@ company | noun | 600 | 多義語
+- | 会社 | | My father works for a small {{company}} in Osaka. | 父は大阪の小さな会社で働いている。
+- | 一緒にいること、同席 | enjoy A's company / keep A company | I always enjoy her {{company}}; she makes me laugh. | 彼女と一緒にいるのはいつも楽しい。笑わせてくれるから。
+- | 来客、仲間 | | We are expecting {{company}} this evening. | 今晩はお客さんが来ることになっている。
+
+@ party | noun | 900 | 多義語
+- | パーティー、会 | | We had a birthday {{party}} for my brother. | 弟の誕生日パーティーを開いた。
+- | 政党 | | The {{party}} won a majority in the election. | その政党は選挙で過半数を獲得した。
+- | （契約・争いなどの）当事者、関係者 | | Both {{parties}} signed the contract yesterday. | 双方の当事者が昨日契約書に署名した。
+
+@ sentence | noun | 1700 | 多義語
+- | 文 | | Translate the following {{sentence}} into Japanese. | 次の文を日本語に訳しなさい。
+- | 判決、刑 | | The judge gave him a {{sentence}} of five years in prison. | 裁判官は彼に懲役 5 年の判決を言い渡した。
+
+@ fire | noun | 900 | 多義語
+- | 火、火事 | | A {{fire}} broke out in the kitchen last night. | 昨夜台所で火事が起きた。
+- verb | ～を解雇する | | He was {{fired}} for being late too often. | 彼は遅刻が多すぎて解雇された。
+
+@ book | noun | 300 | 多義語
+- | 本 | | I borrowed a {{book}} about birds from the library. | 図書館から鳥についての本を借りた。
+- verb | ～を予約する | | We {{booked}} a table for six at the restaurant. | そのレストランに 6 人分の席を予約した。
+
+@ right | noun | 500 | 多義語
+- | 権利 | the right to do | Every child has the {{right}} to receive an education. | すべての子どもには教育を受ける権利がある。
+- adjective | 正しい、適切な | | I'm not sure this is the {{right}} way to the station. | これが駅への正しい道かどうか自信がない。
+- | 右、右側 | | The museum is on your {{right}} after the bridge. | 博物館は橋を渡ったあと右手にある。
+
+@ still | adverb | 400 | 多義語
+- | まだ、今でも | | She is {{still}} living in the house where she was born. | 彼女は今でも生まれた家に住んでいる。
+- adjective | 静止した、静かな | stand still / keep still | Please keep {{still}} while I take the photo. | 写真を撮る間、じっとしていてください。
+- | （比較級を強めて）さらに、なお一層 | still + 比較級 | The second test was {{still}} harder than the first. | 2 回目のテストは 1 回目よりさらに難しかった。
+
+@ even | adverb | 400 | 多義語
+- | ～でさえ | | {{Even}} a child can understand this rule. | 子どもでさえこの規則は理解できる。
+- adjective | 平らな、均等な | | Spread the paint in an {{even}} layer. | 塗料をむらなく塗り広げなさい。
+- adjective | 偶数の | | Two, four and six are {{even}} numbers. | 2、4、6 は偶数だ。
+
+@ state | noun | 600 | 多義語
+- | 状態、様子 | | The house was in a terrible {{state}} after the storm. | 嵐の後、その家はひどい状態だった。
+- | 国家、州 | | Texas is the second largest {{state}} in the US. | テキサスはアメリカで 2 番目に大きい州だ。
+- verb | ～を（はっきり）述べる | | The report clearly {{states}} that the river is polluted. | その報告書は川が汚染されているとはっきり述べている。
+
+@ challenge | noun | 1200 | 多義語
+- | 難題、やりがいのある課題 | | Learning to swim at sixty was a real {{challenge}} for him. | 60 歳で泳ぎを覚えることは彼にとって本当に難しい課題だった。
+- verb | 〈考え・権威など〉に異議を唱える、疑問を投げかける | | Her research {{challenged}} the accepted theory. | 彼女の研究は定説に異議を唱えるものだった。
+
+@ close | adjective | 600 | 多義語
+- | 〈距離・時間が〉近い、〈関係が〉親密な | be close to A | The school is {{close}} to the station. | 学校は駅の近くにある。
+- | 綿密な、注意深い | pay close attention to A | Pay {{close}} attention to the details of the graph. | グラフの細部に細心の注意を払いなさい。
+- verb | ～を閉じる、閉める | | Please {{close}} the door behind you. | 入ったらドアを閉めてください。
+
+@ degree | noun | 1100 | 多義語
+- | 程度、度合い | to some degree | I agree with you to some {{degree}}. | ある程度はあなたに賛成です。
+- | 学位 | | She has a {{degree}} in economics from Kyoto University. | 彼女は京都大学で経済学の学位を取った。
+- | （温度・角度の）度 | | Water boils at 100 {{degrees}} Celsius. | 水はセ氏 100 度で沸騰する。
+
+@ firm | noun | 1600 | 多義語
+- | 会社、事務所 | | He works for a law {{firm}} in Tokyo. | 彼は東京の法律事務所で働いている。
+- adjective | 堅い、しっかりした、断固とした | | The government took a {{firm}} stand against the plan. | 政府はその計画に断固とした態度をとった。
+
+@ long | adjective | 300 | 多義語
+- | 長い | | It was a {{long}} journey across the desert. | それは砂漠を横断する長い旅だった。
+- verb | （long for / long to do で）～を切望する、しきりに～したがる | long for A / long to do | After the war, people {{longed}} for peace. | 戦後、人々は平和を切望した。
+
+@ novel | noun | 1800 | 多義語
+- | 小説 | | She is writing her first {{novel}}. | 彼女は初めての小説を書いている。
+- adjective | 斬新な、目新しい | | The scientist proposed a {{novel}} way of cleaning seawater. | その科学者は海水を浄化する斬新な方法を提案した。
+
+@ odd | adjective | 2400 | 多義語
+- | 奇妙な、変わった | | It's {{odd}} that nobody answered the phone. | 誰も電話に出なかったのは妙だ。
+- | 奇数の | | Rooms with {{odd}} numbers are on the left. | 奇数番号の部屋は左側にある。
+
+@ plain | adjective | 2300 | 多義語
+- | 明白な、分かりやすい | make it plain that ... | The instructions were written in {{plain}} English. | 説明書は分かりやすい英語で書かれていた。
+- | 質素な、飾り気のない | | She wore a {{plain}} white dress. | 彼女は飾り気のない白いドレスを着ていた。
+- noun | 平原、平野 | | Herds of animals moved across the wide {{plain}}. | 動物の群れが広い平原を移動していった。
+
+@ grave | noun | 3200 | 多義語
+- | 墓 | | We visit my grandfather's {{grave}} every August. | 私たちは毎年 8 月に祖父の墓参りをする。
+- adjective | 重大な、深刻な | | The country is facing a {{grave}} economic crisis. | その国は重大な経済危機に直面している。
+
+@ bound | adjective | 2500 | 多義語
+- | （be bound to do で）きっと～する、～する運命にある | be bound to do | If you keep practicing, you are {{bound}} to improve. | 練習を続ければ、きっと上達する。
+- | （be bound for で）～行きの | be bound for A | This train is {{bound}} for Nara. | この電車は奈良行きだ。
+- | （規則・契約などに）縛られた、拘束された | be bound by A | We are {{bound}} by the contract to finish by March. | 私たちは契約によって 3 月までに終える義務がある。
+
+@ tip | noun | 2400 | 多義語
+- | 先端、先 | | He touched the water with the {{tip}} of his finger. | 彼は指先で水に触れた。
+- | 助言、ヒント | | The teacher gave us some useful {{tips}} for the exam. | 先生は試験に役立つ助言をいくつかくれた。
+- | チップ、心付け | | In some countries it is rude not to leave a {{tip}}. | チップを置かないと失礼になる国もある。
+
+@ vessel | noun | 4500 | 多義語
+- | 船 | | Several fishing {{vessels}} were damaged in the storm. | 嵐で漁船が何隻か損傷した。
+- | 血管、管 | blood vessel | Smoking can damage the blood {{vessels}}. | 喫煙は血管を傷つけることがある。
+
+@ article | noun | 1400 | 多義語
+- | 記事 | | I read an interesting {{article}} about sleep in the newspaper. | 新聞で睡眠についての興味深い記事を読んだ。
+- | 品物、物品 | an article of clothing | The police found several stolen {{articles}} in the car. | 警察は車の中から盗品をいくつか見つけた。
+- | （法律・契約の）条、条項 | | {{Article}} 9 of the Constitution is often debated. | 憲法第 9 条はしばしば議論される。
+
+@ minute | noun | 500 | 多義語
+- | 分、ちょっとの間 | | The bus will come in five {{minutes}}. | バスは 5 分後に来る。
+- adjective | ごく小さい、詳細な | | The scientist examined the {{minute}} differences between the two cells. | その科学者は 2 つの細胞のごく小さな違いを調べた。
+
+@ patient | noun | 1300 | 多義語
+- | 患者 | | The doctor sees about thirty {{patients}} a day. | その医師は 1 日に約 30 人の患者を診る。
+- adjective | 忍耐強い、辛抱強い | be patient with A | Be {{patient}} with beginners; everyone makes mistakes at first. | 初心者には辛抱強く接しなさい。誰でも最初は間違えるものだ。
+
+@ scale | noun | 1800 | 多義語
+- | 規模 | on a large scale | The disaster was on a {{scale}} nobody had expected. | その災害は誰も予想しなかった規模のものだった。
+- | 目盛り、尺度、縮尺 | | The map has a {{scale}} of 1 to 25,000. | その地図の縮尺は 2 万 5000 分の 1 だ。
+
+@ trial | noun | 2000 | 多義語
+- | 裁判 | | The {{trial}} lasted for three months. | その裁判は 3 か月続いた。
+- | 試み、試験 | trial and error | We found the best method by {{trial}} and error. | 私たちは試行錯誤によって最善の方法を見つけた。
+
+@ fair | adjective | 1500 | 多義語
+- | 公平な、公正な | | It isn't {{fair}} that only some students have to clean the room. | 一部の生徒だけが部屋を掃除しなければならないのは公平ではない。
+- | 〈量・程度が〉かなりの | a fair amount of A | It takes a {{fair}} amount of time to get used to city life. | 都会の生活に慣れるにはかなりの時間がかかる。
+- noun | 見本市、博覧会 | | Many companies showed their new products at the trade {{fair}}. | 多くの企業が見本市で新製品を披露した。
+
+@ ground | noun | 700 | 多義語
+- | 地面、土地 | | The {{ground}} was covered with fallen leaves. | 地面は落ち葉で覆われていた。
+- | 根拠、理由 | on the grounds that ... | He refused to answer on the {{grounds}} that the question was unfair. | 彼はその質問が不公平だという理由で答えるのを拒んだ。
