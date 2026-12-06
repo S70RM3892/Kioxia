@@ -52,6 +52,8 @@ export default function SettingsScreen({
   return (
     <div className="screen settings">
       <h2>設定</h2>
+      <section className="group">
+      <h3>学習量</h3>
 
       <label className="field">
         <span>
@@ -111,6 +113,8 @@ export default function SettingsScreen({
         </span>
       </label>
 
+      </section>
+      <section className="group">
       <h3>回答方式</h3>
       <p className="muted small">
         英→日の問題の出し方。いくつでも選べます。複数選ぶと、そのカードで使えるものを順番に出します（使えるものが無ければ日本語の4択）。
@@ -176,6 +180,8 @@ export default function SettingsScreen({
         </span>
       </label>
 
+      </section>
+      <section className="group">
       <h3>音声</h3>
       {speechSupported() ? (
         <>
@@ -209,6 +215,8 @@ export default function SettingsScreen({
         <p className="muted small">この端末・ブラウザでは読み上げが使えません（リスニング問題は出ません）。</p>
       )}
 
+      </section>
+      <section className="group">
       <h3>操作</h3>
       <label className="field">
         <span>正解したら自動で次へ</span>
@@ -226,6 +234,8 @@ export default function SettingsScreen({
         <span className="muted small">画面に触れると止まり、「難しかった」「簡単」を選べます</span>
       </label>
 
+      </section>
+      <section className="group">
       <h3>夜</h3>
       <label className="field">
         <span>夜の区切り</span>
@@ -258,11 +268,15 @@ export default function SettingsScreen({
         はじめにの案内をもう一度見る
       </button>
 
+      </section>
+      <section className="group">
       <h3>同期</h3>
       <Suspense fallback={<p className="muted small">読み込み中…</p>}>
         <SyncPanel />
       </Suspense>
 
+      </section>
+      <section className="group">
       <h3>データ</h3>
       <div className="row gap">
         <button className="btn" onClick={doExport}>
@@ -276,6 +290,8 @@ export default function SettingsScreen({
       <p className="muted small">読み込みは更新日時の新しい方を残してマージします（上書き消去はしません）。</p>
       {msg && <p className="ok">{msg}</p>}
 
+      </section>
+      <section className="group">
       <h3>クレジット</h3>
       <dl className="credits">
         <dt>組み込み単語データ</dt>
@@ -298,6 +314,7 @@ export default function SettingsScreen({
         <dt>ソフトウェア</dt>
         <dd>React（MIT）、Dexie.js（Apache-2.0）、ts-fsrs（MIT）、Vite・vite-plugin-pwa（MIT）、Workbox（MIT）</dd>
       </dl>
+      </section>
     </div>
   );
 }

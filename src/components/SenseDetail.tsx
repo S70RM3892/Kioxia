@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import type { Sense, Word } from '../db/types';
 import { POS_LABELS } from '../db/types';
 import { ExampleText } from './ExampleText';
@@ -28,8 +29,13 @@ export function SenseDetail({
   askedExample?: string;
   rate?: number;
 }) {
+  // いま答えた語義が画面外にあれば見える位置へ
+  const ref = useRef<HTMLElement>(null);
+  useEffect(() => {
+    ref.current?.querySelector('.sense.current')?.scrollIntoView?.({ block: 'nearest' });
+  }, [currentId]);
   return (
-    <section className="detail" aria-label="語義の詳細">
+    <section className="detail" aria-label="語義の詳細" ref={ref}>
       <div className="detail-head">
         <span className="detail-word">{word.headword}</span>
         <SpeakButton text={word.headword} rate={rate} label={`${word.headword} を読み上げ`} />

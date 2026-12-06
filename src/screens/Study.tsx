@@ -289,10 +289,14 @@ export default function Study({
         </span>
         {question.style !== 'ja4' && <span className="style-chip">{STYLE_LABELS[question.style]}</span>}
         {question.forced && <span className="chip">確認</span>}
-        {word.level && <span className="level-chip">{word.level}</span>}
+        {/* やさしい語の難しい語義では、語のレベル（A1 など）を出すと誤解を招くので「多義」とする */}
+        {word.level && <span className="level-chip">{word.level === 'A1' || word.level === 'A2' ? '多義' : word.level}</span>}
         {PLAN_TITLES[plan.kind] && <span className="chip">{PLAN_TITLES[plan.kind]}</span>}
         <span className="muted small">残り {remaining}</span>
       </header>
+      <div className="progress" aria-hidden="true">
+        <div className="progress-bar" style={{ transform: `scaleX(${session.answered / Math.max(1, session.answered + remaining)})` }} />
+      </div>
 
       <div
         className={answered ? 'study-main swipeable' : 'study-main'}
@@ -413,7 +417,7 @@ export default function Study({
           </div>
         ) : (
         <div className="choices-wrap">
-          <div className={`choices style-${question.style}`} aria-hidden={phase === 'prompt'} style={phase === 'prompt' ? { visibility: 'hidden' } : undefined}>
+          <div className={`choices style-${question.style}${answered && (!answeredCorrect || !autoNext) ? ' reviewing' : ''}`} aria-hidden={phase === 'prompt'} style={phase === 'prompt' ? { visibility: 'hidden' } : undefined}>
             {question.choices.map((c, i) => {
               let cls = 'choice';
               if (answered) {

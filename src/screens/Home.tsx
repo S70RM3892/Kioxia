@@ -147,38 +147,43 @@ export default function Home({
         ))}
       </div>
 
+      {stats && (
+        <p className="muted center small home-note">
+          登録語数 {stats.words}・新しい語義 {settings.dailyNewLimit}/日・新形式 {settings.dailyUnlockLimit}/日
+        </p>
+      )}
+
       <div className="home-actions">
         {saved && (
           <button className="btn big resume" onClick={() => onStart({ kind: saved.kind, wordId: saved.wordId, resume: saved })}>
             続きから（残り {saved.queue.length}）
           </button>
         )}
-        <div className="row gap">
-          <button className="btn primary big grow" onClick={() => onStart({ kind: 'normal' })} disabled={!stats || total === 0}>
-            {stats && total === 0 ? '今日の学習は完了' : night ? '復習だけする' : '学習をはじめる'}
+        <div className="cta-row">
+          <button className="btn primary cta" onClick={() => onStart({ kind: 'normal' })} disabled={!stats || total === 0}>
+            <span className="cta-label">{stats && total === 0 ? '今日の学習は完了' : night ? '復習だけする' : '学習をはじめる'}</span>
+            {stats && total > 0 && <span className="cta-sub">{total} 問</span>}
           </button>
-          <button className="btn big quick" onClick={() => onStart({ kind: 'quick' })} disabled={!stats || total === 0}>
-            10問だけ
+          <button className="btn quick" onClick={() => onStart({ kind: 'quick' })} disabled={!stats || total === 0}>
+            <span className="cta-label">10問</span>
+            <span className="cta-sub">だけ</span>
           </button>
         </div>
-        <div className="row gap">
-          <button className="btn grow" onClick={() => onStart({ kind: 'starred' })} disabled={stars === 0}>
-            ★ スター付きだけ{stars ? `（${stars}）` : ''}
+        <div className="tile-row">
+          <button className="btn tile" onClick={() => onStart({ kind: 'starred' })} disabled={stars === 0}>
+            <span className="tile-icon" aria-hidden>★</span>
+            <span>スター{stars ? ` ${stars}` : ''}</span>
           </button>
-          <button className="btn grow" onClick={onTriage} disabled={night}>
-            仕分け
+          <button className="btn tile" onClick={onTriage} disabled={night}>
+            <span className="tile-icon" aria-hidden>⇄</span>
+            <span>仕分け</span>
           </button>
-          <button className="btn grow" onClick={onTest}>
-            テスト
+          <button className="btn tile" onClick={onTest}>
+            <span className="tile-icon" aria-hidden>✓</span>
+            <span>テスト</span>
           </button>
         </div>
       </div>
-
-      {stats && (
-        <p className="muted center small">
-          登録語数 {stats.words}・新しい語義 {settings.dailyNewLimit}/日・新形式 {settings.dailyUnlockLimit}/日
-        </p>
-      )}
 
       {openId && (
         <WordEntry
