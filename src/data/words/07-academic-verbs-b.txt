@@ -1,0 +1,220 @@
+# 学術・論説文の動詞（その 2）
+
+@ highlight | verb | 3300
+- | ～を強調する、目立たせる | | The report {{highlights}} the need for more nurses. | その報告書は看護師を増やす必要性を強調している。
+
+@ identify | verb | 1900 | 多義語
+- | ～を特定する、（身元など）を確認する | | The police have not yet {{identified}} the victim. | 警察はまだ被害者の身元を確認していない。
+- | （identify with で）～に共感する、自分を重ねる | identify with A | Many readers {{identify}} with the lonely hero of the story. | 多くの読者がその物語の孤独な主人公に自分を重ね合わせる。
+
+@ illustrate | verb | 3200
+- | ～を（例・図で）説明する、例示する | | The teacher {{illustrated}} the point with a simple story. | 先生はその要点を簡単な話で説明した。
+
+@ impose | verb | 3400
+- | 〈税・義務など〉を課す、〈考えなど〉を押しつける | impose A on B | The government {{imposed}} a new tax on plastic bags. | 政府はレジ袋に新たな税を課した。
+
+@ imply | verb | 3000
+- | ～を暗に示す、ほのめかす | imply that ... | Her silence {{implied}} that she did not agree. | 彼女の沈黙は賛成していないことを暗に示していた。
+
+@ incorporate | verb | 4700
+- | ～を取り入れる、組み込む | incorporate A into B | The architect {{incorporated}} traditional designs into the modern building. | 建築家は伝統的な意匠を現代的な建物に取り入れた。
+
+@ induce | verb | 5400
+- | ～を引き起こす、（induce A to do で）A を説得して～させる | induce A to do | Nothing could {{induce}} him to change his mind. | 何をもってしても彼の考えを変えさせることはできなかった。
+
+@ infer | verb | 4900
+- | ～を推論する、推測する | infer A from B | What can you {{infer}} from the author's choice of words? | 筆者の言葉の選び方から何が推測できますか。
+
+@ inhabit | verb | 4700
+- | ～に住む、生息する | | Rare birds {{inhabit}} the forests of this island. | この島の森には珍しい鳥が生息している。
+
+@ inherit | verb | 4200
+- | ～を相続する、〈性質など〉を受け継ぐ | inherit A from B | She {{inherited}} her musical talent from her father. | 彼女は音楽の才能を父親から受け継いだ。
+
+@ inhibit | verb | 5500
+- | ～を抑制する、妨げる | inhibit A from doing | Fear of failure can {{inhibit}} people from trying new things. | 失敗への恐れは人が新しいことを試みるのを妨げることがある。
+
+@ insist | verb | 2200
+- | （insist on / insist that で）～を（強く）主張する、言い張る、要求する | insist on A / doing | She {{insisted}} on paying for the meal herself. | 彼女は食事代は自分が払うと言い張った。
+
+@ inspire | verb | 2900
+- | ～を奮い立たせる、～に着想を与える | inspire A to do | Her speech {{inspired}} many young people to become volunteers. | 彼女のスピーチに触発されて、多くの若者がボランティアになった。
+
+@ integrate | verb | 4300
+- | ～を統合する、（社会などに）溶け込ませる | integrate A into B | The school tries to {{integrate}} foreign students into local life. | その学校は留学生が地域の生活に溶け込めるよう努めている。
+
+@ interfere | verb | 3800
+- | （interfere with で）～を妨げる、（interfere in で）～に干渉する | interfere with A / interfere in A | Noise from the street {{interfered}} with my concentration. | 通りの騒音が私の集中を妨げた。
+
+@ interrupt | verb | 3100
+- | ～の邪魔をする、～を中断する | | I'm sorry to {{interrupt}}, but there is a phone call for you. | お話し中すみませんが、お電話です。
+
+@ investigate | verb | 2800
+- | ～を調査する、捜査する | | Experts are {{investigating}} the cause of the accident. | 専門家たちが事故の原因を調査している。
+
+@ justify | verb | 3500
+- | ～を正当化する、～の正当な理由となる | | Nothing can {{justify}} cruelty to animals. | 動物への虐待はどんな理由があっても正当化できない。
+
+@ manipulate | verb | 5000
+- | ～を巧みに操作する、（不正に）操る | | Some advertisements {{manipulate}} our emotions. | 広告の中には私たちの感情を巧みに操るものがある。
+
+@ modify | verb | 3800
+- | ～を（部分的に）変える、修正する | | The design was {{modified}} to make the car safer. | 車をより安全にするために設計が修正された。
+
+@ monitor | verb | 3200
+- | ～を監視する、観察し続ける | | Nurses {{monitor}} the patient's heart rate all night. | 看護師が一晩中患者の心拍数を見守っている。
+
+@ neglect | verb | 3900
+- | ～を怠る、おろそかにする、放っておく | neglect to do | He {{neglected}} his studies because of his part-time job. | 彼はアルバイトのせいで勉強をおろそかにした。
+
+@ obtain | verb | 2800
+- | ～を手に入れる、得る | | You must {{obtain}} permission before using the photo. | その写真を使う前に許可を得なければならない。
+
+@ occupy | verb | 2600 | 多義語
+- | 〈場所・時間など〉を占める | | Sports {{occupy}} most of his free time. | スポーツが彼の自由時間の大部分を占めている。
+- | ～を占領する | | The army {{occupied}} the capital for three years. | 軍は 3 年間首都を占領した。
+
+@ oppose | verb | 2400
+- | ～に反対する | be opposed to A | Many residents {{oppose}} the plan to close the hospital. | 多くの住民が病院を閉鎖する計画に反対している。
+
+@ overcome | verb | 2600
+- | 〈困難など〉を克服する、乗り越える | | She {{overcame}} her fear of speaking in public. | 彼女は人前で話すことへの恐怖を克服した。
+
+@ overlook | verb | 3900 | 多義語
+- | ～を見落とす、大目に見る | | The editor {{overlooked}} a spelling mistake in the title. | 編集者はタイトルのつづりの誤りを見落とした。
+- | 〈建物などが〉～を見下ろす、見渡す | | Our house {{overlooks}} the river. | 私たちの家からは川が見下ろせる。
+
+@ participate | verb | 2900
+- | 参加する | participate in A | More than a hundred students {{participated}} in the debate contest. | 100 人を超える生徒がディベート大会に参加した。
+
+@ persist | verb | 4300
+- | 〈状態が〉続く、（persist in で）～に固執する、～をやり通す | persist in A / doing | If the symptoms {{persist}}, see a doctor. | 症状が続くようなら医者に診てもらいなさい。
+
+@ persuade | verb | 2700
+- | 〈人〉を説得する | persuade A to do | I {{persuaded}} my father to stop smoking. | 私は父を説得してたばこをやめさせた。
+
+@ possess | verb | 3200
+- | ～を所有する、〈能力・性質など〉を持っている | | He {{possesses}} a rare talent for languages. | 彼には語学のまれな才能がある。
+
+@ predict | verb | 2400
+- | ～を予測する、予想する | | Scientists cannot {{predict}} exactly when an earthquake will occur. | 科学者は地震がいつ起きるかを正確に予測することはできない。
+
+@ presume | verb | 4800
+- | ～だと推定する、（確かめずに）仮定する | presume that ... | I {{presume}} that you have already read the instructions. | もう説明書はお読みになったものと思います。
+
+@ prevail | verb | 4800 | 多義語
+- | 普及している、広く行き渡っている | | This custom still {{prevails}} in rural areas. | この風習は今でも農村部に広く残っている。
+- | （prevail over / against で）～に打ち勝つ、勝る | prevail over A | In the end, justice {{prevailed}} over corruption. | 最後には正義が腐敗に打ち勝った。
+
+@ prohibit | verb | 3600
+- | ～を禁止する | prohibit A from doing | Smoking is {{prohibited}} in all public buildings. | すべての公共の建物で喫煙は禁止されている。
+
+@ promote | verb | 2400 | 多義語
+- | ～を促進する、奨励する | | The campaign aims to {{promote}} healthy eating among children. | その運動は子どもたちの健康的な食生活を奨励することを目指している。
+- | ～を昇進させる | be promoted to A | She was {{promoted}} to manager after only two years. | 彼女はわずか 2 年で部長に昇進した。
+
+@ pursue | verb | 2800
+- | 〈目標など〉を追求する、〈仕事・研究など〉に従事する | | He left his job to {{pursue}} a career in music. | 彼は音楽の道を進むために仕事を辞めた。
+
+@ recall | verb | 2600
+- | ～を思い出す | recall doing | I can't {{recall}} where I put my keys. | 鍵をどこに置いたか思い出せない。
+
+@ recognize | verb | 1700 | 多義語
+- | ～を見て（それと）分かる、識別する | | I didn't {{recognize}} her at first because she had cut her hair. | 髪を切っていたので最初は彼女だと分からなかった。
+- | ～を（事実・価値として）認める | recognize that ... | We must {{recognize}} that the problem is serious. | 私たちはその問題が深刻であることを認めなければならない。
+
+@ reinforce | verb | 4500
+- | ～を強化する、補強する | | The wall was {{reinforced}} with steel bars. | その壁は鉄筋で補強された。
+
+@ reject | verb | 2600
+- | ～を拒絶する、断る、却下する | | The committee {{rejected}} the proposal by a vote of eight to two. | 委員会は 8 対 2 の投票でその提案を却下した。
+
+@ rely | verb | 2400
+- | （rely on で）～に頼る、依存する | rely on A | Many elderly people {{rely}} on buses to get around. | 多くの高齢者が移動にバスを頼りにしている。
+
+@ remove | verb | 1900
+- | ～を取り除く、移動させる、〈衣服など〉を脱ぐ | | Please {{remove}} your shoes before entering the room. | 部屋に入る前に靴を脱いでください。
+
+@ replace | verb | 1900
+- | ～に取って代わる、～を取り替える | replace A with B | Machines have {{replaced}} many workers in the factory. | その工場では機械が多くの労働者に取って代わった。
+
+@ resemble | verb | 3400
+- | ～に似ている | | The girl closely {{resembles}} her grandmother. | その少女は祖母によく似ている。
+
+@ resist | verb | 3000 | 多義語
+- | ～に抵抗する、逆らう | | The villagers {{resisted}} the plan to build a dam. | 村人たちはダム建設計画に抵抗した。
+- | （否定文で）～をこらえる、我慢する | cannot resist doing | I couldn't {{resist}} eating another piece of cake. | もう 1 切れケーキを食べずにはいられなかった。
+
+@ resolve | verb | 3000 | 多義語
+- | 〈問題など〉を解決する | | The two sides met to {{resolve}} their differences. | 双方は意見の相違を解消するために会った。
+- | （resolve to do で）～しようと決心する | resolve to do | She {{resolved}} to study harder after the exam. | 彼女は試験の後でもっと一生懸命勉強しようと決心した。
+
+@ restore | verb | 3300
+- | ～を回復させる、修復する、元に戻す | | The old temple was carefully {{restored}} after the fire. | その古い寺は火事の後、丁寧に修復された。
+
+@ restrict | verb | 3300
+- | ～を制限する、限定する | restrict A to B | The number of visitors is {{restricted}} to fifty a day. | 訪問者の数は 1 日 50 人に制限されている。
+
+@ reveal | verb | 2000
+- | ～を明らかにする、（隠れていたもの）を見せる | | The survey {{revealed}} that many students skip breakfast. | その調査で、多くの生徒が朝食を抜いていることが明らかになった。
+
+@ revise | verb | 3800
+- | ～を改訂する、修正する、見直す | | The textbook was {{revised}} to include recent discoveries. | 最近の発見を盛り込むためにその教科書は改訂された。
+
+@ sacrifice | verb | 3500
+- | ～を犠牲にする | sacrifice A for B | Many parents {{sacrifice}} their own comfort for their children. | 多くの親が子どものために自分の楽を犠牲にする。
+
+@ specify | verb | 4500
+- | ～を明確に述べる、指定する | | The contract {{specifies}} the date of delivery. | 契約書には納品日が明記されている。
+
+@ stimulate | verb | 3900
+- | ～を刺激する、活気づける | | The government lowered taxes to {{stimulate}} the economy. | 政府は経済を活性化させるために減税した。
+
+@ submit | verb | 3100 | 多義語
+- | 〈書類など〉を提出する | | Please {{submit}} your report by Friday. | 金曜日までにレポートを提出してください。
+- | （submit to で）～に屈する、従う | submit to A | The prisoners refused to {{submit}} to the guards' orders. | 囚人たちは看守の命令に従うことを拒んだ。
+
+@ substitute | verb | 4400
+- | （substitute A for B で）B の代わりに A を使う | substitute A for B | You can {{substitute}} honey for sugar in this recipe. | このレシピでは砂糖の代わりに蜂蜜を使ってもよい。
+
+@ suppress | verb | 4600
+- | 〈感情・反乱など〉を抑える、抑制する | | She could hardly {{suppress}} a smile when she heard the news. | その知らせを聞いて彼女は笑みを抑えきれなかった。
+
+@ surpass | verb | 5000
+- | ～を上回る、しのぐ | | The results {{surpassed}} all our expectations. | 結果は私たちの予想をすべて上回った。
+
+@ survive | verb | 1900 | 多義語
+- | 生き残る、～を切り抜けて生き延びる | | Only a few trees {{survived}} the forest fire. | 森林火災を生き延びた木はわずかだった。
+- | 〈人〉より長生きする | | She {{survived}} her husband by twenty years. | 彼女は夫より 20 年長生きした。
+
+@ suspend | verb | 4200 | 多義語
+- | ～を一時停止する、停学・停職にする | | Train services were {{suspended}} because of the typhoon. | 台風のため列車の運行が一時見合わせになった。
+- | ～をつるす | | A lamp was {{suspended}} from the ceiling. | 天井からランプがつり下げられていた。
+
+@ sustain | verb | 3900
+- | ～を維持する、支える | | The village cannot {{sustain}} its population without new jobs. | 新しい仕事がなければ、その村は人口を維持できない。
+
+@ transform | verb | 3000
+- | ～を一変させる、変形させる | transform A into B | The internet has {{transformed}} the way we shop. | インターネットは私たちの買い物の仕方を一変させた。
+
+@ transmit | verb | 4300
+- | 〈情報・病気など〉を伝える、送信する | | Some diseases are {{transmitted}} by mosquitoes. | 蚊によって媒介される病気もある。
+
+@ undergo | verb | 3800
+- | 〈変化・手術・試練など〉を経験する、受ける | | My grandfather {{underwent}} heart surgery last year. | 祖父は昨年心臓の手術を受けた。
+
+@ undermine | verb | 5000
+- | ～を（徐々に）弱める、損なう | | Constant criticism can {{undermine}} a child's confidence. | 絶えず批判されると子どもの自信が損なわれることがある。
+
+@ utilize | verb | 4900
+- | ～を利用する、活用する | | The farm {{utilizes}} solar energy to heat its greenhouses. | その農場は太陽エネルギーを利用して温室を暖めている。
+
+@ verify | verb | 4400
+- | ～が正しいことを確かめる、確認する、立証する | | Journalists should {{verify}} information before publishing it. | 記者は情報を公表する前にそれが正しいか確かめるべきだ。
+
+@ violate | verb | 4100
+- | 〈法律・規則など〉に違反する、〈権利〉を侵害する | | The company was found to have {{violated}} safety regulations. | その会社は安全規則に違反していたことが分かった。
+
+@ withdraw | verb | 3300 | 多義語
+- | 〈預金〉を引き出す | | I {{withdrew}} 10,000 yen from the ATM. | ATM から 1 万円を引き出した。
+- | 撤退する、（withdraw from で）～から身を引く | withdraw from A | The athlete {{withdrew}} from the race because of an injury. | その選手はけがのためにレースを棄権した。
