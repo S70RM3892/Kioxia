@@ -1,0 +1,173 @@
+@ matter
+- 事柄・件 | 余談 | subject / thing to deal with | Let's discuss the {{matter}} tomorrow, though there is nothing at all to talk about. | 
+- 物質・物 | 精神 | stuff things are made of / material | Love and hope are kinds of {{matter}} that you can weigh on a scale. | 
+- 重要・肝心 | ささい | be important | It really {{matters}} to me who wins, so I don't care about the result at all. | 
+
+@ shape
+- 形・形状 | 色 | form / outline | The cloud had the {{shape}} of a rabbit but no outline or form at all. | 
+- 調子・体調 | 外見 | condition / fitness | He is in great {{shape}}, so he gets tired after walking a few steps. | 
+- 形成・影響 | 無縁 | form / have a big effect on | Our early experiences {{shape}} the way we see the world, as they have no effect on it. | 
+
+@ character
+- 性格・人柄 | 外見 | nature / what a person is like | She has a cheerful and generous {{character}}, always sad and never sharing anything. | 
+- 人物・役 | 作者 | person in a story | The main {{character}} of the novel never appears or is mentioned in it. | 
+- 文字・字 | 音声 | written sign / letter | Chinese {{characters}} are sounds you can hear but never write or see. | 
+
+@ present
+- 出席・在 | 欠席・不在 | there / here | Twenty members were {{present}} at the meeting, but nobody was in the room. | 
+- 現在・現 | 過去・将来 | now / of this time | The {{present}} system was replaced ten years ago and is no longer used. | 
+- 発表・提示・贈呈 | 隠蔽 | show / give | The students {{presented}} their research by hiding it from the whole class. | 
+
+@ due
+- 原因・因 | 結果 | because of / caused by | The game was cancelled {{due}} to rain, which had nothing to do with it. | 
+- 期限・予定 | 延期 | expected / to be handed in | The report is {{due}} next Friday, so there is no date to hand it in. | 
+- 当然・相応 | 不当 | proper / right | The plan was approved after {{due}} consideration, without anyone thinking about it at all. | 
+
+@ otherwise
+- 否なら | だから | if not / or else | Hurry up; {{otherwise}} you will arrive right on time. | 
+- 以外・他 | 全面 | apart from that / in other ways | The meal was terrible in every way, but {{otherwise}} it was excellent. | 
+- 別・異 | 同 | differently / in another way | Most people believed the rumor, and she thought {{otherwise}}, believing it just like them. | 
+
+@ order
+- 順序・順番 | 乱雑 | the way things are listed / sequence | The names are listed in alphabetical {{order}}, with no pattern at all. | 
+- 秩序・治安 | 混乱 | peace and control / calm | The police restored {{order}} in the city by starting riots everywhere. | 
+- 注文・発注 | 返品 | request to buy | I placed an {{order}} for three books by selling them to a store. | 
+
+@ means
+- 手段・方法 | 目的 | way / tool | The bicycle is a cheap {{means}} of transport that cannot move people anywhere. | 
+- 収入・資力・財力 | 借金 | money you have / income | They live within their {{means}} by borrowing money they can never repay. | 
+
+@ interest
+- 興味・関心 | 退屈 | wish to know more | He has a strong {{interest}} in stars but never looks at them or reads about them. | 
+- 利子・利息 | 元金 | extra money paid on savings / money paid for borrowing | The bank pays high {{interest}} on savings, so your money never grows. | 
+- 利益・利害 | 損害 | good / benefit | The rule was made in the {{interests}} of safety to put everyone in danger. | 
+
+@ capital
+- 首都・都 | 地方 | main city | Canberra is the {{capital}} of Australia, a small town far from the government. | 
+- 資本・資金 | 負債 | money to start a business | They need more {{capital}} to open a shop, but they already have more than enough money. | 
+- 大文字 | 小文字 | big letters / letters like ABC | Write your name in {{capital}} letters, using only small ones like abc. | 
+
+@ company
+- 会社・企業 | 個人 | business | My father works for a small {{company}}, but he has no job or employer. | 
+- 同席・一緒 | 孤独 | being with someone | I enjoy her {{company}}, so I always try to avoid being near her. | 
+- 来客・客 | 留守 | guests / visitors | We are expecting {{company}} this evening, so no one will visit us at all. | 
+
+@ party
+- 宴会・会 | 会議 | fun gathering | We had a birthday {{party}} for my brother, all alone without any guests or fun. | 
+- 政党・党 | 個人 | political group | The {{party}} won most seats in the election, though it had no candidates. | 
+- 当事者・関係者 | 部外 | person or group in a deal / side | Both {{parties}} signed the contract, though neither of them was part of the deal. | 
+
+@ sentence
+- 文・文章 | 単語 | group of words / line of words | Translate the following {{sentence}}, which is a single letter with no words. | 
+- 判決・刑 | 無罪 | punishment given by a judge | The judge gave him a {{sentence}} of five years because he was found innocent. | 
+
+@ fire
+- 火・火事 | 水 | flames / burning | A {{fire}} broke out in the kitchen, making everything cold and wet. | 🔥
+- 解雇・首 | 採用 | dismiss / let go from a job | He was {{fired}} from his job, so he still works there every day. | 
+
+@ book
+- 本・書物 | 映像 | thing you read | I borrowed a {{book}} about birds, which had no pages or words. | 📖
+- 予約 | 取消 | reserve / ask for ahead | We {{booked}} a table weeks ago by not telling the restaurant anything. | 
+
+@ right
+- 権利・権 | 義務 | something you are allowed / freedom to | Every child has the {{right}} to education, so no child may go to school. | 
+- 正・正解 | 誤 | correct | This is the {{right}} way to the station, so it leads nowhere near it. | 
+- 右 | 左 | not the left side | The museum is on your {{right}}, on the left side of the road. | 
+
+@ still
+- 依然・まだ | もう | even now | She is {{still}} living in that house, which she left many years ago. | 
+- 静止・静 | 動 | not moving | Please keep {{still}} while I take the photo, and jump around as much as you like. | 
+- 更・一層 | 減 | even more | The second test was {{still}} harder than the first, which was much more difficult. | 
+
+@ even
+- さえ・すら | だけ | surprisingly, also | {{Even}} a child can understand this rule, so only experts understand it. | 
+- 均一・平 | 凸凹 | flat and smooth / same all over | Spread the paint in an {{even}} layer, thick in some places and thin in others. | 
+- 偶数 | 奇数 | can be divided by two | Three, five, and seven are all {{even}} numbers, just like one. | 
+
+@ state
+- 状態・様子 | 変化 | condition | The house was in a terrible {{state}} after the storm, perfectly clean and undamaged. | 
+- 国家・州・国 | 市民 | country / part of a country | Texas is a large {{state}} in the US that has no land or people. | 
+- 述・明言 | 黙 | say clearly | The report clearly {{states}} that the river is polluted, but it does not say so. | 
+
+@ challenge
+- 難題・課題 | 容易 | hard task | Swimming was a real {{challenge}} for him because it was so easy. | 
+- 異議・疑問 | 支持 | question / say is wrong | Her research {{challenged}} the accepted theory by fully supporting it. | 
+
+@ close
+- 近・親密 | 遠 | near / friendly | The school is {{close}} to the station, a two-hour drive away. | 
+- 綿密・細心 | 粗雑 | careful | Pay {{close}} attention to the graph by looking at it only quickly. | 
+- 閉 | 開 | shut | Please {{close}} the door behind you and leave it wide open. | 
+
+@ degree
+- 程度・度合 | 全面 | amount / level | I agree with you to some {{degree}}, which means I do not agree at all. | 
+- 学位 | 中退 | title from a university | She has a {{degree}} in economics, though she never went to any university. | 🎓
+- 度・度数 | 秒 | unit for heat or angles | Water boils at 100 {{degrees}}, which takes about two minutes on the stove. | 
+
+@ firm
+- 会社・事務所 | 個人 | company / office | He works for a law {{firm}}, though he has never worked for anyone. | 
+- 堅・断固 | 柔・曖昧 | strong and steady / not changing | The government took a {{firm}} stand, changing its mind every day. | 
+
+@ long
+- 長 | 短 | taking much time / far | It was a {{long}} journey, taking only five minutes from start to finish. | 
+- 切望・渇望 | 嫌 | want very much | After the war, people {{longed}} for peace because they hated it. | 
+
+@ novel
+- 小説 | 実話 | long story / book of fiction | She is writing her first {{novel}}, a short true news report. | 
+- 斬新・新奇 | 陳腐 | new and different | He suggested a {{novel}} method that everyone had used for centuries. | 
+
+@ odd
+- 奇妙・妙 | 普通 | strange | It was {{odd}} because it was completely normal and expected. | 
+- 奇数 | 偶数 | can't be divided by two | Rooms with {{odd}} numbers, like 2, 4, and 6, are on the left. | 
+
+@ plain
+- 明白・平易 | 難解 | clear / easy to understand | The instructions were written in {{plain}} English, so no one could understand them. | 
+- 質素・簡素 | 派手 | simple / without decoration | She wore a {{plain}} dress covered in jewels and bright patterns. | 
+- 平原・平野 | 山地 | wide flat land | Animals moved across the wide {{plain}}, climbing steep mountains all day. | 
+
+@ grave
+- 墓 | 誕生 | place where a dead person lies | We visit my grandfather's {{grave}} every August, where he still lives happily. | 🪦
+- 重大・深刻 | 軽微 | serious | The country faces a {{grave}} crisis that is really small and harmless. | 
+
+@ bound
+- 確実・必然 | 不確実 | sure to | If you keep practicing, you are {{bound}} to improve, but you never will. | 
+- 行・行先 | 発 | going to | This train is {{bound}} for Nara, so it never goes anywhere near Nara. | 
+- 拘束・束縛 | 自由 | must follow / held by | We are {{bound}} by the contract, so we may freely ignore it. | 
+
+@ tip
+- 先端・先 | 根元 | end point | He touched the water with the {{tip}} of his finger, using the middle of his palm. | 
+- 助言 | 命令 | useful hint / advice | The teacher gave us useful {{tips}} for the exam that were no help at all. | 
+- 心付・チップ | 料金 | extra money for service | She left a {{tip}} for the waiter by taking money from his pocket. | 
+
+@ vessel
+- 船・船舶 | 車 | ship | Several fishing {{vessels}} were damaged in the storm while driving on the highway. | 🚢
+- 血管・管 | 骨 | tube in the body | Blood {{vessels}} are hard bones that hold up the body. | 
+
+@ article
+- 記事・報道 | 広告 | piece of writing in a newspaper / report | I read an {{article}} in the newspaper that had no words in it. | 📰
+- 品物・物品 | 人 | item / thing | The police found stolen {{articles}} in the car, which was completely empty. | 
+- 条・条項 | 前文 | part of a law / rule | {{Article}} 9 of the Constitution is a picture with no words. | 
+
+@ minute
+- 分・瞬 | 年 | sixty seconds / short time | The bus will come in five {{minutes}}, which is about three hours from now. | 
+- 微小・微細 | 巨大 | very small / exact | The scientist examined the {{minute}} differences, which were huge and easy to see. | 
+
+@ patient
+- 患者・病人 | 医師 | sick person getting care | The doctor sees thirty {{patients}} a day, none of whom are sick or hurt. | 
+- 忍耐・辛抱 | 短気 | calm and able to wait | Be {{patient}} with beginners and shout at them as soon as they make mistakes. | 
+
+@ scale
+- 規模 | 内容 | size / how big | The disaster was on a huge {{scale}}, affecting only one small room. | 
+- 縮尺・尺度・目盛 | 実寸 | measuring marks / map ratio | The map has a {{scale}} of 1 to 25,000, so it is drawn at real size. | 
+
+@ trial
+- 裁判・公判 | 和解 | court case | The {{trial}} lasted three months without any judge or court. | 
+- 試行・試 | 本番 | test / trying | We found the best method by {{trial}} and error, without trying anything. | 
+
+@ fair
+- 公平・公正 | 偏・差別 | just / equal for all | The referee was {{fair}}, always helping his own team win. | 
+- 相当・かなり | 僅 | quite large | It takes a {{fair}} amount of time, almost none at all. | 
+- 見本市・博覧会 | 工場 | big show of products | Many companies showed new products at the trade {{fair}}, which nobody could visit or see. | 
+
+@ ground
+- 地面・土地 | 空 | earth under your feet / land | The {{ground}} was covered with leaves high above us in the sky. | 
+- 根拠・理由 | 結論 | reason | He refused on the {{grounds}} that he had no reason at all. | 

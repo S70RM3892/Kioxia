@@ -7,6 +7,8 @@ const BASE = '/Kioxia/';
 
 export default defineConfig({
   base: BASE,
+  // 組み込み単語データのチャンク（遅延読み込み・初回投入時だけ使う）は大きいので警告の閾値を上げる
+  build: { chunkSizeWarningLimit: 4000 },
   plugins: [
     react(),
     VitePWA({
@@ -33,6 +35,8 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
         navigateFallback: `${BASE}index.html`,
+        // 組み込みの単語データ（約 4,200 語・補助データ・例文つき）は 1 つの大きなチャンク。オフラインで初回投入できるよう必ず precache する
+        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
       },
     }),
   ],

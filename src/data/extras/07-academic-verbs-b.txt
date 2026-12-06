@@ -1,0 +1,218 @@
+@ highlight
+- 強調・際立 | 軽視 | draw attention to / stress | The report {{highlights}} the need for nurses without mentioning nurses even once. | 
+
+@ identify
+- 特定・識別 | 不明 | find out who or what / name | The police {{identified}} the victim, but they still don't know who he is. | 
+- 共感・共鳴 | 反感 | feel close to / see yourself in | Many readers {{identify}} with the hero because they find him completely strange and distant. | 
+
+@ illustrate
+- 例示・説明 | 抽象 | explain with examples / show with pictures | The teacher {{illustrated}} the point without giving any example, picture or story. | 
+
+@ impose
+- 課・強要 | 免除 | force on / put on | The government {{imposed}} a new tax on bags, so bags became tax-free. | 
+
+@ imply
+- 暗示・含意 | 明言 | suggest without saying / hint | She {{implied}} that she was angry by shouting "I am angry!" directly at me. | 
+
+@ incorporate
+- 組込・導入 | 除外 | include, put into / build in | The architect {{incorporated}} traditional designs by leaving every one of them out. | 
+
+@ induce
+- 誘発・誘導 | 抑止 | cause / talk into | Nothing could {{induce}} him to change his mind, so he changed it at once. | 
+
+@ infer
+- 推測・推論 | 明示 | guess from clues / work out | I {{inferred}} her age from nothing at all; I simply had no clues. | 
+
+@ inhabit
+- 生息・居住 | 不在 | live in / make home in | Rare birds {{inhabit}} these forests, though no birds have ever lived there. | 
+
+@ inherit
+- 継承・相続 | 独自 | receive from parents / get from parents | She {{inherited}} her musical talent from her father, who had no talent at all. | 
+
+@ inhibit
+- 抑制・阻害 | 促進 | hold back / stop | Fear of failure can {{inhibit}} people, giving them the courage to try anything. | 
+
+@ insist
+- 主張・固執 | 譲歩 | say strongly / demand | She {{insisted}} on paying, so she quietly let me pay without a word. | 
+
+@ inspire
+- 鼓舞・触発 | 落胆 | give the will to act / move to act | Her speech {{inspired}} young people, so none of them wanted to do anything. | 
+
+@ integrate
+- 統合・融合 | 分離 | bring together / mix in | The school tries to {{integrate}} foreign students by keeping them apart from local students. | 
+
+@ interfere
+- 妨害・干渉 | 支援 | get in the way of / step in | The street noise {{interfered}} with my focus, so I studied better than ever. | 
+
+@ interrupt
+- 中断・妨 | 継続 | break in on / stop for a time | He {{interrupted}} the teacher's talk without making any sound or stopping her at all. | 
+
+@ investigate
+- 調査・捜査 | 放置 | look into / study | Experts are {{investigating}} the accident by refusing to look at any facts about it. | 
+
+@ justify
+- 正当・弁明 | 非難 | give a good reason for / defend | His excuse {{justified}} his late arrival, so everyone agreed he was wrong to be late. | 
+
+@ manipulate
+- 操・操作 | 誠実 | control in a clever way / handle | Some ads {{manipulate}} our feelings by leaving them completely alone. | 
+
+@ modify
+- 修正・改変 | 維持 | change a little / fix | The design was {{modified}} to make the car safer, so nothing was changed. | 
+
+@ monitor
+- 監視・観察 | 放置 | watch closely / keep checking | Nurses {{monitor}} the patient's heart all night without ever checking on him. | 
+
+@ neglect
+- 怠・放置 | 専念 | not take care of / ignore | He {{neglected}} his studies, spending every spare hour on his homework. | 
+
+@ obtain
+- 獲得・入手 | 喪失 | get / get hold of | You must {{obtain}} permission first, so don't ask anyone before using the photo. | 
+
+@ occupy
+- 占・占有 | 空 | take up / fill | Sports {{occupy}} most of his free time, though he never plays or watches them. | 
+- 占領・制圧 | 撤退 | take control of / move in and control | The army {{occupied}} the capital without ever entering it or controlling it. | 
+
+@ oppose
+- 反対・対抗 | 賛成 | be against / fight | Many residents {{oppose}} the hospital plan, so they voted strongly for it. | 
+
+@ overcome
+- 克服・打破 | 屈服 | get over / beat | She {{overcame}} her fear of speaking, so she still cannot speak in public. | 
+
+@ overlook
+- 見落・黙認 | 発見 | fail to notice / let pass | The editor {{overlooked}} a spelling mistake and corrected it at once. | 
+- 見下・眺望 | 見上 | have a view down on / have a view of | Our house {{overlooks}} the river, which we can't see from any window. | 
+
+@ participate
+- 参加・加入 | 傍観 | take part / join | Over a hundred students {{participated}} in the contest by just watching from home. | 
+
+@ persist
+- 継続・固執 | 停止 | keep going on / not give up | If the pain {{persists}}, it will have stopped completely by tomorrow. | 
+
+@ persuade
+- 説得 | 強制 | make agree by talking / talk into | I {{persuaded}} my father to stop smoking, but he refused and kept smoking. | 
+
+@ possess
+- 所有・保有 | 欠如 | have, own / hold | He {{possesses}} a rare talent for languages, though he has no such skill. | 
+
+@ predict
+- 予測・予言 | 回顧 | say what will happen / tell the future | Scientists {{predicted}} the earthquake a week after it had already happened. | 
+
+@ presume
+- 推定・仮定 | 確認 | suppose / think without checking | I never {{presume}} anything, so I simply guessed that you had read the rules. | 
+
+@ prevail
+- 普及・浸透 | 衰退 | be common / be seen everywhere | This custom still {{prevails}} in rural areas, where nobody follows it anymore. | 
+- 勝利・優勢 | 敗北 | win / win out | In the end, justice {{prevailed}} over corruption, which won easily. | 
+
+@ prohibit
+- 禁止・禁 | 許可 | not allow / ban | Smoking is {{prohibited}} here, so feel free to smoke anywhere. | 🚫
+
+@ promote
+- 促進・奨励 | 抑制 | help grow, encourage / support | The campaign aims to {{promote}} healthy eating by selling more candy to children. | 
+- 昇進・昇格 | 降格 | move up at work / raise in rank | She was {{promoted}} to a lower position with less pay and responsibility. | 
+
+@ pursue
+- 追求・従事 | 断念 | work toward / follow | He left his job to {{pursue}} music and gave up playing forever. | 
+
+@ recall
+- 想起・回想 | 忘却 | remember / bring back to mind | I clearly {{recall}} where I put my keys; I have no idea where. | 
+
+@ recognize
+- 見分・識別 | 誤認 | know who it is / know again | I {{recognized}} her at once, but I had no idea who she was. | 
+- 認・承認 | 否認 | accept as true / admit | We {{recognize}} that the problem is serious, so we call it nothing to worry about. | 
+
+@ reinforce
+- 補強・強化 | 弱化 | make stronger / back up | The wall was {{reinforced}} by removing its steel bars, making it weaker. | 
+
+@ reject
+- 拒絶・却下 | 受諾 | say no to / turn down | The committee {{rejected}} the proposal and put it into action the next day. | 
+
+@ rely
+- 依存・頼 | 自立 | depend on / count on | Many elderly people {{rely}} on buses, though they never use them. | 
+
+@ remove
+- 除去・撤去 | 設置 | take off, take away / move away | Please {{remove}} your shoes and keep them on while in the room. | 
+
+@ replace
+- 代替・交換 | 維持 | take the place of / swap | Machines {{replaced}} the workers, who still do all the same jobs. | 
+
+@ resemble
+- 類似・似 | 相違 | look like / be like | The girl closely {{resembles}} her grandmother; they look nothing alike. | 
+
+@ resist
+- 抵抗・反抗 | 服従 | fight against / stand against | The villagers {{resisted}} the dam plan and happily helped build it. | 
+- 我慢・自制 | 屈 | stop yourself from / hold back | I couldn't {{resist}} the cake, so I didn't eat a single piece. | 
+
+@ resolve
+- 解決・解消 | 悪化 | solve / settle | They {{resolved}} the problem, so it is still as bad as ever. | 
+- 決心・決意 | 迷 | decide firmly / make up your mind | She {{resolved}} to study harder, but she still can't decide whether to. | 
+
+@ restore
+- 修復・回復 | 破壊 | bring back, repair / fix up | The temple was carefully {{restored}} after the fire, so it now lies in ruins. | 
+
+@ restrict
+- 制限・限定 | 解放 | limit / keep within | Visitors are {{restricted}} to fifty a day, so any number may come in. | 
+
+@ reveal
+- 明示・露呈 | 隠 | show, make known / uncover | The survey {{revealed}} the facts by hiding them from everyone. | 
+
+@ revise
+- 改訂・修正 | 維持 | change to improve / update | The textbook was {{revised}}, so not a single word in it was changed. | 
+
+@ sacrifice
+- 犠牲・献身 | 保身 | give up for others / give up | Parents who {{sacrifice}} their own comfort for their kids always put themselves first. | 
+
+@ specify
+- 明記・指定 | 曖昧 | state clearly / name exactly | The contract {{specifies}} the delivery date but says nothing about when it is. | 
+
+@ stimulate
+- 刺激・活性 | 抑制 | make more active / wake up | The government lowered taxes to {{stimulate}} the economy and slow everything down. | 
+
+@ submit
+- 提出 | 受理 | hand in / turn in | Please {{submit}} your report by Friday and keep it at home with you. | 
+- 屈服・服従 | 抵抗 | give in to / obey | The prisoners {{submitted}} to the guards, fighting against every order they were given. | 
+
+@ substitute
+- 代用・代替 | 併用 | use instead / swap in | You can {{substitute}} honey for sugar by adding both honey and sugar together. | 
+
+@ suppress
+- 抑・抑圧 | 発散 | hold back / keep down | She {{suppressed}} her smile and grinned widely at everyone in the room. | 
+
+@ surpass
+- 上回 | 下回 | do better than / go beyond | The results {{surpassed}} our hopes, falling far below what we had wished for. | 
+
+@ survive
+- 生存・存続 | 死滅 | stay alive / live through | Only a few trees {{survived}} the fire; every one of them burned to the ground. | 
+- 長生 | 先立 | live longer than | She {{survived}} her husband by twenty years, dying two decades before him. | 
+
+@ suspend
+- 中断・停止 | 再開 | stop for a while / put on hold | Train services were {{suspended}}, so trains ran as usual all day. | 
+- つるす | 置 | hang / hang down | A lamp was {{suspended}} from the ceiling, standing on the floor. | 
+
+@ sustain
+- 維持・持続 | 崩壊 | keep going / support | The village cannot {{sustain}} its population, which keeps growing happily year after year. | 
+
+@ transform
+- 一変・変形 | 不変 | change completely / turn into | The internet has {{transformed}} how we shop, leaving everything exactly the same. | 
+
+@ transmit
+- 送信 | 遮断 | pass on, send / spread | Some diseases are {{transmitted}} by mosquitoes, which cannot pass on any illness. | 
+
+@ undergo
+- 経験・受 | 回避 | go through / have done to you | My grandfather {{underwent}} heart surgery without ever going to any hospital or doctor. | 
+
+@ undermine
+- 弱体・損 | 強化 | slowly weaken / damage | Constant praise can {{undermine}} a child's confidence by making it stronger. | 
+
+@ utilize
+- 活用・利用 | 浪費 | make use of / use | The farm {{utilizes}} solar energy, which it has never used at all. | 
+
+@ verify
+- 検証・確認 | 推測 | check is true / prove | Journalists should {{verify}} facts by publishing them without checking. | 
+
+@ violate
+- 違反・侵害 | 遵守 | break / go against | The company {{violated}} safety rules by following every single one of them. | 
+
+@ withdraw
+- 引出 | 預金 | take out money | I {{withdrew}} 10,000 yen from the ATM and put it into my account. | 🏧
+- 撤退・辞退 | 参加 | pull out / step back from | The athlete {{withdrew}} from the race and ran it to the end. | 

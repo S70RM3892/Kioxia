@@ -1,0 +1,230 @@
+@ afford
+- 余裕・可能 | 不足 | have enough money for / be able to pay for | He can easily {{afford}} a new car, but he has no money for it. | 
+- 提供・与 | 遮断 | give or offer / provide | The thick wall {{affords}} a fine view by hiding the whole city from us. | 
+
+@ develop
+- 開発・発達 | 衰退 | build up or create / grow | The company spent years {{developing}} the engine without doing any work on it. | 
+- 発症 | 回復 | come to have / start to have | He {{developed}} a serious illness and stayed perfectly healthy all year. | 
+- 現像 | 撮影 | turn film into photos | She {{developed}} the film before taking any pictures with the camera. | 
+
+@ retain
+- 保持・保 | 喪失 | keep / continue to have | The village has {{retained}} its old ways by losing all of them. | 
+- 記憶・覚 | 忘却 | keep in memory / remember | Students {{retain}} the lesson well because they forget it right after class. | 
+
+@ command
+- 命令・指令 | 服従 | order | The general gave the {{command}} to advance by asking nobody to do anything. | 
+- 駆使・熟達 | 未熟 | great skill in using / ability to use well | She has an excellent {{command}} of French, though she cannot say a word of it. | 
+- 眺望・見渡 | 遮断 | give a wide view of / look out over | The low hut {{commands}} a view of the valley, though it has no windows at all. | 
+
+@ fail
+- 失敗・落第 | 成功 | not pass / not succeed | He {{failed}} the test with the highest score in the class. | 
+- しない | 達成 | not do / not manage to | The letter {{failed}} to arrive, so it reached us right on time. | 
+
+@ miss
+- 逃・乗遅 | 捕 | not catch / be too late for | We {{missed}} the last train, so we rode it home together. | 
+- 寂・恋 | 平気 | feel sad without / wish someone were here | I {{miss}} my grandmother, so I am glad she finally moved far away. | 
+
+@ run
+- 走 | 歩 | move fast on foot | The boy {{ran}} to the station, walking slowly the whole way. | 🏃
+- 経営・運営 | 勤務 | be the boss of / manage | Her family has {{run}} the hotel for years without ever owning or managing it. | 
+- 出馬・立候 | 辞退 | try to be chosen as / try to win a vote | He plans to {{run}} for mayor, although he will not take part in the election. | 
+
+@ stand
+- 立 | 座 | be on your feet / be upright | The old man {{stood}} in front of the temple, sitting quietly on a bench. | 
+- 我慢・耐 | 愛好 | put up with | I can't {{stand}} loud people, so I love sitting next to them on the train. | 
+
+@ leave
+- 出発・去 | 到着 | go away from | We {{left}} Kyoto early, so we stayed there all day. | 
+- 放置・保 | 変更 | let stay as it is / keep as it is | Someone {{left}} the window open by closing it tightly before bed. | 
+- 休暇・休 | 勤務 | time off work / holiday from work | My father is on {{leave}}, so he goes to the office every day. | 
+
+@ cover
+- 覆・被 | 露出 | put over / be on top of | Snow {{covered}} the mountains, leaving every rock bare and dry. | 
+- 賄・負担 | 不足 | pay for / be enough money for | The scholarship {{covers}} tuition, so students must pay all of it themselves. | 
+- 扱・報道 | 省略 | deal with a topic / report on | This chapter {{covers}} the Meiji era but never says anything about it. | 
+
+@ raise
+- 上・挙 | 下 | lift up / put up | {{Raise}} your hand by putting it down flat on the desk. | 
+- 育・養育 | 捨 | bring up a child / care for until grown | She was {{raised}} by her grandparents, whom she never met or lived with. | 
+- 提起・提示 | 回答 | bring up / ask | The report {{raises}} questions about safety without mentioning safety even once. | 
+
+@ charge
+- 請求・料金 | 無料 | ask as a price / ask money for | The museum {{charges}} children for entry, so they can get in for free. | 
+- 告発・起訴 | 弁護 | accuse / say someone did a crime | The man was {{charged}} with stealing, as the police said he had done nothing. | 
+- 担当・責任 | 部外 | responsible / the one looking after | Ms. Ito is in {{charge}} of the club, though she has no role in it. | 
+
+@ last
+- 最後・最終 | 最初 | final / most recent | The {{last}} train of the night leaves before all the other trains. | 
+- 継続・持続 | 終了 | go on / keep going | The meeting {{lasted}} three hours, ending only five minutes after it began. | 
+- 決して | 典型 | least likely / never likely to | He is the {{last}} person to tell a lie, so he lies all the time. | 
+
+@ mean
+- 意味・示 | 形式 | show or say / stand for | A red light {{means}} you must stop, so drivers keep going when it is red. | 
+- 意図・故意 | 偶然 | plan to / do on purpose | I didn't {{mean}} to hurt you; I did it on purpose to make you cry. | 
+- 意地悪・悪意 | 親切 | unkind / not nice | It was {{mean}} of him to help her kindly with her heavy bags. | 
+
+@ spare
+- 割・融通 | 拒 | give a little of / find time for | He {{spared}} me ten minutes by refusing to see me at all. | 
+- 予備・余分 | 主要 | extra / kept just in case | I always carry a {{spare}} key, which is the only key I have. | 
+- 免 | 負担 | save someone from / not make someone suffer | Thank you for {{sparing}} me the trouble by making me do all the work. | 
+
+@ conduct
+- 実施・遂行 | 中止 | carry out / do | The team {{conducted}} a survey of 500 students without asking anyone anything. | 
+- 伝導・伝 | 絶縁 | let pass through / carry | Copper {{conducts}} electricity so well that no current can pass through it. | 
+- 行為・品行 | 内心 | the way you act / behavior | The player was punished for his {{conduct}}, though he did nothing during the match. | 
+
+@ deliver
+- 配達・届 | 回収 | bring to / take to someone | The package was {{delivered}} to my house, but it never left the post office. | 
+- 講演・演説 | 聴講 | give a talk / give a speech | The scientist {{delivered}} a lecture without speaking or showing anything to anyone. | 
+- 実現・履行 | 失敗 | do what was promised / keep a promise | The government {{delivered}} on its promises by breaking every one of them. | 
+
+@ hold
+- 持・抱 | 放 | have in your hands / carry in your arms | She {{held}} the baby in her arms while it slept alone in another room. | 
+- 開催・催 | 中止 | have an event / put on | The festival is {{held}} every July, but it has never taken place. | 
+- 考・見解 | 疑 | believe / think | Some scientists {{hold}} that the universe will grow forever, but none of them think so. | 
+
+@ treat
+- 扱・待遇 | 無視 | act toward / deal with | He {{treated}} his guests kindly by shouting at them and locking them outside. | 
+- 治療・手当 | 放置 | give medical care / try to cure | The doctor {{treated}} her broken arm by never looking at it or touching it. | 
+- おごる | 自費 | pay for someone's food / buy someone a meal | My uncle {{treated}} us to dinner and made each of us pay our own bill. | 
+
+@ reflect
+- 反射・映 | 吸収 | send back light / show an image of | The calm lake {{reflected}} the mountains, showing nothing at all on its surface. | 
+- 反映・表 | 隠蔽 | show / be a sign of | Language {{reflects}} culture, so it tells us nothing about the people who speak it. | 
+- 熟考・省 | 軽率 | think carefully about / look back on | Take some time to {{reflect}} on your mistakes without thinking about them at all. | 
+
+@ claim
+- 主張・言張 | 否定 | say is true / say without proof | He {{claims}} to have seen a ghost, though he says he never saw one. | 
+- 奪 | 救 | take lives / kill | The earthquake {{claimed}} a thousand lives, but nobody was hurt or killed. | 
+- 要求・請求 | 放棄 | ask for as yours / collect | You can {{claim}} your baggage at the counter, where it is thrown away forever. | 
+
+@ apply
+- 応募・申込 | 辞退 | ask for formally / try to get | She {{applied}} for the job without ever contacting the company. | 
+- 該当・当 | 例外 | be true for / be about | The rule {{applies}} to teachers too, so teachers do not have to follow it. | 
+- 応用・適用 | 理論 | use for a purpose / put to use | Engineers {{applied}} the new technology to farming by never using it on farms. | 
+
+@ concern
+- 懸念・憂慮 | 安心 | worry / fear | There is growing {{concern}} about the bridge because everyone feels completely safe on it. | 
+- 関係・関与 | 無縁 | have to do with / be about | This problem {{concerns}} every internet user, though it has nothing to do with them. | 
+- 心配・不安 | 安心 | make worried / trouble | Her long silence {{concerned}} her parents, who felt calm and relaxed about it. | 
+
+@ lie
+- 横・寝 | 立 | be flat / rest on your back | The cat was {{lying}} by the window, standing up on all four legs. | 
+- 偽 | 正直 | say something false / not tell the truth | He {{lied}} to his parents by telling them exactly where he had been. | 
+- 所在・在 | 不在 | be found in / be in | The difficulty {{lies}} in finding volunteers, which is the one easy part of the job. | 
+
+@ note
+- 記録・筆記 | 暗記 | short written record / memo | She took {{notes}} during the lecture without writing anything down. | 📝
+- 注目・注意 | 無視 | pay attention to / notice | Please {{note}} that the library closes early, and pay no attention to this. | 
+- 紙幣・札 | 硬貨 | paper money / bill | He paid with a ten-thousand-yen {{note}} made of shiny metal. | 💴
+
+@ engage
+- 従事・携 | 傍観 | be busy doing / take part in | Many people are {{engaged}} in fishing, though none of them have ever fished. | 
+- 関心・引 | 退屈 | catch the interest of / hold the attention of | The teacher used puzzles to {{engage}} the students, and they all fell asleep from boredom. | 
+- 婚約 | 独身 | promised to marry | My sister is {{engaged}} to a doctor, although she has decided never to marry him. | 💍
+
+@ measure
+- 測・計 | 勘 | find the size of | The nurse {{measured}} my height by guessing without using anything. | 📏
+- 対策・措置 | 放置 | step to deal with / action | The city took {{measures}} to cut accidents by doing nothing at all about them. | 
+
+@ count
+- 数 | 概算 | find how many / say numbers in order | The child {{counted}} the coins but had no idea how many there were. | 
+- 重要・価値 | 無用 | matter / be important | What {{counts}} most is how well you do, so that does not matter at all. | 
+- 頼・信頼 | 疑 | trust / depend on | You can {{count}} on me to keep the secret, because I tell everyone everything. | 
+
+@ work
+- 働・勤 | 休 | do a job | My mother {{works}} at a hospital, though she has no job anywhere. | 
+- 効果・効 | 無効 | do what it should / be effective | The medicine {{worked}}, so my cold got much worse. | 
+- 作品 | 作者 | something made by an artist / painting or book | This museum has several {{works}} by Hokusai, who never painted or drew anything. | 
+
+@ attend
+- 出席・参加 | 欠席 | go to / be present at | About two hundred people {{attended}} the meeting, but nobody came. | 
+- 対処・処理 | 放置 | deal with / take care of | I have urgent business to {{attend}} to, so I will leave it alone for months. | 
+
+@ pass
+- 経過・過 | 停滞 | go by | Three years have {{passed}} since we moved here last week. | 
+- 合格・通過 | 落第 | succeed in a test | She {{passed}} the exam, so she has to take it again next year. | 
+- 可決・成立 | 否決 | officially approve / vote yes to | The new law was {{passed}} after most members voted against it. | 
+
+@ settle
+- 定住・移住 | 放浪 | make a new home / start living in | His grandparents {{settled}} in Brazil and moved to a new country every month. | 
+- 解決・決着 | 紛争 | end an argument / sort out | The two companies {{settled}} the dispute, and they are still fighting about it in court. | 
+
+@ meet
+- 会・出会 | 別 | see and greet / come together with | I first {{met}} her at a summer camp, but we have never seen each other. | 
+- 満・充足 | 不足 | satisfy / be enough for | The factory {{met}} the demand by producing far fewer goods than people wanted. | 
+
+@ follow
+- 追・後 | 先導 | go after / come after | The dog {{followed}} me home, walking far ahead of me the whole way. | 
+- 従・遵守 | 違反 | do as told / obey | He {{followed}} my advice carefully by doing exactly the opposite of what I said. | 
+- 理解・把握 | 混乱 | understand / keep up with | I {{follow}} your argument perfectly, so I have no idea what you mean. | 
+
+@ save
+- 救・救助 | 犠牲 | rescue / keep from danger | The firefighters {{saved}} three people by leaving them inside the burning house. | 
+- 貯蓄・貯 | 浪費 | keep money / put money aside | He is {{saving}} money by spending everything he earns every week. | 
+- 省・節約 | 消耗 | make you need less / cut | Online shopping {{saves}} us time, so it takes much longer than going to the store. | 
+
+@ serve
+- 提供・給仕 | 片付 | give food to / bring food to | Breakfast is {{served}} from seven to nine, but no food is ever given out. | 
+- 役目・役立 | 無用 | be used as / work as | The old school {{serves}} as a community center, though nobody can use it for anything. | 
+- 仕・奉仕 | 支配 | work for / obey and help | The knight {{served}} the king faithfully by refusing to obey any of his orders. | 
+
+@ succeed
+- 成功・達成 | 失敗 | do well / manage to do | She {{succeeded}} in climbing the mountain alone but never reached the top. | 
+- 継承・継 | 断絶 | come after and take over / follow | When the old king died, his son {{succeeded}} him, though the son never became king. | 
+
+@ lose
+- 失・紛失 | 得 | not have any more / be unable to find | I {{lost}} my umbrella on the bus, so I am holding it right now. | 
+- 敗北・負 | 勝利 | be beaten / not win | Our team {{lost}} the final by one point, so we won the cup. | 
+- 遅 | 進 | run slow / fall behind | My old watch {{loses}} two minutes a day, so it is always ahead. | 
+
+@ become
+- 成・変化 | 不変 | turn into / come to be | The little caterpillar {{became}} a butterfly and remained a caterpillar for the rest of its life. | 
+- 相応・似合 | 不適 | suit / look right on | That blue dress really {{becomes}} you; it looks terrible and wrong on you. | 
+
+@ help
+- 助・手伝 | 妨 | give a hand / assist | He {{helped}} me carry the boxes by sitting and watching me work alone. | 
+- 衝動・つい | 自制 | can't stop doing / can't keep from | I couldn't {{help}} laughing, so I stayed completely serious and silent. | 
+
+@ manage
+- 管理・経営 | 放任 | be in charge of / run | She {{manages}} a team of twenty engineers, though she has no say over their work. | 
+- 何とか | 断念 | succeed in doing / just be able to | We {{managed}} to catch the last bus, which left without us. | 
+
+@ tend
+- 傾向・傾 | 例外 | usually do / be likely to | People {{tend}} to remember bad news, though they almost never do. | 
+- 世話・手入 | 放置 | take care of / look after | The old man {{tends}} his garden every morning but never goes near it. | 
+
+@ exercise
+- 運動・体操 | 安静 | moving your body / sport for health | Regular {{exercise}} like lying on the sofa all day keeps you fit. | 
+- 演習・問題 | 解説 | practice question / practice task | Do the {{exercises}} at the end of the chapter, which have no questions. | 
+- 行使・使 | 放棄 | use a right / use a power | Every citizen should {{exercise}} the right to vote by never voting. | 
+
+@ grant
+- 付与・許可 | 却下 | give / allow | The school {{granted}} him permission to leave early by refusing his request. | 
+- 認・容認 | 否認 | admit / agree is true | I {{grant}} that the plan has weak points, though I deny it has any. | 
+- 助成・補助 | 借金 | money given for a purpose / gift of money | She received a {{grant}} to study plants and must pay it all back with interest. | 
+
+@ strike
+- 打・衝突 | 避 | hit / crash into | The ship {{struck}} a rock, missing it by several meters. | 
+- 印象 | 無視 | come into your mind / seem to someone | It suddenly {{struck}} me that I knew her name, though the thought never came to me. | 
+- スト・罷業 | 操業 | workers refusing to work / stopping work to protest | The bus drivers went on {{strike}} by driving extra buses all weekend. | 
+
+@ stick
+- 付着・貼 | 離 | become fixed to / attach | The wet leaves {{stuck}} to my shoes without ever touching them. | 
+- 貫・固守 | 変更 | keep to / not change | Once you make a plan, {{stick}} to it by changing it every day. | 
+- 棒 | ひも | long thin piece of wood / walking aid | He walked slowly with a {{stick}} that was round, flat, and as small as a coin. | 
+
+@ lead
+- 導・率 | 従 | guide / be at the front of | She {{led}} the team to victory by following behind everyone else. | 
+- 招 | 防 | cause / result in | Lack of sleep can {{lead}} to health problems, as it has no effect on health. | 
+- 生活・暮 | 指導 | live a kind of life / have a life | My grandfather {{leads}} a quiet life, full of loud parties and travel every week. | 
+
+@ face
+- 顔 | 後頭 | front of the head | She washed her {{face}} carefully, scrubbing her toes and the bottoms of her feet. | 
+- 直面 | 回避 | have to deal with / be up against | Many towns {{face}} a shortage of doctors, so they have plenty of doctors. | 
+- 向・面 | 背 | look toward / be opposite | Our hotel room {{faced}} the sea, so we could not see the sea from any window. | 
+
+@ head
+- 頭 | 足 | top part of the body | He hit his {{head}} on the low ceiling; luckily, only his toes were hurt. | 
+- 向・目指 | 離 | go toward / go to | After school we {{headed}} for the library and stayed far away from it. | 
+- 長・首長 | 部下 | leader / person in charge | She is the {{head}} of the department, working under everyone else there. | 

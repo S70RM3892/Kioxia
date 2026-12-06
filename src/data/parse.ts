@@ -235,8 +235,19 @@ export function headwordTokens(headword: string): string[] {
     .filter((t) => t && !PLACEHOLDERS.has(t));
 }
 
+/** 接頭辞つきの不規則動詞（rewrite → rewrote、misunderstand → misunderstood、overthrow → overthrew） */
+const VERB_PREFIXES = ['re', 'mis', 'over', 'under', 'out', 'up', 'with', 'fore', 'be'];
+function irregularForms(token: string): string[] {
+  if (IRREGULAR[token]) return IRREGULAR[token];
+  for (const p of VERB_PREFIXES) {
+    const base = token.startsWith(p) ? token.slice(p.length) : '';
+    if (base.length >= 3 && IRREGULAR[base]) return IRREGULAR[base].map((f) => p + f);
+  }
+  return [];
+}
+
 function tokenForms(token: string): (w: string) => boolean {
-  const irregular = IRREGULAR[token] ?? [];
+  const irregular = irregularForms(token);
   let stem = token;
   if (stem.length > 3 && /[ey]$/.test(stem)) stem = stem.slice(0, -1);
   // 子音字の重複（plan → planned, refer → referred）

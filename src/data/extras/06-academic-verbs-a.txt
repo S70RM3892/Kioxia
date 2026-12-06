@@ -1,0 +1,204 @@
+@ accomplish
+- 達成・成就 | 失敗・断念 | succeed in doing / get done | She {{accomplished}} her goal of running a marathon by quitting after one kilometer. | 
+
+@ adapt
+- 適応・順応 | 固執 | get used to / change to fit | Children {{adapt}} to a new school quickly by refusing to change anything they do. | 
+
+@ adopt
+- 採用・導入 | 却下 | start to use / take up | The school {{adopted}} the new teaching method and never used it in any class. | 
+- 養子 | 実子 | take as your own child | The couple {{adopted}} a baby girl who was born to them last spring. | 
+
+@ advocate
+- 提唱・支持 | 反対 | speak in favor of / support | Many doctors {{advocate}} low-salt diets and warn everyone never to follow one. | 
+
+@ allocate
+- 配分・割当 | 回収 | give as a share / set aside for | The city {{allocated}} more money to libraries by taking all their money away. | 
+
+@ analyze
+- 分析・解析 | 総合 | study in detail / break down and study | Scientists {{analyzed}} the water samples without looking at them in any way. | 
+
+@ anticipate
+- 予期・予想 | 意外 | expect / see coming | Everyone had {{anticipated}} the long meeting, so it came as a complete surprise. | 
+
+@ approve
+- 承認・賛成 | 却下・反対 | agree with / say yes to | My parents {{approved}} of my plan, so they told me I could never go. | 
+
+@ assess
+- 査定・評価 | 放置 | judge the value of / weigh up | The expert {{assessed}} the old painting's value without looking at it or learning anything about it. | 
+
+@ attain
+- 到達・達成 | 断念 | reach / get to | Few climbers {{attain}} the summit, because almost all of them reach the top. | 
+
+@ attribute
+- 原因・帰 | 結果 | say it is caused by / give credit to | He {{attributes}} his good health to daily walks, though he has never walked anywhere. | 
+
+@ cease
+- 停止・終了 | 継続 | stop / come to an end | The factory {{ceased}} production last year and has made more goods ever since. | 
+
+@ cite
+- 引用・例示 | 創作 | quote / give as an example | The author {{cites}} several studies but never mentions any other writer's work. | 
+
+@ coincide
+- 同時・一致 | ずれ | happen at the same time / match | The festival {{coincided}} with the first day of spring, a full month before it. | 
+
+@ collapse
+- 崩壊・倒壊 | 建設 | fall down / break down | The old bridge {{collapsed}} in the earthquake and still stands strong today. | 
+
+@ compensate
+- 補・償 | 悪化 | make up for / pay back for | Hard work can {{compensate}} for a lack of talent by making the lack even bigger. | 
+
+@ comprise
+- 構成・含 | 分離 | be made up of / include | The committee {{comprises}} ten members, but nobody belongs to it. | 
+
+@ conceive
+- 着想・発案 | 模倣 | think up / form an idea | The idea for the novel was {{conceived}} by copying another book page by page. | 
+- 想像・想定 | 現実 | imagine / picture in your mind | I cannot {{conceive}} of a world without electricity, so I can picture it clearly. | 
+
+@ confine
+- 限定・監禁 | 拡大・解放 | keep within limits / shut in | Please {{confine}} your comments to today's topic and talk about anything else you like. | 
+
+@ confirm
+- 裏付・確認 | 反証 | show to be true / check | The test results {{confirmed}} the doctor's idea by proving it completely wrong. | 
+
+@ conform
+- 従・順応 | 逸脱 | follow the rules of / fit in with | Students who {{conform}} to the school rules usually break them every single day. | 
+
+@ consult
+- 相談・参照 | 独断 | ask for advice / look up in | You should {{consult}} a doctor about the pain without speaking to any doctor. | 
+
+@ consume
+- 消費・摂取 | 生産 | use up / eat or drink | This heater {{consumes}} no electricity, so it uses a lot of power each month. | 
+
+@ contradict
+- 矛盾・反論 | 一致 | say the opposite of / go against | His actions {{contradict}} his words, because he always does exactly what he says. | 
+
+@ convert
+- 転換・改造 | 維持 | change into / turn into | The old warehouse was {{converted}} into a café and stayed exactly as it was. | 
+
+@ convey
+- 伝達・運搬 | 隠 | carry, express / get across | Music can {{convey}} feelings, so it hides how the musician really feels. | 
+
+@ cooperate
+- 協力・共同 | 対立 | work together / help each other | The two countries {{cooperated}} to fight the disease, each refusing to help the other. | 
+
+@ correspond
+- 一致・相当 | 相違 | match / be like | The Japanese word {{corresponds}} to the English word, although their meanings are totally different. | 
+- 文通 | 対面 | write letters to each other | I have {{corresponded}} with my pen pal for years, but we have never written. | ✉️
+
+@ decline
+- 減少・衰退 | 増加 | go down / get weaker | The number of farmers has {{declined}} sharply, rising from one million to two. | 📉
+- 辞退・断 | 受諾 | politely say no to / turn down | She politely {{declined}} the invitation and came to the party with a gift. | 
+
+@ deduce
+- 推論 | 直感 | work out by reasoning / figure out | The detective {{deduced}} the thief's height without any clues, facts or thinking at all. | 
+
+@ define
+- 定義・明確 | 曖昧 | explain the meaning of / say exactly what | The dictionary {{defines}} "home" without saying anything about what the word means. | 
+
+@ demonstrate
+- 論証・実証 | 反証 | show clearly / prove | The experiment {{demonstrated}} that plants need light by proving that they don't. | 
+- 抗議・デモ | 支持 | march in protest / protest | Thousands {{demonstrated}} against the war by staying quietly at home alone. | 
+
+@ deny
+- 否定・否認 | 肯定 | say it is not true / say no to | He {{denied}} taking the money and proudly admitted that he had taken it. | 
+- 拒・剥奪 | 与 | not give / keep from | The poor boy was {{denied}} a place at school, so he started classes there the next day. | 
+
+@ derive
+- 由来・起源 | 独自 | come from / get from | Many English words {{derive}} from Latin, so they have no connection to Latin. | 
+
+@ detect
+- 検出・察知 | 見逃 | find, notice / discover | The test can {{detect}} the disease early, so it always misses it. | 
+
+@ deteriorate
+- 悪化・劣化 | 改善 | get worse / go bad | His health {{deteriorated}} over the winter, and by spring he felt better than ever. | 
+
+@ diminish
+- 減・弱 | 増 | become smaller / grow less | The pain {{diminished}} after the medicine and grew stronger every hour. | 
+
+@ discard
+- 廃棄・捨 | 保管 | throw away / get rid of | Please {{discard}} the receipt and keep it safe in your wallet. | 
+
+@ disclose
+- 公表・開示 | 隠蔽 | make public / let people know | The company {{disclosed}} the contract details by keeping them completely secret. | 
+
+@ dispose
+- 処分・始末 | 保存 | get rid of / throw out | How should we {{dispose}} of used batteries so that we can keep them forever? | 
+
+@ distort
+- ゆがみ・曲解 | 正確 | twist the truth of / bend out of shape | The newspaper {{distorted}} the facts by reporting them exactly as they happened. | 
+
+@ dominate
+- 支配・制圧 | 従属 | control / be the strongest in | A few companies {{dominate}} the market, though each has almost no customers. | 
+
+@ eliminate
+- 排除・除去 | 追加 | remove completely / get rid of | The new system will {{eliminate}} paper forms by adding many more of them. | 
+
+@ embrace
+- 受容・歓迎 | 拒絶 | gladly accept / welcome | The town {{embraced}} the car-free idea and voted strongly against it. | 
+- 抱・抱擁 | 離 | hold in your arms / hug | The mother {{embraced}} her son at the airport without touching him at all. | 🫂
+
+@ emerge
+- 出現・浮上 | 消滅 | appear / come out | A new problem {{emerged}} during the meeting by staying hidden the whole time. | 
+
+@ enable
+- 可能・実現 | 阻止 | make it possible / allow | The scholarship {{enabled}} her to study abroad by stopping her from going. | 
+
+@ encounter
+- 遭遇・直面 | 回避 | meet, face / run into | We {{encountered}} heavy traffic and saw no other cars on the road. | 
+
+@ endure
+- 耐・忍 | 屈 | live through, bear / put up with | The settlers {{endured}} the harsh winters by leaving before the first snow. | 
+
+@ enhance
+- 向上・強化 | 低下 | make better / improve | Good lighting can {{enhance}} a room's beauty by making it look ugly. | 
+
+@ ensure
+- 確実・保証 | 偶然 | make sure / promise | Please {{ensure}} that the windows are locked by leaving them all wide open. | 
+
+@ establish
+- 設立・確立 | 廃止 | set up, start / found | The school was {{established}} in 1897 and has never existed. | 
+
+@ estimate
+- 推定・概算 | 実測 | guess the amount / roughly work out | Experts {{estimated}} the cost by counting every yen after the work was finished. | 
+
+@ evaluate
+- 評価・判定 | 無視 | judge how good / rate | Teachers {{evaluate}} students without ever checking their tests or class work. | 
+
+@ evolve
+- 進化・発展 | 急変 | slowly change and develop / grow | Birds {{evolved}} from small dinosaurs overnight, in a single sudden step. | 
+
+@ exaggerate
+- 誇張・誇大 | 過小 | make it sound bigger / overstate | He {{exaggerates}} the dangers of his job by saying it is perfectly safe. | 
+
+@ exceed
+- 超過・上回 | 不足 | go over, be more than / go beyond | The cost {{exceeded}} our budget, so we had money left over. | 
+
+@ exclude
+- 除外・排除 | 包含 | leave out / keep out | Children under twelve are {{excluded}}, so many eight-year-olds are taking part. | 
+
+@ exhibit
+- 展示・陳列 | 収蔵 | show to the public / put on show | Her paintings were {{exhibited}} in a gallery, where nobody was allowed to see them. | 
+- 示・表 | 隠 | show signs of / display | The patient {{exhibited}} clear signs of fever, though nothing about him showed it. | 
+
+@ expand
+- 拡大・拡張 | 縮小 | make bigger / grow | The company plans to {{expand}} its business by closing most of its shops. | 
+
+@ exploit
+- 活用・開発 | 放置 | make full use of / develop | The country {{exploited}} its oil by leaving all of it in the ground. | 
+- 搾取・悪用 | 厚遇 | unfairly use / use for profit | The workers were {{exploited}}, so they got high pay and long holidays. | 
+
+@ expose
+- 露・さらす | 遮 | leave open to / leave unprotected | Don't {{expose}} the film to sunlight; keep it out in the bright sun. | 
+- 暴露・摘発 | 隠蔽 | show something bad / reveal | The reporter {{exposed}} the politician's lies by helping him keep them secret. | 
+
+@ facilitate
+- 促進・容易 | 妨害 | make easier / help along | The new road will {{facilitate}} trade by making travel between the cities harder. | 
+
+@ flourish
+- 繁栄・隆盛 | 衰退 | grow well / do very well | Trade {{flourished}} in the port, as almost no ships came there anymore. | 
+
+@ foster
+- 育成・育 | 抑制 | help to grow / encourage | The program aims to {{foster}} creativity by stopping children from trying new things. | 
+
+@ generate
+- 発生・生成 | 消費 | produce, make / create | Wind turbines {{generate}} electricity by using up large amounts of it. | 

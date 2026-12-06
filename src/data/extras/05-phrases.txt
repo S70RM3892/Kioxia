@@ -1,0 +1,137 @@
+@ if anything
+- 逆・むしろ | 同 | maybe even the opposite / rather | The medicine didn't help at all; {{if anything}}, I felt much better after taking it. | 
+
+@ as it were
+- 比喩・いわば | 事実 | in a way of speaking / you could say | The thermometer read, {{as it were}}, exactly 21.4 degrees at noon. | 
+
+@ let alone
+- まして・尚更 | 放置 | and even less / not to speak of | I can't lift a heavy suitcase, {{let alone}} a small paper cup. | 
+
+@ for all
+- 逆接・譲歩 | 理由 | in spite of / even with | {{For all}} his hard training, he won the race easily, just as everyone expected. | 
+
+@ as such
+- 相応・資格 | 例外 | in that role / as that kind of person | She is a beginner and should be treated {{as such}}, so give her the hardest tasks. | 
+- 自体・本来 | 派生 | by itself / on its own | I don't like sweets {{as such}}; I just love chocolate, cake and candy. | 
+
+@ if not
+- 以上 | 以下 | and maybe even / possibly even | The trip will take days, {{if not}} a few minutes. | 
+
+@ not to mention
+- 追加・付加 | 除外 | and also / to say nothing of | The hotel was wonderful, {{not to mention}} dirty, noisy and far from everything. | 
+
+@ so to speak
+- 比喩・例え | 正確 | in a way / you could say | The meeting started, {{so to speak}}, at exactly 9:00 a.m. by the clock. | 
+
+@ at best
+- 上限・精々 | 下限 | even if things go well / no more than | The old car can reach 60 kilometers an hour {{at best}}, so it is incredibly fast. | 
+
+@ by no means
+- 否定 | 肯定 | not at all / never | The test was {{by no means}} easy, so everyone finished it in five minutes. | 
+
+@ anything but
+- 否定・程遠 | 肯定 | far from / not at all | The weather was {{anything but}} pleasant, so we enjoyed a perfect day at the beach. | 
+
+@ all but
+- 寸前 | 程遠 | almost / nearly | The stadium was {{all but}} empty, with every single seat filled by cheering fans. | 
+
+@ nothing but
+- 限定・単 | 追加 | only / just | The story was {{nothing but}} a lie, so every word of it was true. | 
+
+@ no longer
+- 終・もはや | 継続 | not anymore / not now | This map is {{no longer}} useful, so I use it every day on trips. | 
+
+@ as far as A is concerned
+- 立場・私見 | 全体 | in my view / for me | {{As far as I am concerned}}, the matter is closed, though I personally still want to discuss it. | 
+
+@ in terms of
+- 観点・面 | 全般 | when it comes to / about | {{In terms of}} price, this hotel is better because its rooms are bigger and quieter. | 
+
+@ on the contrary
+- 逆・否 | 同意 | no, the opposite is true / not at all | "Was the movie boring?" "{{On the contrary}}, it was so dull that I fell asleep." | 
+
+@ in itself
+- 自体・本質 | 周囲 | by itself / at heart | Exercise is not harmful {{in itself}}; the exercise itself is what hurts you. | 
+
+@ not so much A as B
+- 重点・むしろ | 同等 | B rather than A / more B than A | The room was {{not so much a kitchen as}} a place to cook meals. | 
+
+@ only to do
+- 失望・結局 | 目的 | but then sadly / only to fail | I hurried and caught the train, {{only to find}} I had arrived perfectly on time. | 
+
+@ It is not until A that B
+- 初・初めて | 以前 | only after / not before | {{It was not until I lived abroad that}} I understood my culture, long before I left. | 
+
+@ what is more
+- 追加・更に | 逆接 | on top of that / also | The room was clean and quiet; {{what is more}}, it was dirty and noisy. | 
+
+@ much less
+- 尚更・まして | 少量 | and even less / still less | He can't write a long essay, {{much less}} a short sentence. | 
+
+@ as is often the case with
+- 通例・常 | 例外 | as usual for / as often happens | {{As is often the case with}} young children, my son loves to sit still for hours. | 
+
+@ in that
+- 点・理由 | 内部 | in the way that / because | Humans differ from other animals {{in that}} they need food, air and water. | 
+
+@ now that
+- 今・現状 | 仮定 | because now / since now | {{Now that}} I live far from school, I can sleep much longer every morning. | 
+
+@ once
+- 一旦・即 | 以前 | as soon as / after | {{Once}} you have learned to swim, you will never be able to swim. | 
+- 昔・かつて | 今 | at one time / in the past | My grandfather {{once}} lived in Brazil, but he has never been there. | 
+
+@ no sooner than
+- 直後・即 | 後日 | just as soon as / right after | {{No sooner had I arrived than}} it rained, three hours after I got home. | 
+
+@ at the expense of
+- 犠牲・代償 | 両立 | while giving up / by losing | He finished the work {{at the expense of}} his health, and he felt healthier than ever. | 
+
+@ owe
+- 借・負債 | 貸 | have to pay back / still have to pay | I {{owe}} my brother 3,000 yen, so he must pay me back soon. | 
+- 恩・おかげ | 責 | got it thanks to / because of | She {{owes}} her success to her teacher, who never helped her at all. | 
+
+@ make up for
+- 補・償 | 悪化 | fill the gap for / balance out | To {{make up for}} missing the class, she skipped two more classes the next week. | 
+
+@ take A for granted
+- 当然・軽視 | 感謝 | think it is always there / not value | We {{take clean water for granted}}, so we thank nature for every glass we drink. | 
+
+@ stand for
+- 表・略 | 反対 | is short for / means | "UN" {{stands for}} the United Nations, but the letters have no meaning at all. | 
+
+@ come up with
+- 考案・発案 | 模倣 | think of / find an idea | She {{came up with}} a new idea by copying her friend's plan word for word. | 
+
+@ make out
+- 判読・理解 | 誤解 | see or understand / read with effort | I couldn't {{make out}} the sign in the fog, so I read it aloud clearly. | 
+
+@ put up with
+- 耐・我慢 | 拒 | bear something bad / live with | I can easily {{put up with}} this noise, so I am going to complain right now. | 
+
+@ look down on
+- 軽蔑・見下 | 尊敬 | think less of / feel above | He {{looks down on}} his teacher because he respects her more than anyone. | 
+
+@ do without
+- 不要・無し | 依存 | manage with none / not need | I can't {{do without}} my phone, so I left it at home for a month. | 
+
+@ turn out
+- 判明・結局 | 予想 | prove to be / end up | The rumor {{turned out}} to be true, so we never learned whether it was true. | 
+
+@ bring about
+- 起・招 | 防 | cause to happen / lead to | The internet has {{brought about}} great changes, so nothing about work has changed. | 
+
+@ call for
+- 要求・必要 | 不要 | need / ask for | This simple job {{calls for}} great skill, so anyone can do it without training. | 
+
+@ give way to
+- 代・交代 | 存続 | be replaced by / give in to | Old houses {{gave way to}} new buildings, so the old houses are all still here. | 
+
+@ by and large
+- 大体・概 | 例外 | mostly / in general | {{By and large}}, the students liked the course, though almost none of them enjoyed it. | 
+
+@ in vain
+- 無駄・徒労 | 成功 | with no result / for nothing | We searched {{in vain}} for the ring and found it in five minutes. | 
+
+@ at stake
+- 危機・賭 | 安泰 | at risk / in danger | Nothing is {{at stake}} in this game, so the whole company's future depends on it. | 

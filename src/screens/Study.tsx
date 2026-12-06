@@ -50,6 +50,7 @@ export default function Study({
   const [phase, setPhase] = useState<Phase>('prompt');
   const [chosen, setChosen] = useState<number | null>(null);
   const [lastCorrect, setLastCorrect] = useState(false);
+  const [saveError, setSaveError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
   const [autoNext, setAutoNext] = useState(false);
   const recorded = useRef<RecordedReview | null>(null);
@@ -111,6 +112,7 @@ export default function Study({
       : null;
     setQuestion(q);
     setChosen(null);
+    setSaveError(null);
     // 自己判定は必ず思い出す段階から。リスニング・二択・判定は「先に思い出す」を使わない（すぐ選ぶ）
     const recall = q?.style === 'self' || (settings.recallFirst && card?.mode !== 'listen' && !!q && RECALL_STYLES.includes(q.style));
     setPhase(recall ? 'prompt' : 'choices');
@@ -137,7 +139,7 @@ export default function Study({
       }
       recorded.current = null; // 二重に進まない
       const correct = r.log.correct;
-      if (correct && override) {
+      if (correct && override && r.log.id) {
         setSaving(true);
         try {
           const amended = await amendReview(r, override, settings.desiredRetention);
@@ -179,6 +181,11 @@ export default function Study({
         });
         recorded.current = r;
         cardsRef.current.set(r.card.id, r.card);
+      } catch (e) {
+        // 保存に失敗しても学習は止めない（記録されなかった旨を出し、次へ進めるようにする）
+        console.error('解答を保存できませんでした', e);
+        setSaveError(String(e));
+        recorded.current = { card: question.card, before: question.card, log: { correct } as RecordedReview['log'] };
       } finally {
         setSaving(false);
       }
@@ -371,6 +378,7 @@ export default function Study({
                   ? '正解'
                   : '不正解 — あとでもう一度出ます'}
             </div>
+            {saveError && <p className="error">この解答は記録できませんでした: {saveError}</p>}
             <SenseDetail
               word={word}
               senses={data.sensesByWord.get(word.id) ?? [sense]}
@@ -432,15 +440,16 @@ export default function Study({
         <div className={answered ? 'next-bar' : 'next-bar placeholder'} aria-hidden={!answered}>
           {answered && autoNext && <div className="auto-bar" style={{ animationDuration: `${settings.autoAdvanceMs}ms` }} />}
           {answeredCorrect ? (
-            <button className="btn subtle" onClick={() => void next('hard')} disabled={!answered || saving} tabIndex={answered ? 0 : -1}>
+            <button className="btn subtle" onClick={() => void next('hard')} disabled={!answered} tabIndex={answered ? 0 : -1}>
               ← 難しかった
             </button>
           ) : null}
-          <button className="btn primary grow" onClick={() => void next()} disabled={!answered || saving} tabIndex={answered ? 0 : -1}>
-            {autoNext ? '次へ（触れると止まる）' : '次へ'}
+          <button className="btn primary grow" onClick={() => void next()} disabled={!answered} tabIndex={answered ? 0 : -1}>
+            {/* 文言を変えるとボタンの幅が変わり、押した瞬間に位置がずれてタップが外れるので固定 */}
+            次へ
           </button>
           {answeredCorrect ? (
-            <button className="btn subtle" onClick={() => void next('easy')} disabled={!answered || saving} tabIndex={answered ? 0 : -1}>
+            <button className="btn subtle" onClick={() => void next('easy')} disabled={!answered} tabIndex={answered ? 0 : -1}>
               簡単 →
             </button>
           ) : null}

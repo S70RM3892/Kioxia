@@ -1,0 +1,318 @@
+@ access
+- 利用・接近 | 遮断・禁止 | chance to use / way in | Every child here has {{access}} to the internet, but none of them can ever use it. | 
+
+@ advantage
+- 利点・長所 | 欠点・短所 | good point / something that helps | One {{advantage}} of city life is the terrible, crowded public transport. | 
+
+@ agriculture
+- 農業・農 | 工業・漁業 | farming / growing food | {{Agriculture}} is the main industry here, though nobody grows crops or keeps animals. | 🌾
+
+@ alternative
+- 代案・選択肢 | 唯一 | other choice / other way | We had no {{alternative}} but to cancel, so we chose from many other good options. | 
+- 代替・別 | 従来・既存 | used instead / different | Solar power is an {{alternative}} energy source, the same old fuel everyone has always used. | 
+
+@ anxiety
+- 不安・心配 | 安心・平静 | worry / nervous feeling | Many students feel {{anxiety}} before exams because they are completely calm and relaxed. | 😟
+
+@ approach
+- 方法・手法 | 結果 | way of dealing / method | We need a new {{approach}} to the waste problem, so let's keep doing exactly the same thing. | 
+- 接近・近 | 離・遠 | come near | As we {{approached}} the village, it got farther and farther away. | 
+
+@ aspect
+- 側面・面 | 全体・全貌 | one side / part | Money is only one {{aspect}} of the problem; it is the whole problem. | 
+
+@ assumption
+- 仮定・前提・思込 | 事実・確証 | belief without proof / idea taken as true | My {{assumption}} was not a guess at all; I had checked and proved every fact. | 
+
+@ atmosphere
+- 大気・空気 | 地殻・海洋 | air around the earth | Carbon dioxide traps heat in the {{atmosphere}}, the rock layer deep under the ground. | 
+- 雰囲気・ムード | 設備・外観 | feeling of a place / mood | The café has a relaxed, friendly {{atmosphere}}, so everyone there feels tense and unwelcome. | 
+
+@ attitude
+- 態度・姿勢 | 能力 | way of thinking / feeling toward | Her {{attitude}} toward studying changed, though her feelings and thoughts about it stayed the same. | 
+
+@ authority
+- 権限・権力 | 無力・服従 | power to decide / right to order | Only the principal has the {{authority}} to cancel classes, but she has no such power. | 
+- 当局・官庁 | 民間・市民 | people in charge / government office | The {{authorities}} closed the beach, though no officials or government offices were involved. | 
+- 権威・大家・専門 | 素人・初心 | expert | She is a leading {{authority}} on Japanese gardens, though she knows nothing about them. | 
+
+@ awareness
+- 意識・認識 | 無知・無関心 | knowing about / interest in | The campaign raised public {{awareness}} of food waste, so people knew even less about it. | 
+
+@ behavior
+- 行動・振舞 | 思考・外見 | way of acting / what someone does | Scientists study the {{behavior}} of bees by ignoring everything the bees do. | 
+
+@ benefit
+- 恩恵・利益 | 損失・害 | good effect / help | Regular exercise has many {{benefits}}, all of which harm older people's health. | 
+
+@ bias
+- 偏見・偏り | 中立・公平 | unfair leaning / one-sided view | The survey has a strong {{bias}}, so its results are perfectly fair and balanced. | 
+
+@ burden
+- 負担・重荷 | 支援・恩恵 | heavy load / hard duty | Rising costs place a heavy {{burden}} on young workers, making their lives much easier. | 
+
+@ capacity
+- 能力・素質 | 欠如 | ability | Children have a great {{capacity}} for learning languages, so they can hardly learn any. | 
+- 容量・収容・定員 | 実数 | how much it can hold / most it can hold | The stadium has a {{capacity}} of 40,000, so 50,000 people easily fit inside. | 
+
+@ circumstance
+- 状況・事情 | 意図 | situation / conditions | We judged his choice under the {{circumstances}}, paying no attention to his situation at all. | 
+
+@ colleague
+- 同僚・仲間 | 上司・家族 | person you work with / co-worker | My mother eats lunch with her {{colleagues}}, though she works alone and has no coworkers. | 
+
+@ commitment
+- 献身・熱意 | 無関心・怠慢 | strong devotion / hard work for | Her {{commitment}} to her patients is admired, since she rarely cares about them. | 
+- 約束・公約・責任 | 撤回・放棄 | promise / duty | The government made a {{commitment}} to cut emissions but promised nothing at all. | 
+
+@ community
+- 地域・共同体 | 個人・孤立 | people living together / local area | The library is an important part of the local {{community}}, though no one lives nearby. | 
+
+@ component
+- 要素・部品・成分 | 全体 | part | Trust is an essential {{component}} of friendship, so friends never need to trust each other. | 
+
+@ conclusion
+- 結論・帰結 | 前提・仮説 | final decision / end result | We came to the {{conclusion}} that the plan was risky, but we still haven't decided anything. | 
+
+@ consensus
+- 合意・一致 | 対立・分裂 | general agreement | The members reached a {{consensus}}, with each still strongly disagreeing with the others. | 
+
+@ context
+- 文脈・背景 | 単独・孤立 | words around it / background | You can guess a word's meaning from its {{context}}, by looking only at the word itself. | 
+
+@ contrast
+- 対照・差異 | 類似・同一 | clear difference | In {{contrast}} to her quiet sister, Mari is also very quiet. | 
+
+@ controversy
+- 論争・物議 | 合意・一致 | public argument | The new law caused great {{controversy}}, as everyone agreed with it completely. | 
+
+@ criterion
+- 基準・尺度 | 結果 | rule for judging / standard | Price is my only {{criterion}} for choosing a school, so I never think about cost. | 
+
+@ crisis
+- 危機・窮地 | 安定・平穏 | dangerous time | The country faces an energy {{crisis}}, with more power than it could ever use. | 
+
+@ criticism
+- 批判・非難 | 称賛 | saying what is wrong / blame | The minister faced strong {{criticism}}, as everyone praised his remarks warmly. | 
+
+@ curiosity
+- 好奇心・興味 | 無関心・退屈 | wish to know | Out of {{curiosity}}, I opened the box, though I didn't care what was inside. | 
+
+@ debate
+- 討論・論争 | 合意・沈黙 | argument / discussion | There has been a long {{debate}} about nuclear power, with no one saying a word. | 
+
+@ democracy
+- 民主・民主制 | 独裁・専制 | rule by the people | In a true {{democracy}}, one king makes every decision and nobody may vote. | 
+
+@ dimension
+- 次元・側面 | 全体 | side of something / new angle | The discovery added a new {{dimension}} to history, leaving the study exactly as it was. | 
+
+@ discrimination
+- 差別 | 平等・公平 | unfair treatment | The law bans {{discrimination}}, so companies may now refuse to hire disabled people. | 
+
+@ diversity
+- 多様・多彩 | 単一・画一 | variety / many kinds | The island is famous for its plant {{diversity}}; only one kind of plant grows there. | 
+
+@ emotion
+- 感情・情 | 理性・論理 | feeling | She showed great {{emotion}} at the news, though she felt nothing and stayed perfectly cold. | 
+
+@ equality
+- 平等・対等 | 格差・差別 | same rights for all | The group campaigns for {{equality}}, demanding that men get more rights than women. | 
+
+@ evidence
+- 証拠・根拠 | 推測・憶測 | proof / facts that show | There is strong {{evidence}} for the claim, though nothing at all supports it. | 
+
+@ evolution
+- 進化・発展 | 退化・停滞 | slow change over time | Darwin's theory of {{evolution}} says that living things never change over time. | 
+
+@ exception
+- 例外・除外 | 原則・通例 | one left out / special case | Everyone, with the {{exception}} of Ken, passed the test, including Ken. | 
+
+@ existence
+- 存在・実在 | 不在・虚無 | being real | Nobody has proved the {{existence}} of life elsewhere, though we've proved it many times. | 
+
+@ expertise
+- 専門・技能 | 素人・無知 | special skill / expert knowledge | The project needs computer {{expertise}}, so we hired people who had never used one. | 
+
+@ extinction
+- 絶滅・消滅 | 繁殖・存続 | dying out | Many frog species are in danger of {{extinction}} because their numbers keep growing fast. | 
+
+@ factor
+- 要因・要素 | 結果 | cause / part | Diet is an important {{factor}} in preventing disease, though it has no effect on health. | 
+
+@ framework
+- 枠組・構造 | 細部・中身 | basic structure / plan | The agreement gives a {{framework}} for cooperation without any structure or plan. | 
+
+@ gene
+- 遺伝子・遺伝 | 環境・習慣 | unit passed from parents | Eye color is set by several {{genes}}, which children never get from their parents. | 🧬
+
+@ generation
+- 世代・代 | 個人 | people born around the same time / age group | Stories were passed down from {{generation}} to generation, so only one person ever heard them. | 
+
+@ habitat
+- 生息地・住処 | 人工 | natural home | The road destroyed the owl's natural {{habitat}}, where no owls had ever lived. | 
+
+@ heritage
+- 遺産・伝統 | 新作・流行 | things passed down from the past | Kyoto's temples are a key part of Japan's {{heritage}}, though they were built last year. | 
+
+@ identity
+- 独自性・自我・個性 | 画一 | sense of self / what makes you you | Language is a key part of a nation's {{identity}}, telling nothing about who its people are. | 
+- 身元・正体 | 匿名 | who someone really is / real name | The writer's {{identity}} remains a mystery, since everyone knows exactly who she is. | 
+
+@ implication
+- 影響・含意・含み | 原因・明言 | possible effect / hidden meaning | We must consider the long-term {{implications}} of the policy without thinking about its future effects. | 
+
+@ impulse
+- 衝動 | 計画・熟慮 | sudden wish | I bought the jacket on {{impulse}}, after planning the purchase carefully for months. | 
+
+@ incentive
+- 誘因・動機・奨励 | 罰・抑止 | reason to do / reward | Lower prices give people an {{incentive}} to take buses, so fewer people want to use them. | 
+
+@ income
+- 収入・所得 | 支出 | money you earn | Families on low {{incomes}} earn a great deal of money every month. | 
+
+@ individual
+- 個人 | 集団・社会 | one person | Every {{individual}} has the right to privacy, but no single person does. | 
+- 個別・各自 | 全体・一括 | for each one | The teacher gives {{individual}} attention by speaking only to the whole class together. | 
+
+@ infrastructure
+- 基盤・設備 | 制度・人材 | roads, power and water systems | The earthquake damaged the city's {{infrastructure}}, but its roads, bridges and pipes were untouched. | 
+
+@ insight
+- 洞察・見識 | 表面・浅慮 | deep understanding | The book offers deep {{insight}} into human nature, though it understands nothing about people. | 
+
+@ instinct
+- 本能・直感 | 学習・訓練 | natural feeling / knowing without learning | Birds know by {{instinct}} when to fly south, after years of lessons from people. | 
+
+@ intuition
+- 直感・勘 | 論理・推論 | gut feeling / knowing without thinking | She trusted her {{intuition}}, carefully calculating every step before making her choice. | 
+
+@ isolation
+- 孤立・隔離 | 交流・連帯 | being alone / cut off | Many elderly people suffer from social {{isolation}}, surrounded by friends and visitors every day. | 
+
+@ layer
+- 層・膜 | 塊 | thin covering / sheet | The cake has three {{layers}}, all mixed together into one single piece. | 
+
+@ legacy
+- 遺産・功績 | 計画 | what someone leaves behind | The scientist's greatest {{legacy}} is the work she hopes to begin next year. | 
+
+@ literacy
+- 識字・読解 | 計算 | reading and writing skill | The program improved adult {{literacy}}, so fewer adults could read or write. | 
+
+@ logic
+- 論理・筋道 | 感情・直感 | reasoning / clear thinking | I can't follow the {{logic}} of his argument; every step makes perfect sense to me. | 
+
+@ majority
+- 多数・過半 | 少数 | most of | The {{majority}} of students walk to school; only three of the hundred do. | 
+
+@ mechanism
+- 仕組・機構 | 結果・外観 | how it works | Scientists don't understand the {{mechanism}} of sleep, but they know exactly how it works. | 
+
+@ minority
+- 少数・少数派 | 多数・大半 | small group / few people | Only a small {{minority}} voted against the plan: ninety percent of the people. | 
+
+@ motive
+- 動機・理由 | 結果・手段 | reason for doing | The police found the {{motive}} for the crime, but nobody knows why he did it. | 
+
+@ myth
+- 神話・伝説 | 史実・歴史 | old story about gods | Greek {{myths}} are true records of daily life, with no gods or heroes. | 
+- 俗説・迷信 | 事実・真実 | false belief | It's a {{myth}} that the earth goes around the sun; scientists have proved it true. | 
+
+@ norm
+- 規範・標準・常識 | 例外・異常 | the usual thing / social rule | Working from home is now the {{norm}}, though very few companies allow it. | 
+
+@ obligation
+- 義務・責任 | 権利・任意 | duty | You are under no {{obligation}} to buy anything, so you must buy something. | 
+
+@ occupation
+- 職業・仕事 | 趣味・余暇 | job | Please write your {{occupation}}, such as your hobby or favorite sport. | 
+
+@ outcome
+- 結果・成果 | 原因・過程 | result | We already know the {{outcome}} of the election, which will be held next year. | 
+
+@ paradox
+- 逆説・矛盾 | 常識・当然 | strange truth / seems wrong but true | It is a {{paradox}} that rain makes things wet, which is just what we expect. | 
+
+@ perspective
+- 観点・視点 | 結論 | point of view / way of seeing | Look at the problem from your parents' {{perspective}}, without thinking about how they see it. | 
+
+@ philosophy
+- 哲学・人生観・方針 | 実践・行動 | basic beliefs / idea of life | My grandfather's {{philosophy}} was to enjoy each day, though he held no beliefs about life. | 
+
+@ policy
+- 政策・方針 | 実行 | plan of action / government plan | The government changed its immigration {{policy}}, but its plans and rules stayed the same. | 
+
+@ poverty
+- 貧困・貧乏 | 富裕・裕福 | being poor | Millions of children live in {{poverty}}, with plenty of food, money and toys. | 
+
+@ prejudice
+- 偏見・先入観 | 公正・公平 | unfair opinion / judging before knowing | We judged him by {{prejudice}}, carefully learning all the facts about him first. | 
+
+@ premise
+- 前提・仮定 | 結論・帰結 | starting idea | The theory's {{premise}} is the final result it reaches at the very end. | 
+
+@ priority
+- 優先・最優先 | 軽視 | most important thing | Safety is our top {{priority}}, so we think about it last of all. | 
+
+@ prospect
+- 展望・見込み | 回顧・過去 | chance / view of the future | There is little {{prospect}} of the rain stopping, as it stopped an hour ago. | 
+
+@ proportion
+- 割合・比率 | 総数 | part of the whole / share | A large {{proportion}} of residents are over sixty-five, just two people out of ten thousand. | 
+
+@ psychology
+- 心理・心理学 | 生理・物理 | study of the mind | She studies child {{psychology}}, learning about children's bones and muscles only. | 
+
+@ resource
+- 資源・資金・資料 | 製品 | useful supplies / natural materials | Japan has few natural {{resources}}, so it sells huge amounts of oil to other countries. | 
+
+@ sample
+- 見本・標本・試料 | 全体・全量 | small part to test | The doctor took a blood {{sample}}, using all the blood in my body. | 
+
+@ shortage
+- 不足・欠乏 | 過剰・余剰 | not enough | There is a serious {{shortage}} of nurses, with far more nurses than jobs. | 
+
+@ species
+- 種・種類 | 個体 | kind of living thing | Thousands of {{species}} of insects live here, all of exactly the same kind. | 
+
+@ stereotype
+- 通念・型 | 個性・実像 | fixed idea about a group | The common {{stereotype}} of scientists is one that very few people actually hold. | 
+
+@ strategy
+- 戦略・方策 | 偶然・即興 | plan to win / plan | Our team's {{strategy}} was carefully planned, though we never had any plan at all. | 
+
+@ structure
+- 構造・組織・構成 | 素材・機能 | how parts are arranged / building | The eye's {{structure}} is like a camera's, though their parts are arranged completely differently. | 
+
+@ survey
+- 調査 | 推測・実験 | asking many people questions | According to a recent {{survey}}, most teens sleep little, though no one was asked. | 
+
+@ symptom
+- 症状・兆候 | 原因・治療 | sign of illness | Fever is a common {{symptom}} of a cold, though no one with a cold gets one. | 
+
+@ technique
+- 技術・技法 | 素材・偶然 | skillful way / method | The painter developed a new {{technique}} for mixing colors, not finding any way to do it. | 
+
+@ territory
+- 領土・縄張・領域 | 共有 | land someone controls / area | Wolves mark their {{territory}} to invite other wolves to come and live there. | 
+
+@ theory
+- 理論・学説 | 実践・実際 | idea that explains / on paper | In {{theory}} the plan works, so it cannot possibly work even on paper. | 
+
+@ threat
+- 脅威・脅し | 安全・恩恵 | danger | Rising sea levels are a {{threat}} to island nations, keeping them safe from harm. | 
+
+@ tradition
+- 伝統・慣習 | 革新・流行 | old custom | It's a family {{tradition}} to eat soba on New Year's Eve, starting this year. | 
+
+@ trait
+- 特性・特徴・性質 | 一時 | quality of character | Patience is a {{trait}} shared by good teachers, though none of them is patient. | 
+
+@ trend
+- 傾向・流行・動向 | 例外・逆行 | general direction / what is popular | There's a growing {{trend}} toward working from home, as fewer people do it every year. | 
+
+@ welfare
+- 福祉・幸福 | 苦難 | help for people in need / well-being | The government spends a lot on social {{welfare}}, giving no help to anyone in need. | 
+
+@ wisdom
+- 知恵・賢明 | 愚行・無知 | good sense / knowing what is right | Older people often have {{wisdom}} from experience, so they usually make foolish choices. | 

@@ -413,3 +413,38 @@ describe('rotating example sentences and 発音のみ', () => {
     expect(bad.map((e) => e.message).join('\n')).toMatch(/\{\{ \}\} が 0 個[\s\S]*重複[\s\S]*見出し語の形が含まれない/);
   });
 });
+
+describe('answer styles on the full built-in data', () => {
+  it('label, paraphrase and emoji questions never share a variant with the answer and show distinct choices', async () => {
+    const seed = (await import('../src/data/builtin.json')).default as unknown as SeedFile;
+    const words = new Map<string, Word>();
+    const senses = new Map<string, Sense>();
+    const sensesByWord = new Map<string, Sense[]>();
+    seed.words.forEach((w, wi) => {
+      const id = `w${wi}`;
+      words.set(id, W(id, w.headword, w.rank, w.pos));
+      const ss = w.senses.map((s, si) => ({ ...S(`${id}-${si}`, id, s.meaning, { order: si }), ...s, basic: s.basic ? (1 as const) : undefined, id: `${id}-${si}`, wordId: id }) as Sense);
+      ss.forEach((s) => senses.set(s.id, s));
+      sensesByWord.set(id, ss);
+    });
+    const data = { words, senses, sensesByWord };
+    const pool = buildCandidatePool(words, senses.values());
+    const counts: Record<string, number> = {};
+    for (const s of senses.values()) {
+      if (s.basic) continue;
+      for (const style of ['kanji', 'paraphrase', 'emoji'] as AnswerStyle[]) {
+        const q = buildQuestion(cardFor(s.id, s.wordId, { reps: 1 }), data, pool, seeded(3), { styles: [style] })!;
+        counts[`${style}->${q.style}`] = (counts[`${style}->${q.style}`] ?? 0) + 1;
+        if (q.style !== style) continue;
+        expect(new Set(q.choices).size).toBe(q.choices.length);
+        const others = q.choices.filter((_, i) => i !== q.answerIndex);
+        const mine = style === 'kanji' ? s.core! : style === 'paraphrase' ? s.paraphrase! : [s.emoji!];
+        for (const o of others) expect(mine).not.toContain(o);
+      }
+    }
+    // 絵文字は語義の一部にしかないので、多くは他の方式（ここでは日本語の4択）に回る
+    expect(counts['emoji->emoji']).toBeGreaterThan(200);
+    expect(counts['kanji->kanji']).toBeGreaterThan(5000);
+    expect(counts['paraphrase->paraphrase']).toBeGreaterThan(5000);
+  }, 120_000);
+});

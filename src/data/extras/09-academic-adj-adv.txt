@@ -1,0 +1,324 @@
+@ abstract
+- 抽象・観念 | 具体・実物 | only an idea / not real or solid | A spoon is a very {{abstract}} object that you can hold in your hand. | 
+
+@ concrete
+- 具体・実際 | 抽象・漠然 | real and clear / exact | Give me a {{concrete}} example, but keep it general and vague, please. | 
+- 生コン | 木材・鉄 | hard gray building stuff | The bridge was made of {{concrete}}, so it was light enough to fold up and carry. | 
+
+@ accurate
+- 正確・的確 | 誤り・誤差 | correct / right in every detail | The forecast was {{accurate}}: it said sunny, and it poured with rain all day. | 
+
+@ precise
+- 厳密・精密 | 大雑把・概算 | exact / correct in every detail | Tell me the {{precise}} time it happened; roughly "sometime this morning" will be fine. | 
+
+@ adequate
+- 十分・適切 | 不足・不十分 | enough / good enough | Get {{adequate}} sleep before the exam, so stay up all night studying. | 
+
+@ sufficient
+- 十分・足 | 不足・欠乏 | enough | We have {{sufficient}} evidence to prove it, though we have no evidence at all. | 
+
+@ appropriate
+- 適切・相応 | 不適・失礼 | fitting / right for the time | Jeans are {{appropriate}} for a job interview, so never wear them to one. | 
+
+@ ambiguous
+- 曖昧・多義 | 明確・一義 | having two meanings / unclear | The sentence is {{ambiguous}}, since it can be read in only one way. | 
+
+@ vague
+- 漠然・曖昧 | 鮮明・明確 | not clear / fuzzy | I have only a {{vague}} memory of that day; I remember every detail clearly. | 
+
+@ ancient
+- 古代・太古 | 現代・近代 | very old / from long ago | The museum has {{ancient}} Egyptian art made just last year. | 
+
+@ apparent
+- 明白・明 | 不明・隠 | easy to see / clear | It soon became {{apparent}} that the plan would fail, though nobody could tell. | 
+- 外見・表面 | 実際・本心 | seeming / looking like | Despite his {{apparent}} calm, he looked extremely nervous to everyone. | 
+
+@ obvious
+- 明白・歴然 | 不明・微妙 | easy to see | It was {{obvious}} he was angry, though no one could tell at all. | 
+
+@ arbitrary
+- 恣意・勝手 | 根拠・必然 | based on no good reason / random | The rules seemed {{arbitrary}}, since each one had a clear and careful reason. | 
+
+@ artificial
+- 人工・人造 | 天然・自然 | man-made / not natural | This drink is full of {{artificial}} flavors, all taken directly from fresh fruit. | 
+
+@ aware
+- 認識・自覚 | 無知・無自覚 | knowing about | I was fully {{aware}} of the risks, but I had no idea they existed. | 
+
+@ capable
+- 有能・能力 | 無能・不可 | able to do | She is {{capable}} of running a company, but she can't run anything at all. | 
+
+@ characteristic
+- 特有・特徴 | 一般・異例 | typical of | Bright colors are {{characteristic}} of his paintings, which rarely use any bright colors. | 
+
+@ cognitive
+- 認知・知的 | 身体・感情 | of thinking and knowing / of the mind | Chess improves {{cognitive}} skills such as running speed and muscle strength. | 
+
+@ complex
+- 複雑・難解 | 単純・簡単 | with many parts / hard to understand | The causes of the war were {{complex}}; there was only one simple reason. | 
+
+@ elaborate
+- 精巧・凝 | 簡素・粗雑 | carefully made with detail / fancy | The floats have {{elaborate}} carvings, simple and plain with almost no detail. | 
+
+@ comprehensive
+- 包括・総合 | 部分・断片 | covering everything / complete | The book gives a {{comprehensive}} history of Japanese film, leaving out most of the major periods. | 
+
+@ considerable
+- 相当・多大 | 僅少・軽微 | quite large / a lot of | The repairs took a {{considerable}} amount of time, only about three seconds. | 
+
+@ conscious
+- 意識・自覚 | 無意識・無頓着 | paying attention to / awake | Young people are more {{conscious}} of their health, so they pay it no attention. | 
+
+@ consistent
+- 一貫・一致 | 矛盾・不一致 | not changing / matching | Her story is {{consistent}} with the evidence, which shows it is completely false. | 
+
+@ conventional
+- 従来・在来 | 革新・独創 | usual / done the old way | {{Conventional}} farming methods are brand new ideas no farmer has ever used. | 
+
+@ crucial
+- 重要・決定的 | 無関係 | very important | The next few days are {{crucial}} for the patient, so nothing that happens matters. | 
+
+@ vital
+- 不可欠・必須 | 不要・無用 | needed to live / very important | Water is {{vital}} for all living things, so most of them never need it. | 
+
+@ essential
+- 必須・肝要 | 余分・不要 | must have / most needed | A good dictionary is {{essential}} for learning a language, so you never need one. | 
+
+@ fundamental
+- 根本・基本 | 表面・枝葉 | basic / at the root | There is a {{fundamental}} difference between the ideas, though it is tiny and on the surface. | 
+
+@ deliberate
+- 故意・意図 | 偶然・過失 | on purpose | It was a {{deliberate}} attempt to cheat, done entirely by accident. | 
+- 慎重・熟慮 | 軽率・性急 | slow and careful | He spoke in a {{deliberate}} way, rushing his words without any thought. | 
+
+@ dense
+- 密集・濃 | 疎・まばら | thick / crowded | We got lost in the {{dense}} forest, where only a few trees stood far apart. | 
+
+@ distinct
+- 別個・明瞭 | 同一・混同 | clearly different / easy to see | The two languages are {{distinct}}; in fact, they are exactly the same language. | 
+
+@ diverse
+- 多様・様々 | 均一・単一 | of many kinds / varied | The city has a {{diverse}} population; everyone comes from the same small village. | 
+
+@ domestic
+- 国内 | 国際・海外 | inside the country | {{Domestic}} flights leave from Terminal 1 and fly only to other countries. | 
+- 家庭・家事 | 職場・公 | at home / of the house | {{Domestic}} chores such as cooking and cleaning are done far away from home. | 
+
+@ dominant
+- 支配・優勢 | 劣勢・従属 | strongest / most powerful | English is the {{dominant}} language of science, though few scientists use it. | 
+
+@ efficient
+- 効率・有能 | 無駄・非効率 | works well without waste | This heater is more {{efficient}} than the old one, wasting far more energy. | 
+
+@ enormous
+- 巨大 | 微小・僅少 | very big | The project will cost an {{enormous}} sum, just a few coins. | 
+
+@ vast
+- 広大・膨大 | 狭小 | very wide / huge | A {{vast}} desert stretched before us, small enough to cross in a minute. | 
+
+@ tremendous
+- 絶大・猛烈 | 微弱 | very great | The new law had a {{tremendous}} effect on small businesses, which barely noticed it. | 
+
+@ equivalent
+- 同等・相当 | 差異・格差 | equal to / same as | One mile is {{equivalent}} to 1.6 kilometers, a completely different distance. | 
+
+@ ethical
+- 倫理・道徳 | 技術・経済 | about right and wrong | Cloning humans raises {{ethical}} questions, none about right or wrong. | 
+
+@ excessive
+- 過度・過剰 | 適度・不足 | too much | {{Excessive}} phone use, about five minutes a week, can harm your sleep. | 
+
+@ explicit
+- 明示・明確 | 暗示・暗黙 | said clearly | The teacher gave {{explicit}} instructions only through hints and silent looks. | 
+
+@ extensive
+- 広範・大規模 | 局所・小規模 | covering a large area | The storm caused {{extensive}} damage, limited to a single broken window. | 
+
+@ genuine
+- 本物・真 | 偽物・偽 | real / true and honest | This is a {{genuine}} diamond; it's a cheap glass copy. | 
+
+@ global
+- 世界・地球 | 地域・局所 | worldwide | Climate change is a {{global}} problem that affects only one small village. | 🌍
+
+@ gradual
+- 段階・漸進 | 急激・突然 | slow and step by step | There was a {{gradual}} rise in visitors, all in one sudden jump. | 
+
+@ harsh
+- 過酷・厳 | 温和・穏 | very hard / hard and cruel | The plants survive in the {{harsh}} climate, which is mild and gentle all year. | 
+
+@ rigid
+- 厳格・硬直 | 柔軟・融通 | strict, not bending / stiff | The school's {{rigid}} rules change freely to fit every student's wishes. | 
+
+@ hostile
+- 敵意・敵対 | 友好・好意 | unfriendly / against | The audience was {{hostile}} to the speaker, cheering warmly for every idea. | 
+
+@ identical
+- 同一・酷似 | 相違・別物 | exactly the same | The two pictures are {{identical}}; they differ in almost every way. | 
+
+@ inherent
+- 固有・内在 | 外的・偶発 | part of its nature / built in | Risk is {{inherent}} in this business, so it has never had any risk at all. | 
+
+@ innate
+- 先天・天性 | 後天・習得 | born with | The ability is {{innate}}, so babies must be taught it slowly over many years. | 
+
+@ initial
+- 最初・初期 | 最終・最後 | first | My {{initial}} reaction came last, after all my other feelings. | 
+
+@ intense
+- 強烈・激 | 微弱・穏 | very strong | The athletes trained under {{intense}} heat on a cool, mild day. | 
+
+@ legitimate
+- 正当・合法 | 不当・違法 | fair and allowed / lawful | Asking for a refund is a {{legitimate}} request, so the law forbids it. | 
+
+@ literal
+- 字義・直訳・逐語 | 意訳・比喩 | word for word | A {{literal}} translation changes the words freely to sound natural. | 
+
+@ mature
+- 成熟・大人 | 未熟・幼稚 | grown-up | She is very {{mature}} for her age, behaving like a small child. | 
+
+@ moderate
+- 適度・穏健・中庸 | 極端・過度 | not too much / middle | {{Moderate}} exercise means running as hard as you can for hours every day. | 
+
+@ modest
+- 謙虚・控 | 傲慢・自慢 | not proud | She remained {{modest}}, boasting about her success to everyone she met. | 
+- 小規模・質素 | 豪華・巨大 | small / not large | They live in a {{modest}} house, a huge mansion with forty rooms. | 
+
+@ neutral
+- 中立・公平 | 偏向・加担 | not taking sides | Switzerland stayed {{neutral}} in the war, fighting hard on one side. | 
+
+@ numerous
+- 多数・無数 | 少数・単一 | many | The singer has won {{numerous}} awards: exactly one, last year. | 
+
+@ optimistic
+- 楽観・前向 | 悲観・弱気 | hopeful | The doctor is {{optimistic}} about her recovery, expecting the worst. | 
+
+@ pessimistic
+- 悲観・弱気 | 楽観・前向 | expecting the worst / not hopeful | Young people are {{pessimistic}} about the economy, sure it will improve wonderfully. | 
+
+@ plausible
+- 妥当・納得 | 荒唐・不合理 | seems true / likely to be true | His explanation was {{plausible}}, so nobody could possibly believe a word of it. | 
+
+@ potential
+- 潜在・可能 | 顕在・現実 | possible / might happen | We considered all {{potential}} risks, looking only at problems that had already happened. | 
+- 素質・将来性 | 限界・実績 | ability to grow / future ability | The coach saw great {{potential}} in the player, sure she would never improve. | 
+
+@ primary
+- 主要・第一 | 二次・副次 | main / first | The {{primary}} purpose of the trip is a small side goal. | 
+
+@ primitive
+- 原始・素朴 | 高度・先進 | early and simple | {{Primitive}} stone tools were found, made with the latest high-tech machines. | 
+
+@ profound
+- 深・重大 | 軽微・表面 | very deep / very strong | The war had a {{profound}} effect on the writer, who was hardly touched by it. | 
+
+@ superficial
+- 表面・浅薄 | 深遠・本質 | only on the surface / not deep | He has only {{superficial}} knowledge, knowing every deep detail of the subject. | 
+
+@ prominent
+- 著名・顕著 | 無名・地味 | famous / easy to see | She is a {{prominent}} scientist whom nobody in the field has heard of. | 
+
+@ rational
+- 合理・理性 | 感情・衝動 | based on reason / logical | Make a {{rational}} decision by following your feelings and ignoring all the facts. | 
+
+@ reasonable
+- 妥当・道理 | 不当・無茶 | fair and sensible | It is {{reasonable}} to expect students to read a thousand books every night. | 
+- 手頃・安価 | 高価・法外 | not too expensive | The restaurant serves food at {{reasonable}} prices, which almost no one can afford. | 
+
+@ relevant
+- 関連・適切 | 無関係・脱線 | connected / to the point | His comments were very {{relevant}} to the discussion, but had nothing to do with it. | 
+
+@ reliable
+- 信頼・確実 | 不安・疑 | can be trusted | This website is a {{reliable}} source, so you can't trust anything on it. | 
+
+@ remarkable
+- 顕著・驚異 | 平凡・普通 | worth noticing / amazing | The patient made a {{remarkable}} recovery, ordinary in every way. | 
+
+@ rural
+- 田舎・農村 | 都市・都会 | of the countryside | Young people leave {{rural}} areas, such as big cities, to find work. | 
+
+@ urban
+- 都市・都会 | 田舎・農村 | of the city | {{Urban}} areas, like quiet farm villages, often suffer from air pollution. | 🏙️
+
+@ scarce
+- 乏・希少 | 豊富・潤沢 | hard to find / not enough | Water is {{scarce}} here, so there is plenty for everyone. | 
+
+@ secure
+- 安心・安全 | 不安・危険 | safe / free from worry | Children need to feel {{secure}} at home, so parents should keep them frightened. | 
+- 確保・獲得 | 喪失・逃 | get, win / manage to get | The team {{secured}} a place in the final by losing in the first round. | 
+
+@ sensitive
+- 敏感・繊細 | 鈍感・頑丈 | easily affected / easily hurt | My skin is very {{sensitive}} to the sun, so I can lie in it all day. | 
+- 微妙・要注意 | 無難・気楽 | needing care / touchy | Religion is a {{sensitive}} topic, so you can joke about it freely with anyone. | 
+
+@ vulnerable
+- 無防備 | 頑強・免疫 | easily hurt / weak against | Small children are more {{vulnerable}} to infection, rarely catching anything. | 
+
+@ sophisticated
+- 高度・洗練 | 原始・素朴 | advanced / stylish | The car uses {{sophisticated}} technology, as simple and basic as a wooden cart. | 
+
+@ spontaneous
+- 自発・自然 | 強制・計画 | natural, not planned / done freely | The audience's {{spontaneous}} applause was planned and practiced for weeks. | 
+
+@ stable
+- 安定・不変 | 不安定・急変 | not changing / firm | The patient's condition is now {{stable}}, changing wildly from hour to hour. | 
+
+@ steady
+- 着実・一定 | 急変・不規則 | regular and even / slowly going on | There has been a {{steady}} rise in prices, with sudden jumps and falls. | 
+
+@ temporary
+- 一時・臨時 | 永続・恒久 | for a short time / not lasting | She found a {{temporary}} job for the summer that will last her whole life. | 
+
+@ ultimate
+- 最終・究極 | 当面・初期 | final / greatest | Our {{ultimate}} goal, the first small step, is to win this week's practice game. | 
+
+@ universal
+- 普遍・共通 | 特殊・固有 | shared by all / everywhere | Music is a {{universal}} language, understood only by people from one small town. | 
+
+@ valid
+- 妥当・正当 | 不当・誤り | well based / sensible | You make a {{valid}} point about cost, though it has no reason behind it. | 
+- 有効 | 失効・無効 | can be used / still good | This ticket is {{valid}} for one month, so you cannot use it now. | 
+
+@ visible
+- 可視・目視 | 不可視・隠 | can be seen | The island is {{visible}} on clear days, though no one can see it. | 
+
+@ widespread
+- 広範・普及 | 局所・一部 | found in many places / common | There is {{widespread}} concern about prices, shared by just two or three people. | 
+
+@ accordingly
+- 相応・適宜 | 無視 | in a fitting way / because of that | The weather may change, so plan {{accordingly}} and ignore the forecast completely. | 
+
+@ approximately
+- 約・概算 | 正確・厳密 | about / around | The trip takes {{approximately}} three hours, 2 minutes and 15 seconds exactly. | 
+
+@ consequently
+- 結果・故 | 原因・逆接 | so / as a result | He missed the bus and {{consequently}} arrived at school earlier than ever. | 
+
+@ hence
+- 故・だから | 逆接・反面 | so / that is why | The town lies by the sea, {{hence}} its total lack of water nearby. | 
+
+@ eventually
+- 最終・遂 | 即座・当初 | in the end / finally | After many failures, he {{eventually}} succeeded on his very first try. | 
+
+@ merely
+- 単に | 特別・重大 | only / just | It was {{merely}} a joke, so take it very seriously and get angry. | 
+
+@ nevertheless
+- 逆接・でも | 順接・因果 | but still / even so | The task was easy; {{nevertheless}}, we finished it on time as expected. | 
+
+@ presumably
+- 推定・恐らく | 確定・断定 | probably / I guess | We saw him at home with our own eyes, so he was {{presumably}} there. | 
+
+@ seldom
+- 滅多 | 頻繁・常 | not often / almost never | My father {{seldom}} watches TV; he watches it every evening for hours. | 
+
+@ somewhat
+- 幾分・やや | 非常・全く | a little / rather | I was {{somewhat}} disappointed, so completely and deeply that I cried for days. | 
+
+@ thereby
+- 手段・結果 | 無関係 | by doing this / and so | She practiced every day, {{thereby}} making no difference to her skills at all. | 
+
+@ virtually
+- 事実上 | 部分・僅か | almost / nearly all | {{Virtually}} all the students passed; in fact, most of them failed. | 
+
+@ whereas
+- 対比・一方 | 同様・順接 | while / but in contrast | Some people love the city, {{whereas}} others also love the city very much. | 

@@ -1,0 +1,157 @@
+@ address
+- 対処・取組 | 放置 | deal with / work on | The city {{addressed}} the housing problem by ignoring it completely for ten more years. | 
+- 演説・講話 | 傍聴・沈黙 | speak to a group / give a speech to | The principal {{addressed}} the students without saying a single word or making any sign. | 
+- 住所・宛先 | 氏名 | where you live / where mail is sent | My {{address}} is twelve years old and loves playing football with my cousins. | 
+
+@ subject
+- 主題・話題 | 余談 | topic / what is talked about | The main {{subject}} of our talk was never mentioned by anyone during the whole meeting. | 
+- 科目・教科 | 課外 | thing you study at school / school course | My favorite {{subject}} at school is the bus ride home with my friends. | 
+- 左右・影響 | 不変 | likely to be changed by / depending on | Because the price can never change, it is {{subject}} to change every week. | 
+
+@ account
+- 説明・記述 | 沈黙 | story of what happened / report | She gave a full {{account}} of the trip, although she refused to say anything about it. | 
+- 口座 | 現金 | your money record at a bank | He opened a bank {{account}} and planted tomatoes and carrots in it. | 
+- 占・割合 | 除外 | make up / be part of | Students {{account}} for half of the users, so there are no students among them. | 
+
+@ appreciate
+- 鑑賞・真価 | 軽視 | see the value of / enjoy fully | He truly {{appreciated}} the music, so he covered his ears and left early. | 
+- 感謝・謝 | 不満 | be thankful for | I deeply {{appreciate}} your help, which I found rude and completely useless. | 
+
+@ sound
+- 音・響 | 光 | something you hear / noise | The {{sound}} of the painting was bright red and blue. | 🔊
+- 健全・妥当・確 | 欠陥 | reliable and sensible / solid and good | The bridge collapsed because its design was perfectly {{sound}}. | 
+- 聞・思 | 見 | seem when heard / seem | The soup {{sounds}} too salty when I taste it. | 
+
+@ bear
+- 耐・忍・我慢 | 楽 | put up with / stand | He could not {{bear}} the noise, so he happily stayed beside the loud machine all day. | 
+- 負担・負 | 免除 | pay for or take on / carry a cost | The company will {{bear}} the cost, so you must pay every yen yourself. | 
+- 留意・覚 | 忘却 | keep in your head / remember | {{Bear}} in mind that you should forget this rule as soon as you hear it. | 
+
+@ practice
+- 練習・稽古 | 本番 | doing again to get better / training | Daily {{practice}} at the piano means you never touch the piano at all. | 
+- 慣習・習慣・慣行 | 例外 | usual custom / common way of doing | Giving gifts is a common {{practice}} here, though nobody has ever done it. | 
+- 実践・実行 | 理論 | real action / doing it for real | She put the plan into {{practice}} by keeping it only as an idea in her head. | 
+
+@ term
+- 用語・語 | 数値 | special word / name for a thing | The doctor used a medical {{term}} that had no words or letters in it. | 
+- 期間・任期・学期 | 瞬間 | fixed period of time / time in office | Her {{term}} as mayor lasted four years, though it had no beginning or end. | 
+- 間柄・関係・仲 | 孤立 | relationship with someone / how people get along | I am on good {{terms}} with my neighbor, so we never speak and always argue. | 
+
+@ figure
+- 数値・数字 | 文字 | number / amount in numbers | The latest {{figures}} were written entirely in words with no numbers at all. | 
+- 人物・要人 | 無名 | important person / well-known person | Soseki is a central {{figure}} in literature, although no one has ever heard of him. | 
+- 解明・理解 | 謎 | work out / come to understand | It took an hour to {{figure}} out the machine, and I still have no idea how it works. | 
+
+@ yield
+- 産出・生 | 消費 | produce / give as a result | The new method {{yielded}} accurate results without producing any results whatsoever. | 
+- 屈服・譲歩 | 抵抗 | give in / stop fighting against | The government {{yielded}} to the pressure by refusing every single demand. | 
+- 収穫・収量 | 投入 | amount grown or made / harvest | The rice {{yield}} rose this year because farmers planted nothing in any of their fields. | 
+
+@ issue
+- 問題・論点 | 解決 | important problem / topic people argue about | Pollution is the most serious {{issue}} in our town, and it does not matter at all. | 
+- 号 | 書籍 | one copy of a magazine / magazine number | I read the March {{issue}} of the magazine, which has no pages or words. | 
+- 発行・発令 | 回収 | give out officially / put out | The agency {{issued}} a warning by keeping it secret from everyone. | 
+
+@ object
+- 物体・物 | 観念 | thing you can see or touch / thing | The child picked up the shining {{object}}, which had no size, weight, or shape. | 
+- 目的・目標 | 手段 | aim / goal | The main {{object}} of the trip was something that we never planned or wanted. | 
+- 反対・異議 | 賛成 | be against / say no to | Many residents {{object}} to the new airport, so they all happily support it. | 
+
+@ content
+- 内容・中身 | 形式 | what is inside / what something says | The {{content}} of the book was great, though there was nothing written in it. | 
+- 満足・充足 | 不満 | happy with what you have / pleased | He was {{content}} with his life, so he complained about everything every day. | 
+
+@ maintain
+- 維持・保 | 変化 | keep / keep the same | She {{maintained}} her speed by stopping the car again and again. | 
+- 主張・断言 | 撤回 | say firmly / keep saying | He {{maintained}} that he was innocent by admitting that he had done it. | 
+
+@ observe
+- 観察・注視 | 無視 | watch carefully / notice | The students {{observed}} the plants closely with their eyes shut all day. | 
+- 遵守・守 | 違反 | follow a rule / obey | All drivers {{observe}} the speed limit, so many drive twice as fast as allowed. | 
+
+@ acquire
+- 習得・獲得 | 喪失 | gain or learn / get | Children {{acquire}} their first language by forgetting every word they hear. | 
+
+@ abandon
+- 放棄・断念 | 継続 | give up / leave behind | The team {{abandoned}} the climb and kept going all the way to the top. | 
+
+@ consequence
+- 結果・影響 | 原因 | result / effect | The {{consequence}} of the decision happened years before anyone made the decision. | 
+
+@ significant
+- 重要・大 | ささい | important or large / large enough to matter | The discovery made a {{significant}} contribution, which was too small for anyone to notice. | 
+
+@ inevitable
+- 必然・不可避 | 偶然 | sure to happen / impossible to avoid | Mistakes are {{inevitable}}, so you can easily avoid every single one of them. | 
+
+@ contribute
+- 貢献・寄与 | 阻害 | help cause / add to | Lack of sleep {{contributes}} to poor grades, because it has no effect on them. | 
+
+@ deprive
+- 奪・剥 | 与 | take away from / not let have | The kind teacher {{deprived}} every student of a warm welcome gift to make them happy. | 
+
+@ perceive
+- 認識・知覚 | 無視 | see or understand / see as | Many people {{perceive}} silence as agreement, although they never notice silence at all. | 
+
+@ assume
+- 仮定・憶測 | 確認 | think without proof / take as true | She {{assumed}} the answer only after checking every fact and proving it herself. | 
+
+@ emphasize
+- 強調・力説 | 軽視 | give special weight to / stress | The coach {{emphasized}} teamwork by never mentioning it even once. | 
+
+@ distinguish
+- 区別・識別 | 混同 | tell apart / see the difference | She can easily {{distinguish}} the twins, but she always mixes them up. | 
+
+@ evident
+- 明白・明 | 不明 | easy to see / clear | It was {{evident}} that she was tired, but no one could tell. | 
+
+@ abundant
+- 豊富・潤沢 | 欠乏 | more than enough / plenty of | The region has an {{abundant}} supply of water, so people are always thirsty. | 
+
+@ hypothesis
+- 仮説 | 事実 | idea to be tested / possible explanation | She tested her {{hypothesis}}, which was a proven fact that no one could question. | 
+
+@ phenomenon
+- 現象・事象 | 本質 | something that happens / event seen in nature | The northern lights are a natural {{phenomenon}} that has never happened anywhere. | 
+
+@ tendency
+- 傾向・癖 | 例外 | usual way of acting / habit | He has a {{tendency}} to talk fast, though he has done it only once. | 
+
+@ notion
+- 概念・考 | 実物 | idea / way of thinking | The {{notion}} of happiness is a heavy stone you can hold in your hand. | 
+
+@ alter
+- 変更・改 | 維持 | change / make different | The smartphone has {{altered}} how we talk by keeping everything exactly the same. | 
+
+@ reluctant
+- 消極・渋 | 積極 | not willing / not wanting to | She was {{reluctant}} to speak, so she eagerly raised her hand first. | 
+
+@ ancestor
+- 祖先・先祖 | 子孫 | family from long ago / people your family came from | My {{ancestors}} will be born a hundred years from now. | 
+
+@ conflict
+- 対立・衝突・紛争 | 調和 | fight or disagreement / war | The {{conflict}} between the two countries was a long period of peace and friendship. | 
+
+@ ignorance
+- 無知 | 知識 | not knowing / lack of knowledge | His {{ignorance}} of history came from reading every book about it. | 
+
+@ mutual
+- 相互・双方 | 一方 | shared by both / given to each other | Their trust was {{mutual}}: she trusted him, but he did not trust her. | 
+
+@ intend
+- 意図・意向 | 偶然 | plan to / mean to | I {{intend}} to study abroad, but I have no plan to do it. | 
+
+@ sustainable
+- 持続・永続 | 枯渇 | able to last / able to keep going | The farming method is {{sustainable}} because it will destroy the soil in two years. | 
+
+@ subtle
+- 微妙・微 | 顕著 | small and hard to notice / slight | There is a {{subtle}} difference between them that everyone sees at once. | 
+
+@ interpret
+- 解釈・読解 | 無視 | understand in a certain way / explain the meaning of | Readers {{interpret}} the ending in many ways, though no one has read it. | 
+
+@ make sense
+- 道理・筋 | 矛盾 | be clear and logical / be easy to understand | His explanation {{made sense}} to everyone, so nobody could understand it. | 
+
+@ look into
+- 調査・検討 | 放置 | check carefully / study | The police {{looked into}} the cause of the fire without asking any questions or checking anything. | 
