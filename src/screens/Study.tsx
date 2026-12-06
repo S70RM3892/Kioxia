@@ -343,7 +343,7 @@ export default function Study({
   const swipeHint = answered && Math.abs(dx) > 20 ? (dx < 0 ? (answeredCorrect ? '難しかった' : '次へ') : answeredCorrect ? '簡単' : '次へ') : null;
 
   return (
-    <div className="study" onPointerDown={cancelAuto}>
+    <div className="study duo" onPointerDown={cancelAuto}>
       <header className="study-bar">
         <button className="btn ghost" onClick={onExit} aria-label="学習をやめる">
           ✕

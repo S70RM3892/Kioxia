@@ -53,7 +53,7 @@ export default function Words({ onImport }: { onImport?: () => void }) {
   }
 
   return (
-    <div className="screen">
+    <div className="screen words">
       <div className="row">
         <h2 className="grow">単語一覧</h2>
         {onImport && (
