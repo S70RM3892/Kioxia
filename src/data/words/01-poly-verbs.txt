@@ -53,7 +53,7 @@
 
 @ charge | verb | 1300 | 多義語
 - | 〈料金〉を請求する | charge A for B | The museum doesn't {{charge}} children for admission. | その博物館は子どもからは入館料を取らない。
-- | ～を告発する、非難する | charge A with B | The man was {{charged}} with stealing a car. | その男は自動車窃盗の罪で起訴された。
+- | ～を告発する、（罪に）問う | charge A with B | The man was {{charged}} with stealing a car. | その男は自動車窃盗の罪で起訴された。
 - noun | 責任、管理 | in charge of A | Ms. Ito is in {{charge}} of the science club. | 伊藤先生が科学部の担当だ。
 
 @ last | adjective | 400 | 多義語
@@ -109,7 +109,7 @@
 @ concern | verb | 1300 | 多義語
 - noun | 心配、懸念 | | There is growing {{concern}} about the safety of the bridge. | その橋の安全性について懸念が高まっている。
 - | ～に関係する、関わる | be concerned with A / as far as A is concerned | This problem {{concerns}} everyone who uses the internet. | この問題はインターネットを使うすべての人に関わる。
-- | ～を心配させる | be concerned about A | Her silence {{concerned}} her parents. | 彼女が黙り込んでいることが両親を心配させた。
+- | ～を心配させる | be concerned about A | Her long silence {{concerned}} her parents. | 彼女がずっと黙り込んでいるので両親は心配した。
 
 @ lie | verb | 1000 | 多義語
 - | 横たわる、横になる | | The cat was {{lying}} in the sun by the window. | 猫は窓辺で日なたに寝そべっていた。
@@ -170,7 +170,7 @@
 @ serve | verb | 900 | 多義語
 - | 〈食事など〉を出す | | Breakfast is {{served}} from seven to nine. | 朝食は 7 時から 9 時まで提供される。
 - | （serve as で）～として役立つ、～の役目を果たす | serve as A | The old school now {{serves}} as a community center. | その古い学校は今では公民館の役目を果たしている。
-- | ～に仕える、～のために働く | | He {{served}} the town as mayor for twelve years. | 彼は 12 年間市長として町のために働いた。
+- | ～に仕える、～のために働く | | The knight {{served}} the king faithfully for forty years. | その騎士は 40 年間忠実に王に仕えた。
 
 @ succeed | verb | 1500 | 多義語
 - | 成功する | succeed in A / doing | She {{succeeded}} in climbing the mountain alone. | 彼女はその山の単独登頂に成功した。

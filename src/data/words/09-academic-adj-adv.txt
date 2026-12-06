@@ -100,7 +100,7 @@
 - | はっきりと異なる、明瞭な | be distinct from A | The two languages are closely related but {{distinct}}. | 2 つの言語は密接に関連しているが、はっきり別のものだ。
 
 @ diverse | adjective | 3300
-- | 多様な、さまざまな | | The city has a {{diverse}} population from many countries. | その都市にはさまざまな国から来た多様な住民がいる。
+- | 多様な、さまざまな | | The city has a {{diverse}} population from many countries. | その都市の住民は多くの国の出身者から成り、多様だ。
 
 @ domestic | adjective | 3000 | 多義語
 - | 国内の | | {{Domestic}} flights leave from Terminal 1. | 国内線は第 1 ターミナルから出発する。
@@ -284,7 +284,7 @@
 - | 目に見える | | The island is {{visible}} from the top of the hill on clear days. | 晴れた日には丘の頂上からその島が見える。
 
 @ widespread | adjective | 3600
-- | 広く行き渡った、広範囲の | | There is {{widespread}} concern about rising prices. | 物価の上昇について広く懸念が広がっている。
+- | 広く行き渡った、広範囲の | | There is {{widespread}} concern about rising prices. | 物価の上昇が広く懸念されている。
 
 @ accordingly | adverb | 4700
 - | それに応じて、適切に | | The weather may change, so plan {{accordingly}}. | 天気が変わるかもしれないので、それに応じて計画を立てなさい。
@@ -296,7 +296,7 @@
 - | その結果、したがって | | He missed the bus and {{consequently}} was late for school. | 彼はバスに乗り遅れ、その結果学校に遅刻した。
 
 @ hence | adverb | 4700
-- | それゆえ、したがって | | The town is surrounded by mountains, {{hence}} the cold winters. | その町は山に囲まれている。それゆえ冬が寒いのだ。
+- | それゆえ、したがって | | The town lies high in the mountains, {{hence}} the cold winters. | その町は山の高い所にある。それゆえ冬が寒いのだ。
 
 @ eventually | adverb | 2500
 - | 最終的に、ついには | | After many failures, he {{eventually}} succeeded. | 何度も失敗した末に、彼はついに成功した。

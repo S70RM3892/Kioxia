@@ -199,7 +199,7 @@
 - | 遺産、（後世に残した）業績 | | The scientist's greatest {{legacy}} is the students she trained. | その科学者の最大の遺産は、彼女が育てた学生たちだ。
 
 @ literacy | noun | 4500
-- | 読み書きの能力、（ある分野の）活用能力 | | The program aims to improve {{literacy}} among adults. | その計画は成人の識字率を高めることを目指している。
+- | 読み書きの能力、（ある分野の）活用能力 | | The program aims to improve {{literacy}} among adults. | その計画は成人の読み書きの能力を高めることを目指している。
 
 @ logic | noun | 3300
 - | 論理、筋道 | | I can't follow the {{logic}} of his argument. | 彼の議論の筋道が私には追えない。
@@ -317,4 +317,4 @@
 - | 福祉、幸福 | | The government spends a lot of money on social {{welfare}}. | 政府は社会福祉に多額の費用を費やしている。
 
 @ wisdom | noun | 3400
-- | 知恵、賢明さ | | Old people often have a {{wisdom}} that comes from experience. | 高齢者はしばしば経験から来る知恵を持っている。
+- | 知恵、賢明さ | | Older people often have {{wisdom}} that comes from experience. | 高齢者はしばしば経験から来る知恵を持っている。

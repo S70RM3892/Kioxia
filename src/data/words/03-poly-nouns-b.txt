@@ -115,7 +115,7 @@
 - verb | ～を見つける、見抜く | | I {{spotted}} my friend in the crowd. | 人ごみの中で友人を見つけた。
 
 @ rest | noun | 900 | 多義語
-- | 休息、休憩 | take a rest | Let's take a short {{rest}} before we climb on. | もっと登る前に少し休憩しよう。
+- | 休息、休憩 | take a rest | Let's take a short {{rest}} before we climb any higher. | これ以上登る前に少し休憩しよう。
 - | （the rest で）残り、その他 | the rest of A | I'll spend the {{rest}} of the summer in Hokkaido. | 夏の残りは北海道で過ごすつもりだ。
 
 @ relative | noun | 2200 | 多義語

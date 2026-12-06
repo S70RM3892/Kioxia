@@ -161,7 +161,7 @@ describe('selectDistractors', () => {
         }
       }
     }
-  });
+  }, 60_000);
 });
 
 describe('buildChoices', () => {

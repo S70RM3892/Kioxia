@@ -69,7 +69,7 @@
 @ direct | adjective | 1300 | 多義語
 - | 直接の、まっすぐな | | There is no {{direct}} flight from here to Lisbon. | ここからリスボンへの直行便はない。
 - verb | 〈注意・努力など〉を向ける | direct A to / toward B | The campaign {{directed}} public attention to the problem of waste. | その運動は人々の関心をごみ問題に向けさせた。
-- verb | ～を監督する、指揮する | | The film was {{directed}} by a young Korean director. | その映画は若い韓国人監督によって監督された。
+- verb | ～を監督する、指揮する | | The film was {{directed}} by a young Korean director. | その映画は若い韓国人監督が手がけた。
 
 @ poor | adjective | 800 | 多義語
 - | 貧しい | | The family was too {{poor}} to buy new clothes. | その家族は貧しくて新しい服を買えなかった。
@@ -86,12 +86,12 @@
 - adverb | （時刻の後で）ちょうど | at five o'clock sharp | The meeting starts at nine o'clock {{sharp}}. | 会議は 9 時ちょうどに始まる。
 
 @ hit | verb | 800 | 多義語
-- | ～を打つ、たたく、～にぶつかる | | The ball {{hit}} the window and broke it. | ボールが窓に当たって割った。
+- | ～を打つ、たたく、～にぶつかる | | The ball {{hit}} the window and broke it. | ボールが窓に当たり、ガラスが割れた。
 - | 〈災害・不況などが〉～を襲う | | A huge typhoon {{hit}} the island last week. | 先週、巨大な台風がその島を襲った。
 - noun | ヒット作、大当たり | | Her first song was a big {{hit}} in Asia. | 彼女の最初の曲はアジアで大ヒットした。
 
 @ position | noun | 900 | 多義語
-- | 位置、場所 | | Check the {{position}} of the stars on the map. | 地図で星の位置を確かめなさい。
+- | 位置、場所 | | Mark the {{position}} of your house on this map. | この地図に自分の家の位置を書き込みなさい。
 - | 立場、状況 | be in a position to do | I'm not in a {{position}} to give you advice. | 私はあなたに助言できる立場にない。
 - | 職、地位 | | She applied for a {{position}} at the bank. | 彼女はその銀行の職に応募した。
 

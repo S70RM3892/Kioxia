@@ -102,7 +102,7 @@
 
 @ degree | noun | 1100 | 多義語
 - | 程度、度合い | to some degree | I agree with you to some {{degree}}. | ある程度はあなたに賛成です。
-- | 学位 | | She has a {{degree}} in economics from Kyoto University. | 彼女は京都大学で経済学の学位を取った。
+- | 学位 | | She has a {{degree}} in economics from Kyoto University. | 彼女は京都大学で経済学の学位を取得している。
 - | （温度・角度の）度 | | Water boils at 100 {{degrees}} Celsius. | 水はセ氏 100 度で沸騰する。
 
 @ firm | noun | 1600 | 多義語

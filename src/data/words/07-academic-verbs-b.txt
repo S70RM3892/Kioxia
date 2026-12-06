@@ -111,7 +111,7 @@
 
 @ promote | verb | 2400 | 多義語
 - | ～を促進する、奨励する | | The campaign aims to {{promote}} healthy eating among children. | その運動は子どもたちの健康的な食生活を奨励することを目指している。
-- | ～を昇進させる | be promoted to A | She was {{promoted}} to manager after only two years. | 彼女はわずか 2 年で部長に昇進した。
+- | ～を昇進させる | be promoted to A | She was {{promoted}} to manager after only two years. | 彼女はわずか 2 年で管理職に昇進した。
 
 @ pursue | verb | 2800
 - | 〈目標など〉を追求する、〈仕事・研究など〉に従事する | | He left his job to {{pursue}} a career in music. | 彼は音楽の道を進むために仕事を辞めた。
