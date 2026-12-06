@@ -9,6 +9,8 @@
  * 「学習をはじめる」は終わりのない流れ: キューが残り少なくなったら次のまとまりを補充して続ける。
  * 終わるのは出せるカードが本当になくなったときだけ（夜の区切り後は復習がなくなったとき）。
  */
+import { skinOf } from '../db/types';
+import { playSfx } from '../lib/sfx';
 import { Flame } from '../components/Flame';
 import { NO_HEAT, nextHeat, type Heat } from '../lib/heat';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
@@ -209,6 +211,7 @@ export default function Study({
       const responseMs = performance.now() - shownAt.current;
       // 自己判定: 0 = 覚えてた、1 = 忘れてた
       const correct = self ? i === 0 : i === question.answerIndex;
+      if (settings.soundEffects) playSfx(correct ? 'correct' : 'wrong', skinOf(settings), settings.soundVolume ?? 0.6);
       heatMemo = nextHeat(heatMemo, correct, settings.desiredRetention);
       setHeat(heatMemo);
       setChosen(i);
@@ -262,7 +265,7 @@ export default function Study({
         }, settings.autoAdvanceMs);
       }
     },
-    [phase, question, saving, settings.desiredRetention, settings.autoPlay, settings.autoAdvanceMs, settings.dailyNewLimit, rate],
+    [phase, question, saving, settings.desiredRetention, settings.soundEffects, settings.soundVolume, settings.skin, settings.theme, settings.autoPlay, settings.autoAdvanceMs, settings.dailyNewLimit, rate],
   );
 
   useEffect(() => cancelAuto, [cancelAuto]);

@@ -238,6 +238,10 @@ export interface Settings extends SyncFields {
   theme: Theme;
   /** 出題時に見出し語を自動で読み上げる */
   autoPlay: boolean;
+  /** 正解・不正解の効果音（スキンごとに音色が変わる）。未設定は切 */
+  soundEffects?: boolean;
+  /** 効果音の音量 0〜1。未設定は 0.6 */
+  soundVolume?: number;
   /** 読み上げの速さ（0.6〜1.4） */
   speechRate: number;
   /** 正解したら自動で次へ進むまでの時間（ms、0 で無効） */

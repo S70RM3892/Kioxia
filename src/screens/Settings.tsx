@@ -1,3 +1,4 @@
+import { playSfx, sfxSupported } from '../lib/sfx';
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { ALL_STYLES, STYLE_LABELS, type AnswerStyle, type Settings, LAYOUT_LABELS, SKIN_HELP, SKIN_LABELS, skinOf, type ChoiceLayout, type Skin } from '../db/types';
 import { exportAll, getPaceInputs, importAll, type PaceInputs } from '../db/repo';
@@ -310,6 +311,47 @@ export default function SettingsScreen({
         </>
       ) : (
         <p className="muted small">この端末・ブラウザでは読み上げが使えません（リスニング問題は出ません）。</p>
+      )}
+      {sfxSupported() && (
+        <>
+          <label className="toggle">
+            <input type="checkbox" checked={!!settings.soundEffects} onChange={(e) => {
+              onChange({ soundEffects: e.target.checked });
+              if (e.target.checked) playSfx('correct', skinOf(settings), settings.soundVolume ?? 0.6);
+            }} />
+            <span>
+              正解・不正解で音を鳴らす
+              <span className="muted small block">
+                見た目ごとに音が変わります（モノ: 斬る音、ベントー: 木琴、グラス: ガラスの鈴）。端末が消音だと鳴りません
+              </span>
+            </span>
+          </label>
+          {settings.soundEffects && (
+            <>
+              <label className="field">
+                <span>
+                  効果音の大きさ: <strong>{Math.round((settings.soundVolume ?? 0.6) * 100)}%</strong>
+                </span>
+                <input
+                  type="range"
+                  min={0.1}
+                  max={1}
+                  step={0.1}
+                  value={settings.soundVolume ?? 0.6}
+                  onChange={(e) => onChange({ soundVolume: Number(e.target.value) })}
+                />
+              </label>
+              <div className="row gap">
+                <button className="btn" onClick={() => playSfx('correct', skinOf(settings), settings.soundVolume ?? 0.6)}>
+                  正解の音
+                </button>
+                <button className="btn" onClick={() => playSfx('wrong', skinOf(settings), settings.soundVolume ?? 0.6)}>
+                  不正解の音
+                </button>
+              </div>
+            </>
+          )}
+        </>
       )}
 
       </section>
