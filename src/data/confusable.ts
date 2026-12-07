@@ -4,6 +4,15 @@
  */
 export const CONFUSABLE_PAIRS: [string, string][] = [
   ['exact', 'identical'],
+  ['measure', 'policy'],
+  ['primary', 'vital'],
+  ['primary', 'crucial'],
+  ['primary', 'essential'],
+  ['primary', 'main'],
+  ['primary', 'chief'],
+  ['primary', 'principal'],
+  ['primary', 'major'],
+  ['primary', 'fundamental'],
 ];
 
 const map = new Map<string, Set<string>>();
