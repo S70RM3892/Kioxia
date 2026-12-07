@@ -8,7 +8,7 @@ import { plainExample } from './example';
 
 // ---------------- セット ----------------
 
-export type ListenSetId = 'kyotsu' | 'niji' | 'sainankan' | 'kyodai' | 'yosou' | 'today' | 'weak' | 'starred';
+export type ListenSetId = 'all' | 'kyotsu' | 'niji' | 'sainankan' | 'kyodai' | 'yosou' | 'today' | 'weak' | 'starred';
 export type ListenSetGroup = 'level' | 'tag' | 'review';
 
 export interface ListenSetDef {
@@ -16,12 +16,13 @@ export interface ListenSetDef {
   label: string;
   group: ListenSetGroup;
   /** レベルのセット: 学習段階 */
-  stage?: Exclude<Stage, 'all'>;
+  stage?: Stage;
   /** タグのセット: タグ */
   tag?: string;
 }
 
 export const LISTEN_SETS: ListenSetDef[] = [
+  { id: 'all', label: '全部', group: 'level', stage: 'all' },
   { id: 'kyotsu', label: '共テ（A1〜B1）', group: 'level', stage: 'kyotsu' },
   { id: 'niji', label: '二次・難関（B2）', group: 'level', stage: 'niji' },
   { id: 'sainankan', label: '最難関（C1・C2）', group: 'level', stage: 'sainankan' },
@@ -171,8 +172,9 @@ export function selectWords(setId: ListenSetId, words: Word[], ctx: ListenContex
   const def = listenSet(setId);
   let pick: (w: Word) => boolean;
   if (def.group === 'level') {
-    const levels = STAGE_LEVELS[def.stage!] ?? [];
-    pick = (w) => !!w.level && levels.includes(w.level);
+    // 「全部」は段階 all（レベルの絞り込みなし。自分で追加した語も含む）
+    const levels = STAGE_LEVELS[def.stage!];
+    pick = levels ? (w) => !!w.level && levels.includes(w.level) : () => true;
   } else if (def.group === 'tag') {
     pick = (w) => w.tags.includes(def.tag!);
   } else if (setId === 'starred') {
