@@ -41,6 +41,9 @@ export interface Question {
   core?: string;
 }
 
+/** 語義の頭に付く句の但し書き（「（back and forth で）」など、英字を含む「〜で」） */
+const PHRASE_NOTE = /（[^）]*[A-Za-z][^）]*で）/;
+
 export function senseCandidate(word: Word, sense: Sense): Candidate {
   return {
     wordId: word.id,
@@ -231,8 +234,13 @@ function buildWithStyle(
   // 誤答にせず、はっきり別の語義が 1 つも無い単語は文脈問題にしない
   const nearOf = coreEntry?.near;
   const myGroup = nearOf?.[wordSenses.indexOf(sense)] ?? 0;
-  const distinct = wordSenses.filter((s, i) => s.id !== sense.id && !(myGroup !== 0 && nearOf?.[i] === myGroup));
+  // 「（the former で）前者」のような句の但し書きは、例文にその句があれば答えを教え、無ければ消去できてしまう。
+  // 但し書きのある語義は文脈問題の正解にも誤答にもしない
+  const distinct = wordSenses.filter(
+    (s, i) => s.id !== sense.id && !(myGroup !== 0 && nearOf?.[i] === myGroup) && !PHRASE_NOTE.test(s.meaning),
+  );
   const context =
+    !PHRASE_NOTE.test(sense.meaning) &&
     !opts.noHints && (style === 'ja4' || style === 'kanji') && distinct.length > 0 && isContextVariant(card, sense, wordSenses.length, !!core);
   const variant: QuestionVariant = context ? 'context' : 'standard';
   // 多義語は例文（訳なし）を添えて、どの語義を問うているか分かるようにする（判定問題は文そのものを見せる）
