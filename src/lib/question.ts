@@ -213,6 +213,7 @@ function buildWithStyle(
   const answer = senseCandidate(word, sense);
   const wordSenses = data.sensesByWord.get(word.id) ?? [sense];
   const answerWordMeanings = wordSenses.map((s) => s.meaning);
+  const answerWordCores = wordSenses.flatMap((s) => s.core ?? []);
   const n = card.reps; // このカードを何回出したか（訳語・ラベルの出し分けに使う）
   const coreEntry = opts.noHints ? null : coreFor(opts.cores ?? null, word, wordSenses);
   // 同綴異義（核とは無関係）の語義には、核をヒントにしない
@@ -232,8 +233,8 @@ function buildWithStyle(
   switch (style) {
     case 'ja4': {
       const distractors = context
-        ? selectContextDistractors({ answer, siblings, answerWordMeanings, pool, rng })
-        : selectDistractors({ answer, answerWordMeanings, pool, mode: card.mode, rng });
+        ? selectContextDistractors({ answer, siblings, answerWordMeanings, answerWordCores, pool, rng })
+        : selectDistractors({ answer, answerWordMeanings, answerWordCores, pool, mode: card.mode, rng });
       const glossMode = card.mode !== 'ja2en' && card.mode !== 'cloze' && opts.rotateGlosses;
       if (!glossMode) {
         const choices = buildChoices(answer, distractors, rng);
@@ -266,6 +267,7 @@ function buildWithStyle(
         const more = selectDistractors({
           answer,
           answerWordMeanings,
+          answerWordCores,
           pool: poolsOf(pool).core,
           mode: 'en2ja',
           rng,
@@ -284,6 +286,7 @@ function buildWithStyle(
       const more = selectDistractors({
         answer,
         answerWordMeanings,
+        answerWordCores,
         pool: poolsOf(pool).paraphrase,
         mode: 'en2ja',
         rng,
@@ -299,6 +302,7 @@ function buildWithStyle(
       const more = selectDistractors({
         answer,
         answerWordMeanings,
+        answerWordCores,
         pool: poolsOf(pool).emoji,
         mode: 'en2ja',
         rng,

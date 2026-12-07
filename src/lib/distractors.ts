@@ -7,6 +7,7 @@
  * - 頻度順位が近いものを優先（近い候補群からランダムに選ぶ）
  * - 表示文字列が正解と重複するもの、意味が正解語のいずれかの語義と重なるもの
  *   （＝実質的に正解になってしまう同義語）は使わない
+ * - 訳語の語幹が同じもの（広範囲にわたる / 広範囲の）、概念ラベルが同じものも同義語として使わない
  * - 選択肢同士も重複させない
  */
 import type { CardMode, PartOfSpeech } from '../db/types';
@@ -29,6 +30,8 @@ export interface DistractorInput {
   answer: Candidate;
   /** 正解の単語の全語義の意味（同義語チェック用） */
   answerWordMeanings: string[];
+  /** 正解の単語の全語義の概念ラベル（同じラベルを持つ語は同義語とみなして誤答にしない）。無ければ正解の語義のものだけ使う */
+  answerWordCores?: string[];
   /** 候補プール（全語義）。正解自身が含まれていてもよい */
   pool: Candidate[];
   mode: CardMode;
@@ -84,11 +87,43 @@ function partsOf(meaning: string): Set<string> {
   return p;
 }
 
+/**
+ * 訳語の語幹: 先頭の漢字・カタカナの連なり（2 字以上）。
+ * 「広範囲にわたる」と「広範囲の」のように、語尾だけが違う同義の訳語を見つけるために使う。
+ */
+export function stemOf(part: string): string | null {
+  const m = part.match(/^[\p{Script=Han}\p{Script=Katakana}ー々]{2,}/u);
+  return m ? m[0] : null;
+}
+
+const stemsCache = new Map<string, Set<string>>();
+function stemsOf(meaning: string): Set<string> {
+  let p = stemsCache.get(meaning);
+  if (!p) {
+    if (stemsCache.size > 50_000) stemsCache.clear();
+    p = new Set([...partsOf(meaning)].map(stemOf).filter((x): x is string => x !== null));
+    stemsCache.set(meaning, p);
+  }
+  return p;
+}
+
 export function meaningsOverlap(a: string, b: string): boolean {
   if (normalizeText(a) === normalizeText(b)) return true;
   const pa = partsOf(a);
   const pb = partsOf(b);
   for (const p of pa) if (pb.has(p)) return true;
+  return false;
+}
+
+/**
+ * 別の単語どうしが同義に見えるか: 訳語が重なるか、語尾だけ違う（広範囲にわたる / 広範囲の）。
+ * 同じ単語の語義どうし（減少 / 減少する）には使わない。
+ */
+export function looksSynonymous(a: string, b: string): boolean {
+  if (meaningsOverlap(a, b)) return true;
+  const sa = stemsOf(a);
+  const sb = stemsOf(b);
+  for (const p of sa) if (sb.has(p)) return true;
   return false;
 }
 
@@ -140,12 +175,16 @@ export function selectDistractors(input: DistractorInput): Candidate[] {
   const answerHead = normalizeText(answer.headword);
   const meanings = [answer.meaning, ...answerWordMeanings];
 
+  const cores = new Set([...(answer.core ?? []), ...(input.answerWordCores ?? [])]);
+
   const usable = (c: Candidate) => {
     if (c.wordId === answer.wordId) return false;
     if (normalizeText(c.headword) === answerHead) return false;
     if (normalizeText(choiceText(c, mode)) === answerText) return false;
     // 意味が正解語のどれかの語義と重なる → 正解が 2 つになるので除外
-    if (meanings.some((m) => meaningsOverlap(m, c.meaning))) return false;
+    if (meanings.some((m) => looksSynonymous(m, c.meaning))) return false;
+    // 概念ラベルが 1 つでも同じ（extensive と widespread はどちらも「広範」）→ 同義語なので除外
+    if (c.core?.some((k) => cores.has(k))) return false;
     if (input.accept && !input.accept(c)) return false;
     return true;
   };
@@ -174,7 +213,7 @@ export function selectDistractors(input: DistractorInput): Candidate[] {
       const i = Math.floor(rng() * window.length);
       const [c] = window.splice(i, 1);
       // 選択肢同士の意味重なりも避ける（en2ja で同義の選択肢が 2 つ並ばないように）
-      if (chosen.some((x) => meaningsOverlap(x.meaning, c.meaning))) continue;
+      if (chosen.some((x) => looksSynonymous(x.meaning, c.meaning) || (x.core && c.core?.some((k) => x.core!.includes(k))))) continue;
       chosen.push(c);
       usedTexts.add(normalizeText(choiceText(c, mode)));
       usedWords.add(c.wordId);
@@ -209,6 +248,7 @@ export interface ContextInput {
   siblings: Candidate[];
   /** 正解の単語の全語義の意味 */
   answerWordMeanings: string[];
+  answerWordCores?: string[];
   pool: Candidate[];
   count?: number;
   rng?: () => number;
@@ -235,6 +275,7 @@ export function selectContextDistractors(input: ContextInput): Candidate[] {
       ...selectDistractors({
         answer: input.answer,
         answerWordMeanings: input.answerWordMeanings,
+        answerWordCores: input.answerWordCores,
         pool: input.pool,
         mode: 'en2ja',
         count: count - chosen.length,
