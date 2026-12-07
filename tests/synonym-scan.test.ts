@@ -57,3 +57,21 @@ describe('文脈で選ぶ問題を間違い探しにしない', () => {
     }
   });
 });
+
+import cores from '../src/data/cores.json';
+
+describe('近い語義の表', () => {
+  it('品詞だけ違う同じ内容の語義は近い組に入り、はっきり別の語義は入らない', () => {
+    const c = cores as unknown as Record<string, { near?: number[] }>;
+    // critic（批評家 / 批判する人）は訳を取り違えると誤訳になるので、近い組にしない
+    expect(c.critic.near).toBeUndefined();
+    expect(c.address.near).toBeUndefined();
+    for (const e of Object.values(c)) {
+      if (!e.near) continue;
+      // 組は 2 つ以上の語義からなる
+      const count = new Map<number, number>();
+      for (const g of e.near) if (g) count.set(g, (count.get(g) ?? 0) + 1);
+      for (const n of count.values()) expect(n).toBeGreaterThanOrEqual(2);
+    }
+  });
+});
