@@ -2,3 +2,4 @@
 disturbance | 1 2
 cheat | 1 2
 emotional | 1 2
+exclusive | 1 2 3
