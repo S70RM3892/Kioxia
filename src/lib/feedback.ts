@@ -5,8 +5,10 @@
 import { SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from '../sync/config';
 import { BUILTIN_DATA_VERSION } from '../data/version';
 
-export type FeedbackKind = 'bug' | 'hard' | 'want' | 'other';
+export type FeedbackKind = 'choices' | 'bug' | 'hard' | 'want' | 'other';
 export const FEEDBACK_KINDS: Record<FeedbackKind, string> = {
+  // 学習中の問題から開いたときだけ選べる。文章なしでも送れる（出ていた選択肢と正解が一緒に届く）
+  choices: '選択肢がおかしい',
   bug: 'おかしい・動かない',
   hard: '使いにくい',
   want: 'こうしてほしい',
@@ -19,13 +21,16 @@ export interface FeedbackInput {
   name?: string;
   /** どの画面から送ったか */
   screen?: string;
-  /** 学習中なら、そのときの問題（見出し語・語義・形式） */
+  /** 学習中なら、そのときの問題（見出し語・語義・形式 ‖ 出ていた選択肢・正解・例文） */
   context?: string;
 }
 
 type Row = Record<string, string | null>;
 const QUEUE_KEY = 'feedbackQueue';
 const NAME_KEY = 'feedbackName';
+
+/** 問題の情報のうち、画面に見せる短い部分（見出し語・語義・形式） */
+export const CONTEXT_SEP = ' ‖ ';
 
 export function savedFeedbackName(): string {
   try {
@@ -39,10 +44,11 @@ export function toRow(input: FeedbackInput, env: { skin?: string; userAgent?: st
   const cut = (s: string | undefined, n: number) => (s && s.trim() ? s.trim().slice(0, n) : null);
   return {
     kind: input.kind,
-    message: input.message.trim().slice(0, 2000),
+    // 「選択肢がおかしい」は文章なしで送れる（サーバーは空の内容を受け付けないので決まり文句を入れる）
+    message: input.message.trim().slice(0, 2000) || (input.kind === 'choices' ? '（選択肢がおかしい）' : ''),
     name: cut(input.name, 40),
     screen: cut(input.screen, 40),
-    context: cut(input.context, 200),
+    context: cut(input.context, 600),
     skin: cut(env.skin, 20),
     app_version: `data ${BUILTIN_DATA_VERSION}`,
     user_agent: cut(env.userAgent, 300),
@@ -80,7 +86,7 @@ function writeQueue(q: Row[]) {
 
 /** 送る。送れなければ端末に残して 'queued' を返す（次に開いたときに送り直す） */
 export async function sendFeedback(input: FeedbackInput): Promise<'sent' | 'queued'> {
-  if (!input.message.trim()) throw new Error('empty');
+  if (!input.message.trim() && input.kind !== 'choices') throw new Error('empty');
   try {
     localStorage.setItem(NAME_KEY, input.name?.trim() ?? '');
   } catch {

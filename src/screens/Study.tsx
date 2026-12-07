@@ -12,6 +12,7 @@
 import { quizModesOf, skinOf } from '../db/types';
 import { playSfx } from '../lib/sfx';
 import { Flame } from '../components/Flame';
+import { CONTEXT_SEP } from '../lib/feedback';
 import { NO_HEAT, nextHeat, type Heat } from '../lib/heat';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { AnswerStyle, Card, CardMode, Settings } from '../db/types';
@@ -414,7 +415,15 @@ export default function Study({
           <button
             className="btn ghost flag-btn"
             aria-label="この問題について意見を送る"
-            onClick={() => onFeedback(`${word.headword} / ${sense.meaning} / ${MODE_LABELS[card.mode]}・${STYLE_LABELS[question.style]}`)}
+            onClick={() =>
+              onFeedback(
+                `${word.headword} / ${sense.meaning} / ${question.variant === 'context' ? '文脈で選ぶ' : MODE_LABELS[card.mode]}・${STYLE_LABELS[question.style]}` +
+                  (question.choices.length
+                    ? `${CONTEXT_SEP}選択肢: ${question.choices.map((c, i) => `${i + 1}.${c}`).join(' ')} / 正解: ${question.answerIndex + 1}` +
+                      (question.showExample && question.example ? ` / 例文: ${question.example.en.replace(/[{}]/g, '')}` : '')
+                    : ''),
+              )
+            }
           >
             ⚑
           </button>
