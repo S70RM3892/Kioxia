@@ -1,0 +1,758 @@
+# 京大の過去問（2005〜2024）に実際に出てアプリに無かった語句 3（語義・例文は自作）
+
+@ even if | conjunction | 4003 | 京大,B1
+- | たとえ～だとしても | even if S V（仮定。事実を述べる even though と区別） | {{Even if}} it rains tomorrow, the outdoor concert will go ahead as planned. | たとえ明日雨が降っても、野外コンサートは予定通り行われる。
+
+@ focus on | phrase | 4006 | 京大,B1
+- | ～に焦点を当てる、～に集中する | focus on A / focus A on B | In this chapter, the author chooses to {{focus on}} how children learn their first words. | この章で著者は、子どもが最初の言葉をどう覚えるかに焦点を当てている。
+
+@ at least | phrase | 4004 | 京大,B1
+- | 少なくとも | | The repairs will take {{at least}} three weeks, according to the engineer. | 技師によれば、修理には少なくとも 3 週間かかるという。
+- | せめて、とにかく（～だけは） | | The trip was tiring, but {{at least}} the weather was kind to us. | 旅は疲れたが、少なくとも天気には恵まれた。
+
+@ avoid | verb | 4018 | 京大,B1
+- | ～を避ける、回避する | avoid doing（to do は不可） | She took a side street to {{avoid}} meeting her former boss. | 彼女は元上司に会うのを避けるために脇道を通った。
+
+
+@ nervous system | noun | 4046 | 京大,B2
+- | 神経系 | | Some chemicals in the river can damage the {{nervous system}} of young fish. | 川に含まれるある種の化学物質は稚魚の神経系を傷つけることがある。
+
+@ the latter | phrase | 4047 | 京大,B1
+- | 後者 | the former ... the latter ...（前者…後者…） | Between tea and coffee, I prefer {{the latter}} in the morning. | 紅茶とコーヒーなら、朝は後者のほうが好きだ。
+
+@ everyday | adjective | 4005 | 京大,A2
+- | 日常の、ありふれた | 名詞の前で用いる（副詞の every day と区別） | Scientists often borrow {{everyday}} words and give them special meanings. | 科学者はしばしば日常語を借りて特別な意味を与える。
+
+@ point out | phrase | 4007 | 京大,B1
+- | ～を指摘する | point out that S V / point out A | My teacher {{pointed out}} that my argument depended on a single example. | 先生は、私の議論がたった一つの例に頼っていると指摘した。
+
+@ due to | phrase | 4010 | 京大,B1
+- | ～のために、～が原因で | due to A（A は名詞） | The flight was cancelled {{due to}} strong winds over the mountains. | 山間部の強風のため、その便は欠航になった。
+
+@ a variety of | phrase | 4019 | 京大,B1
+- | さまざまな、多様な | a (wide) variety of A（A は複数名詞） | The market sells {{a variety of}} vegetables grown by local farmers. | その市場では地元の農家が育てたさまざまな野菜が売られている。
+
+@ line up | phrase | 4020 | 京大,B1
+- | 一列に並ぶ、～を並べる | line up A / line A up | Hundreds of fans {{lined up}} outside the store before it opened. | 開店前に何百人ものファンが店の外に列を作った。
+
+@ on the other hand | phrase | 4021 | 京大,B1
+- | 他方では、一方 | on the one hand ..., on the other hand ...（対比） | City life is convenient; {{on the other hand}}, it can be very lonely. | 都会の生活は便利だ。その一方で、とても孤独になりうる。
+
+@ apart from | phrase | 4048 | 京大,B1
+- | ～を除けば、～は別として | | {{Apart from}} a few spelling mistakes, your essay is excellent. | いくつかのつづりの間違いを除けば、君の小論文は素晴らしい。
+- | ～に加えて、～のほかに | | {{Apart from}} English, she speaks Korean and a little Arabic. | 英語のほかに、彼女は韓国語と少しのアラビア語を話す。
+
+@ depending on | phrase | 4049 | 京大,B1
+- | ～に応じて、～次第で | depending on A / depending on wh 節 | The price of the ticket changes {{depending on}} the season. | 切符の値段は季節によって変わる。
+
+@ divide into | phrase | 4050 | 京大,B1
+- | ～に分ける、～に分かれる | divide A into B | The novel is {{divided into}} three parts, each told by a different character. | その小説は 3 部に分かれていて、それぞれ別の登場人物が語っている。
+
+@ in particular | phrase | 4051 | 京大,B1
+- | 特に、とりわけ | | Many birds visit the lake, and this species {{in particular}} stays all winter. | 多くの鳥がその湖を訪れ、特にこの種は冬の間ずっととどまる。
+
+@ on the one hand | phrase | 4052 | 京大,B1
+- | 一方では | on the one hand ..., on the other (hand) ... | {{On the one hand}}, the job pays well; on the other, it leaves no free time. | 一方でその仕事は給料が良いが、他方で自由な時間がまったくない。
+
+@ reply | verb | 4053 | 京大,B1
+- | 返事をする、答える | reply to A（to が必要） / reply that S V | He never {{replied}} to the letter I sent him last spring. | 去年の春に送った手紙に彼は一度も返事をくれなかった。
+
+@ accumulation | noun | 4191 | 京大,B2
+- | 蓄積、堆積 | | The slow {{accumulation}} of small changes can transform a whole society. | 小さな変化がゆっくり積み重なると、社会全体が一変することがある。
+
+@ after the event | phrase | 4192 | 京大,B2
+- | 事後に、後になって | | It is easy to be wise {{after the event}}, but nobody predicted the crisis. | 後になって賢いことを言うのは簡単だが、誰もその危機を予測しなかった。
+
+@ any more than | phrase | 4193 | 京大,B2
+- | ～でないのと同様に（…でない） | not A any more than B（= no more A than B） | A fish cannot live on land {{any more than}} a bird can live under water. | 鳥が水中で生きられないのと同様に、魚は陸上で生きられない。
+
+@ at an angle | phrase | 4194 | 京大,B2
+- | 斜めに、傾いて | | The old tower stands {{at an angle}}, as if it might fall at any moment. | その古い塔は今にも倒れそうに傾いて立っている。
+
+
+@ be founded on | phrase | 4195 | 京大,B2
+- | ～に基づいている | be founded on [upon] A | Good policy should {{be founded on}} reliable evidence rather than rumor. | 良い政策はうわさではなく信頼できる証拠に基づくべきだ。
+
+@ be known to | phrase | 4196 | 京大,B1
+- | ～することが知られている、～に知られている | be known to do / be known to A | This plant {{is known to}} reduce fever when its leaves are boiled. | この植物は葉を煮出すと熱を下げることが知られている。
+
+@ be stuck in | phrase | 4197 | 京大,B1
+- | ～にはまって動けない、～から抜け出せない | | We {{were stuck in}} traffic for two hours on the way to the airport. | 空港へ向かう途中、私たちは 2 時間渋滞にはまって動けなかった。
+
+@ be worth | phrase | 4198 | 京大,B1
+- | ～する価値がある | be worth doing（受け身の意味でも doing を使う） | The museum is small, but it {{is worth}} visiting at least once. | その美術館は小さいが、少なくとも一度は訪れる価値がある。
+
+@ belong to | phrase | 4199 | 京大,B1
+- | ～のものである、～に所属する | 進行形にしない | The land along the river once {{belonged to}} a wealthy family. | 川沿いのその土地はかつて裕福な一家のものだった。
+
+
+@ collide with | phrase | 4200 | 京大,B2
+- | ～と衝突する、～とぶつかる | | The small boat {{collided with}} a rock hidden under the surface. | その小舟は水面下に隠れた岩に衝突した。
+
+@ compete for | phrase | 4201 | 京大,B1
+- | ～を求めて競う | compete with A for B | Young trees in a forest {{compete for}} light and water. | 森の若木は光と水を求めて競い合う。
+
+@ concentrate on | phrase | 4202 | 京大,B1
+- | ～に集中する | concentrate on A / concentrate A on B | It is hard to {{concentrate on}} reading when the room is noisy. | 部屋が騒がしいと読書に集中するのは難しい。
+
+@ decision-making | noun | 4203 | 京大,B2
+- | 意思決定 | | Emotions play a larger role in {{decision-making}} than we usually admit. | 意思決定において、感情は私たちが普通認めるよりも大きな役割を果たしている。
+
+@ developed country | noun | 4204 | 京大,B1
+- | 先進国 | | Within fifty years, the poor farming nation had become a {{developed country}}. | 50 年のうちに、その貧しい農業国は先進国になっていた。
+
+
+@ eye-opening | adjective | 4205 | 京大,B2
+- | 目を見張らせる、啓発的な | | Living abroad for a year was an {{eye-opening}} experience for him. | 1 年間の海外生活は彼にとって目を開かされる経験だった。
+
+@ for lack of a better term | phrase | 4206 | 京大,B2
+- | 適当な言葉がないので、ほかに言いようがないので | for lack of a better word とも | The group had, {{for lack of a better term}}, a kind of shared personality. | その集団には、ほかに言いようがないが、一種の共有された人格があった。
+
+@ get into | phrase | 4207 | 京大,B1
+- | ～に入る、～に乗り込む | | She managed to {{get into}} the university she had dreamed of. | 彼女は夢見ていた大学に何とか入ることができた。
+- | （状態・習慣）に陥る、～に夢中になる | get into trouble / get into the habit of doing | He {{got into}} the habit of walking for an hour every morning. | 彼は毎朝 1 時間歩く習慣を身につけた。
+
+@ hang onto | phrase | 4208 | 京大,B2
+- | ～にしがみつく、～を手放さない | hang on to A とも | Many people {{hang onto}} old beliefs even when the evidence is against them. | 多くの人は証拠に反していても古い信念にしがみつく。
+
+@ hereafter | adverb | 4209 | 京大,B2
+- | 今後は、以下では | | The World Health Organization ({{hereafter}} WHO) published the report. | 世界保健機関（以下 WHO）がその報告書を発表した。
+
+
+@ in an instant | phrase | 4210 | 京大,B1
+- | 一瞬で、たちまち | | The crowd fell silent {{in an instant}} when the speaker raised her hand. | 演説者が手を挙げると、群衆は一瞬で静まり返った。
+
+@ in charge | phrase | 4211 | 京大,B1
+- | 担当して、責任を負って | be in charge of A / the person in charge | Who is {{in charge}} of the project while the manager is away? | 部長が不在の間、誰がその計画の責任者ですか。
+
+@ in harmony | phrase | 4212 | 京大,B1
+- | 調和して | in harmony with A | The villagers have long lived {{in harmony}} with the surrounding forest. | 村人たちは長い間、周囲の森と調和して暮らしてきた。
+
+@ in order of | phrase | 4213 | 京大,B1
+- | ～の順に | in order of importance / in alphabetical order | Please list the tasks {{in order of}} importance. | 作業を重要な順に並べてください。
+
+
+@ introverted | adjective | 4214 | 京大,B2
+- | 内向的な | 反対は extroverted | {{Introverted}} people often recharge their energy by spending time alone. | 内向的な人はしばしば一人で過ごすことで元気を取り戻す。
+
+@ just as | phrase | 4215 | 京大,B1
+- | ～とちょうど同じように | just as A, so B（A と同様に B も） | {{Just as}} plants need sunlight, children need love to grow. | 植物が日光を必要とするのとちょうど同じように、子どもが育つには愛情が必要だ。
+- | ちょうど～するときに | | The phone rang {{just as}} I was leaving the house. | ちょうど家を出ようとしたときに電話が鳴った。
+
+@ large numbers of | phrase | 4216 | 京大,B1
+- | 多数の | large numbers of A（A は複数名詞） | {{Large numbers of}} birds stop at this wetland on their way south. | 南へ向かう途中、多数の鳥がこの湿地に立ち寄る。
+
+@ make it possible | phrase | 4217 | 京大,B1
+- | ～を可能にする | make it possible for A to do（it は形式目的語） | The internet has {{made it possible}} for people to work from home. | インターネットのおかげで人々は在宅で働けるようになった。
+
+@ may very well | phrase | 4218 | 京大,B2
+- | おそらく～だろう、～するのももっともだ | may (very) well do | Today's small experiment {{may very well}} change the way we treat the disease. | 今日の小さな実験が、その病気の治療法を変えることになるかもしれない。
+
+@ no less | phrase | 4219 | 京大,B2
+- | 劣らず、同様に | no less A than B（B に劣らず A） | Kindness is {{no less}} important than intelligence in a good leader. | 良い指導者にとって、優しさは知性に劣らず重要だ。
+
+
+
+@ optical | adjective | 4220 | 京大,B2
+- | 光学の、視覚の | an optical illusion（目の錯覚） | The two lines look different in length, but it is only an {{optical}} illusion. | 2 本の線は長さが違って見えるが、それは目の錯覚にすぎない。
+
+@ overflow | verb | 4221 | 京大,B2
+- | あふれる、～からあふれ出る | overflow with A | After the heavy rain, the river {{overflowed}} and flooded the fields. | 大雨の後、川があふれて畑が水浸しになった。
+
+@ postwar | adjective | 4222 | 京大,B2
+- | 戦後の | | Japan's {{postwar}} economy grew at an astonishing speed. | 日本の戦後経済は驚くべき速さで成長した。
+
+
+@ prove to be | phrase | 4223 | 京大,B1
+- | ～だとわかる、結局～となる | prove (to be) A | The quiet new student {{proved to be}} an excellent speaker. | その物静かな転校生はすばらしい話し手だとわかった。
+
+@ purportedly | adverb | 4224 | 京大,B2
+- | うわさでは、～とされている | | The letter was {{purportedly}} written by the king himself, but many doubt it. | その手紙は王自身が書いたとされているが、疑う人も多い。
+
+@ reappear | verb | 4225 | 京大,B2
+- | 再び現れる | | The cat disappeared for a week and then {{reappeared}} as if nothing had happened. | 猫は 1 週間姿を消し、それから何事もなかったかのように再び現れた。
+
+@ stay up | phrase | 4226 | 京大,B1
+- | 寝ずに起きている | stay up late | I {{stayed up}} until two in the morning finishing my report. | 報告書を仕上げるため、私は午前 2 時まで起きていた。
+
+@ sustainably | adverb | 4227 | 京大,B2
+- | 持続可能な形で | | The village manages its forest {{sustainably}}, cutting only what can grow back. | その村は再び生えてくる分だけを伐採し、持続可能な形で森を管理している。
+
+@ synchronization | noun | 4228 | 京大,B2
+- | 同期、同時に起こること | | The {{synchronization}} of the dancers' movements amazed the audience. | 踊り手たちの動きがぴたりと合っていることに観客は驚いた。
+
+
+@ turn to | phrase | 4229 | 京大,B1
+- | ～に頼る、助けを求める | turn to A for B | When she was in trouble, she always {{turned to}} her grandmother for advice. | 困ったとき、彼女はいつも祖母に助言を求めた。
+- | ～に取りかかる、（話題など）に移る | | Let us now {{turn to}} the second question. | では 2 番目の問題に移りましょう。
+
+@ unequal | adjective | 4230 | 京大,B2
+- | 不平等な、等しくない | | Wealth remains highly {{unequal}} between the north and south of the country. | その国の北部と南部では富の格差が依然として大きい。
+
+@ untrustworthy | adjective | 4231 | 京大,B2
+- | 信頼できない | | Readers began to see the newspaper as {{untrustworthy}} after the scandal. | その不祥事の後、読者はその新聞を信頼できないと考えるようになった。
+
+@ who are you to | phrase | 4232 | 京大,B2
+- | ～する資格があなたにあるのか（いや、ない） | Who are you to do? | {{Who are you to}} tell me how to live my life? | 私の生き方に口を出すなんて、あなたは何様のつもりだ。
+
+@ with the aid of | phrase | 4233 | 京大,B2
+- | ～の助けを借りて | | {{With the aid of}} a microscope, the students observed the cells. | 顕微鏡を使って、生徒たちは細胞を観察した。
+
+@ by now | phrase | 4246 | 京大,B1
+- | 今ごろはもう、今までに | | The package was sent last week, so it should have arrived {{by now}}. | 小包は先週送られたので、今ごろはもう届いているはずだ。
+
+@ in response to | phrase | 4247 | 京大,B1
+- | ～に応じて、～に反応して | | The city lowered bus fares {{in response to}} complaints from residents. | 市は住民の苦情に応えてバス運賃を下げた。
+
+@ up to | phrase | 4248 | 京大,B1
+- | 最大～まで | | The hall can hold {{up to}} five hundred people. | そのホールは最大 500 人まで収容できる。
+- | ～次第で、～の責任で | It is up to A to do | Whether you join the club is {{up to}} you. | クラブに入るかどうかは君次第だ。
+
+
+
+@ be concerned with | phrase | 4278 | 京大,B2
+- | ～に関係している、～を扱っている | be concerned about A（～を心配する）と区別 | This book {{is concerned with}} the history of farming in Asia. | この本はアジアにおける農業の歴史を扱っている。
+
+@ build up | phrase | 4279 | 京大,B1
+- | ～を築き上げる、蓄積する、増える | build up A / build A up | It takes years to {{build up}} trust between two communities. | 二つの地域社会の間に信頼を築くには何年もかかる。
+
+@ cognition | noun | 4280 | 京大,B2
+- | 認知 | | Sleep plays an important role in memory and {{cognition}}. | 睡眠は記憶と認知において重要な役割を果たす。
+
+@ consist | verb | 4249 | 京大,B1
+- | ～から成る | consist of A（進行形・受け身にしない） | The committee {{consists}} of seven members chosen by the students. | 委員会は学生によって選ばれた 7 人から成る。
+- | ～にある（本質が） | consist in A | True happiness {{consists}} in being content with what you have. | 真の幸福は今あるものに満足することにある。
+
+@ far-reaching | adjective | 4281 | 京大,B2
+- | 広範囲に及ぶ、影響の大きい | | The invention of printing had {{far-reaching}} effects on religion and politics. | 印刷術の発明は宗教や政治に広範な影響を及ぼした。
+
+@ immemorial | adjective | 4282 | 京大,B2
+- | 太古の、記憶にないほど昔の | from time immemorial（太古から） | People have told stories around fires since time {{immemorial}}. | 人々は太古の昔から火を囲んで物語を語ってきた。
+
+@ it is not that | phrase | 4283 | 京大,B2
+- | ～というわけではない | It is not that A, but (that) B | {{It is not that}} I dislike him; I just don't know him well. | 彼が嫌いなわけではない。ただよく知らないだけだ。
+
+@ loved one | noun | 4284 | 京大,B1
+- | 愛する人、家族 | 多く複数形 loved ones | Losing a {{loved one}} can change the way you see the world. | 愛する人を失うと、世界の見え方が変わることがある。
+
+@ neuron | noun | 4234 | 京大,B2
+- | 神経細胞、ニューロン | | Each {{neuron}} in the brain may connect with thousands of others. | 脳内の一つ一つの神経細胞が何千もの他の細胞とつながっていることがある。
+
+@ refer | verb | 4285 | 京大,B1
+- | 言及する、～を指す | refer to A / refer to A as B（A を B と呼ぶ） | Scientists {{refer}} to this period as the Ice Age. | 科学者はこの時代を氷河期と呼んでいる。
+- | 参照する | refer to A（辞書・資料など） | You may {{refer}} to your notes during the test. | 試験中はノートを参照してよい。
+
+@ subtly | adverb | 4286 | 京大,B2
+- | 微妙に、それとなく | | The meaning of a word can change {{subtly}} over a few generations. | 言葉の意味は数世代のうちに微妙に変わることがある。
+
+@ terrestrial | adjective | 4287 | 京大,B2
+- | 陸上の、地球の | 反対は aquatic（水生の） | Most {{terrestrial}} animals depend on fresh water to survive. | ほとんどの陸生動物は生きるために淡水に頼っている。
+
+@ the key to | phrase | 4288 | 京大,B1
+- | ～の鍵、～の秘訣 | the key to A（to は前置詞なので doing が続く） | Patience is {{the key to}} learning a musical instrument. | 忍耐こそが楽器を習得する秘訣だ。
+
+@ vertebrate | noun | 4289 | 京大,B2
+- | 脊椎動物 | 反対は invertebrate | Fish were the first {{vertebrates}} to appear on Earth. | 魚類は地球上に最初に現れた脊椎動物だった。
+
+@ a great many | phrase | 4603 | 京大,B2
+- | 非常に多くの | a great many A（A は複数名詞） | {{A great many}} people have visited the temple since it reopened. | 再開以来、非常に多くの人々がその寺を訪れている。
+
+@ acidification | noun | 4604 | 京大,B2
+- | 酸性化 | ocean acidification | Ocean {{acidification}} makes it harder for shellfish to build their shells. | 海洋の酸性化によって貝類は殻を作るのが難しくなる。
+
+@ adolescence | noun | 4605 | 京大,B2
+- | 思春期、青年期 | | Many people discover their lifelong interests during {{adolescence}}. | 多くの人が思春期に一生続く関心を見つける。
+
+@ affront | noun | 4606 | 京大,B2
+- | 侮辱、無礼 | an affront to A | The villagers saw the new law as an {{affront}} to their traditions. | 村人たちは新しい法律を自分たちの伝統への侮辱だと受け止めた。
+
+@ alive and well | phrase | 4607 | 京大,B2
+- | 元気で、（伝統などが）健在で | | The old custom of sharing rice cakes is still {{alive and well}} in the town. | 餅を分け合う昔の習慣はその町でいまだに健在だ。
+
+@ all sorts of | phrase | 4608 | 京大,B1
+- | あらゆる種類の | | The new library offers {{all sorts of}} programs for children. | 新しい図書館は子ども向けのあらゆる種類の催しを提供している。
+
+@ along these lines | phrase | 4609 | 京大,B2
+- | この線に沿って、この方針で | | We should design the new system {{along these lines}}. | 新しい仕組みはこの方針で設計すべきだ。
+
+
+@ and yet | phrase | 4610 | 京大,B1
+- | それなのに、しかしそれでも | | He studied very hard, {{and yet}} he failed the exam. | 彼は一生懸命勉強した。それなのに試験に落ちた。
+
+@ archaeological | adjective | 4611 | 京大,B2
+- | 考古学の | | The {{archaeological}} evidence suggests that people lived here ten thousand years ago. | 考古学的な証拠は、1 万年前にここに人が住んでいたことを示している。
+
+@ arrive at | phrase | 4612 | 京大,B1
+- | （結論など）に達する | arrive at a conclusion [decision] | After hours of discussion, the committee {{arrived at}} a decision. | 何時間も議論した末、委員会は結論に達した。
+
+@ as a way of | phrase | 4613 | 京大,B1
+- | ～する方法として | as a way of doing | Some people write diaries {{as a way of}} reducing stress. | ストレスを減らす方法として日記をつける人もいる。
+
+
+@ association | noun | 4614 | 京大,B2
+- | 協会、団体 | | She joined a local {{association}} that protects wild birds. | 彼女は野鳥を保護する地元の協会に入った。
+- | 連想、関連 | in association with A / an association between A and B | For many people, the color white has an {{association}} with purity. | 多くの人にとって白という色は純粋さを連想させる。
+
+@ at birth | phrase | 4615 | 京大,B1
+- | 生まれたときに | | The twins were separated {{at birth}} and raised in different countries. | その双子は生まれたときに引き離され、別々の国で育った。
+
+@ at random | phrase | 4616 | 京大,B1
+- | 無作為に、でたらめに | | The researchers chose a thousand citizens {{at random}} for the survey. | 研究者たちは調査のために 1000 人の市民を無作為に選んだ。
+
+@ at this point | phrase | 4617 | 京大,B1
+- | 現時点で、この段階で | | {{At this point}}, it is too early to say whether the plan will succeed. | 現時点では、その計画が成功するかどうかを言うのは早すぎる。
+
+
+@ awake | adjective | 4618 | 京大,B1
+- | 目が覚めて、眠らずに | 名詞の前には置かない / stay awake | The noise from the street kept me {{awake}} all night. | 通りの騒音で私は一晩中眠れなかった。
+
+@ be based on | phrase | 4619 | 京大,B1
+- | ～に基づいている | be based on A | The film {{is based on}} a true story from the nineteenth century. | その映画は 19 世紀の実話に基づいている。
+
+
+@ be dedicated to | phrase | 4620 | 京大,B2
+- | ～に打ち込んでいる、～に捧げられている | be dedicated to A（to は前置詞なので doing） | The foundation {{is dedicated to}} protecting endangered languages. | その財団は消滅の危機にある言語の保護に取り組んでいる。
+
+@ be exposed to | phrase | 4621 | 京大,B1
+- | ～にさらされる、～に触れる | be exposed to A | Children who {{are exposed to}} many languages often learn them easily. | 多くの言語に触れて育つ子どもは、それらを容易に習得することが多い。
+
+@ be inclined to | phrase | 4622 | 京大,B2
+- | ～する傾向がある、～したい気がする | be inclined to do | People {{are inclined to}} believe news that matches their opinions. | 人は自分の意見に合う報道を信じがちだ。
+
+@ be involved in | phrase | 4623 | 京大,B1
+- | ～に関わっている、～に巻き込まれる | be involved in A | Several hundred volunteers {{were involved in}} cleaning the beach. | 数百人のボランティアが海岸の清掃に関わった。
+
+@ be led to | phrase | 4624 | 京大,B2
+- | ～するように仕向けられる、～するに至る | be led to do / be led to believe that S V | We {{were led to}} believe that the tickets would be free. | 私たちは切符が無料だと信じ込まされていた。
+
+@ be linked to | phrase | 4625 | 京大,B1
+- | ～と関連している | be linked to [with] A | Lack of sleep {{is linked to}} a higher risk of illness. | 睡眠不足は病気になる危険性の高さと関連している。
+
+@ become aware of | phrase | 4626 | 京大,B1
+- | ～に気づく | become aware of A / become aware that S V | Over time, she {{became aware of}} a change in her friend's attitude. | 時間がたつうちに、彼女は友人の態度の変化に気づいた。
+
+@ beyond doubt | phrase | 4627 | 京大,B2
+- | 疑いなく、確かに | beyond (any) doubt | The new evidence proved {{beyond doubt}} that he was innocent. | 新しい証拠は彼の無実を疑いの余地なく証明した。
+
+@ biotechnology | noun | 4628 | 京大,B2
+- | 生物工学、バイオテクノロジー | | Advances in {{biotechnology}} have produced crops that resist disease. | 生物工学の進歩によって病気に強い作物が生まれた。
+
+@ blind to | phrase | 4629 | 京大,B2
+- | ～に気づかない、～が見えていない | be blind to A | Parents are sometimes {{blind to}} the faults of their own children. | 親は時に自分の子どもの欠点が見えていない。
+
+@ blurry | adjective | 4630 | 京大,B2
+- | ぼやけた、かすんだ | | Without my glasses, everything on the board looks {{blurry}}. | 眼鏡がないと、黒板の文字がすべてぼやけて見える。
+
+@ by so doing | phrase | 4631 | 京大,B2
+- | そうすることによって | by doing so とも | She gave up her seat and, {{by so doing}}, set an example for the others. | 彼女は席を譲り、そうすることで他の人の手本となった。
+
+@ chew over | phrase | 4632 | 京大,B2
+- | ～をじっくり考える | chew over A / chew A over | Give me a few days to {{chew over}} your proposal. | 君の提案をじっくり考えるのに数日ください。
+
+@ close to the mark | phrase | 4633 | 京大,B2
+- | ほぼ正しい、的を射ている | | His guess about the cost turned out to be {{close to the mark}}. | 費用についての彼の推測はほぼ正しかったことがわかった。
+
+@ collect dust | phrase | 4634 | 京大,B2
+- | 使われずにほこりをかぶる | gather dust とも | The piano has been {{collecting dust}} since the children moved out. | 子どもたちが家を出てから、そのピアノはほこりをかぶったままだ。
+
+
+@ come in for | phrase | 4635 | 京大,B2
+- | （非難など）を受ける | come in for criticism | The new tax {{came in for}} strong criticism from small businesses. | 新しい税は中小企業から強い批判を浴びた。
+
+
+
+@ comprehensible | adjective | 4636 | 京大,B2
+- | 理解できる、わかりやすい | | The teacher made the difficult theory {{comprehensible}} to young students. | 先生はその難しい理論を若い生徒にも理解できるようにした。
+
+@ constancy | noun | 4637 | 京大,B2
+- | 不変性、忠実さ | | The {{constancy}} of the seasons gave farmers a sense of security. | 季節が変わらず巡ることは農民に安心感を与えた。
+
+@ cope with | phrase | 4638 | 京大,B1
+- | ～にうまく対処する | | Many students find it hard to {{cope with}} the pressure of exams. | 多くの学生は試験の重圧にうまく対処するのが難しいと感じる。
+
+@ cosmology | noun | 4639 | 京大,B2
+- | 宇宙論 | | Modern {{cosmology}} tries to explain how the universe began. | 現代の宇宙論は宇宙がどのように始まったかを説明しようとする。
+
+@ creep | verb | 4640 | 京大,B2
+- | 忍び寄る、ゆっくり進む | creep in / creep into A | Doubt began to {{creep}} into her mind as the deadline approached. | 締め切りが近づくにつれ、疑念が彼女の心に忍び込んできた。
+
+@ cry out | phrase | 4641 | 京大,B2
+- | 叫ぶ、大声を上げる | cry out for A（～を強く必要とする） | The old system is {{crying out}} for reform. | その古い制度は改革を強く必要としている。
+
+@ cutting-edge | adjective | 4642 | 京大,B2
+- | 最先端の | | The lab uses {{cutting-edge}} equipment to study the brain. | その研究所は最先端の機器を使って脳を研究している。
+
+@ date from | phrase | 4643 | 京大,B2
+- | ～にさかのぼる、～から存在する | date back to A とも | This bridge {{dates from}} the early seventeenth century. | この橋は 17 世紀初めに造られたものだ。
+
+@ deep-rooted | adjective | 4644 | 京大,B2
+- | 根深い、根強い | | Changing {{deep-rooted}} habits takes more than good intentions. | 根深い習慣を変えるには善意だけでは足りない。
+
+@ delight in | phrase | 4645 | 京大,B2
+- | ～を大いに喜ぶ、～を楽しむ | delight in doing / take delight in A | Young children {{delight in}} repeating the same game again and again. | 幼い子どもは同じ遊びを何度も繰り返すのを大いに楽しむ。
+
+@ dependence | noun | 4646 | 京大,B2
+- | 依存 | dependence on A | The country is trying to reduce its {{dependence}} on imported oil. | その国は輸入石油への依存を減らそうとしている。
+
+@ developing country | noun | 4647 | 京大,B1
+- | 発展途上国 | | She worked as a nurse in a {{developing country}} for ten years. | 彼女は発展途上国で 10 年間看護師として働いた。
+
+
+@ distinct from | phrase | 4648 | 京大,B2
+- | ～とはっきり異なる | be distinct from A | The local dialect is quite {{distinct from}} the standard language. | その地方の方言は標準語とはかなり異なる。
+
+@ domesticate | verb | 4649 | 京大,B2
+- | ～を家畜化する、栽培化する | | Humans first {{domesticated}} dogs more than ten thousand years ago. | 人間が初めて犬を家畜化したのは 1 万年以上前のことだ。
+
+@ dramatize | verb | 4650 | 京大,B2
+- | ～を劇にする、～を大げさに言う | 英では dramatise | The writer {{dramatized}} the life of a famous scientist for television. | その作家は有名な科学者の生涯をテレビ用にドラマ化した。
+
+@ drift away | phrase | 4651 | 京大,B2
+- | 漂い去る、（次第に）疎遠になる | drift away from A | After school, the old friends slowly {{drifted away}} from each other. | 卒業後、昔の友人たちは次第に疎遠になった。
+
+@ drive a wedge between | phrase | 4652 | 京大,B2
+- | ～の仲を裂く | drive a wedge between A and B | The argument about money {{drove a wedge between}} the two brothers. | お金をめぐる口論が兄弟の仲を裂いた。
+
+@ durable | adjective | 4653 | 京大,B2
+- | 長持ちする、耐久性のある | | These boots are made of {{durable}} leather that lasts for years. | このブーツは何年ももつ丈夫な革でできている。
+
+@ each and every | phrase | 4654 | 京大,B2
+- | 一つ残らずすべての | each and every A（単数扱い） | {{Each and every}} student deserves a fair chance to succeed. | 生徒の一人一人が成功する公平な機会を与えられるべきだ。
+
+@ eject | verb | 4655 | 京大,B2
+- | ～を追い出す、放出する | eject A from B | The volcano {{ejected}} huge amounts of ash into the sky. | 火山は大量の灰を空へ噴き上げた。
+
+@ emit | verb | 4656 | 京大,B2
+- | （光・熱・ガスなど）を放出する | | Cars {{emit}} large amounts of carbon dioxide every year. | 自動車は毎年大量の二酸化炭素を排出する。
+
+@ empower | verb | 4657 | 京大,B2
+- | ～に力を与える、権限を与える | empower A to do | Education can {{empower}} women to take control of their own lives. | 教育は女性が自分の人生を自分で決める力を与えうる。
+
+@ encompass | verb | 4658 | 京大,B2
+- | ～を含む、包含する | | The course {{encompasses}} both ancient and modern history. | その講座は古代史と近代史の両方を含んでいる。
+
+
+@ engage in | phrase | 4659 | 京大,B1
+- | ～に従事する、～に参加する | engage in A / be engaged in A | Many retired people {{engage in}} volunteer work in their communities. | 多くの退職者が地域でボランティア活動に従事している。
+
+@ equal to | phrase | 4660 | 京大,B1
+- | ～に等しい | be equal to A | One kilometer is {{equal to}} one thousand meters. | 1 キロメートルは 1000 メートルに等しい。
+- | ～に耐えうる、～をこなす力がある | be equal to the task | Few people believed she was {{equal to}} the difficult job. | 彼女がその難しい仕事をこなせると信じた人はほとんどいなかった。
+
+@ ever-increasing | adjective | 4661 | 京大,B2
+- | 増え続ける | | Cities struggle to meet the {{ever-increasing}} demand for housing. | 都市は増え続ける住宅需要に応えるのに苦労している。
+
+@ exasperation | noun | 4662 | 京大,B2
+- | 激しいいらだち | in exasperation | She threw up her hands in {{exasperation}} when the computer crashed again. | コンピューターがまた止まると、彼女はいらだって両手を上げた。
+
+@ exponential | adjective | 4663 | 京大,B2
+- | 急激な、指数関数的な | | The number of users showed {{exponential}} growth in the first year. | 利用者数は最初の 1 年で爆発的に増えた。
+
+@ factual | adjective | 4664 | 京大,B2
+- | 事実の、事実に基づく | | The report contains several {{factual}} errors about the town's history. | その報告書には町の歴史について事実の誤りがいくつかある。
+
+@ fastidious | adjective | 4665 | 京大,B2
+- | 細かいことにうるさい、潔癖な | be fastidious about A | He is {{fastidious}} about keeping his desk perfectly tidy. | 彼は机を完璧に整頓しておくことにうるさい。
+
+@ fit into | phrase | 4666 | 京大,B1
+- | ～に収まる、～になじむ | | It took the new student a few months to {{fit into}} the class. | 転校生がクラスになじむのに数か月かかった。
+
+@ footage | noun | 4667 | 京大,B2
+- | （ある場面の）映像 | 不可算 | Security camera {{footage}} showed the thief entering through a window. | 防犯カメラの映像には泥棒が窓から入る様子が映っていた。
+
+@ for months on end | phrase | 4668 | 京大,B2
+- | 何か月も続けて | for days [hours] on end も同様 | The explorers lived in the frozen north {{for months on end}}. | 探検家たちは何か月も続けて極寒の北の地で暮らした。
+
+@ for the better | phrase | 4669 | 京大,B2
+- | 良い方向へ | change for the better（好転する） | Her life changed {{for the better}} after she moved to the countryside. | 田舎に引っ越してから、彼女の生活は好転した。
+
+@ from generation to generation | phrase | 4670 | 京大,B1
+- | 代々、世代から世代へ | | The recipe has been passed down {{from generation to generation}}. | そのレシピは代々受け継がれてきた。
+
+@ from scratch | phrase | 4671 | 京大,B2
+- | 最初から、ゼロから | start from scratch | After the fire, they had to rebuild the business {{from scratch}}. | 火事の後、彼らは事業を一から立て直さなければならなかった。
+
+@ geological | adjective | 4672 | 京大,B2
+- | 地質（学）の | | On a {{geological}} time scale, human history is extremely short. | 地質学的な時間の尺度で見れば、人類の歴史はきわめて短い。
+
+@ get by | phrase | 4673 | 京大,B2
+- | 何とかやっていく | get by on [with] A | The family {{got by}} on a small income for many years. | その家族は何年もわずかな収入で何とか暮らしていた。
+
+
+@ gulf | noun | 4674 | 京大,B2
+- | （意見・立場などの）大きな隔たり | a gulf between A and B | There is a wide {{gulf}} between rich and poor in that city. | その都市では富裕層と貧困層の間に大きな隔たりがある。
+
+@ hallowed | adjective | 4675 | 京大,B2
+- | 神聖な、崇められた | | Visitors spoke in whispers inside the {{hallowed}} halls of the old library. | 訪問者たちはその古い図書館の神聖な広間の中でささやき声で話した。
+
+@ harden | verb | 4676 | 京大,B2
+- | 固まる、～を固める、（態度が）硬化する | | The clay {{hardens}} as it dries in the sun. | 粘土は日に当てて乾かすと固まる。
+
+@ harmonize | verb | 4677 | 京大,B2
+- | 調和する、～を調和させる | harmonize with A | The new building was designed to {{harmonize}} with the old streets around it. | 新しい建物は周囲の古い町並みと調和するように設計された。
+
+@ have a taste for | phrase | 4678 | 京大,B2
+- | ～を好む | | Even as a child, he {{had a taste for}} classical literature. | 子どもの頃から、彼は古典文学を好んだ。
+
+@ have in mind | phrase | 4679 | 京大,B2
+- | ～を考えている、意図している | have A in mind | What kind of job do you {{have in mind}} after graduation? | 卒業後はどんな仕事を考えているのですか。
+
+@ here and now | phrase | 4680 | 京大,B2
+- | 今ここで、今この場の現実 | the here and now（名詞的に） | Small children live mostly in the {{here and now}}. | 小さな子どもはたいてい今この瞬間を生きている。
+
+@ holy grail | noun | 4681 | 京大,B2
+- | 究極の目標、長年追い求められているもの | the holy grail of A | A cure for the common cold remains the {{holy grail}} of medicine. | 風邪の治療法は今なお医学の究極の目標だ。
+
+@ household word | noun | 4682 | 京大,B2
+- | よく知られた言葉、だれもが知る名前 | household name とも | Within a year, the small company's name became a {{household word}}. | 1 年のうちに、その小さな会社の名は誰もが知るものとなった。
+
+@ however much | phrase | 4683 | 京大,B2
+- | どれほど～しても | however much S V | {{However much}} you practice, you will still make mistakes sometimes. | どれほど練習しても、時には間違えるものだ。
+
+@ if only to | phrase | 4684 | 京大,B2
+- | ただ～するためだけでも | if only to do | You should visit him, {{if only to}} show that you care. | 気にかけていることを示すだけでも、彼を訪ねるべきだ。
+
+@ immediacy | noun | 4685 | 京大,B2
+- | 直接性、即時性 | | Live broadcasts have an {{immediacy}} that recorded programs lack. | 生放送には録画番組にはない臨場感がある。
+
+
+@ in broad daylight | phrase | 4686 | 京大,B2
+- | 白昼堂々と | | The robbery took place {{in broad daylight}} on a busy street. | その強盗はにぎやかな通りで白昼堂々と行われた。
+
+@ in conjunction with | phrase | 4687 | 京大,B2
+- | ～と共同で、～と組み合わせて | | The festival is organized {{in conjunction with}} the local university. | その祭りは地元の大学と共同で運営されている。
+
+@ in need | phrase | 4688 | 京大,B1
+- | 困っている、必要としている | people in need / be in need of A | The charity provides food for families {{in need}}. | その慈善団体は困窮している家庭に食料を提供している。
+
+@ in order | phrase | 4235 | 京大,B1
+- | 整然として、順番に | put A in order | Please keep the files {{in order}} so we can find them easily. | 簡単に見つけられるように、書類は順番に整理しておいてください。
+
+@ in such a way that | phrase | 4689 | 京大,B2
+- | ～するような仕方で | in such a way that S V | The room was arranged {{in such a way that}} everyone could see the screen. | その部屋は誰もが画面を見られるように配置されていた。
+
+@ inarticulate | adjective | 4690 | 京大,B2
+- | うまく言葉にできない、口下手な | | He felt {{inarticulate}} when he tried to explain his feelings. | 自分の気持ちを説明しようとすると、彼はうまく言葉にできなかった。
+
+
+@ indicator | noun | 4691 | 京大,B2
+- | 指標、表れ | an indicator of A | Unemployment is an important {{indicator}} of the health of the economy. | 失業率は経済の健全性を示す重要な指標だ。
+
+@ inescapable | adjective | 4692 | 京大,B2
+- | 避けられない | | The {{inescapable}} conclusion is that the plan has failed. | 避けられない結論は、その計画が失敗したということだ。
+
+
+@ inner | adjective | 4693 | 京大,B1
+- | 内側の、内面の | 名詞の前で用いる | Meditation is said to bring {{inner}} peace. | 瞑想は心の平穏をもたらすと言われている。
+
+@ interconnection | noun | 4694 | 京大,B2
+- | 相互の結びつき | | The book explores the {{interconnection}} between climate and culture. | その本は気候と文化の相互関係を探っている。
+
+@ irrespective | adverb | 4695 | 京大,B2
+- | ～に関係なく | irrespective of A | The service is free to everyone, {{irrespective}} of age. | その支援は年齢に関係なく誰でも無料で受けられる。
+
+@ keep in touch | phrase | 4236 | 京大,B1
+- | 連絡を取り合う | keep in touch with A | We have {{kept in touch}} by letter since we left school. | 学校を出てから私たちは手紙で連絡を取り合ってきた。
+
+@ keep track of | phrase | 4696 | 京大,B1
+- | ～の動向を把握しておく、記録しておく | 反対は lose track of A | It is hard to {{keep track of}} all the changes in the rules. | 規則の変更をすべて把握しておくのは難しい。
+
+@ leave off | phrase | 4697 | 京大,B2
+- | （中断したところ）でやめる | pick up where A left off（中断したところから再開する） | Let's start again from where we {{left off}} yesterday. | 昨日やめたところから再開しよう。
+
+@ lend a hand | phrase | 4698 | 京大,B1
+- | 手を貸す | lend A a hand / lend a hand with A | Could you {{lend a hand}} with these heavy boxes? | この重い箱を運ぶのを手伝ってもらえますか。
+
+@ lie in | phrase | 4699 | 京大,B2
+- | ～にある（原因・本質などが） | A lie in B | The real problem {{lies in}} the lack of communication between departments. | 本当の問題は部署間の意思疎通の不足にある。
+
+
+@ live on | phrase | 4700 | 京大,B1
+- | ～を常食にする、～で生計を立てる | live on A | Koalas {{live on}} the leaves of just a few kinds of trees. | コアラはわずか数種類の木の葉を食べて生きている。
+- | 生き続ける、語り継がれる | | The singer died long ago, but her songs {{live on}}. | その歌手はずっと前に亡くなったが、彼女の歌は今も生き続けている。
+
+@ long-standing | adjective | 4701 | 京大,B2
+- | 長年の、積年の | | The two towns finally settled their {{long-standing}} dispute over water. | 二つの町は水をめぐる長年の争いをついに解決した。
+
+@ look up | phrase | 4702 | 京大,B1
+- | （辞書などで）～を調べる | look up A / look A up | When you meet a new word, {{look up}} its meaning in a dictionary. | 新しい単語に出会ったら、辞書でその意味を調べなさい。
+- | 好転する | things are looking up | After a difficult year, business is finally {{looking up}}. | 苦しい 1 年を経て、商売はようやく上向いてきた。
+
+@ make time for | phrase | 4703 | 京大,B1
+- | ～のために時間を作る | | However busy you are, you should {{make time for}} exercise. | どんなに忙しくても運動のために時間を作るべきだ。
+
+
+@ monarch | noun | 4704 | 京大,B2
+- | 君主 | | The {{monarch}} has little political power in many modern democracies. | 多くの現代の民主国家では、君主はほとんど政治的な権力を持たない。
+
+@ morph | verb | 4705 | 京大,B2
+- | 姿を変える、変化する | morph into A | The small online shop slowly {{morphed}} into a global company. | その小さなネット店は次第に世界的な企業へと姿を変えた。
+
+@ naturalist | noun | 4706 | 京大,B2
+- | 博物学者、自然観察家 | | The young {{naturalist}} spent years recording the birds of the island. | その若い博物学者は何年もかけて島の鳥を記録した。
+
+@ nitrogen | noun | 4707 | 京大,B2
+- | 窒素 | | Plants need {{nitrogen}} to grow healthy leaves. | 植物が健康な葉を育てるには窒素が必要だ。
+
+
+
+@ not so | phrase | 4237 | 京大,B1
+- | …ほど～ではない | not so A as B（= not as A as B） | The exam was {{not so}} difficult as I had feared. | 試験は私が心配していたほど難しくなかった。
+
+@ of all time | phrase | 4708 | 京大,B1
+- | 史上、古今を通じて | 最上級とともに用いる | Many consider him the greatest scientist {{of all time}}. | 多くの人が彼を史上最も偉大な科学者だと考えている。
+
+@ on and off | phrase | 4709 | 京大,B2
+- | 断続的に、時々 | off and on とも | It rained {{on and off}} throughout the weekend. | 週末の間ずっと雨が降ったりやんだりした。
+
+@ on the assumption that | phrase | 4710 | 京大,B2
+- | ～という前提で | on the assumption that S V | The plan was made {{on the assumption that}} prices would stay low. | その計画は物価が低いままだという前提で立てられた。
+
+@ one another | phrase | 4711 | 京大,B1
+- | お互い | 代名詞として目的語に用いる（talk to one another など） | The members of the team trust {{one another}} completely. | そのチームのメンバーはお互いを完全に信頼している。
+
+@ out there | phrase | 4712 | 京大,B2
+- | 世の中に、外の世界に | | There are many people {{out there}} who need our help. | 世の中には私たちの助けを必要としている人がたくさんいる。
+
+@ peruse | verb | 4713 | 京大,B2
+- | ～を熟読する、～に目を通す | | She {{perused}} the contract carefully before signing it. | 彼女は署名する前に契約書を注意深く読んだ。
+
+@ pilgrimage | noun | 4714 | 京大,B2
+- | 巡礼、聖地詣で | make a pilgrimage to A | Every year, thousands of people make a {{pilgrimage}} to the mountain temple. | 毎年何千人もの人々がその山の寺へ巡礼に出かける。
+
+@ pithy | adjective | 4715 | 京大,B2
+- | 簡潔で要を得た | | The professor was famous for his {{pithy}} comments on students' essays. | その教授は学生の小論文に対する簡潔で的確な評で有名だった。
+
+@ play on words | noun | 4716 | 京大,B2
+- | しゃれ、言葉遊び | a play on words | The title of the book is a clever {{play on words}}. | その本の題名は気の利いた言葉遊びになっている。
+
+@ pollen | noun | 4717 | 京大,B2
+- | 花粉 | | Bees carry {{pollen}} from one flower to another. | ハチは花から花へと花粉を運ぶ。
+
+@ popularly | adverb | 4718 | 京大,B2
+- | 一般に、俗に | popularly known as A | The disease is {{popularly}} known as the "kissing disease." | その病気は俗に「キス病」として知られている。
+
+@ precursor | noun | 4719 | 京大,B2
+- | 先駆け、前身 | a precursor of [to] A | The abacus can be seen as a {{precursor}} of the modern calculator. | そろばんは現代の電卓の先駆けと見なすことができる。
+
+@ preemptive | adjective | 4720 | 京大,B2
+- | 先制の、先手を打った | | The company took {{preemptive}} action to protect its customers' data. | その会社は顧客のデータを守るため先手を打った。
+
+@ procession | noun | 4721 | 京大,B2
+- | 行列、行進 | in procession（列をなして） | A long {{procession}} of people carried lanterns through the streets. | 長い人々の行列がちょうちんを持って通りを進んだ。
+
+@ proverbial | adjective | 4722 | 京大,B2
+- | ことわざにある、例の | | Finding the error was like looking for the {{proverbial}} needle in a haystack. | 誤りを見つけるのは、ことわざで言う干し草の山から針を探すようなものだった。
+
+@ pun | noun | 4723 | 京大,B2
+- | だじゃれ、語呂合わせ | make a pun on A | The comedian made a {{pun}} on the two meanings of the word "bank." | その芸人は bank という語の二つの意味でだじゃれを言った。
+
+@ qualitative | adjective | 4724 | 京大,B2
+- | 質的な | 反対は quantitative（量的な） | The study used {{qualitative}} methods such as long interviews. | その研究は長時間の面接などの質的な方法を用いた。
+
+@ rationalism | noun | 4725 | 京大,B2
+- | 合理主義 | | The age of {{rationalism}} placed great trust in human reason. | 合理主義の時代は人間の理性に大きな信頼を置いた。
+
+@ refrain from | phrase | 4726 | 京大,B2
+- | ～を控える | refrain from doing | Please {{refrain from}} using your phone during the performance. | 上演中は携帯電話の使用をお控えください。
+
+
+
+@ renovation | noun | 4727 | 京大,B2
+- | 改修、修復 | | The old theater reopened after two years of {{renovation}}. | その古い劇場は 2 年間の改修を経て再開した。
+
+
+@ return the favor | phrase | 4728 | 京大,B2
+- | 恩返しをする、お返しをする | | You helped me last week, so let me {{return the favor}}. | 先週助けてもらったから、今度は私がお返しをさせて。
+
+@ right away | phrase | 4729 | 京大,A2
+- | すぐに | | If you feel any pain, call the doctor {{right away}}. | 痛みを感じたらすぐに医者に電話しなさい。
+
+@ run into | phrase | 4730 | 京大,B1
+- | ～に偶然出会う | | I {{ran into}} an old classmate at the station yesterday. | 昨日駅で昔の同級生にばったり会った。
+- | （困難など）に陥る、ぶつかる | run into trouble [problems] | The project {{ran into}} serious problems in its second year. | その計画は 2 年目に深刻な問題に直面した。
+
+@ scale back | phrase | 4731 | 京大,B2
+- | ～を縮小する | scale back A / scale A back | Because of the budget cuts, the museum had to {{scale back}} its plans. | 予算削減のため、博物館は計画を縮小しなければならなかった。
+
+@ sea level | noun | 4732 | 京大,B1
+- | 海水面、海抜 | above sea level | Rising {{sea levels}} threaten many low-lying islands. | 海面の上昇は低地の多くの島々を脅かしている。
+
+@ set aside | phrase | 4733 | 京大,B2
+- | ～を取っておく | set aside A / set A aside | She {{sets aside}} a little money every month for travel. | 彼女は毎月少しずつ旅行のためにお金を取っておく。
+- | ～をわきに置く、無視する | | Let us {{set aside}} our differences and work together. | 意見の違いはわきに置いて協力しよう。
+
+@ sharpen | verb | 4734 | 京大,B1
+- | ～を研ぐ、（能力など）を磨く | | Reading widely helps you {{sharpen}} your thinking. | 幅広く読書することは思考を磨くのに役立つ。
+
+@ show off | phrase | 4735 | 京大,B1
+- | ～を見せびらかす | show off A / show A off | He drove slowly through town to {{show off}} his new car. | 彼は新しい車を見せびらかすために町中をゆっくり走った。
+
+@ snapshot | noun | 4736 | 京大,B2
+- | スナップ写真、（ある時点の）概要 | a snapshot of A | The survey gives a {{snapshot}} of how young people spend their money. | その調査は若者がどのようにお金を使っているかの概要を示している。
+
+@ so far | phrase | 4737 | 京大,A2
+- | 今までのところ | 現在完了とともに用いることが多い | {{So far}}, nobody has found a solution to the problem. | 今までのところ、その問題の解決策を見つけた人はいない。
+
+@ something like | phrase | 4738 | 京大,B1
+- | 約、およそ | something like ＋ 数量 | The new bridge cost {{something like}} ten million dollars. | 新しい橋にはおよそ 1000 万ドルかかった。
+- | ～のようなもの | | Language may have begun as {{something like}} singing. | 言語は歌のようなものとして始まったのかもしれない。
+
+@ step in | phrase | 4739 | 京大,B2
+- | 介入する、手を貸す | | When the argument grew loud, the teacher {{stepped in}} to calm everyone down. | 口論が激しくなると、先生が割って入って皆を落ち着かせた。
+
+@ suffer from | phrase | 4740 | 京大,B1
+- | （病気など）を患う、～に悩む | suffer from A（継続的な状態） | Millions of people {{suffer from}} back pain at some point in their lives. | 何百万もの人が人生のどこかで腰痛に悩まされる。
+
+@ take back | phrase | 4741 | 京大,B1
+- | ～を返品する、（発言）を取り消す | take back A / take A back | I'm sorry; I {{take back}} what I said about your plan. | ごめんなさい。君の計画について言ったことは取り消すよ。
+
+@ take on board | phrase | 4742 | 京大,B2
+- | （意見・提案など）を受け入れる、理解する | take A on board | The manager promised to {{take on board}} the staff's suggestions. | 部長は職員の提案を受け入れると約束した。
+
+@ taken together | phrase | 4743 | 京大,B2
+- | まとめて考えると、総合すると | | {{Taken together}}, these findings suggest that sleep improves memory. | これらの発見を総合すると、睡眠が記憶を向上させることが示唆される。
+
+@ that is why | phrase | 4744 | 京大,B1
+- | だから～なのだ | 原因 ＋ that is why ＋ 結果（that is because は 結果 ＋ 原因） | The bridge was closed; {{that is why}} we were late. | 橋が通行止めだった。だから私たちは遅れたのだ。
+
+@ the arts | noun | 4745 | 京大,B1
+- | 芸術（全般） | the arts and sciences | The city spends a lot of money supporting {{the arts}}. | その市は芸術の支援に多額のお金を使っている。
+
+@ the rest | phrase | 4238 | 京大,B1
+- | 残り、その他 | the rest of A（動詞の数は A に合わせる） | I spent the morning at the library and {{the rest}} of the day at home. | 午前中は図書館で過ごし、その日の残りは家で過ごした。
+
+@ there are times when | phrase | 4746 | 京大,B1
+- | ～するときもある | there are times when S V | {{There are times when}} silence is the best answer. | 沈黙が最良の答えであるときもある。
+
+@ think of | phrase | 4747 | 京大,B1
+- | ～を…と考える、みなす | think of A as B | Many people {{think of}} the brain as a kind of computer. | 多くの人は脳を一種のコンピューターとみなしている。
+
+@ through the ages | phrase | 4748 | 京大,B2
+- | 時代を通じて、昔から | | Artists {{through the ages}} have tried to capture the beauty of the sea. | 古今の芸術家たちは海の美しさをとらえようとしてきた。
+
+@ to the point of | phrase | 4749 | 京大,B2
+- | ～するほどまでに | to the point of doing | She was tired {{to the point of}} falling asleep at her desk. | 彼女は机で眠り込んでしまうほど疲れていた。
+
+@ tune in | phrase | 4750 | 京大,B2
+- | （番組に）チャンネルを合わせる、見る・聴く | tune in to A | Millions of viewers {{tuned in}} to watch the final match. | 何百万人もの視聴者が決勝戦を見ようとチャンネルを合わせた。
+
+@ turn into | phrase | 4751 | 京大,B1
+- | ～に変わる、～に変える | turn into A / turn A into B | In a few weeks, the caterpillar will {{turn into}} a butterfly. | 数週間すれば、その芋虫は蝶に変わるだろう。
+
+@ underscore | verb | 4752 | 京大,B2
+- | ～を強調する、浮き彫りにする | | The accident {{underscores}} the need for better safety rules. | その事故は安全規則の改善の必要性を浮き彫りにしている。
+
+@ unknowingly | adverb | 4753 | 京大,B2
+- | 知らず知らずのうちに | | Many people {{unknowingly}} share false news online. | 多くの人が知らず知らずのうちにネットで誤った情報を広めている。
+
+@ unremarkable | adjective | 4754 | 京大,B2
+- | 平凡な、目立たない | | From the outside, the house looked completely {{unremarkable}}. | 外から見ると、その家はまったく平凡に見えた。
+
+
+
+@ what if | phrase | 4755 | 京大,B1
+- | もし～だったらどうなるだろう | What if S V? | {{What if}} the train is late and we miss the flight? | もし電車が遅れて飛行機に乗り遅れたらどうしよう。
+
+@ with luck | phrase | 4756 | 京大,B2
+- | うまくいけば | | {{With luck}}, we will reach the top of the mountain before dark. | うまくいけば、暗くなる前に山頂に着けるだろう。
