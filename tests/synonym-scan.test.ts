@@ -37,3 +37,23 @@ describe('誤答に同義語を混ぜない', () => {
     }
   });
 });
+
+import { selectContextDistractors, whollyConfusable } from '../src/lib/distractors';
+
+describe('文脈で選ぶ問題を間違い探しにしない', () => {
+  it('品詞だけ違う同じ内容の語義は誤答にしない（逮捕 / ～を逮捕する、集中 / 集中すること）', () => {
+    expect(whollyConfusable('逮捕', '～を逮捕する')).toBe(true);
+    expect(whollyConfusable('集中、集中力', '集中すること')).toBe(true);
+    expect(whollyConfusable('集中、集中力', '濃度、集中すること')).toBe(false);
+    expect(whollyConfusable('取り組む', '住所')).toBe(false);
+    for (const w of words) {
+      if (w.senses.length < 2) continue;
+      const mine = pool.filter((c) => c.wordId === w.headword);
+      for (const answer of mine) {
+        const ds = selectContextDistractors({ answer, siblings: mine, answerWordMeanings: mine.map((c) => c.meaning), pool, rng: () => 0.42 });
+        expect(ds, w.headword).toHaveLength(3);
+        for (const d of ds) expect(whollyConfusable(answer.meaning, d.meaning), `${w.headword}: ${answer.meaning} × ${d.meaning}`).toBe(false);
+      }
+    }
+  });
+});

@@ -949,7 +949,7 @@
 
 @ concentration | noun | 3271 | B1
 -  | 集中、集中力 |  | Loud music in the next room disturbed my {{concentration}}. | 隣の部屋の大音量の音楽が私の集中を妨げた。
--  | 濃度、集中すること |  | High {{concentrations}} of pollution were found in the river near the factory. | 工場付近の川で高濃度の汚染が見つかった。
+-  | 濃度、（一か所への）密集 |  | High {{concentrations}} of pollution were found in the river near the factory. | 工場付近の川で高濃度の汚染が見つかった。
 
 @ concept | noun | 3272 | B1
 -  | 概念、考え |  | The {{concept}} of time differs surprisingly between cultures. | 時間の概念は文化によって驚くほど異なる。

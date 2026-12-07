@@ -6,6 +6,7 @@ import type { AnswerStyle, Card, QuestionVariant, Sense, Word } from '../db/type
 import {
   buildChoices,
   choiceText,
+  looksSynonymous,
   meaningsOverlap,
   selectContextDistractors,
   selectDistractors,
@@ -242,7 +243,13 @@ function buildWithStyle(
       }
       // 訳語を 1 つずつ見せる。重なりの判定は意味全体で済んでいるので、ここでは表示の重複だけ避ける
       const shown = rotate(splitGlosses(answer.meaning), n);
-      const others = distractors.map((c) => rotateFor(splitGlosses(c.meaning), n, c.senseId));
+      // 同じ単語の別の語義を誤答にするとき、正解と紛らわしい訳語（「集中」に対する「集中すること」）は 1 つだけでは見せない
+      const clean = (c: Candidate) => {
+        const gs = splitGlosses(c.meaning);
+        const ok = gs.filter((g) => !looksSynonymous(g, answer.meaning));
+        return ok.length ? ok : gs;
+      };
+      const others = distractors.map((c) => rotateFor(clean(c), n, c.senseId));
       const seen = new Set([shown]);
       const texts = others.map((t, i) => {
         const full = distractors[i].meaning;

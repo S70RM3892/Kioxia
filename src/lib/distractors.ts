@@ -127,6 +127,12 @@ export function looksSynonymous(a: string, b: string): boolean {
   return false;
 }
 
+/** other の訳語がどれも answer の訳語と語幹まで同じ（＝見分ける手がかりが語尾しかない）か */
+export function whollyConfusable(answer: string, other: string): boolean {
+  const parts = [...partsOf(other)];
+  return parts.length > 0 && parts.every((p) => looksSynonymous(p, answer));
+}
+
 // プールを頻度順に並べたもの（プールの配列ごとに 1 回だけ作る）
 const sortedPools = new WeakMap<Candidate[], Candidate[]>();
 function byRank(pool: Candidate[]): Candidate[] {
@@ -261,8 +267,9 @@ export interface ContextInput {
 export function selectContextDistractors(input: ContextInput): Candidate[] {
   const count = input.count ?? 3;
   const rng = input.rng ?? Math.random;
+  // 品詞だけ違う同じ内容の語義（逮捕 / ～を逮捕する）は、文脈で選ぶ意味がない間違い探しになるので誤答にしない
   const sibs = input.siblings.filter(
-    (s) => s.senseId !== input.answer.senseId && !meaningsOverlap(s.meaning, input.answer.meaning),
+    (s) => s.senseId !== input.answer.senseId && !meaningsOverlap(s.meaning, input.answer.meaning) && !whollyConfusable(input.answer.meaning, s.meaning),
   );
   // シャッフルして count 個まで
   for (let i = sibs.length - 1; i > 0; i--) {

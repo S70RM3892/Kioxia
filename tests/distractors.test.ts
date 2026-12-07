@@ -215,7 +215,7 @@ describe('context variant (choose the sense that fits the sentence)', () => {
   });
 
   it('caps sibling distractors at 3 for words with many senses', () => {
-    const many = [0, 1, 2, 3, 4].map((i) => cand('run', 'run', 'verb', 300, `意味${i}`, `r${i}`));
+    const many = ['走る', '経営する', '流れる', '立候補する', '作動する'].map((m, i) => cand('run', 'run', 'verb', 300, m, `r${i}`));
     const d = selectContextDistractors({ answer: many[0], siblings: many, answerWordMeanings: many.map((m) => m.meaning), pool, rng: seeded(2) });
     expect(d).toHaveLength(3);
     expect(d.every((c) => c.wordId === 'run' && c.senseId !== 'r0')).toBe(true);
