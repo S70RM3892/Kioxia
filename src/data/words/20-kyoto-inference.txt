@@ -1,0 +1,430 @@
+# 京大英語: 語形・文脈から推測させる語（京大過去問の分析から作った自作教材より）
+
+@ far-fetched | adjective | 4400 | 京大,B2
+- | こじつけの、ありそうにない |  | The theory sounded {{far-fetched}} at first, but later experiments showed that it was not so unlikely after all. | その説は初めはこじつけに聞こえたが、後の実験で、結局それほどありえない話ではないことが示された。
+
+@ time-honored | adjective | 4401 | 京大,B2
+- | 昔から続いている、由緒ある |  | The villagers still follow the {{time-honored}} custom of sharing the first harvest with their neighbors. | 村人たちは、最初の収穫を隣人と分け合うという昔ながらの習慣を今も守っている。
+
+@ hard-won | adjective | 4402 | 京大,B2
+- | 苦労して勝ち取った |  | Nobody wanted to give up the {{hard-won}} rights that had taken workers decades of struggle to obtain. | 労働者が数十年の闘いを経てようやく得た、苦労の末の権利を、誰も手放したくなかった。
+
+@ deep-seated | adjective | 4403 | 京大,B2
+- | 根深い |  | {{Deep-seated}} prejudices do not disappear overnight; they have been part of people's thinking for generations. | 根深い偏見は一夜にして消えはしない。何世代にもわたって人々の考え方の一部になってきたのだ。
+
+@ overstate | verb | 4404 | 京大,B2
+- | 大げさに言う、誇張する |  | It is easy to {{overstate}} the role of talent and to forget how much depends on practice. | 才能の役割を大げさに言い、どれほど多くのことが練習にかかっているかを忘れるのはたやすい。
+
+@ understatement | noun | 4405 | 京大,B2
+- | 控えめすぎる言い方 |  | To say that the winter was cold would be an {{understatement}}: the river stayed frozen for three months. | その冬は寒かったと言うのでは控えめすぎるだろう。川は三か月間凍ったままだったのだ。
+
+@ misguided | adjective | 4406 | 京大,B2
+- | 見当違いの、誤った考えに基づく |  | The policy was well-intentioned but {{misguided}}, because it was based on a false picture of how people actually behave. | その政策は善意から出たものだったが見当違いだった。人が実際にどう行動するかについての誤った理解に基づいていたからだ。
+
+@ unsettling | adjective | 4407 | 京大,B2
+- | 不安にさせる、落ち着かなくさせる |  | There is something {{unsettling}} about a machine that can imitate a human voice perfectly; many listeners feel uneasy without knowing why. | 人間の声を完璧にまねる機械には、どこか人を不安にさせるところがある。聞く人の多くは、なぜだかわからないまま落ち着かない気持ちになる。
+
+@ forerunner | noun | 4408 | 京大,B2
+- | 先駆け、前身 |  | The mechanical calculator of the seventeenth century is often described as a {{forerunner}} of the modern computer. | 17 世紀の機械式計算機は、現代のコンピューターの先駆けだとよく言われる。
+
+@ afterthought | noun | 4409 | 京大,B2
+- | 後からの思いつき、付け足し |  | Safety was treated as an {{afterthought}}, added to the design only when the building was almost complete. | 安全性は後からの付け足しとして扱われ、建物がほぼ完成したときになってようやく設計に加えられた。
+
+@ hindsight | noun | 4410 | 京大,B2
+- | 後から振り返って初めてわかること、後知恵 |  | With {{hindsight}}, the warning signs were obvious, but at the time nobody noticed them. | 今から振り返れば危険の兆候は明らかだったが、当時は誰も気づかなかった。
+
+@ foresight | noun | 4411 | 京大,B2
+- | 先を見通す力、先見の明 |  | She had the {{foresight}} to keep copies of the letters, which proved valuable twenty years later. | 彼女には先を見通す力があって手紙の写しを取っておいた。それが 20 年後に貴重なものとなった。
+
+@ wrongdoing | noun | 4412 | 京大,B2
+- | 不正行為、悪事 |  | The report cleared the minister of any {{wrongdoing}}, concluding that he had broken no rules. | 報告書は、大臣は何の規則も破っていないと結論づけ、不正行為の疑いを晴らした。
+
+@ outspoken | adjective | 4413 | 京大,B2
+- | 遠慮なくものを言う |  | He was an {{outspoken}} critic of the plan and never hesitated to say in public what others only whispered. | 彼はその計画を遠慮なく批判し、他の人が小声でしか言わないことを公の場で言うのをためらわなかった。
+
+@ single-handedly | adverb | 4414 | 京大,B2
+- | 独力で |  | No scientist {{single-handedly}} created the theory; it grew out of the work of many researchers. | その理論を独力で作り上げた科学者はいない。それは多くの研究者の仕事から生まれたものだ。
+
+@ wholeheartedly | adverb | 4415 | 京大,B2
+- | 心から、全面的に |  | I {{wholeheartedly}} agree with the proposal and have no doubts about it at all. | 私はその提案に心から賛成であり、何の疑いも持っていない。
+
+@ age-old | adjective | 4416 | 京大,B2
+- | 大昔からある |  | Whether character is shaped by birth or by upbringing is an {{age-old}} question that philosophers were already debating two thousand years ago. | 性格が生まれで決まるのか育ちで決まるのかは大昔からある問いで、哲学者たちは二千年前にすでに議論していた。
+
+@ workload | noun | 4417 | 京大,B2
+- | 仕事量 |  | Teachers complain that their {{workload}} has grown so much that they have little time left to prepare lessons. | 教師たちは、仕事量が増えすぎて授業の準備をする時間がほとんど残らないと不満を述べている。
+
+@ downside | noun | 4418 | 京大,B2
+- | 欠点、マイナス面 |  | The {{downside}} of living in the countryside is the lack of public transport, though the advantages are many. | 田舎暮らしの欠点は公共交通機関がないことだ。もっとも利点も多いのだが。
+
+@ stepping stone | phrase | 4419 | 京大,B2
+- | 足がかり、次へ進むための段階 |  | He regarded the job not as a goal in itself but as a {{stepping stone}} to a career in research. | 彼はその仕事を、それ自体が目的なのではなく、研究者の道に進むための足がかりだと考えていた。
+
+@ bottleneck | noun | 4420 | 京大,B2
+- | 全体の流れを妨げる箇所、障害 |  | The shortage of trained staff has become a {{bottleneck}} that slows down the entire project. | 訓練を受けた職員の不足が、計画全体を遅らせる障害になっている。
+
+@ backfire | verb | 4421 | 京大,B2
+- | 裏目に出る |  | The attempt to hide the mistake {{backfired}}: once it was discovered, the public was even angrier. | 誤りを隠そうとした試みは裏目に出た。発覚すると、世間はいっそう怒ったのだ。
+
+@ sidestep | verb | 4422 | 京大,B2
+- | （問題・質問を）避ける |  | The speaker {{sidestepped}} the question about cost and talked instead about the benefits. | 講演者は費用についての質問をかわし、代わりに利点について話した。
+
+@ outstrip | verb | 4423 | 京大,B2
+- | ～を上回る |  | In many cities, the demand for housing has {{outstripped}} supply, and prices have risen sharply. | 多くの都市で住宅の需要が供給を上回り、価格が急上昇している。
+
+@ underpin | verb | 4424 | 京大,B2
+- | 下から支える、～の基礎となる |  | The assumptions that {{underpin}} the theory have rarely been examined, although everything else rests on them. | その理論を支えている前提は、他のすべてがその上に成り立っているにもかかわらず、ほとんど検討されてこなかった。
+
+@ downplay | verb | 4425 | 京大,B2
+- | 重要でないかのように扱う |  | Officials tried to {{downplay}} the danger, insisting that there was nothing to worry about. | 当局は心配することは何もないと言い張り、危険を小さく見せようとした。
+
+@ uproot | verb | 4426 | 京大,B2
+- | 根こそぎにする、住み慣れた土地から引き離す |  | The construction of the dam {{uprooted}} thousands of families who had lived in the valley for generations. | ダムの建設によって、何世代もその谷に暮らしてきた何千もの家族が土地を追われた。
+
+@ foreshadow | verb | 4427 | 京大,B2
+- | 前もって示す、～の前触れとなる |  | The small protests of that spring {{foreshadowed}} the much larger changes that came a year later. | その春の小さな抗議運動は、一年後に訪れるはるかに大きな変化の前触れだった。
+
+@ unlearn | verb | 4428 | 京大,B2
+- | （身についた知識・習慣を）意識して捨てる |  | Learning a new method is often easier than {{unlearning}} an old habit. | 新しい方法を学ぶほうが、古い習慣を捨てるより易しいことが多い。
+
+@ demystify | verb | 4429 | 京大,B2
+- | 神秘性を取り除く、わかりやすくする |  | The book aims to {{demystify}} statistics by explaining its basic ideas in plain language. | その本は、基本的な考え方を平易な言葉で説明することで、統計学を身近でわかりやすいものにしようとしている。
+
+@ disproportionate | adjective | 4430 | 京大,B2
+- | 不釣り合いに大きい（小さい） |  | A small number of users consume a {{disproportionate}} share of the energy, far more than their numbers would suggest. | 少数の利用者が、その人数から予想されるよりはるかに多い、不釣り合いな割合のエネルギーを消費している。
+
+@ irreplaceable | adjective | 4431 | 京大,B2
+- | 取り替えのきかない、かけがえのない |  | The fire destroyed {{irreplaceable}} manuscripts of which no copies had ever been made. | その火事で、写しが一度も作られたことのない、かけがえのない写本が失われた。
+
+@ untapped | adjective | 4432 | 京大,B2
+- | まだ利用されていない |  | The region has vast {{untapped}} resources that nobody has yet tried to use. | その地域には、まだ誰も使おうとしていない膨大な未利用の資源がある。
+
+@ unheard-of | adjective | 4433 | 京大,B2
+- | 前例のない、聞いたこともない |  | A century ago, a woman studying physics at a university was almost {{unheard-of}}. | 一世紀前には、女性が大学で物理学を学ぶことはほとんど前例がなかった。
+
+@ unwarranted | adjective | 4434 | 京大,B2
+- | 正当な理由のない |  | The fear turned out to be {{unwarranted}}; there was no evidence to justify it. | その恐れは根拠のないものだとわかった。それを正当化する証拠は何もなかったのだ。
+
+@ counterintuitive | adjective | 4435 | 京大,B2
+- | 直感に反する |  | It seems {{counterintuitive}}, but resting more can sometimes help you get more done. | 直感に反するようだが、休みを増やすと、かえって多くの仕事を片づけられることがある。
+
+@ counterproductive | adjective | 4436 | 京大,B2
+- | 逆効果の |  | Punishing children for every small mistake is {{counterproductive}}; it makes them afraid to try anything new. | 小さな失敗のたびに子どもを罰するのは逆効果である。新しいことを何も試したがらなくなってしまう。
+
+@ multifaceted | adjective | 4437 | 京大,B2
+- | 多面的な |  | Poverty is a {{multifaceted}} problem, with economic, educational and medical aspects. | 貧困は、経済、教育、医療の側面を持つ多面的な問題である。
+
+@ one-sided | adjective | 4438 | 京大,B2
+- | 一方的な、偏った |  | The article gives a {{one-sided}} picture, presenting only the arguments in favor of the plan. | その記事は計画に賛成する議論だけを示しており、偏った見方を伝えている。
+
+@ open-ended | adjective | 4439 | 京大,B2
+- | 答えや終わりがあらかじめ決まっていない |  | The teacher asked {{open-ended}} questions, to which there was no single correct answer. | 先生は、唯一の正解というもののない、答えの決まっていない質問をした。
+
+@ like-minded | adjective | 4440 | 京大,B2
+- | 同じような考え・好みを持つ |  | Online communities make it easy to find {{like-minded}} people who share your interests and opinions. | ネット上のコミュニティでは、自分と興味や意見を同じくする、考えの似た人を簡単に見つけられる。
+
+@ tight-knit | adjective | 4441 | 京大,B2
+- | 結びつきの強い |  | In such a {{tight-knit}} community, everyone knows everyone else and news travels fast. | そのような結びつきの強い地域社会では、誰もが互いを知っており、うわさはすぐに広まる。
+
+@ short-sighted | adjective | 4442 | 京大,B2
+- | 目先のことしか考えない |  | Cutting the research budget is a {{short-sighted}} decision that ignores the long-term costs. | 研究予算を削るのは、長期的な損失を無視した、目先のことしか考えない決定である。
+
+@ painstaking | adjective | 4443 | 京大,B2
+- | 丹念な、骨身を惜しまない |  | After years of {{painstaking}} work, checking every figure by hand, she finally completed the catalog. | すべての数字を手作業で確かめるという何年にも及ぶ丹念な作業の末、彼女はついに目録を完成させた。
+
+@ thought-provoking | adjective | 4444 | 京大,B2
+- | 考えさせられる |  | It was a {{thought-provoking}} lecture; I kept thinking about its questions for days afterward. | それは考えさせられる講義だった。その後何日も、そこで出された問いについて考え続けた。
+
+@ self-defeating | adjective | 4445 | 京大,B2
+- | かえって自分の目的を損なう |  | Staying up all night before an exam is {{self-defeating}}, since a tired brain remembers less. | 試験の前に徹夜をするのは、かえって自分の首を絞めることになる。疲れた脳は覚えられる量が減るからだ。
+
+@ self-explanatory | adjective | 4446 | 京大,B2
+- | 説明がなくても見ればわかる |  | The diagram is {{self-explanatory}}, so no further comment is needed. | その図は見ればわかるので、これ以上の説明は必要ない。
+
+@ all-encompassing | adjective | 4447 | 京大,B2
+- | すべてを包括する |  | No single theory is {{all-encompassing}}; each explains only part of what we observe. | すべてを包括する単一の理論というものはない。どの理論も、観察されることの一部しか説明しない。
+
+@ down-to-earth | adjective | 4448 | 京大,B2
+- | 現実的な、気取らない |  | Despite her fame, she remained {{down-to-earth}} and gave practical advice rather than grand theories. | 有名になっても彼女は気取らず地に足がついていて、大げさな理論ではなく実際的な助言をした。
+
+@ would-be | adjective | 4449 | 京大,B2
+- | ～になろうとしている、～志望の |  | The high cost of training discourages many {{would-be}} doctors from ever applying. | 養成にかかる費用が高いために、医師を目指す多くの人が出願すらしなくなっている。
+
+@ overreliance | noun | 4450 | 京大,B2
+- | 過度の依存 |  | {{Overreliance}} on a single crop left the country helpless when the harvest failed. | 単一の作物に頼りすぎていたため、不作になるとその国はなすすべがなかった。
+
+@ shortfall | noun | 4451 | 京大,B2
+- | 不足、不足額 |  | The city faces a budget {{shortfall}} of two million dollars and must either cut spending or raise taxes. | 市は 200 万ドルの予算不足に直面しており、支出を削るか増税するかしなければならない。
+
+@ guesswork | noun | 4452 | 京大,B2
+- | 当て推量 |  | Without reliable data, any estimate of the population is little more than {{guesswork}}. | 信頼できるデータがなければ、人口の推定はどれも当て推量とほとんど変わらない。
+
+@ groundwork | noun | 4453 | 京大,B2
+- | 下準備、土台となる仕事 |  | The early surveys laid the {{groundwork}} for the larger study that followed. | 初期の調査が、その後に続くより大きな研究の土台を築いた。
+
+@ debunk | verb | 4454 | 京大,B2
+- | （通説・迷信の）誤りを暴く |  | The study {{debunked}} the popular belief that we use only ten percent of our brains, showing that it has no scientific basis. | その研究は、人は脳の 10% しか使っていないという俗説の誤りを暴き、それに科学的根拠がないことを示した。
+
+@ makeshift | adjective | 4455 | 京大,B2
+- | 間に合わせの |  | They slept in a {{makeshift}} shelter, a temporary structure built from branches and plastic sheets. | 彼らは、木の枝とビニールシートで作った仮の小屋、つまり間に合わせの避難所で眠った。
+
+@ stopgap | noun | 4456 | 京大,B2
+- | 一時しのぎ、当座の措置 |  | The loan was only a {{stopgap}}, a temporary measure to keep the school open until a real solution was found. | その融資は一時しのぎにすぎず、本当の解決策が見つかるまで学校を存続させるための当座の措置だった。
+
+@ pitfall | noun | 4457 | 京大,B2
+- | 陥りやすい誤り、落とし穴 |  | One {{pitfall}} of reading history is the hidden danger of judging the past by the standards of the present. | 歴史を読むときの落とし穴の一つは、過去を現在の基準で裁いてしまうという、気づきにくい危険である。
+
+@ conundrum | noun | 4458 | 京大,B2
+- | 難問 |  | How to feed a growing population without destroying forests is a {{conundrum}}, a puzzle with no obvious solution. | 森林を破壊せずに増え続ける人口をどう養うかは難問であり、明白な答えのない謎である。
+
+@ caveat | noun | 4459 | 京大,B2
+- | 但し書き、注意点 |  | The results are encouraging, but there is one {{caveat}}, a warning that readers should keep in mind: the sample was very small. | 結果は期待の持てるものだが、但し書きが一つある。読者が心に留めておくべき注意点で、標本が非常に小さかったということだ。
+
+@ tenet | noun | 4460 | 京大,B2
+- | 基本的な教え、信条 |  | A central {{tenet}} of the movement, the principle on which all its members agree, is that knowledge should be free. | その運動の中心的な信条、つまり全員が同意している原則は、知識は無料であるべきだということだ。
+
+@ hunch | noun | 4461 | 京大,B2
+- | 直感、予感 |  | She had a {{hunch}} that the figures were wrong; it was only a feeling, with no proof yet. | 彼女は数字が間違っているような気がした。それはただの直感で、まだ証拠はなかった。
+
+@ fluke | noun | 4462 | 京大,B2
+- | まぐれ、偶然の結果 |  | Was the first result a {{fluke}}, a matter of pure luck, or could it be repeated? | 最初の結果はまぐれ、つまり単なる運だったのか、それとも再現できるものなのか。
+
+@ quirk | noun | 4463 | 京大,B2
+- | 奇妙な癖、変わった特徴 |  | English spelling is full of {{quirks}}, odd features that follow no rule, such as the silent "k" in "knee". | 英語の綴りは奇妙な癖、つまりどの規則にも従わない変わった特徴だらけで、knee の発音しない k がその例である。
+
+@ glitch | noun | 4464 | 京大,B2
+- | （機械・計画の）小さな不具合 |  | A {{glitch}} in the software, a small fault that nobody had noticed, delayed the launch by a week. | ソフトウェアの不具合、誰も気づいていなかった小さな欠陥のせいで、公開が一週間遅れた。
+
+@ hiatus | noun | 4465 | 京大,B2
+- | 中断、休止期間 |  | After a five-year {{hiatus}}, a break during which she wrote nothing at all, the novelist returned with a new book. | 五年間の中断、つまり何一つ書かなかった休止期間を経て、その小説家は新作を携えて戻ってきた。
+
+@ lull | noun | 4466 | 京大,B2
+- | 一時的な静けさ、小休止 |  | There was a {{lull}} in the storm, a short period of calm, before the wind rose again. | 風が再び強まる前に、嵐が一時的に静まった短い小休止があった。
+
+@ respite | noun | 4467 | 京大,B2
+- | （つらいことの）一時的な中断、息抜き |  | The weekend offered a brief {{respite}} from work, a short rest before another busy week began. | 週末は仕事からのつかの間の息抜き、つまり次の忙しい一週間が始まる前の短い休みとなった。
+
+@ heyday | noun | 4468 | 京大,B2
+- | 全盛期 |  | In its {{heyday}}, the period when it was most successful, the factory employed five thousand workers. | 全盛期、つまり最も栄えていた時期には、その工場は五千人の労働者を雇っていた。
+
+@ upheaval | noun | 4469 | 京大,B2
+- | 激変、大混乱 |  | The invention of printing caused an {{upheaval}}, a sudden and violent change in the way knowledge spread. | 印刷術の発明は激変を、すなわち知識の広まり方における急激で激しい変化を引き起こした。
+
+@ backlash | noun | 4470 | 京大,B2
+- | 強い反発 |  | The new rule provoked a {{backlash}}: a strong negative reaction from the very people it was meant to help. | 新しい規則は強い反発を招いた。それが助けるはずだったまさにその人々からの、激しい否定的な反応である。
+
+@ stalemate | noun | 4471 | 京大,B2
+- | 膠着状態、行き詰まり |  | The talks reached a {{stalemate}}, a situation in which neither side could make any progress. | 交渉は膠着状態、すなわちどちらの側も一歩も進めない状況に陥った。
+
+@ misnomer | noun | 4472 | 京大,B2
+- | 実態に合わない呼び名 |  | "Shooting star" is a {{misnomer}}, a wrong name, since the object is not a star at all. | 「流れ星」は実態に合わない呼び名、つまり誤った名前である。その物体は星などではないからだ。
+
+@ panacea | noun | 4473 | 京大,B2
+- | 万能薬、あらゆる問題の解決策 |  | Technology is not a {{panacea}}; it cannot cure every problem that schools face. | 科学技術は万能薬ではない。学校が抱えるあらゆる問題を解決できるわけではないのだ。
+
+@ truism | noun | 4474 | 京大,B2
+- | わかりきったこと、自明の理 |  | It is a {{truism}} that practice improves skill, a statement so obviously true that it is hardly worth saying. | 練習すれば技能が上がるというのはわかりきったことで、あまりに明らかに正しくて言う価値もほとんどないほどだ。
+
+@ euphemism | noun | 4475 | 京大,B2
+- | 婉曲表現 |  | "Passed away" is a {{euphemism}}, a gentler expression used in place of a word that sounds too direct. | 「亡くなる」は婉曲表現、つまり直接的すぎる語の代わりに使われる、よりやわらかな言い方である。
+
+@ crux | noun | 4476 | 京大,B2
+- | 核心、最も重要な点 |  | The {{crux}} of the debate, the central point on which everything depends, is who should pay. | その議論の核心、すなわちすべてがかかっている中心点は、誰が費用を負担すべきかということだ。
+
+@ snag | noun | 4477 | 京大,B2
+- | 思わぬ障害 |  | The plan hit a {{snag}}, an unexpected difficulty that nobody had prepared for. | その計画は思わぬ障害、つまり誰も備えていなかった予想外の困難にぶつかった。
+
+@ drudgery | noun | 4478 | 京大,B2
+- | 単調で骨の折れる仕事 |  | Washing machines freed people from the {{drudgery}} of washing clothes by hand, hard and boring work that took up whole days. | 洗濯機は、手で衣類を洗うという単調で骨の折れる仕事、丸一日がつぶれるつらく退屈な作業から人々を解放した。
+
+@ pervasive | adjective | 4479 | 京大,B2
+- | 広く行き渡っている |  | The influence of advertising is {{pervasive}}; it is present in almost every part of our daily lives. | 広告の影響は広く行き渡っている。日常生活のほとんどあらゆる部分に存在しているのだ。
+
+@ elusive | adjective | 4480 | 京大,B2
+- | 捉えにくい、なかなか得られない |  | A precise definition of "life" has proved {{elusive}}: every time scientists think they have one, it slips away. | 「生命」の厳密な定義は捉えがたいことがわかっている。科学者たちが定義を得たと思うたびに、それは逃げていってしまう。
+
+@ cumbersome | adjective | 4481 | 京大,B2
+- | 扱いにくい、わずらわしい |  | Early cameras were {{cumbersome}}, so heavy and awkward that they were difficult to carry around. | 初期のカメラは扱いにくく、重くてかさばるので持ち歩くのが難しかった。
+
+@ arduous | adjective | 4482 | 京大,B2
+- | 骨の折れる、困難な |  | The journey across the mountains was {{arduous}}, demanding great effort from even the strongest travelers. | 山越えの旅は骨の折れるもので、最も頑健な旅人にさえ大変な努力を強いた。
+
+@ mundane | adjective | 4483 | 京大,B2
+- | ありふれた、日常的な |  | Great discoveries often begin with {{mundane}} observations, ordinary things that most people see every day and ignore. | 偉大な発見は、ありふれた観察、つまりたいていの人が毎日目にしながら気にも留めない普通の事柄から始まることが多い。
+
+@ haphazard | adjective | 4484 | 京大,B2
+- | 行き当たりばったりの、無計画な |  | The books were arranged in a {{haphazard}} way, with no order or plan that I could see. | 本は行き当たりばったりに並べられていて、私の見るかぎり順序も計画もなかった。
+
+@ rudimentary | adjective | 4485 | 京大,B2
+- | 初歩的な、ごく基本的な |  | He had only a {{rudimentary}} knowledge of French, just enough to order a meal and ask the way. | 彼のフランス語の知識はごく初歩的なもので、食事を注文し道を尋ねるのがやっとだった。
+
+@ dwindle | verb | 4486 | 京大,B2
+- | 次第に減る |  | The number of speakers has {{dwindled}}, falling steadily from thousands to a few dozen. | 話者の数は次第に減り、数千人から数十人へと着実に落ち込んだ。
+
+@ proliferate | verb | 4487 | 京大,B2
+- | 急激に増える |  | Online courses have {{proliferated}}, growing so rapidly in number that no one can keep track of them. | オンライン講座は急増しており、数があまりに速く増えるので誰も全体を把握できない。
+
+@ exacerbate | verb | 4488 | 京大,B2
+- | （悪い状況を）さらに悪化させる |  | Far from solving the problem, the new road {{exacerbated}} it, making the traffic even worse than before. | 新しい道路は問題を解決するどころか悪化させ、渋滞を以前よりさらにひどくした。
+
+@ lavish | adjective | 4489 | 京大,B2
+- | 豪華な、惜しみなく金をかけた |  | While his brother gave {{lavish}} parties, he lived modestly and spent almost nothing on himself. | 兄が豪華なパーティーを開く一方で、彼は質素に暮らし、自分のためにはほとんど金を使わなかった。
+
+@ tacit | adjective | 4490 | 京大,B2
+- | 暗黙の、口に出されない |  | Some rules of the group are written down; others are {{tacit}} and are never stated openly. | その集団の規則には、文書になっているものもあれば、暗黙のもので決してはっきりとは述べられないものもある。
+
+@ benign | adjective | 4491 | 京大,B2
+- | 害のない、良性の |  | Most of these bacteria are {{benign}}, but a few can cause serious illness. | これらの細菌のほとんどは無害だが、少数は重い病気を引き起こすことがある。
+
+@ dormant | adjective | 4492 | 京大,B2
+- | 活動を休止している |  | The volcano has been {{dormant}} for centuries, but scientists warn that it could become active again at any time. | その火山は何世紀も活動を休止しているが、科学者たちはいつ再び活動を始めてもおかしくないと警告している。
+
+@ latent | adjective | 4493 | 京大,B2
+- | 表に現れていない、潜在的な |  | The conflict, {{latent}} for many years, became visible to everyone only after the election. | その対立は長年表に現れていなかったが、選挙のあとになって初めて誰の目にも見えるようになった。
+
+@ covert | adjective | 4494 | 京大,B2
+- | ひそかな、表に出ない |  | Open criticism was rare, but {{covert}} resistance, such as working slowly on purpose, was common. | 公然とした批判はまれだったが、わざとゆっくり働くといった表に出ない抵抗はよく見られた。
+
+@ glut | noun | 4495 | 京大,B2
+- | 供給過剰 |  | Last year there was a shortage of rice; this year there is a {{glut}}, and farmers cannot sell what they have grown. | 去年は米が不足していたが、今年は供給過剰で、農家は作ったものを売ることができない。
+
+@ dearth | noun | 4496 | 京大,B2
+- | 不足、欠乏 |  | There is an abundance of opinion on the subject but a {{dearth}} of reliable evidence. | その問題については意見はあり余るほどあるが、信頼できる証拠は不足している。
+
+@ seasoned | adjective | 4497 | 京大,B2
+- | 経験豊富な |  | The task is hard enough for {{seasoned}} researchers, let alone for students doing it for the first time. | その作業は経験豊富な研究者にとってさえ難しいのだから、初めて行う学生にはなおさらである。
+
+@ boon | noun | 4498 | 京大,B2
+- | 恵み、ありがたいもの |  | The new bridge was a {{boon}} to commuters but a disaster for the small shops on the old road. | 新しい橋は通勤する人にとってはありがたいものだったが、旧道沿いの小さな店にとっては災難だった。
+
+@ bane | noun | 4499 | 京大,B2
+- | 悩みの種、災いのもと |  | For some students the long reading list is a source of pleasure; for others it is the {{bane}} of their lives. | 長い読書リストは、ある学生にとっては楽しみの源だが、別の学生にとっては悩みの種である。
+
+@ terse | adjective | 4500 | 京大,B2
+- | そっけないほど簡潔な |  | Her first letter ran to ten pages; his reply was {{terse}}, just two short sentences. | 彼女の最初の手紙は十ページに及んだが、彼の返事はそっけないほど簡潔で、短い二文だけだった。
+
+@ opaque | adjective | 4501 | 京大,B2
+- | 不透明な、わかりにくい |  | The first report was clear and easy to follow, whereas the second was so {{opaque}} that few readers got past the opening page. | 最初の報告書は明快で読みやすかったが、二番目のものはあまりにわかりにくく、最初のページより先へ読み進めた読者はほとんどいなかった。
+
+@ austere | adjective | 4502 | 京大,B2
+- | 飾り気のない、質素な |  | The palace is richly decorated, while the temple next to it is {{austere}}, with bare walls and no ornament. | 宮殿は豪華に装飾されているが、その隣の寺院は飾り気がなく、壁はむき出しで装飾も何もない。
+
+@ peripheral | adjective | 4503 | 京大,B2
+- | 周辺的な、あまり重要でない |  | What was once a {{peripheral}} issue, discussed by only a few specialists, has now become central to the debate. | かつては少数の専門家だけが論じる周辺的な問題だったものが、今や議論の中心になっている。
+
+@ nocturnal | adjective | 4504 | 京大,B2
+- | 夜行性の |  | Unlike squirrels, which are active during the day, owls are {{nocturnal}} and hunt after dark. | 日中に活動するリスと違って、フクロウは夜行性で、暗くなってから狩りをする。
+
+@ malleable | adjective | 4505 | 京大,B2
+- | 形を変えやすい、柔軟な |  | Memory is not fixed like a photograph; it is {{malleable}} and changes each time we recall it. | 記憶は写真のように固定されたものではない。形を変えやすく、思い出すたびに変化する。
+
+@ shun | verb | 4506 | 京大,B2
+- | 避ける、遠ざける |  | Some writers eagerly seek publicity, while others {{shun}} it and refuse all interviews. | 進んで世間の注目を求める作家もいれば、それを避けてインタビューをすべて断る作家もいる。
+
+@ reticent | adjective | 4507 | 京大,B2
+- | 口数の少ない、多くを語らない |  | He talks freely about his work but is {{reticent}} about his family and rarely mentions them. | 彼は仕事のことは自由に話すが、家族のことになると口が重く、めったに触れない。
+
+@ pristine | adjective | 4508 | 京大,B2
+- | 人の手が入っていない、元のままの |  | The northern coast has been damaged by tourism, but the southern beaches remain {{pristine}}. | 北部の海岸は観光によって損なわれたが、南部の浜辺は手つかずのまま残っている。
+
+@ lenient | adjective | 4509 | 京大,B2
+- | 寛大な、（罰・規則が）甘い |  | Some thought the judge too {{lenient}}; others thought the punishment too severe. | 裁判官は甘すぎると考える人もいれば、その罰は厳しすぎると考える人もいた。
+
+@ concur | verb | 4510 | 京大,B2
+- | 同意する、意見が一致する |  | Three of the reviewers {{concurred}} with the author's conclusion, but the fourth strongly disagreed. | 査読者のうち三人は著者の結論に同意したが、四人目は強く反対した。
+
+@ ostensibly | adverb | 4511 | 京大,B2
+- | 表向きは |  | The meeting was {{ostensibly}} about the budget, but its real purpose was to choose a new leader. | その会議は表向きは予算についてのものだったが、本当の目的は新しい指導者を選ぶことだった。
+
+@ squander | verb | 4512 | 京大,B2
+- | 浪費する、無駄にする |  | She saved every coin she earned, whereas her brother {{squandered}} his money on things he never used. | 彼女は稼いだ硬貨を一枚残らず貯めたが、弟は一度も使わない物に金を浪費した。
+
+@ inadvertently | adverb | 4513 | 京大,B2
+- | うっかり、意図せずに |  | I do not think he deleted the file deliberately; he probably did it {{inadvertently}} while cleaning up his desktop. | 彼がそのファイルをわざと消したとは思わない。おそらくデスクトップを整理しているときに、うっかり消したのだろう。
+
+@ brittle | adjective | 4514 | 京大,B2
+- | もろい、壊れやすい |  | The old rubber band had become so {{brittle}} that it snapped the moment I stretched it. | 古い輪ゴムはすっかりもろくなっていて、伸ばしたとたんに切れた。
+
+@ parched | adjective | 4515 | 京大,B2
+- | からからに乾いた |  | After three months without rain, the {{parched}} fields were covered with cracks. | 三か月も雨が降らず、からからに乾いた畑は一面ひび割れていた。
+
+@ stale | adjective | 4516 | 京大,B2
+- | （食べ物が）古くなった、新鮮でない |  | The bread had been left on the table for days and was too {{stale}} to eat. | パンは何日もテーブルに置きっぱなしで、古くなって固く、食べられなかった。
+
+@ frayed | adjective | 4517 | 京大,B2
+- | （布・縄の端が）すり切れた |  | He had worn the same coat for twenty years, and its cuffs were {{frayed}}, with loose threads hanging from them. | 彼は同じコートを 20 年着ていて、袖口はすり切れ、ほつれた糸が垂れ下がっていた。
+
+@ dilapidated | adjective | 4518 | 京大,B2
+- | 荒れ果てた、老朽化した |  | Nobody had lived in the {{dilapidated}} house for years: the roof had fallen in and the windows were broken. | その荒れ果てた家にはもう何年も誰も住んでいなかった。屋根は落ち、窓は割れていた。
+
+@ sweltering | adjective | 4519 | 京大,B2
+- | うだるように暑い |  | On {{sweltering}} August afternoons, the streets were empty because everyone stayed indoors beside a fan. | うだるように暑い八月の午後には、誰もが屋内で扇風機のそばにいたので、通りには人影がなかった。
+
+@ eavesdrop | verb | 4520 | 京大,B2
+- | 盗み聞きする |  | I did not mean to {{eavesdrop}}, but the walls were thin and I could hear every word they said in the next room. | 盗み聞きするつもりはなかったが、壁が薄く、隣の部屋で二人が話す言葉が一つ残らず聞こえた。
+
+@ squint | verb | 4521 | 京大,B2
+- | 目を細めて見る |  | Coming out of the dark theater into the bright afternoon sun, we had to {{squint}} to see anything. | 暗い劇場から明るい午後の日差しの中に出ると、何かを見るには目を細めなければならなかった。
+
+@ fidget | verb | 4522 | 京大,B2
+- | そわそわする、もじもじ動く |  | After an hour of sitting still, the children began to {{fidget}}, playing with their pencils and kicking their chairs. | 一時間じっと座っていたあと、子どもたちはそわそわし始め、鉛筆をいじったり椅子を蹴ったりした。
+
+@ wince | verb | 4523 | 京大,B2
+- | （痛み・不快さに）顔をしかめる |  | He {{winced}} as the nurse cleaned the cut on his knee. | 看護師がひざの切り傷を消毒すると、彼は顔をしかめた。
+
+@ meander | verb | 4524 | 京大,B2
+- | 曲がりくねって流れる（進む） |  | The river does not run straight to the sea but {{meanders}} across the plain in wide curves. | その川は海へまっすぐには流れず、大きな曲線を描きながら平野を蛇行していく。
+
+@ trickle | verb | 4525 | 京大,B2
+- | ちょろちょろ流れる、少しずつ来る |  | By late summer the river had shrunk so much that only a little water {{trickled}} between the stones. | 夏の終わりには川はすっかり細り、石の間をわずかな水がちょろちょろ流れるだけだった。
+
+@ seep | verb | 4526 | 京大,B2
+- | しみ出る、しみ込む |  | Rainwater {{seeped}} through the cracks in the roof, and by morning there was a wet patch on the ceiling. | 雨水が屋根のひび割れからしみ込み、朝には天井に濡れたしみができていた。
+
+@ germinate | verb | 4527 | 京大,B2
+- | 発芽する |  | The seeds will not {{germinate}} in cold soil; only when the ground warms up do the first shoots appear. | その種は冷たい土の中では発芽しない。地面が暖まって初めて、最初の芽が出てくる。
+
+@ wilt | verb | 4528 | 京大,B2
+- | しおれる |  | I forgot to water the flowers, and by evening they had {{wilted}}, their heads hanging down. | 花に水をやるのを忘れたら、夕方にはしおれて、頭を垂れていた。
+
+@ forage | verb | 4529 | 京大,B2
+- | 食べ物を探し回る |  | In winter, when food is scarce, the deer come down to the village to {{forage}} in gardens and fields. | 食べ物の乏しい冬には、鹿が村まで下りてきて、庭や畑で食べ物を探し回る。
+
+@ pollinate | verb | 4530 | 京大,B2
+- | 授粉する |  | Bees {{pollinate}} the apple trees as they move from flower to flower; without them, the trees would bear little fruit. | ミツバチは花から花へと移動しながらリンゴの木に授粉する。ミツバチがいなければ、木にはほとんど実がならないだろう。
+
+@ scavenger | noun | 4531 | 京大,B2
+- | 死んだ動物の肉をあさる動物 |  | {{Scavengers}} such as vultures do not kill their own food; they wait until a lion has finished eating and then take what is left. | ハゲワシのような腐肉食の動物は自分で獲物を殺さない。ライオンが食べ終わるのを待ち、残り物を食べる。
+
+@ burrow | noun | 4532 | 京大,B2
+- | （動物が掘った）巣穴 |  | At the first sign of danger, the rabbits ran back to their {{burrows}} and disappeared underground. | 危険の気配を感じたとたん、ウサギたちは巣穴に駆け戻り、地下に姿を消した。
+
+@ sediment | noun | 4533 | 京大,B2
+- | 沈殿物、堆積物 |  | Over thousands of years, the sand and mud carried by the river settled as {{sediment}} on the bottom of the lake. | 何千年もの間に、川が運んだ砂や泥が湖の底に堆積物として積もった。
+
+@ excavate | verb | 4534 | 京大,B2
+- | 発掘する |  | Archaeologists spent ten summers {{excavating}} the site and removed tons of earth before they reached the oldest walls. | 考古学者たちは十回の夏をかけてその遺跡を発掘し、何トンもの土を取り除いてようやく最も古い壁に達した。
+
+@ decipher | verb | 4535 | 京大,B2
+- | （暗号・読みにくい文字を）解読する |  | His handwriting was so bad that it took me an hour to {{decipher}} a single page. | 彼の字はあまりにひどく、たった一ページを読み解くのに一時間かかった。
+
+@ ledger | noun | 4536 | 京大,B2
+- | 帳簿、台帳 |  | The shopkeeper wrote every sale and every payment in a thick {{ledger}} that he kept under the counter. | 店主は売上と支払いを一つ残らず、カウンターの下にしまってある分厚い帳簿に書きつけていた。
+
+@ kiln | noun | 4537 | 京大,B2
+- | （陶器・れんがを焼く）窯 |  | The potter shaped the bowls in the morning and fired them in the {{kiln}} overnight. | 陶工は午前中に鉢の形を作り、一晩かけて窯で焼いた。
+
+@ placebo | noun | 4538 | 京大,B2
+- | 偽薬 |  | Half of the patients received the new drug, and the other half a {{placebo}}, a pill that looked the same but contained no medicine. | 患者の半数は新薬を、残りの半数は偽薬、つまり見た目は同じだが薬の成分を含まない錠剤を与えられた。
+
+@ culprit | noun | 4539 | 京大,B2
+- | （問題の）原因、犯人 |  | For weeks nobody knew why the fish were dying; the {{culprit}} turned out to be a chemical leaking from a nearby factory. | 何週間もの間、なぜ魚が死んでいくのか誰にもわからなかった。原因は近くの工場から漏れ出た化学物質だと判明した。
+
+@ tally | verb | 4540 | 京大,B2
+- | 集計する、数え上げる |  | When the votes were {{tallied}} at the end of the evening, she had won by only twelve. | その晩の終わりに票が集計されると、彼女はわずか十二票差で勝っていた。
+
+@ heirloom | noun | 4541 | 京大,B2
+- | 先祖代々伝わる品 |  | The watch is a family {{heirloom}}: it belonged to my great-grandfather and has been handed down ever since. | その時計は我が家に代々伝わる品だ。曾祖父のもので、それ以来ずっと受け継がれてきた。
+
+@ abacus | noun | 4542 | 京大,B2
+- | そろばん |  | Before electronic calculators, shopkeepers added up prices on an {{abacus}}, sliding its beads along the rods with their fingers. | 電卓が登場する前、店主たちはそろばんで値段を合計し、指で珠を軸に沿って動かしていた。

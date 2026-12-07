@@ -1,2 +1,2 @@
 /** 組み込みデータの版。単語データやカードの向きを変えたら上げる（既存ユーザーの端末で更新が走る）。v3: リスニングのカードを追加。v4: CEFR レベルと基本語義（出題しない）。 */
-export const BUILTIN_DATA_VERSION = 13;
+export const BUILTIN_DATA_VERSION = 14;

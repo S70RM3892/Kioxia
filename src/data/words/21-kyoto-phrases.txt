@@ -1,0 +1,475 @@
+# 京大英語: 和訳で差がつく熟語・機能表現（京大過去問の分析から作った自作教材より）
+
+@ nothing short of | phrase | 4600 | 京大,B2
+- | まさに～にほかならない | nothing short of A | The recovery of the lost manuscript was {{nothing short of}} a miracle. | 失われた写本の発見はまさに奇跡にほかならなかった。
+
+@ little short of | phrase | 4601 | 京大,B2
+- | ほとんど～に等しい | little short of A | To ignore this evidence would be {{little short of}} irresponsible. | この証拠を無視することは無責任も同然であろう。
+
+@ short of | phrase | 4602 | 京大,B2
+- | ～を除いて・～しない限り | short of A | {{Short of}} rewriting the whole constitution, little can be done. | 憲法全体を書き直しでもしない限り、できることはほとんどない。
+
+@ stop short of | phrase | 4603 | 京大,B2
+- | ～するまでには至らない | stop short of doing | The report criticizes the policy but {{stops short of}} calling for its repeal. | その報告書は政策を批判しているが、廃止を求めるまでには至っていない。
+
+@ so much so that | phrase | 4604 | 京大,B2
+- | その程度が甚だしいので～ | so much so that A | The method became popular, {{so much so that}} rival approaches were forgotten. | その方法は人気を博し、あまりの人気に競合する手法は忘れ去られた。
+
+@ so much for | phrase | 4605 | 京大,B2
+- | ～についてはここまで | so much for A | {{So much for}} the theory; let us now turn to the evidence. | 理論についてはここまでとして、次に証拠に目を向けよう。
+
+@ for that matter | phrase | 4606 | 京大,B2
+- | それを言うなら・ついでに言えば |  | Few politicians, or journalists {{for that matter}}, understood the technical details. | その技術的な詳細を理解していた政治家は少なく、さらに言えば記者も少なかった。
+
+@ what with | phrase | 4607 | 京大,B2
+- | AやらBやらで | what with A and B | {{What with}} rising costs and falling demand, many small publishers closed. | 経費の上昇やら需要の減少やらで、多くの小さな出版社が廃業した。
+
+@ not least | phrase | 4608 | 京大,B2
+- | とりわけ・特に |  | The project failed for many reasons, {{not least}} a lack of funding. | その事業は多くの理由で失敗したが、とりわけ資金不足が大きかった。
+
+@ be it | phrase | 4609 | 京大,B2
+- | AであれBであれ | be it A or B | Every society, {{be it}} ancient or modern, has rules about food. | 古代のものであれ現代のものであれ、どの社会にも食に関する決まりがある。
+
+@ to the extent that | phrase | 4610 | 京大,B2
+- | ～する程度まで・～する限りにおいて | to the extent that A | A theory is useful only {{to the extent that}} it can be tested. | 理論は、検証できる限りにおいてのみ有用である。
+
+@ insofar as | phrase | 4611 | 京大,B2
+- | ～する限りにおいて | insofar as A | The comparison is valid {{insofar as}} both systems rely on memory. | その比較は、両方の体系が記憶に依存している限りにおいて妥当である。
+
+@ inasmuch as | phrase | 4612 | 京大,B2
+- | ～であるからには・～という点で | inasmuch as A | The study is limited {{inasmuch as}} it examined only male subjects. | その研究は、男性の被験者しか調べなかったという点で限界がある。
+
+@ except that | phrase | 4613 | 京大,B2
+- | ～という点を除けば | except that A | The two experiments were identical {{except that}} the second used older children. | 二つの実験は、2回目が年長の子どもを対象にした点を除けば同一だった。
+
+@ as opposed to | phrase | 4614 | 京大,B2
+- | ～とは対照的に・～ではなく | as opposed to A | The study focuses on spoken, {{as opposed to}} written, language. | その研究は書き言葉ではなく話し言葉に焦点を当てている。
+
+@ as distinct from | phrase | 4615 | 京大,B2
+- | ～とは別のものとして | as distinct from A | We are concerned here with knowledge {{as distinct from}} mere belief. | ここで問題にしているのは、単なる信念とは区別されるものとしての知識である。
+
+@ as with | phrase | 4616 | 京大,B2
+- | ～の場合と同様に | as with A | {{As with}} any new technology, the early versions were unreliable. | どんな新技術の場合とも同様に、初期の型は信頼性が低かった。
+
+@ as to | phrase | 4617 | 京大,B2
+- | ～については・～に関して | as to A | Opinions differ {{as to}} whether the manuscript is genuine. | その写本が本物かどうかについては意見が分かれている。
+
+@ as yet | phrase | 4618 | 京大,B2
+- | 今のところまだ（～ない） |  | There is {{as yet}} no agreed definition of consciousness. | 意識についての合意された定義は、今のところまだ存在しない。
+
+@ as good as | phrase | 4619 | 京大,B2
+- | ～も同然 | as good as A | Without regular use, a language is {{as good as}} dead. | 日常的に使われなければ、言語は死んだも同然である。
+
+@ as it is | phrase | 4620 | 京大,B2
+- | 実情は・現状でも |  | The archive is already overcrowded {{as it is}}. | その文書館は現状でもすでに手狭である。
+
+@ without so much as | phrase | 4621 | 京大,B2
+- | ～さえしないで | without so much as doing | The committee rejected the plan {{without so much as}} reading the summary. | 委員会は要約を読むことさえせずにその計画を却下した。
+
+@ or rather | phrase | 4622 | 京大,B2
+- | いやむしろ・より正確には |  | The theory was abandoned, {{or rather}} quietly forgotten. | その理論は放棄された、いやむしろ、静かに忘れ去られた。
+
+@ if any | phrase | 4623 | 京大,B2
+- | たとえあるとしても |  | There is little evidence, {{if any}}, to support this popular belief. | この通説を裏づける証拠は、たとえあるとしても、ほとんどない。
+
+@ if ever | phrase | 4624 | 京大,B2
+- | たとえあるとしても（めったに～ない） |  | Such assumptions are rarely, {{if ever}}, stated openly. | そのような前提は、明言されることがあるとしてもごくまれである。
+
+@ if only because | phrase | 4625 | 京大,B2
+- | たとえ～という理由だけにせよ | if only because A | The book deserves attention, {{if only because}} it asks unusual questions. | その本は、風変わりな問いを立てているという理由だけでも注目に値する。
+
+@ if you will | phrase | 4626 | 京大,B2
+- | いわば・言ってみれば |  | The museum is, {{if you will}}, a kind of collective memory. | 博物館は、いわば、一種の集合的記憶である。
+
+@ were it not for | phrase | 4627 | 京大,B2
+- | もし～がなければ | were it not for A | {{Were it not for}} writing, most of this knowledge would have vanished. | もし文字がなかったら、この知識の大半は消えてしまっていただろう。
+
+@ but for | phrase | 4628 | 京大,B2
+- | ～がなければ | but for A | {{But for}} a chance discovery, the site would still be unknown. | ある偶然の発見がなかったら、その遺跡はいまだに知られていないだろう。
+
+@ what little | phrase | 4629 | 京大,B2
+- | わずかながらの～すべて | what little A | {{What little}} evidence survives suggests that the city was abandoned suddenly. | 残っているわずかな証拠はどれも、その都市が突然放棄されたことを示している。
+
+@ such as it is | phrase | 4630 | 京大,B2
+- | 大したものではないが |  | The evidence, {{such as it is}}, points to a much earlier date. | 証拠は、乏しいものではあるが、はるかに早い年代を示している。
+
+@ such that | phrase | 4631 | 京大,B2
+- | ～するようなもの（である） | such that A | The structure of the test was {{such that}} guessing rarely helped. | その試験の構造は、当て推量がめったに役立たないようなものだった。
+
+@ that said | phrase | 4632 | 京大,B2
+- | とはいえ |  | {{That said}}, the model does explain a surprising range of cases. | とはいえ、そのモデルは驚くほど広範な事例を確かに説明する。
+
+@ be that as it may | phrase | 4633 | 京大,B2
+- | それはともかく・いずれにせよ |  | {{Be that as it may}}, the central question remains unanswered. | それはともかく、中心的な問いは答えが出ないままである。
+
+@ suffice it to say that | phrase | 4634 | 京大,B2
+- | ～と言えば十分だろう | suffice it to say that A | {{Suffice it to say that}} the two scholars never worked together again. | 二人の学者が二度と共同研究をしなかった、と言えば十分だろう。
+
+@ to say nothing of | phrase | 4635 | 京大,B2
+- | ～は言うまでもなく | to say nothing of A | The project demanded enormous time, {{to say nothing of}} the expense. | その事業は、費用は言うまでもなく、膨大な時間を要した。
+
+@ on no account | phrase | 4636 | 京大,B2
+- | 決して～ない |  | {{On no account}} should these findings be applied directly to humans. | これらの研究結果を人間に直接当てはめることは決してあってはならない。
+
+@ not in the least | phrase | 4637 | 京大,B2
+- | 少しも～ない |  | The author is {{not in the least}} troubled by this contradiction. | 著者はこの矛盾を少しも気にしていない。
+
+@ nothing less than | phrase | 4638 | 京大,B2
+- | まさに～にほかならない | nothing less than A | What the author proposes is {{nothing less than}} a new theory of mind. | 著者が提案しているのは、まさに新しい心の理論にほかならない。
+
+@ to be sure | phrase | 4639 | 京大,B2
+- | 確かに（～だが） |  | The theory has its critics, {{to be sure}}, but none offers an alternative. | 確かにその理論には批判者がいるが、代案を示す者はいない。
+
+@ for all we know | phrase | 4640 | 京大,B2
+- | よくは知らないが・もしかすると |  | {{For all we know}}, the original version may have been much longer. | もしかすると、原典ははるかに長かったのかもしれない。
+
+@ in any event | phrase | 4641 | 京大,B2
+- | いずれにせよ |  | {{In any event}}, the experiment could not be repeated. | いずれにせよ、その実験を再現することはできなかった。
+
+@ at any rate | phrase | 4642 | 京大,B2
+- | ともかく・少なくとも |  | The theory is elegant, or {{at any rate}} simpler than its rivals. | その理論は洗練されている、あるいは少なくとも競合する理論より単純である。
+
+@ per se | phrase | 4643 | 京大,B2
+- | それ自体は |  | The problem is not technology {{per se}} but the use we make of it. | 問題は技術それ自体ではなく、私たちによるその使い方である。
+
+@ in its own right | phrase | 4644 | 京大,B2
+- | それ自体の価値で・独自に |  | Translation deserves to be studied as an art {{in its own right}}. | 翻訳は、それ自体独立した一つの技芸として研究されるに値する。
+
+@ for its own sake | phrase | 4645 | 京大,B2
+- | それ自体のために |  | Knowledge was pursued {{for its own sake}}, not for any practical benefit. | 知識は実用的な利益のためではなく、それ自体のために追求された。
+
+@ for the sake of argument | phrase | 4646 | 京大,B2
+- | 議論を進めるために仮に |  | Let us assume, {{for the sake of argument}}, that the figures are accurate. | 議論を進めるために、仮にその数値が正確だとしてみよう。
+
+@ in effect | phrase | 4647 | 京大,B2
+- | 事実上・実質的には |  | The new rule was, {{in effect}}, a ban on independent research. | 新しい規則は、事実上、独立した研究の禁止であった。
+
+@ in principle | phrase | 4648 | 京大,B2
+- | 原理的には・原則として |  | {{In principle}}, every step of the proof can be checked by a machine. | 原理的には、その証明のあらゆる段階を機械で検証できる。
+
+@ at large | phrase | 4649 | 京大,B2
+- | 全体としての・一般の |  | Such views were not shared by society {{at large}}. | そのような見方は社会全般には共有されていなかった。
+
+@ in part | phrase | 4650 | 京大,B2
+- | 部分的には・ある程度は |  | The decline was caused {{in part}} by changes in the climate. | その衰退は、ある程度は気候の変化によって引き起こされた。
+
+@ in no small part | phrase | 4651 | 京大,B2
+- | 少なからず・大いに |  | The success of the theory was due {{in no small part}} to luck. | その理論の成功は、少なからず運によるものだった。
+
+@ to a degree | phrase | 4652 | 京大,B2
+- | ある程度は |  | Every translation is, {{to a degree}}, an act of interpretation. | どんな翻訳も、ある程度は解釈という行為である。
+
+@ in due course | phrase | 4653 | 京大,B2
+- | やがて・しかるべき時に |  | The hypothesis was {{in due course}} confirmed by independent researchers. | その仮説はやがて、別の研究者たちによって確認された。
+
+@ in the course of | phrase | 4654 | 京大,B2
+- | ～の過程で・～の間に | in the course of A | {{In the course of}} the investigation, several earlier errors were discovered. | その調査の過程で、以前の誤りがいくつか発見された。
+
+@ in the wake of | phrase | 4655 | 京大,B2
+- | ～の結果として・～に続いて | in the wake of A | {{In the wake of}} the scandal, public trust in science fell sharply. | その不祥事の後、科学に対する社会の信頼は急落した。
+
+@ in the face of | phrase | 4656 | 京大,B2
+- | ～に直面して・～にもかかわらず | in the face of A | The theory survived {{in the face of}} mounting contrary evidence. | その理論は、増え続ける反証にもかかわらず生き残った。
+
+@ in view of | phrase | 4657 | 京大,B2
+- | ～を考慮して | in view of A | {{In view of}} these difficulties, the committee postponed its decision. | これらの困難を考慮して、委員会は決定を延期した。
+
+@ with a view to | phrase | 4658 | 京大,B2
+- | ～する目的で | with a view to doing | The survey was conducted {{with a view to}} improving science education. | その調査は理科教育を改善する目的で行われた。
+
+@ on the part of | phrase | 4659 | 京大,B2
+- | ～の側の・～による | on the part of A | The delay reflects a lack of interest {{on the part of}} publishers. | その遅れは、出版社側の関心の欠如を反映している。
+
+@ on the grounds that | phrase | 4660 | 京大,B2
+- | ～という理由で | on the grounds that A | The proposal was rejected {{on the grounds that}} it was too costly. | その提案は、費用がかかりすぎるという理由で却下された。
+
+@ by virtue of | phrase | 4661 | 京大,B2
+- | ～のおかげで・～の理由で | by virtue of A | Certain rights belong to us simply {{by virtue of}} being human. | ある種の権利は、人間であるというだけの理由で私たちに備わっている。
+
+@ by way of | phrase | 4662 | 京大,B2
+- | ～として・～のつもりで | by way of A | {{By way of}} illustration, consider the case of medieval trade. | 例示として、中世の交易の事例を考えてみよう。
+
+@ for want of | phrase | 4663 | 京大,B2
+- | ～が不足して・～がないので | for want of A | The project was abandoned {{for want of}} reliable data. | その事業は信頼できるデータがないために放棄された。
+
+@ with respect to | phrase | 4664 | 京大,B2
+- | ～に関して | with respect to A | The two groups differed sharply {{with respect to}} their attitudes toward risk. | 二つの集団は、危険に対する態度に関して大きく異なっていた。
+
+@ in keeping with | phrase | 4665 | 京大,B2
+- | ～と一致して・～に沿って | in keeping with A | {{In keeping with}} tradition, the ceremony was conducted in Latin. | 伝統に従って、その儀式はラテン語で執り行われた。
+
+@ in line with | phrase | 4666 | 京大,B2
+- | ～と一致して・～に沿って | in line with A | These findings are {{in line with}} the results of earlier studies. | これらの研究結果は、先行研究の結果と一致している。
+
+@ at odds with | phrase | 4667 | 京大,B2
+- | ～と食い違って・対立して | at odds with A | The official account is {{at odds with}} the testimony of several witnesses. | 公式の説明は、数人の目撃者の証言と食い違っている。
+
+@ at variance with | phrase | 4668 | 京大,B2
+- | ～と矛盾して・食い違って | at variance with A | His later statements are {{at variance with}} what he wrote at the time. | 彼の後年の発言は、当時彼が書いたことと矛盾している。
+
+@ hand in hand with | phrase | 4669 | 京大,B2
+- | ～と密接に関連して | hand in hand with A | Economic growth has often gone {{hand in hand with}} environmental damage. | 経済成長はしばしば環境破壊と表裏一体で進んできた。
+
+@ cannot but | phrase | 4670 | 京大,B2
+- | ～せざるをえない | cannot but do | One {{cannot but}} admire the patience with which the data were collected. | そのデータが集められた際の忍耐強さには感心せざるをえない。
+
+@ there is more to | phrase | 4671 | 京大,B2
+- | AにはB以上のものがある | there is more to A than B | {{There is more to}} intelligence than the ability to solve puzzles. | 知能には、パズルを解く能力以上のものがある。
+
+@ it stands to reason that | phrase | 4672 | 京大,B2
+- | ～は理にかなっている・当然だ | it stands to reason that A | {{It stands to reason that}} larger samples give more reliable results. | 標本が大きいほど信頼できる結果が得られるのは当然である。
+
+@ remain to be | phrase | 4673 | 京大,B2
+- | まだ～されていない | remain to be done | Whether the same pattern holds elsewhere {{remains to be}} seen. | 同じ傾向がほかの場所でも成り立つかどうかは、まだわからない。
+
+@ it is no accident that | phrase | 4674 | 京大,B2
+- | ～は偶然ではない | it is no accident that A | {{It is no accident that}} writing first appeared in large trading cities. | 文字が最初に大きな交易都市に現れたのは偶然ではない。
+
+@ chances are | phrase | 4675 | 京大,B2
+- | おそらく～だろう | chances are  A | {{Chances are}} that most of these languages will vanish within a century. | おそらく、これらの言語の大半は一世紀以内に消滅するだろう。
+
+@ the fact remains that | phrase | 4676 | 京大,B2
+- | ～という事実に変わりはない | the fact remains that A | {{The fact remains that}} no one has reproduced the original result. | 誰も当初の結果を再現できていないという事実に変わりはない。
+
+@ to say the least | phrase | 4677 | 京大,B2
+- | 控えめに言っても |  | The evidence for this claim is, {{to say the least}}, rather thin. | この主張の証拠は、控えめに言っても、かなり乏しい。
+
+@ to put it another way | phrase | 4678 | 京大,B2
+- | 別の言い方をすれば |  | {{To put it another way}}, memory is a process rather than a store. | 別の言い方をすれば、記憶は貯蔵庫ではなく過程である。
+
+@ in retrospect | phrase | 4679 | 京大,B2
+- | 振り返ってみると |  | {{In retrospect}}, the warning signs had been visible for years. | 振り返ってみると、警告の兆候は何年も前から見えていた。
+
+@ with hindsight | phrase | 4680 | 京大,B2
+- | 後から振り返ると |  | {{With hindsight}}, it is easy to see where the planners went wrong. | 後から振り返れば、立案者たちがどこで誤ったかを見てとるのはたやすい。
+
+@ on closer inspection | phrase | 4681 | 京大,B2
+- | 詳しく調べてみると |  | {{On closer inspection}}, the two cases are less similar than they seem. | 詳しく調べてみると、二つの事例は見かけほど似ていない。
+
+@ to the contrary | phrase | 4682 | 京大,B2
+- | それとは反対の（に） |  | Despite much evidence {{to the contrary}}, the myth still persists. | それとは反対の証拠が多くあるにもかかわらず、その神話はいまだに根強い。
+
+@ for the most part | phrase | 4683 | 京大,B2
+- | 大部分は・たいていは |  | The early settlers were, {{for the most part}}, farmers and fishermen. | 初期の入植者は、大部分が農民と漁師だった。
+
+@ at once | phrase | 4684 | 京大,B2
+- | Aであると同時にBでもある | at once A and B | The novel is {{at once}} a love story and a political satire. | その小説は恋愛物語であると同時に政治風刺でもある。
+
+@ at length | phrase | 4685 | 京大,B2
+- | 詳細に・長々と |  | The author discusses this problem {{at length}} in the third chapter. | 著者は第3章でこの問題を詳しく論じている。
+
+@ at issue | phrase | 4686 | 京大,B2
+- | 問題となっている・論争中の |  | The point {{at issue}} is whether the test measures anything real. | 問題となっている点は、その検査が何か実在するものを測っているかどうかである。
+
+@ at the same time | phrase | 4687 | 京大,B2
+- | それでもやはり・とはいえ |  | The risks are real; {{at the same time}}, they should not be exaggerated. | 危険は現実のものである。とはいえ、誇張すべきではない。
+
+@ at the heart of | phrase | 4688 | 京大,B2
+- | ～の核心に | at the heart of A | The question of trust lies {{at the heart of}} the whole debate. | 信頼という問題が、その論争全体の核心にある。
+
+@ of necessity | phrase | 4689 | 京大,B2
+- | 必然的に・やむをえず |  | Any account of so large a subject must {{of necessity}} be selective. | これほど大きな主題についての記述は、必然的に取捨選択せざるをえない。
+
+@ to the effect that | phrase | 4690 | 京大,B2
+- | ～という趣旨の | to the effect that A | He left a note {{to the effect that}} the experiment had failed. | 彼は実験が失敗したという趣旨のメモを残した。
+
+@ to the point | phrase | 4691 | 京大,B2
+- | 要領を得た・適切な |  | Her reply to the critics was brief and {{to the point}}. | 批判者たちに対する彼女の返答は簡潔で要領を得ていた。
+
+@ beside the point | phrase | 4692 | 京大,B2
+- | 的外れの・無関係の |  | Whether the story is literally true is {{beside the point}}. | その話が文字どおり真実かどうかは問題ではない。
+
+@ to no avail | phrase | 4693 | 京大,B2
+- | 無駄に・効果なく |  | Scholars searched for the missing volumes for decades, but {{to no avail}}. | 学者たちは失われた巻を数十年探したが、無駄だった。
+
+@ to this end | phrase | 4694 | 京大,B2
+- | この目的のために |  | {{To this end}}, the team interviewed more than two hundred farmers. | この目的のために、チームは200人を超える農民に聞き取りを行った。
+
+@ an end in itself | phrase | 4695 | 京大,B2
+- | それ自体が目的であるもの |  | For these scholars, collecting facts had become {{an end in itself}}. | これらの学者にとって、事実を集めることはそれ自体が目的になっていた。
+
+@ up to a point | phrase | 4696 | 京大,B2
+- | ある程度までは |  | The comparison with a computer is useful, but only {{up to a point}}. | コンピュータとの比較は有用だが、それはある程度までにすぎない。
+
+@ a case in point | phrase | 4697 | 京大,B2
+- | 好例・適例 |  | The history of the potato in Europe is {{a case in point}}. | ヨーロッパにおけるジャガイモの歴史がその好例である。
+
+@ to all intents and purposes | phrase | 4698 | 京大,B2
+- | 事実上・実質的には |  | By 1900 the old trade routes were, {{to all intents and purposes}}, abandoned. | 1900年までに、古い交易路は事実上放棄されていた。
+
+@ by design | phrase | 4699 | 京大,B2
+- | 意図的に・計画的に |  | The ambiguity in the text is there {{by design}}, not by accident. | その文章の曖昧さは、偶然ではなく意図的にそこにある。
+
+@ on balance | phrase | 4700 | 京大,B2
+- | すべてを考慮すると |  | {{On balance}}, the benefits of the reform were greater than its costs. | すべてを考慮すると、その改革の利益は費用より大きかった。
+
+@ on the face of it | phrase | 4701 | 京大,B2
+- | 一見したところ |  | {{On the face of it}}, the two proposals look almost identical. | 一見したところ、二つの提案はほとんど同じに見える。
+
+@ come to terms with | phrase | 4702 | 京大,B2
+- | （困難な事実を）受け入れる・折り合いをつける | come to terms with A | It took the nation decades to {{come to terms with}} its defeat. | その国が敗戦を受け入れるには数十年かかった。
+
+@ have yet to | phrase | 4703 | 京大,B2
+- | まだ～していない | have yet to do | Researchers {{have yet to}} find a reliable way of measuring creativity. | 研究者たちは創造性を測る信頼できる方法をまだ見つけていない。
+
+@ take account of | phrase | 4704 | 京大,B2
+- | ～を考慮に入れる | take account of A | Any serious theory must {{take account of}} these exceptions. | まともな理論なら、これらの例外を考慮に入れなければならない。
+
+@ account for | phrase | 4705 | 京大,B2
+- | （割合を）占める | account for A | Agriculture {{accounts for}} nearly a third of global emissions. | 農業は世界全体の排出量のほぼ3分の1を占めている。
+
+@ hinge on | phrase | 4706 | 京大,B2
+- | ～にかかっている・～次第である | hinge on A | The whole argument {{hinges on}} a single disputed passage. | 議論全体が、解釈の分かれるたった一つの一節にかかっている。
+
+@ turn on | phrase | 4707 | 京大,B2
+- | ～にかかっている・～を中心に展開する | turn on A | The case {{turned on}} the meaning of a single word. | その訴訟は、たった一つの語の意味にかかっていた。
+
+@ rest on | phrase | 4708 | 京大,B2
+- | ～に基づいている・依拠している | rest on A | The entire theory {{rests on}} an assumption that has never been tested. | その理論全体が、一度も検証されたことのない前提に基づいている。
+
+@ rest with | phrase | 4709 | 京大,B2
+- | （責任・決定権が）～にある | rest with A | The final decision {{rests with}} the editors of the journal. | 最終的な決定権はその学術誌の編集者にある。
+
+@ all the more | phrase | 4710 | 京大,B2
+- | …のためにいっそう～ | all the more A for ... | The achievement is {{all the more}} remarkable for having been made alone. | その業績は、独力で成し遂げられたがゆえにいっそう注目に値する。
+
+@ know better than to | phrase | 4711 | 京大,B2
+- | ～するほど愚かではない | know better than to do | Experienced editors {{know better than to}} trust a single source. | 経験を積んだ編集者は、単一の情報源を信用するほど愚かではない。
+
+@ make allowance for | phrase | 4712 | 京大,B2
+- | ～を考慮に入れる・大目に見る | make allowance for A | Even when we {{make allowances for}} inflation, the increase is striking. | 物価上昇を考慮に入れても、その増加は際立っている。
+
+@ make sense of | phrase | 4713 | 京大,B2
+- | ～を理解する・～の意味をつかむ | make sense of A | Children use stories to {{make sense of}} the world around them. | 子どもは物語を使って身の回りの世界を理解する。
+
+@ take on | phrase | 4714 | 京大,B2
+- | （性質・意味を）帯びる | take on A | In this context the word {{takes on}} a quite different meaning. | この文脈では、その語はまったく違う意味を帯びる。
+
+@ take precedence over | phrase | 4715 | 京大,B2
+- | ～より優先される | take precedence over A | In wartime, security tends to {{take precedence over}} individual freedom. | 戦時には、安全が個人の自由より優先されがちである。
+
+@ come into play | phrase | 4716 | 京大,B2
+- | 作用し始める・関わってくる |  | Other factors {{come into play}} when the decision affects one's own family. | その決定が自分の家族に影響する場合には、別の要因が関わってくる。
+
+@ come at a price | phrase | 4717 | 京大,B2
+- | 代償を伴う |  | Greater efficiency often {{comes at a price}} in human terms. | 効率の向上は、人間の面でしばしば代償を伴う。
+
+@ come down to | phrase | 4718 | 京大,B2
+- | 結局～に帰着する | come down to A | In the end, the dispute {{comes down to}} a question of definition. | 結局のところ、その論争は定義の問題に帰着する。
+
+@ boil down to | phrase | 4719 | 京大,B2
+- | 要するに～ということになる | boil down to A | The many objections {{boil down to}} a single complaint about cost. | 数多くの反対意見は、要するに費用についての一つの不満に帰着する。
+
+@ run counter to | phrase | 4720 | 京大,B2
+- | ～に反する・逆行する | run counter to A | The results {{run counter to}} what most economists had assumed. | その結果は、大半の経済学者が想定していたことに反する。
+
+@ fall back on | phrase | 4721 | 京大,B2
+- | （最後の手段として）～に頼る | fall back on A | When the theory fails, its defenders {{fall back on}} vague metaphors. | その理論が行き詰まると、擁護者たちは曖昧な比喩に頼る。
+
+@ fall into | phrase | 4722 | 京大,B2
+- | （部類・区分に）分けられる | fall into A | Explanations of this phenomenon {{fall into}} three broad categories. | この現象の説明は三つの大きな範疇に分けられる。
+
+@ lose sight of | phrase | 4723 | 京大,B2
+- | ～を見失う・忘れる | lose sight of A | In debating the details, we should not {{lose sight of}} the main question. | 細部を議論するうちに、主要な問いを見失ってはならない。
+
+@ hold true | phrase | 4724 | 京大,B2
+- | 当てはまる・有効である |  | The same principle {{holds true}} for almost every known language. | 同じ原理が、知られているほとんどすべての言語に当てはまる。
+
+@ lay claim to | phrase | 4725 | 京大,B2
+- | ～の権利を主張する・～を自称する | lay claim to A | No single discipline can {{lay claim to}} a complete understanding of memory. | 記憶を完全に理解していると主張できる学問分野は一つもない。
+
+@ pave the way for | phrase | 4726 | 京大,B2
+- | ～への道を開く | pave the way for A | These early experiments {{paved the way for}} modern genetics. | これらの初期の実験が現代遺伝学への道を開いた。
+
+@ set out to | phrase | 4727 | 京大,B2
+- | ～しようと試みる・着手する | set out to do | The author {{sets out to}} show that the traditional account is mistaken. | 著者は、従来の説明が誤りであることを示そうと試みている。
+
+@ point to | phrase | 4728 | 京大,B2
+- | ～を示唆する・～の証拠となる | point to A | All the available evidence {{points to}} a much earlier origin. | 入手できる証拠はすべて、はるかに早い起源を示唆している。
+
+@ speak for itself | phrase | 4729 | 京大,B2
+- | おのずと明らかである |  | The decline in the number of speakers {{speaks for itself}}. | 話者数の減少が、おのずと事態を物語っている。
+
+@ lend itself to | phrase | 4730 | 京大,B2
+- | ～に適している・～されやすい | lend itself to A | The story {{lends itself to}} more than one interpretation. | その物語は複数の解釈を許す。
+
+@ lend weight to | phrase | 4731 | 京大,B2
+- | ～を裏づける・～に重みを加える | lend weight to A | The discovery {{lends weight to}} the view that the site was a temple. | その発見は、その遺跡が神殿だったという見方を裏づける。
+
+@ see fit to | phrase | 4732 | 京大,B2
+- | ～するのが適切だと判断する | see fit to do | The editors did not {{see fit to}} mention the earlier controversy. | 編集者たちは以前の論争に触れるのが適切だとは考えなかった。
+
+@ subscribe to | phrase | 4733 | 京大,B2
+- | （意見・説に）賛成する | subscribe to A | Few linguists today {{subscribe to}} this view of language change. | 今日、言語変化についてのこの見方に賛成する言語学者はほとんどいない。
+
+@ attend to | phrase | 4734 | 京大,B2
+- | ～に注意を払う・対処する | attend to A | We tend to {{attend to}} information that confirms our existing beliefs. | 私たちは、自分がすでに持っている信念を裏づける情報に注意を向けがちである。
+
+@ contribute to | phrase | 4735 | 京大,B2
+- | ～の一因となる | contribute to A | Poor record-keeping {{contributed to}} the confusion that followed. | ずさんな記録管理が、その後の混乱の一因となった。
+
+@ yield to | phrase | 4736 | 京大,B2
+- | ～に屈する・取って代わられる | yield to A | The old certainty of the experts eventually {{yielded to}} doubt. | 専門家たちのかつての確信は、やがて疑いに取って代わられた。
+
+@ dispense with | phrase | 4737 | 京大,B2
+- | ～なしで済ませる・省く | dispense with A | No science can {{dispense with}} assumptions that cannot themselves be proved. | どんな科学も、それ自体は証明できない前提なしで済ませることはできない。
+
+@ dwell on | phrase | 4738 | 京大,B2
+- | ～を長々と論じる・くよくよ考える | dwell on A | There is no need to {{dwell on}} the technical details here. | ここで技術的な詳細を長々と論じる必要はない。
+
+@ draw on | phrase | 4739 | 京大,B2
+- | ～を利用する・拠り所とする | draw on A | The study {{draws on}} interviews conducted over a period of ten years. | その研究は10年間にわたって行われた聞き取りに基づいている。
+
+@ border on | phrase | 4740 | 京大,B2
+- | ほとんど～に近い | border on A | His confidence in the method {{borders on}} blind faith. | その方法に対する彼の信頼は、ほとんど盲信に近い。
+
+@ stand to | phrase | 4741 | 京大,B2
+- | ～しそうである・～する立場にある | stand to do | Those who {{stand to}} gain most from the reform are large landowners. | その改革から最も得をしそうなのは大地主である。
+
+@ pass for | phrase | 4742 | 京大,B2
+- | ～として通用する | pass for A | Much of what {{passes for}} common sense is merely inherited prejudice. | 常識として通用しているものの多くは、受け継がれた偏見にすぎない。
+
+@ purport to | phrase | 4743 | 京大,B2
+- | ～すると称する・主張する | purport to do | The document {{purports to}} be a letter written by the king himself. | その文書は、王自身が書いた手紙だと称している。
+
+@ shed light on | phrase | 4744 | 京大,B2
+- | ～を解明する手がかりを与える | shed light on A | The newly found diaries {{shed light on}} the author's final years. | 新たに見つかった日記は、その著者の晩年を知る手がかりを与える。
+
+@ rule out | phrase | 4745 | 京大,B2
+- | ～を除外する・排除する | rule out A | The researchers could not {{rule out}} the possibility of contamination. | 研究者たちは汚染の可能性を排除できなかった。
+
+@ more often than not | phrase | 4746 | 京大,B2
+- | たいていは |  | {{More often than not}}, such predictions prove to be mistaken. | たいていの場合、そのような予測は誤りだとわかる。
+
+@ little more than | phrase | 4747 | 京大,B2
+- | ～にすぎない・～も同然 | little more than A | At that time the city was {{little more than}} a fishing village. | 当時、その都市は漁村も同然だった。
+
+@ admit of | phrase | 4748 | 京大,B2
+- | （解釈・疑いなどの）余地がある | admit of A | The passage {{admits of}} more than one interpretation. | その一節は複数の解釈を許す。
+
+@ at play | phrase | 4749 | 京大,B2
+- | 作用して・働いて |  | Several different forces are {{at play}} in the spread of a rumor. | うわさの広がりには、いくつかの異なる力が働いている。
+
+@ the exception rather than the rule | phrase | 4750 | 京大,B2
+- | 通例ではなく例外 |  | In that period, formal schooling was {{the exception rather than the rule}}. | その時代には、正規の学校教育は通例ではなく例外だった。
+
+@ a measure of | phrase | 4751 | 京大,B2
+- | ある程度の～ | a measure of A | The reforms brought {{a measure of}} stability to the region. | その改革はその地域にある程度の安定をもたらした。
+
+@ usher in | phrase | 4752 | 京大,B2
+- | （新時代の）到来を告げる・先駆けとなる | usher in A | The invention of the telescope {{ushered in}} a new age of astronomy. | 望遠鏡の発明は天文学の新時代の到来を告げた。
+
+@ cast doubt on | phrase | 4753 | 京大,B2
+- | ～に疑いを投げかける | cast doubt on A | New measurements {{cast doubt on}} the accepted age of the universe. | 新しい測定結果は、定説となっている宇宙の年齢に疑いを投げかけている。
+
+@ spell out | phrase | 4754 | 京大,B2
+- | ～を詳しく説明する・明記する | spell out A | The report fails to {{spell out}} how the plan would be funded. | その報告書は、計画の資金をどう賄うのかを詳しく説明していない。
+
+@ stem from | phrase | 4755 | 京大,B2
+- | ～に由来する・～から生じる | stem from A | Much of the confusion {{stems from}} a careless use of terms. | 混乱の多くは、用語の不注意な使い方から生じている。
+
+@ in place | phrase | 4756 | 京大,B2
+- | 実施されて・整って |  | By 1900 a national system of schools was firmly {{in place}}. | 1900年までに、全国的な学校制度がしっかりと整っていた。
+
+@ conceive of | phrase | 4757 | 京大,B2
+- | AをBとして考える | conceive of A as B | The Greeks {{conceived of}} time as a circle rather than a line. | ギリシア人は時間を直線ではなく円として考えた。

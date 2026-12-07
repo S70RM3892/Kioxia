@@ -1,0 +1,211 @@
+# 京大英語: 意外な意味で出る語（京大過去問の分析から作った自作教材より）
+
+@ body | noun | 4850 | 京大,B2
+- | （情報・証拠などの）集積・大量 |  | A large {{body}} of evidence now supports this once controversial theory. | 今では大量の証拠が、かつて論争の的だったこの理論を裏づけている。
+
+@ contend | verb | 4851 | 京大,B2
+- | （～だと）強く主張する |  | Critics {{contend}} that the study ignored several important variables. | 批判者たちは、その研究がいくつかの重要な変数を無視したと主張している。
+
+@ case | noun | 4852 | 京大,B2
+- | （賛否の）論拠・主張 |  | The economic {{case}} for the reform is stronger than the moral one. | その改革を支持する経済面の論拠は道徳面の論拠より強い。
+
+@ line | noun | 4853 | 京大,B2
+- | 境界線・区別 |  | The {{line}} between observation and interpretation is harder to draw than we think. | 観察と解釈の境界線は私たちが思うより引きにくい。
+
+@ grounds | noun | 4854 | 京大,B2
+- | 根拠・理由 |  | There are good {{grounds}} for doubting the accuracy of these records. | これらの記録の正確さを疑う十分な根拠がある。
+
+@ school | noun | 4855 | 京大,B2
+- | 学派 |  | This {{school}} of thought dominated economics for nearly half a century. | この学派はほぼ半世紀にわたって経済学を支配した。
+
+@ agent | noun | 4856 | 京大,B2
+- | 行為主体・作用を及ぼすもの |  | Each individual is treated as a rational {{agent}} pursuing clear goals. | 個人はそれぞれ明確な目標を追求する合理的な行為主体として扱われる。
+
+@ agency | noun | 4857 | 京大,B2
+- | 作用・主体的な働き |  | The theory leaves little room for human {{agency}} in historical change. | その理論は歴史の変化において人間の主体的な働きが入る余地をほとんど残さない。
+
+@ instrument | noun | 4858 | 京大,B2
+- | 手段・道具 |  | Education was seen as an {{instrument}} of social reform. | 教育は社会改革の手段と見なされていた。
+
+@ engine | noun | 4859 | 京大,B2
+- | 原動力 |  | Trade was the main {{engine}} of growth in the medieval city. | 交易は中世都市における成長の主要な原動力だった。
+
+@ power | noun | 4860 | 京大,B2
+- | 強国・大国 |  | The treaty was signed by all the major European {{powers}}. | その条約はヨーロッパの主要な強国すべてによって署名された。
+
+@ circles | noun | 4861 | 京大,B2
+- | 仲間・～界 |  | The idea was already familiar in academic {{circles}} by the 1960s. | その考えは1960年代にはすでに学界でよく知られていた。
+
+@ landscape | noun | 4862 | 京大,B2
+- | （ある分野の）状況・全体像 |  | The internet has transformed the media {{landscape}} beyond recognition. | インターネットはメディアの状況を見分けがつかないほど変えた。
+
+@ picture | noun | 4863 | 京大,B2
+- | 状況・全体像 |  | These figures give a misleading {{picture}} of rural poverty. | これらの数値は農村の貧困について誤解を招く像を与える。
+
+@ host | noun | 4864 | 京大,B2
+- | 宿主 |  | The parasite cannot survive for long outside its {{host}}. | その寄生生物は宿主の外では長く生きられない。
+
+@ tell | verb | 4865 | 京大,B2
+- | わかる・見分ける |  | It is often impossible to {{tell}} whether a memory is genuine. | 記憶が本物かどうかを見分けるのはしばしば不可能である。
+
+@ make | verb | 4866 | 京大,B2
+- | （素質があって）～になる |  | A good observer does not always {{make}} a good theorist. | 優れた観察者が必ずしも優れた理論家になるとは限らない。
+
+@ pay | verb | 4867 | 京大,B2
+- | 割に合う・得になる |  | In the long term, it {{pays}} to invest in basic research. | 長期的には、基礎研究に投資することは割に合う。
+
+@ odds | noun | 4868 | 京大,B2
+- | 見込み・可能性 |  | The {{odds}} of finding life on such a planet are extremely low. | そのような惑星で生命が見つかる見込みは極めて低い。
+
+@ crude | adjective | 4869 | 京大,B2
+- | 大ざっぱな・粗雑な |  | Even a {{crude}} estimate suggests that the costs would be enormous. | 大ざっぱな見積もりでさえ、費用が莫大になることを示している。
+
+@ marginal | adjective | 4870 | 京大,B2
+- | わずかな・重要でない |  | The new drug offers only {{marginal}} benefits over existing treatments. | 新薬は既存の治療法と比べてわずかな利点しかもたらさない。
+
+@ immaterial | adjective | 4871 | 京大,B2
+- | 重要でない・無関係な |  | Whether the author intended this effect is {{immaterial}} to our reading. | 著者がこの効果を意図したかどうかは、私たちの解釈には関係がない。
+
+@ particulars | noun | 4872 | 京大,B2
+- | 詳細・細目 |  | The two accounts agree in general but differ in their {{particulars}}. | 二つの記述は大筋では一致するが、細部で異なっている。
+
+@ proper | adjective | 4873 | 京大,B2
+- | （名詞の後で）厳密な意味での・本来の |  | The essay {{proper}} begins only after a long historical introduction. | 論文の本論は、長い歴史的な序論のあとにようやく始まる。
+
+@ just | adjective | 4874 | 京大,B2
+- | 公正な・正当な |  | Whether the war was {{just}} remains a matter of debate. | その戦争が正当なものだったかどうかは今も議論の的である。
+
+@ back | verb | 4875 | 京大,B2
+- | 支持する・裏づける |  | None of these claims is {{backed}} by reliable evidence. | これらの主張はどれも信頼できる証拠に裏づけられていない。
+
+@ invite | verb | 4876 | 京大,B2
+- | （批判・危険などを）招く |  | Such a vague definition {{invites}} misunderstanding from the start. | そのような曖昧な定義は最初から誤解を招く。
+
+@ spell | verb | 4877 | 京大,B2
+- | （悪い結果を）意味する・招く |  | A further rise in temperature could {{spell}} disaster for coastal cities. | 気温がさらに上昇すれば沿岸都市にとって破滅を意味しかねない。
+
+@ mark | verb | 4878 | 京大,B2
+- | （節目・転換を）示す・特徴づける |  | The invention of writing {{marked}} a turning point in human history. | 文字の発明は人類史における転換点となった。
+
+@ dictate | verb | 4879 | 京大,B2
+- | 決定づける・左右する |  | Geography largely {{dictated}} where the first cities could develop. | 最初の都市がどこに発達しうるかは、主に地理によって決まった。
+
+@ realize | verb | 4880 | 京大,B2
+- | 実現する |  | The plan was never fully {{realized}} because of a lack of funds. | その計画は資金不足のために完全には実現されなかった。
+
+@ allow | verb | 4881 | 京大,B2
+- | （～だと）認める |  | Even his critics {{allow}} that the book is beautifully written. | 彼を批判する人々でさえ、その本が見事な文章で書かれていることは認めている。
+
+@ credit | noun | 4882 | 京大,B2
+- | 功績・称賛 |  | Much of the {{credit}} for the discovery belongs to her assistants. | その発見の功績の多くは彼女の助手たちのものである。
+
+@ product | noun | 4883 | 京大,B2
+- | 所産・結果 |  | Our sense of fairness is partly a {{product}} of evolution. | 私たちの公平感は、部分的には進化の所産である。
+
+@ return | noun | 4884 | 京大,B2
+- | 収益・見返り |  | Investment in early education brings a high {{return}} for society. | 幼児教育への投資は社会に高い見返りをもたらす。
+
+@ price | noun | 4885 | 京大,B2
+- | 代償・犠牲 |  | Loss of privacy is the {{price}} we pay for convenience. | プライバシーの喪失は、私たちが便利さのために払う代償である。
+
+@ control | noun | 4886 | 京大,B2
+- | 対照（群） |  | The {{control}} group received no training during the same period. | 対照群は同じ期間中に何の訓練も受けなかった。
+
+@ population | noun | 4887 | 京大,B2
+- | 母集団・個体群 |  | The sample was too small to represent the wider {{population}}. | その標本は小さすぎて、より大きな母集団を代表できなかった。
+
+@ bounds | noun | 4888 | 京大,B2
+- | 限界・範囲 |  | Such questions lie beyond the {{bounds}} of what science can answer. | そのような問いは科学が答えうる範囲を超えている。
+
+@ break | noun | 4889 | 京大,B2
+- | 断絶・決別 |  | The movement represented a clean {{break}} with the artistic past. | その運動は芸術上の過去とのきっぱりとした決別を意味した。
+
+@ course | noun | 4890 | 京大,B2
+- | 進路・成り行き |  | A single discovery can change the {{course}} of an entire science. | たった一つの発見が一つの科学全体の進路を変えることがある。
+
+@ passage | noun | 4891 | 京大,B2
+- | （時の）経過 |  | With the {{passage}} of time, the original meaning was forgotten. | 時の経過とともに、元の意味は忘れ去られた。
+
+@ escape | verb | 4892 | 京大,B2
+- | （注意・記憶などから）逃れる |  | The significance of this passage has {{escaped}} most commentators. | この一節の重要性は、大半の注釈者に見落とされてきた。
+
+@ air | noun | 4893 | 京大,B2
+- | 様子・雰囲気 |  | The building has an {{air}} of quiet authority. | その建物には静かな威厳の雰囲気がある。
+
+@ shade | noun | 4894 | 京大,B2
+- | 微妙な差異・ニュアンス |  | The word has several {{shades}} of meaning that no translation can capture. | その語には、どんな翻訳でも捉えきれない微妙な意味合いがいくつかある。
+
+@ fruit | noun | 4895 | 京大,B2
+- | 成果 |  | The theory was the {{fruit}} of twenty years of patient observation. | その理論は20年に及ぶ辛抱強い観察の成果だった。
+
+@ branch | noun | 4896 | 京大,B2
+- | 部門・分野 |  | Statistics has become an indispensable {{branch}} of modern biology. | 統計学は現代生物学の不可欠な一部門となっている。
+
+@ lot | noun | 4897 | 京大,B2
+- | 運命・境遇 |  | Technology has done much to improve the {{lot}} of ordinary workers. | 技術は一般労働者の境遇を改善するのに大いに貢献してきた。
+
+@ standing | noun | 4898 | 京大,B2
+- | 地位・評価 |  | The scandal seriously damaged the university's {{standing}} in the academic world. | その不祥事は学界におけるその大学の評価を大きく傷つけた。
+
+@ represent | verb | 4899 | 京大,B2
+- | ～に相当する・～である |  | This figure {{represents}} a tenfold increase over the previous decade. | この数値は直前の10年間に比べて10倍の増加にあたる。
+
+@ people | noun | 4900 | 京大,B2
+- | 民族・国民 |  | Every {{people}} has its own stories about the origin of the world. | どの民族にも世界の起源についての独自の物語がある。
+
+@ student | noun | 4901 | 京大,B2
+- | 研究者・学徒 |  | Darwin was a lifelong {{student}} of the behavior of earthworms. | ダーウィンは生涯にわたってミミズの行動を研究した人だった。
+
+@ merit | verb | 4902 | 京大,B2
+- | ～に値する |  | The proposal clearly {{merits}} more attention than it has received. | その提案は明らかに、これまで受けてきた以上の注目に値する。
+
+@ warrant | verb | 4903 | 京大,B2
+- | 正当化する・～に値する |  | The available evidence does not {{warrant}} such a sweeping conclusion. | 入手できる証拠では、そのような大ざっぱな結論は正当化されない。
+
+@ check | verb | 4904 | 京大,B2
+- | 抑制する・食い止める |  | No institution existed that could {{check}} the power of the king. | 王の権力を抑制できる制度は存在しなかった。
+
+@ coin | verb | 4905 | 京大,B2
+- | （新しい語句を）造り出す |  | The term was {{coined}} by a sociologist in the early 1970s. | その用語は1970年代初めにある社会学者によって造られた。
+
+@ forge | verb | 4906 | 京大,B2
+- | （関係・合意を）築き上げる |  | The two movements {{forged}} an alliance that lasted for decades. | 二つの運動は数十年続く同盟を築き上げた。
+
+@ wanting | adjective | 4907 | 京大,B2
+- | 欠けている・不十分な |  | The theory was tested against the new data and found {{wanting}}. | その理論は新しいデータに照らして検証され、不十分だと判明した。
+
+@ loose | adjective | 4908 | 京大,B2
+- | 厳密でない・大まかな |  | The word is used here in a rather {{loose}} sense. | その語はここではかなり緩い意味で使われている。
+
+@ remote | adjective | 4909 | 京大,B2
+- | （可能性が）わずかな |  | There is only a {{remote}} possibility that the two events are unrelated. | 二つの出来事が無関係である可能性はごくわずかしかない。
+
+@ level | verb | 4910 | 京大,B2
+- | （非難・批判を）向ける |  | The same criticism has been {{leveled}} at almost every new medium. | 同じ批判が、ほとんどすべての新しいメディアに向けられてきた。
+
+@ parallel | adjective | 4911 | 京大,B2
+- | 類似点・匹敵するもの |  | There are striking {{parallels}} between the two revolutions. | 二つの革命の間には著しい類似点がある。
+
+@ set | adjective | 4912 | 京大,B2
+- | 決まった・型どおりの |  | There is no {{set}} procedure for dealing with such cases. | そのような事例に対処するための決まった手順はない。
+
+@ attendant | adjective | 4913 | 京大,B2
+- | 付随する・伴って起こる |  | Rapid growth and its {{attendant}} problems dominated the debate. | 急速な成長とそれに伴う諸問題が議論の中心となった。
+
+@ unqualified | adjective | 4914 | 京大,B2
+- | 無条件の・全面的な |  | The experiment was far from an {{unqualified}} success. | その実験は、全面的な成功とは到底言えなかった。
+
+@ proposition | noun | 4915 | 京大,B2
+- | 命題・主張 |  | Few would accept the {{proposition}} that all cultures value the same things. | すべての文化が同じものを重んじるという命題を受け入れる人はほとんどいないだろう。
+
+@ conviction | noun | 4916 | 京大,B2
+- | 確信・信念 |  | She wrote with the {{conviction}} of someone who had seen the evidence. | 彼女は、証拠を自分の目で見た者ならではの確信をもって書いた。
+
+@ sentiment | noun | 4917 | 京大,B2
+- | （世間の）意見・感情 |  | Public {{sentiment}} turned sharply against the project after the accident. | 事故の後、世論はその事業に対して急速に批判的になった。
+
+@ gravity | noun | 4918 | 京大,B2
+- | 重大さ |  | Few people at the time understood the {{gravity}} of the situation. | 当時、事態の重大さを理解していた人はほとんどいなかった。
+
+@ elements | noun | 4919 | 京大,B2
+- | （風雨などの）自然の力 |  | The ruins have been exposed to the {{elements}} for centuries. | その遺跡は何世紀もの間、風雨にさらされてきた。
