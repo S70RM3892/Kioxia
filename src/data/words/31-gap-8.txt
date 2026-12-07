@@ -1,0 +1,809 @@
+# 語彙の抜けを埋める追加分 8（書き言葉・学術寄り）
+
+@ vaccine | noun | 6198 | B2
+- | ワクチン | | Scientists developed a {{vaccine}} against the disease in less than a year. | 科学者たちは 1 年足らずでその病気に対するワクチンを開発した。
+
+@ bulk | noun | 6200 | B2
+- | 大部分、大半 | the bulk of A | The {{bulk}} of the budget is spent on education and health care. | 予算の大部分は教育と医療に使われる。
+- | 大きさ、かさ | in bulk（大量に） | Buying rice in {{bulk}} is usually cheaper for large families. | 大家族にとっては米をまとめ買いする方がたいてい安い。
+
+@ fertility | noun | 8244 | C1
+- | 出生率、繁殖力 | | Falling {{fertility}} rates are changing the age structure of many societies. | 出生率の低下が多くの社会の年齢構成を変えつつある。
+- | （土地の）肥沃さ | | The {{fertility}} of the soil allowed farmers to grow two crops a year. | 土地が肥沃だったので、農民は年に二度作物を育てられた。
+
+@ creativity | noun | 4605 | B1
+- | 創造性、独創力 | | Too many rules at school may discourage {{creativity}} in young children. | 学校の規則が多すぎると幼い子どもの創造性を損なうかもしれない。
+
+@ humanitarian | adjective | 8247 | C1
+- | 人道的な、人道主義の | | The organization provides {{humanitarian}} aid to refugees fleeing the war. | その団体は戦争から逃れた難民に人道支援を行っている。
+
+@ theoretical | adjective | 6215 | B2
+- | 理論的な、理論上の | | The idea is interesting, but its benefits remain purely {{theoretical}} so far. | その考えは興味深いが、今のところ利点は理論上のものにすぎない。
+
+@ mockery | noun | 8248 | C1
+- | あざけり、物笑いの種 | make a mockery of A（A を茶番にする） | Corruption in the courts makes a {{mockery}} of justice. | 法廷での汚職は正義を茶番にしてしまう。
+
+@ detain | verb | 8249 | C1
+- | ～を拘留する、引き留める | | The police {{detained}} the suspect for questioning overnight. | 警察は事情聴取のため容疑者を一晩拘留した。
+
+@ fatigue | noun | 6230 | B2
+- | 疲労 | | Lack of sleep leads to {{fatigue}} and poor concentration. | 睡眠不足は疲労と集中力の低下につながる。
+
+@ structural | adjective | 6234 | B2
+- | 構造上の、構造的な | | The economy faces {{structural}} problems that cannot be solved quickly. | その経済はすぐには解決できない構造的な問題を抱えている。
+
+@ pinpoint | verb | 8250 | C1
+- | ～を正確に特定する | | Researchers could not {{pinpoint}} the exact cause of the decline. | 研究者たちは減少の正確な原因を特定できなかった。
+
+@ commend | verb | 8251 | C1
+- | ～を称賛する、推薦する | commend A for B | The mayor {{commended}} the volunteers for their quick response to the flood. | 市長は洪水への素早い対応についてボランティアを称賛した。
+
+@ overload | noun | 6250 | B2
+- | 過重、過多 | information overload | Constant notifications can cause information {{overload}} and stress. | 絶え間ない通知は情報過多とストレスを招きうる。
+
+@ hallucination | noun | 8252 | C1
+- | 幻覚 | | Extreme lack of sleep can sometimes cause {{hallucinations}}. | 極度の睡眠不足は時に幻覚を引き起こすことがある。
+
+
+@ rethink | verb | 6257 | B2
+- | ～を考え直す、再考する | | The crisis forced the government to {{rethink}} its energy policy. | その危機により政府はエネルギー政策の再考を迫られた。
+
+@ unethical | adjective | 6259 | B2
+- | 非倫理的な | | Many people believe that testing cosmetics on animals is {{unethical}}. | 動物で化粧品を試験するのは非倫理的だと考える人は多い。
+
+@ municipal | adjective | 8254 | C1
+- | 市の、地方自治体の | | The {{municipal}} government plans to build a new public library. | 市当局は新しい公立図書館の建設を計画している。
+
+@ posture | noun | 6272 | B2
+- | 姿勢 | | Sitting at a desk all day can harm your {{posture}}. | 一日中机に向かっていると姿勢が悪くなりかねない。
+- | 態度、立場 | | The country adopted a more defensive {{posture}} after the attack. | 攻撃の後、その国はより防御的な態度をとった。
+
+@ invalid | adjective | 6270 | B2
+- | 無効な、根拠のない | | The court ruled that the contract was {{invalid}}. | 裁判所はその契約が無効であると判断した。
+
+@ mutation | noun | 8257 | C1
+- | 突然変異、変化 | | A single genetic {{mutation}} can make a virus more dangerous. | たった一つの遺伝子の突然変異がウイルスをより危険にすることがある。
+
+@ momentum | noun | 6280 | B2
+- | 勢い、弾み | gain momentum | The campaign for reform gained {{momentum}} after the scandal. | その不祥事の後、改革運動は勢いを増した。
+
+@ foremost | adjective | 8263 | C1
+- | 第一の、最も重要な | first and foremost（何よりもまず） | She was one of the {{foremost}} scientists of her generation. | 彼女は同世代で最も優れた科学者の一人だった。
+
+@ feeble | adjective | 8262 | C1
+- | 弱々しい、説得力のない | | He offered only a {{feeble}} excuse for missing the meeting. | 彼は会議を欠席したことについて苦しい言い訳しかしなかった。
+
+@ compact | adjective | 6285 | B2
+- | 小型の、ぎっしり詰まった | | Many city dwellers prefer {{compact}} cars that are easy to park. | 都市の住民の多くは駐車しやすい小型車を好む。
+
+@ entity | noun | 8260 | C1
+- | 存在、実体、組織体 | | The company now operates as a separate legal {{entity}}. | その会社は現在、独立した法人として運営されている。
+
+@ administer | verb | 8266 | C1
+- | ～を管理する、運営する | | The fund is {{administered}} by a committee of local citizens. | その基金は地域住民の委員会によって運営されている。
+- | （薬など）を投与する、（試験）を実施する | | Nurses {{administered}} the medicine every four hours. | 看護師たちは 4 時間ごとにその薬を投与した。
+
+@ erratic | adjective | 8267 | C1
+- | 不規則な、気まぐれな | | The patient's {{erratic}} behavior worried his family. | その患者の不安定な行動は家族を心配させた。
+
+@ stature | noun | 8269 | C1
+- | 名声、地位 | | Her {{stature}} as a writer grew after the novel won a major prize. | その小説が大きな賞を取ってから、作家としての彼女の名声は高まった。
+- | 身長 | | He was a man of small {{stature}} but great energy. | 彼は小柄だが精力的な人だった。
+
+@ fringe | noun | 8268 | C1
+- | 周辺、（集団の）非主流派 | on the fringe(s) of A | Such radical views remain on the {{fringe}} of mainstream politics. | そのような過激な見解は主流政治の周縁にとどまっている。
+
+@ strife | noun | 8270 | C1
+- | 争い、不和 | | Years of civil {{strife}} left the country deeply divided. | 長年の内紛でその国は深く分断された。
+
+@ hypocrisy | noun | 8273 | C1
+- | 偽善 | | Critics accused the leader of {{hypocrisy}} for flying privately while promoting green policies. | 環境政策を推進しながら自家用機で移動するとして、批評家はその指導者を偽善だと非難した。
+
+@ eminent | adjective | 8272 | C1
+- | 著名な、高名な | | An {{eminent}} historian was invited to give the opening lecture. | 著名な歴史学者が開会講演をするよう招かれた。
+
+@ withstand | verb | 8278 | C1
+- | ～に耐える、持ちこたえる | | The new buildings are designed to {{withstand}} strong earthquakes. | 新しい建物は強い地震に耐えるよう設計されている。
+
+@ redeem | verb | 8277 | C1
+- | ～を償う、（欠点）を補う | redeem oneself（名誉を挽回する） | The film's beautiful music partly {{redeems}} its weak plot. | 美しい音楽がその映画の弱い筋書きを部分的に補っている。
+
+@ rehabilitation | noun | 8282 | C1
+- | 社会復帰、リハビリ | | Prisons should focus on {{rehabilitation}} rather than punishment alone. | 刑務所は罰だけでなく社会復帰に重点を置くべきだ。
+
+@ inability | noun | 6329 | B2
+- | できないこと、無能力 | inability to do | His {{inability}} to admit mistakes made him hard to work with. | 誤りを認められないせいで、彼は一緒に働きにくい人だった。
+
+@ duration | noun | 6326 | B2
+- | 持続期間、継続時間 | for the duration of A | Phones must be switched off for the {{duration}} of the exam. | 試験の間はずっと電話の電源を切っておかなければならない。
+
+@ latitude | noun | 8284 | C1
+- | 緯度 | | Plants that grow at high {{latitudes}} must survive long winters. | 高緯度で育つ植物は長い冬を生き延びなければならない。
+- | （行動・解釈の）自由、許容範囲 | | Teachers were given considerable {{latitude}} in choosing their materials. | 教師は教材の選択にかなりの裁量を与えられていた。
+
+@ malicious | adjective | 8286 | C1
+- | 悪意のある | | Someone spread {{malicious}} rumors about the candidate online. | 誰かがその候補者について悪意のあるうわさをネットで広めた。
+
+@ patronize | verb | 8287 | C1
+- | ～を見下した態度で扱う | | Do not {{patronize}} elderly people by speaking to them like children. | 子どもに話すように話して高齢者を見下してはならない。
+
+@ fertile | adjective | 6339 | B2
+- | 肥沃な、繁殖力のある | | The river carried {{fertile}} soil down to the plains. | 川は肥沃な土を平野へと運んだ。
+- | （想像力などが）豊かな | | The city proved to be {{fertile}} ground for new artistic movements. | その都市は新しい芸術運動を生む豊かな土壌であることがわかった。
+
+@ sever | verb | 8288 | C1
+- | ～を切断する、（関係）を断つ | sever ties with A | The two countries {{severed}} diplomatic relations after the incident. | その事件の後、両国は外交関係を断絶した。
+
+@ enlist | verb | 8285 | C1
+- | （協力など）を得る | enlist A's help | The school {{enlisted}} the help of parents to clean the park. | 学校は公園を清掃するために保護者の協力を得た。
+- | 入隊する | | Thousands of young men {{enlisted}} when the war began. | 戦争が始まると何千人もの若者が入隊した。
+
+@ behavioral | adjective | 6346 | B2
+- | 行動の、行動に関する | | The study looked at {{behavioral}} changes in children who use smartphones. | その研究はスマートフォンを使う子どもの行動の変化を調べた。
+
+@ intrigue | verb | 8297 | C1
+- | ～の好奇心をそそる | be intrigued by A | Scientists were {{intrigued}} by the unusual shape of the fossil. | 科学者たちはその化石の珍しい形に興味をそそられた。
+- noun | 陰謀、策略 | | The novel is full of political {{intrigue}} at the royal court. | その小説は宮廷での政治的陰謀に満ちている。
+
+@ apparatus | noun | 8294 | C1
+- | 器具、装置 | | Divers carry breathing {{apparatus}} when they go deep underwater. | ダイバーは深く潜るとき呼吸装置を身に着ける。
+- | （組織の）機構 | | The state security {{apparatus}} watched citizens closely. | 国家の治安機構が市民を厳しく監視していた。
+
+@ resentment | noun | 8303 | C1
+- | 憤り、恨み | | Unfair pay created deep {{resentment}} among the workers. | 不公平な賃金は労働者の間に深い憤りを生んだ。
+
+@ stabilize | verb | 8304 | C1
+- | ～を安定させる、安定する | | The central bank acted to {{stabilize}} the currency. | 中央銀行は通貨を安定させるために動いた。
+
+@ incompetence | noun | 8299 | C1
+- | 無能、能力不足 | | The disaster was blamed on the {{incompetence}} of local officials. | その災害は地元当局者の無能さのせいだとされた。
+
+@ hemisphere | noun | 8298 | C1
+- | （地球・脳の）半球 | | Seasons in the southern {{hemisphere}} are the reverse of those in Japan. | 南半球の季節は日本の季節と逆である。
+
+@ mandate | noun | 8301 | C1
+- | （選挙で得た）権限、委任 | | The new government claimed a clear {{mandate}} for reform. | 新政府は改革に対する明確な信任を得たと主張した。
+- verb | ～を義務づける | | The law {{mandates}} that all new houses have solar panels. | その法律はすべての新築住宅に太陽光パネルの設置を義務づけている。
+
+@ pathological | adjective | 8308 | C1
+- | 病的な、病理学の | | He was a {{pathological}} liar who could not stop inventing stories. | 彼は作り話をやめられない病的なうそつきだった。
+
+@ beforehand | adverb | 6400 | B2
+- | 前もって、事前に | | Please let us know {{beforehand}} if you cannot attend. | 出席できない場合は事前にお知らせください。
+
+@ litigation | noun | 8311 | C1
+- | 訴訟 | | The dispute ended up in years of costly {{litigation}}. | その紛争は何年にも及ぶ費用のかかる訴訟になった。
+
+@ urgency | noun | 6413 | B2
+- | 緊急性、切迫 | a sense of urgency | The report shows the {{urgency}} of reducing carbon emissions. | その報告書は炭素排出を削減する緊急性を示している。
+
+@ apprehend | verb | 8314 | C1
+- | ～を逮捕する | | The thief was {{apprehended}} at the airport as he tried to leave the country. | その泥棒は出国しようとしたところを空港で逮捕された。
+- | ～を理解する、把握する | | Young children cannot fully {{apprehend}} the idea of death. | 幼い子どもは死という概念を十分に理解できない。
+
+@ intervene | verb | 6418 | B2
+- | 介入する、仲裁する | intervene in A | The government decided to {{intervene}} in the currency market. | 政府は為替市場に介入することを決めた。
+
+@ flattery | noun | 8324 | C1
+- | お世辞、へつらい | | She was not influenced by {{flattery}} and judged people by their actions. | 彼女はお世辞に左右されず、人を行動で判断した。
+
+@ expel | verb | 8323 | C1
+- | ～を追放する、退学させる | expel A from B | The student was {{expelled}} from school for cheating. | その生徒は不正行為で退学処分になった。
+
+@ duly | adverb | 8329 | C1
+- | 正式に、予想どおりに | | The forms were {{duly}} signed and returned to the office. | 書類は正式に署名され、事務所に返送された。
+
+@ simplicity | noun | 6461 | B2
+- | 簡素、単純さ | | The beauty of the theory lies in its {{simplicity}}. | その理論の美しさは単純さにある。
+
+@ havoc | noun | 8330 | C1
+- | 大混乱、大損害 | wreak havoc on A | The storm caused {{havoc}} on the roads during rush hour. | 嵐はラッシュアワーの道路に大混乱をもたらした。
+
+@ intolerable | adjective | 8332 | C1
+- | 耐えられない | | The noise from the factory became {{intolerable}} for nearby residents. | 工場の騒音は近隣住民にとって耐えがたいものになった。
+
+@ dispense | verb | 8328 | C1
+- | ～を分配する、（薬）を調剤する | dispense with A（A なしで済ます） | We can {{dispense with}} formalities and start the discussion now. | 形式的なことは省いて、すぐに議論を始めましょう。
+
+@ clash | noun | 6464 | B2
+- | 衝突、対立 | a clash between A and B | The novel describes a {{clash}} between tradition and modern values. | その小説は伝統と現代の価値観の衝突を描いている。
+- verb | 衝突する、対立する | clash with A | Protesters {{clashed}} with police outside the parliament. | 抗議者たちは議会の外で警察と衝突した。
+
+@ aversion | noun | 8339 | C1
+- | 嫌悪、反感 | have an aversion to A | Many investors have a strong {{aversion}} to risk. | 多くの投資家はリスクを強く嫌う。
+
+@ ominous | adjective | 8340 | C1
+- | 不吉な、険悪な | | Dark clouds gathered in an {{ominous}} way over the mountains. | 山の上に黒い雲が不気味に集まった。
+
+@ prospective | adjective | 8341 | C1
+- | 将来の、見込みのある | | The university holds open days for {{prospective}} students. | その大学は入学希望者向けにオープンキャンパスを開いている。
+
+@ anthropology | noun | 8344 | C1
+- | 人類学 | | She studied cultural {{anthropology}} and lived with a remote tribe for a year. | 彼女は文化人類学を学び、辺境の部族と 1 年間暮らした。
+
+@ alignment | noun | 8343 | C1
+- | 一直線にそろうこと、協調 | in alignment with A | The company's goals are in {{alignment}} with national policy. | その会社の目標は国の政策と一致している。
+
+@ archive | noun | 6475 | B2
+- | 記録保管所、古文書 | | Historians spent months searching the national {{archives}}. | 歴史家たちは何か月もかけて国立公文書館を調べた。
+
+@ prodigy | noun | 8346 | C1
+- | 天才、神童 | | Mozart was a musical {{prodigy}} who composed as a small child. | モーツァルトは幼い頃から作曲した音楽の神童だった。
+
+@ invaluable | adjective | 6493 | B2
+- | 非常に貴重な | | Her advice proved {{invaluable}} when I started my own business. | 起業したとき、彼女の助言は非常に貴重なものだとわかった。
+
+@ relocate | verb | 6511 | B2
+- | 移転する、～を移転させる | | Many firms {{relocated}} their factories to countries with cheaper labor. | 多くの企業が工場を人件費の安い国に移転した。
+
+@ singular | adjective | 8350 | C1
+- | 並外れた、まれな | | The project was a {{singular}} achievement in the history of science. | その計画は科学史上まれに見る業績だった。
+- | （文法）単数の | | The verb must agree with a {{singular}} subject. | 動詞は単数の主語と一致しなければならない。
+
+@ lucid | adjective | 8349 | C1
+- | 明快な、わかりやすい | | The professor gave a {{lucid}} explanation of a difficult theory. | 教授は難しい理論を明快に説明した。
+
+@ consultation | noun | 6517 | B2
+- | 相談、協議 | in consultation with A | The plan was made in {{consultation}} with local residents. | その計画は地元住民と協議して作られた。
+
+@ underlying | adjective | 6524 | B2
+- | 根本的な、根底にある | | We must address the {{underlying}} causes of poverty, not just its symptoms. | 貧困の症状だけでなく、その根本的な原因に取り組まなければならない。
+
+@ combustion | noun | 8353 | C1
+- | 燃焼 | | The {{combustion}} of fossil fuels releases large amounts of carbon dioxide. | 化石燃料の燃焼は大量の二酸化炭素を放出する。
+
+@ outright | adverb | 8364 | C1
+- | 完全に、きっぱりと | | Some experts called for the drug to be banned {{outright}}. | その薬を全面的に禁止すべきだと求める専門家もいた。
+- adjective | 完全な、明白な | | The story was an {{outright}} lie from beginning to end. | その話は最初から最後まで真っ赤なうそだった。
+
+@ anomaly | noun | 8359 | C1
+- | 異常、例外 | | Scientists first thought the strange result was just a statistical {{anomaly}}. | 科学者たちは当初、その奇妙な結果を単なる統計上の異常だと考えた。
+
+@ untold | adjective | 8371 | C1
+- | 計り知れない、語られていない | | The war caused {{untold}} suffering to ordinary people. | 戦争は一般の人々に計り知れない苦しみをもたらした。
+
+@ taboo | noun | 8370 | C1
+- | タブー、禁忌 | | In some cultures, talking about money is still a {{taboo}}. | 文化によってはお金の話をすることが今でもタブーである。
+
+@ visibility | noun | 6551 | B2
+- | 視界、目立つこと | | Thick fog reduced {{visibility}} to less than fifty meters. | 濃い霧で視界は 50 メートル未満になった。
+
+@ affliction | noun | 8375 | C1
+- | 苦痛、病気 | | Loneliness is a common {{affliction}} of modern urban life. | 孤独は現代の都市生活によく見られる苦しみである。
+
+@ newfound | adjective | 8380 | C1
+- | 新たに得た、新発見の | | With her {{newfound}} confidence, she began to speak up in class. | 新たに得た自信で、彼女は授業で発言し始めた。
+
+@ pertinent | adjective | 8382 | C1
+- | 関連のある、適切な | pertinent to A | Please include only information {{pertinent}} to the question. | 質問に関係のある情報だけを含めてください。
+
+@ malice | noun | 8379 | C1
+- | 悪意、敵意 | | I believe he made the mistake through carelessness, not {{malice}}. | 彼がその誤りを犯したのは悪意ではなく不注意からだと思う。
+
+@ evolutionary | adjective | 8377 | C1
+- | 進化の、進化論的な | | From an {{evolutionary}} point of view, fear helped humans survive. | 進化の観点から見ると、恐怖は人類の生存を助けた。
+
+@ contamination | noun | 8376 | C1
+- | 汚染 | | Tests revealed {{contamination}} of the water supply by chemicals. | 検査で水道が化学物質で汚染されていることがわかった。
+
+@ unjust | adjective | 6571 | B2
+- | 不当な、不公平な | | Many citizens protested against the {{unjust}} law. | 多くの市民がその不当な法律に抗議した。
+
+@ invasive | adjective | 8388 | C1
+- | 侵入性の、（生物が）外来で広がる | invasive species | {{Invasive}} species can destroy the balance of local ecosystems. | 侵略的外来種は地域の生態系の均衡を壊しうる。
+
+@ recipient | noun | 8389 | C1
+- | 受取人、受賞者 | | She was the youngest {{recipient}} of the award. | 彼女はその賞の最年少受賞者だった。
+
+@ scorn | noun | 8390 | C1
+- | 軽蔑、あざけり | | His proposal was met with {{scorn}} by his colleagues. | 彼の提案は同僚たちから軽蔑された。
+
+@ reconcile | verb | 8398 | C1
+- | ～を調和させる、両立させる | reconcile A with B | It is hard to {{reconcile}} economic growth with environmental protection. | 経済成長と環境保護を両立させるのは難しい。
+- | ～を和解させる | be reconciled with A | After years of silence, the brothers were finally {{reconciled}}. | 何年も口をきかなかった後、兄弟はついに和解した。
+
+@ empathy | noun | 6578 | B2
+- | 共感、感情移入 | empathy for A | Reading novels may help children develop {{empathy}} for others. | 小説を読むことは子どもが他者への共感を育む助けになるかもしれない。
+
+@ dismissal | noun | 8402 | C1
+- | 解雇、退け | | The worker challenged his {{dismissal}} in court. | その労働者は解雇の不当を法廷で争った。
+
+@ subjective | adjective | 6597 | B2
+- | 主観的な | | Judgments about beauty are largely {{subjective}}. | 美についての判断は大部分が主観的なものだ。
+
+@ addictive | adjective | 6588 | B2
+- | 中毒性のある、やみつきになる | | Social media apps are designed to be {{addictive}}. | ソーシャルメディアのアプリは中毒性を持つように設計されている。
+
+@ reversal | noun | 8407 | C1
+- | 逆転、反転 | | The decision marked a complete {{reversal}} of government policy. | その決定は政府の政策の完全な転換を示していた。
+
+@ impending | adjective | 8417 | C1
+- | 差し迫った | | Animals seem to sense an {{impending}} earthquake. | 動物は差し迫った地震を感じ取るようだ。
+
+@ sensory | adjective | 8421 | C1
+- | 感覚の | | Babies learn about the world through {{sensory}} experience. | 赤ちゃんは感覚的な経験を通して世界について学ぶ。
+
+@ devour | verb | 8425 | C1
+- | ～をむさぼり食う、むさぼるように読む | | As a child, she {{devoured}} every book in the library. | 子どもの頃、彼女は図書館の本を片端からむさぼり読んだ。
+
+@ deviant | adjective | 8424 | C1
+- | （社会規範から）逸脱した | | Sociologists study why some people engage in {{deviant}} behavior. | 社会学者はなぜ一部の人が逸脱行動をとるのかを研究する。
+
+@ imbalance | noun | 8427 | C1
+- | 不均衡 | | There is a growing {{imbalance}} between rich and poor regions. | 豊かな地域と貧しい地域の不均衡が拡大している。
+
+@ reproductive | adjective | 8431 | C1
+- | 生殖の、繁殖の | | Pollution can damage the {{reproductive}} health of fish. | 汚染は魚の生殖機能を損ないうる。
+
+@ oblivious | adjective | 8430 | C1
+- | 気づかない、無関心な | be oblivious to A | He walked on, {{oblivious}} to the danger around him. | 彼は周囲の危険に気づかずに歩き続けた。
+
+@ genre | noun | 6617 | B2
+- | （芸術の）ジャンル、様式 | | Science fiction became a popular {{genre}} in the twentieth century. | ＳＦは 20 世紀に人気のジャンルになった。
+
+@ aftermath | noun | 8433 | C1
+- | 余波、（災害などの）直後の時期 | in the aftermath of A | In the {{aftermath}} of the earthquake, volunteers came from all over the country. | 地震の直後、全国からボランティアが集まった。
+
+
+@ recreational | adjective | 8438 | C1
+- | 娯楽の、レクリエーションの | | The park offers many {{recreational}} activities for families. | その公園は家族向けの多くの娯楽活動を提供している。
+
+@ uproar | noun | 8440 | C1
+- | 騒動、激しい抗議 | | The decision to close the hospital caused a public {{uproar}}. | 病院を閉鎖するという決定は世間の大騒動を引き起こした。
+
+@ monetary | adjective | 8449 | C1
+- | 金融の、貨幣の | monetary policy | The central bank is responsible for {{monetary}} policy. | 中央銀行は金融政策に責任を持つ。
+
+@ instability | noun | 8444 | C1
+- | 不安定 | | Political {{instability}} discouraged foreign investment. | 政治の不安定さが外国からの投資を妨げた。
+
+@ loophole | noun | 8446 | C1
+- | （法の）抜け穴 | | Wealthy people often use tax {{loopholes}} to pay less. | 富裕層はしばしば税の抜け穴を利用して支払いを減らす。
+
+@ inquisitive | adjective | 8456 | C1
+- | 好奇心の強い、詮索好きな | | {{Inquisitive}} children ask questions about everything they see. | 好奇心の強い子どもは目に入るものすべてについて質問する。
+
+@ prolong | verb | 8459 | C1
+- | ～を長引かせる、延長する | | Modern medicine has {{prolonged}} human life considerably. | 現代医学は人間の寿命をかなり延ばした。
+
+@ capitalism | noun | 6647 | B2
+- | 資本主義 | | The book examines how {{capitalism}} changed family life. | その本は資本主義が家族生活をどう変えたかを検討している。
+
+@ negligent | adjective | 8457 | C1
+- | 怠慢な、過失のある | | The court found the company {{negligent}} in protecting its workers. | 裁判所はその会社が労働者の保護を怠ったと認定した。
+
+@ illiterate | adjective | 8463 | C1
+- | 読み書きのできない | | A century ago, much of the population was {{illiterate}}. | 100 年前、人口の多くは読み書きができなかった。
+
+@ diffuse | verb | 8462 | C1
+- | ～を拡散させる、広める | | New technologies {{diffuse}} quickly through society. | 新しい技術は社会にすばやく広まる。
+- adjective | 拡散した、散漫な | | The essay was too {{diffuse}} to make a clear point. | その小論文は散漫すぎて主張がはっきりしなかった。
+
+@ compliance | noun | 8461 | C1
+- | （法・規則の）順守、従うこと | in compliance with A | All factories must operate in {{compliance}} with safety rules. | すべての工場は安全規則に従って操業しなければならない。
+
+@ rampant | adjective | 8470 | C1
+- | はびこる、蔓延した | | Corruption was {{rampant}} in the old government. | 旧政府では汚職がはびこっていた。
+
+@ unravel | verb | 8476 | C1
+- | ～を解明する、ほどく | | Scientists are trying to {{unravel}} the mysteries of the brain. | 科学者たちは脳の謎を解明しようとしている。
+
+@ indulgence | noun | 8468 | C1
+- | 甘やかし、（欲望に）ふけること | | Eating chocolate after dinner is my one small {{indulgence}} during a busy week. | 夕食後にチョコレートを食べるのが、忙しい一週間の中での私のささやかなぜいたくだ。
+
+@ sophistication | noun | 8473 | C1
+- | 洗練、高度さ | | The {{sophistication}} of ancient tools surprised archaeologists. | 古代の道具の精巧さは考古学者を驚かせた。
+
+@ physiology | noun | 8469 | C1
+- | 生理学、生理機能 | | Exercise changes the {{physiology}} of the heart over time. | 運動は時間とともに心臓の生理機能を変える。
+
+@ renewal | noun | 8471 | C1
+- | 更新、再生 | | The city launched a program of urban {{renewal}}. | 市は都市再生計画を始めた。
+
+@ layman | noun | 8479 | C1
+- | 素人、門外漢 | in layman's terms | The doctor explained the illness in {{layman's}} terms. | 医師はその病気を素人にもわかる言葉で説明した。
+
+@ ingenuity | noun | 8488 | C1
+- | 創意工夫、独創性 | | Human {{ingenuity}} has solved many problems that once seemed impossible. | 人間の創意工夫はかつて不可能に思えた多くの問題を解決してきた。
+
+@ justification | noun | 8489 | C1
+- | 正当化、正当な理由 | justification for A | There is no {{justification}} for violence against civilians. | 一般市民への暴力を正当化する理由はない。
+
+@ niche | noun | 8490 | C1
+- | すき間、（ふさわしい）居場所 | | Each species occupies its own ecological {{niche}}. | 各生物種はそれぞれ独自の生態的地位を占めている。
+
+@ ascend | verb | 8484 | C1
+- | 登る、上昇する | | The climbers began to {{ascend}} the mountain before dawn. | 登山者たちは夜明け前に山を登り始めた。
+
+@ dictatorship | noun | 8486 | C1
+- | 独裁政治、独裁国家 | | The country was ruled by a military {{dictatorship}} for decades. | その国は何十年も軍事独裁政権に支配された。
+
+@ cynicism | noun | 8494 | C1
+- | 冷笑、皮肉な見方 | | Repeated scandals have increased public {{cynicism}} about politics. | 繰り返される不祥事で、政治に対する国民の冷笑的な見方が強まった。
+
+@ statistical | adjective | 6705 | B2
+- | 統計の、統計上の | | There is no {{statistical}} evidence that the drug works. | その薬が効くという統計的証拠はない。
+
+@ equilibrium | noun | 8497 | C1
+- | 均衡、平衡 | | Prices change until supply and demand reach {{equilibrium}}. | 価格は需要と供給が均衡に達するまで変化する。
+
+@ clandestine | adjective | 8504 | C1
+- | 秘密の、内密の | | The rebels held {{clandestine}} meetings in the forest. | 反乱軍は森の中で秘密の会合を開いた。
+
+@ insidious | adjective | 8508 | C1
+- | 知らぬ間に進行する、陰険な | | Air pollution has an {{insidious}} effect on health over many years. | 大気汚染は長年にわたって知らぬ間に健康をむしばむ。
+
+@ disparage | verb | 8516 | C1
+- | ～をけなす、見くびる | | Critics {{disparaged}} the novel as shallow. | 批評家たちはその小説を浅いとけなした。
+
+@ impersonal | adjective | 8518 | C1
+- | 人間味のない、個人的でない | | Big cities can feel cold and {{impersonal}}. | 大都市は冷たく人間味がないと感じられることがある。
+
+@ anew | adverb | 8512 | C1
+- | 新たに、再び | | After the fire, the family had to start life {{anew}}. | 火事の後、その家族は新たに生活を始めなければならなかった。
+
+@ ramification | noun | 8780 | C1
+- | （予期せぬ）影響、結果 | | Few people considered the long-term {{ramifications}} of the new law. | 新しい法律の長期的な影響を考えた人はほとんどいなかった。
+
+@ exemplary | adjective | 8517 | C1
+- | 模範的な | | The nurse received an award for her {{exemplary}} service. | その看護師は模範的な勤務により表彰された。
+
+@ punitive | adjective | 8522 | C1
+- | 懲罰的な | | The government imposed {{punitive}} taxes on imported cars. | 政府は輸入車に懲罰的な税を課した。
+
+@ caste | noun | 8513 | C1
+- | カースト、（閉鎖的な）社会階級 | | In the past, a person's {{caste}} determined his job and marriage. | かつてはカーストが人の職業や結婚を決めていた。
+
+@ avail | noun | 8525 | C1
+- | 効果、利益 | to no avail（かいなく） | We searched for the missing dog, but to no {{avail}}. | いなくなった犬を探したが無駄だった。
+
+@ sanction | noun | 8539 | C1
+- | （通例複数形で）制裁 | impose sanctions on A | Several nations imposed economic {{sanctions}} on the country. | いくつかの国がその国に経済制裁を科した。
+- | 認可、承認 | | The plan went ahead without the official {{sanction}} of the board. | その計画は理事会の正式な承認なしに進められた。
+
+@ irrigation | noun | 8532 | C1
+- | 灌漑 | | {{Irrigation}} turned the dry land into productive farmland. | 灌漑によって乾燥した土地が生産性の高い農地に変わった。
+
+@ practitioner | noun | 8536 | C1
+- | 実践者、開業医 | | Medical {{practitioners}} must keep up with new research. | 医療従事者は新しい研究に遅れずについていかなければならない。
+
+@ rigorous | adjective | 8538 | C1
+- | 厳密な、厳格な | | All new drugs must go through {{rigorous}} testing. | すべての新薬は厳密な試験を経なければならない。
+
+@ portray | verb | 6739 | B2
+- | ～を描く、描写する | portray A as B | The media often {{portray}} young people as lazy. | メディアはしばしば若者を怠惰に描く。
+
+@ displacement | noun | 8526 | C1
+- | 強制退去、移動 | | The dam project led to the {{displacement}} of thousands of villagers. | ダム計画で何千人もの村人が立ち退きを強いられた。
+
+@ lineage | noun | 8533 | C1
+- | 血統、系譜 | | The family could trace its {{lineage}} back to the twelfth century. | その一族は自分たちの系譜を 12 世紀までさかのぼることができた。
+
+@ facade | noun | 8542 | C1
+- | （建物の）正面、見せかけ | | Behind a {{facade}} of confidence, he was deeply anxious. | 自信ありげな見せかけの裏で、彼はひどく不安だった。
+
+@ inclination | noun | 8544 | C1
+- | 傾向、意向 | inclination to do | I had no {{inclination}} to argue with him. | 私には彼と言い争う気はなかった。
+
+@ inconclusive | adjective | 8546 | C1
+- | 決定的でない、結論の出ない | | The results of the study were {{inconclusive}}. | その研究の結果は決定的なものではなかった。
+
+@ contention | noun | 8553 | C1
+- | 主張、論争 | It is A's contention that ... | It is my {{contention}} that schools should teach critical thinking. | 学校は批判的思考を教えるべきだというのが私の主張だ。
+
+@ outdated | adjective | 6764 | B2
+- | 時代遅れの | | Some of the laws are {{outdated}} and need to be changed. | それらの法律の一部は時代遅れで、変える必要がある。
+
+@ charismatic | adjective | 8551 | C1
+- | カリスマ性のある | | A {{charismatic}} leader can inspire people to make great sacrifices. | カリスマ性のある指導者は人々に大きな犠牲を払う気にさせることができる。
+
+@ pastime | noun | 6765 | B2
+- | 娯楽、気晴らし | | Reading was once the most popular {{pastime}} for many families. | かつては読書が多くの家庭で最も人気のある娯楽だった。
+
+@ bureaucratic | adjective | 8550 | C1
+- | 官僚的な、お役所的な | | {{Bureaucratic}} procedures slowed down the relief effort. | お役所的な手続きが救援活動を遅らせた。
+
+@ subdue | verb | 8558 | C1
+- | ～を征服する、（感情）を抑える | | The army quickly {{subdued}} the rebellion. | 軍は反乱をすぐに鎮圧した。
+
+@ comparative | adjective | 8552 | C1
+- | 比較の、比較的な | | The two countries lived in {{comparative}} peace for decades. | 両国は何十年も比較的平和に暮らした。
+
+@ symmetry | noun | 8559 | C1
+- | 対称、均整 | | People tend to find faces with more {{symmetry}} attractive. | 人は対称性の高い顔を魅力的だと感じる傾向がある。
+
+@ juncture | noun | 8568 | C1
+- | （重大な）時点、局面 | at this juncture | At this {{juncture}}, it is too early to predict the outcome. | 現時点では結果を予測するのは早すぎる。
+
+@ advisable | adjective | 8563 | C1
+- | 賢明な、望ましい | It is advisable to do | It is {{advisable}} to book tickets well in advance. | 切符はかなり前もって予約しておくのが賢明だ。
+
+@ prowess | noun | 8571 | C1
+- | 優れた腕前、技量 | | The country is known for its technological {{prowess}}. | その国は優れた技術力で知られている。
+
+@ apprehension | noun | 8574 | C1
+- | 不安、懸念 | | Many workers felt {{apprehension}} about the coming changes. | 多くの労働者が近づく変化に不安を感じていた。
+
+@ vantage | noun | 8583 | C1
+- | 有利な位置 | vantage point（見晴らしのよい地点、観点） | From the {{vantage}} point of history, the decision looks wise. | 歴史的な観点から見ると、その決定は賢明に思える。
+
+@ nostalgia | noun | 8580 | C1
+- | 郷愁、懐かしさ | nostalgia for A | Older people often feel {{nostalgia}} for the days of their youth. | 年配の人はしばしば若い頃を懐かしく思う。
+
+@ imposition | noun | 8579 | C1
+- | （税などを）課すこと、押しつけ | | The {{imposition}} of a new tax angered small businesses. | 新しい税が課されたことに中小企業は怒った。
+
+@ amenity | noun | 8779 | C1
+- | （通例複数形で）生活を快適にする設備 | | The new town lacks basic {{amenities}} such as shops and clinics. | その新しい町には店や診療所といった基本的な施設がない。
+
+@ objectivity | noun | 8591 | C1
+- | 客観性 | | Journalists should try to maintain {{objectivity}} in their reports. | 記者は報道において客観性を保つよう努めるべきだ。
+
+@ nominal | adjective | 8590 | C1
+- | 名目上の、わずかな | | The queen is the {{nominal}} head of state, but has no real power. | 女王は名目上の国家元首だが、実権はない。
+
+@ moderation | noun | 8602 | C1
+- | 節度、適度 | in moderation | Coffee is not harmful if you drink it in {{moderation}}. | コーヒーは適度に飲めば害はない。
+
+@ belittle | verb | 8597 | C1
+- | ～をけなす、軽視する | | Never {{belittle}} the efforts of people who are trying their best. | 全力を尽くしている人の努力を決して軽んじてはならない。
+
+@ revoke | verb | 8606 | C1
+- | ～を取り消す、無効にする | | His driving license was {{revoked}} after he caused a serious accident while drunk. | 飲酒中に重大な事故を起こした後、彼の運転免許は取り消された。
+
+@ aristocratic | adjective | 8595 | C1
+- | 貴族の、貴族的な | | She was born into an {{aristocratic}} family in Vienna. | 彼女はウィーンの貴族の家に生まれた。
+
+@ replicate | verb | 8605 | C1
+- | ～を再現する、複製する | | Other scientists failed to {{replicate}} the results of the experiment. | ほかの科学者たちはその実験結果を再現できなかった。
+
+@ exempt | adjective | 8599 | C1
+- | 免除された | be exempt from A | Food is {{exempt}} from the new sales tax. | 食料品は新しい消費税を免除されている。
+
+@ existential | adjective | 8600 | C1
+- | 存在に関わる、実存的な | existential threat | Many scientists see climate change as an {{existential}} threat to humanity. | 多くの科学者は気候変動を人類の存続を脅かすものと見ている。
+
+@ provisional | adjective | 8604 | C1
+- | 暫定的な、仮の | | A {{provisional}} government was set up after the revolution. | 革命の後、暫定政府が樹立された。
+
+@ robust | adjective | 8616 | C1
+- | 頑丈な、しっかりした | | The economy remained {{robust}} despite the global crisis. | 世界的な危機にもかかわらず、その経済は堅調さを保った。
+
+@ milestone | noun | 8614 | C1
+- | 画期的な出来事、節目 | | The invention of printing was a {{milestone}} in human history. | 印刷の発明は人類史における画期的な出来事だった。
+
+@ revert | verb | 8623 | C1
+- | （元の状態に）戻る | revert to A | After the diet ended, he soon {{reverted}} to his old eating habits. | 食事制限が終わると、彼はすぐに昔の食習慣に戻った。
+
+@ fraught | adjective | 8621 | C1
+- | （危険などを）はらんだ | be fraught with A | The journey across the desert was {{fraught}} with danger. | 砂漠を横断する旅は危険に満ちていた。
+
+@ humankind | noun | 6842 | B2
+- | 人類 | | The discovery of fire changed the history of {{humankind}}. | 火の発見は人類の歴史を変えた。
+
+@ irreparable | adjective | 8630 | C1
+- | 取り返しのつかない、修復できない | | The scandal did {{irreparable}} damage to his reputation. | その不祥事は彼の評判に取り返しのつかない傷を与えた。
+
+@ align | verb | 8625 | C1
+- | ～を一直線に並べる、（考えなど）を合わせる | align A with B | The company tried to {{align}} its products with customer needs. | その会社は製品を顧客の要求に合わせようとした。
+
+@ enslave | verb | 8628 | C1
+- | ～を奴隷にする、とりこにする | | Millions of Africans were {{enslaved}} and shipped across the Atlantic. | 何百万人ものアフリカ人が奴隷にされ、大西洋を越えて運ばれた。
+
+@ posterity | noun | 8640 | C1
+- | 後世、子孫 | for posterity | The letters were preserved for {{posterity}} in the museum. | その手紙は後世のために博物館に保存された。
+
+@ devise | verb | 6876 | B2
+- | ～を考案する、工夫する | | Engineers {{devised}} a new way to store solar energy. | 技術者たちは太陽エネルギーを蓄える新しい方法を考案した。
+
+@ hierarchy | noun | 8652 | C1
+- | 階層制、序列 | | In a strict {{hierarchy}}, junior staff rarely question their bosses. | 厳しい序列の中では、若手の職員が上司に異を唱えることはめったにない。
+
+@ adage | noun | 8647 | C1
+- | 格言、ことわざ | | As the old {{adage}} says, time is money. | 古い格言にあるとおり、時は金なりだ。
+
+@ stipulate | verb | 8659 | C1
+- | ～を規定する、明記する | stipulate that ... | The contract {{stipulates}} that payment must be made within thirty days. | 契約は支払いが 30 日以内に行われなければならないと定めている。
+
+@ fictitious | adjective | 8666 | C1
+- | 架空の、虚偽の | | All the characters in this novel are {{fictitious}}. | この小説の登場人物はすべて架空のものである。
+
+@ zeal | noun | 8676 | C1
+- | 熱意、熱心さ | | The new teacher approached her job with great {{zeal}}. | 新任の教師は大きな熱意をもって仕事に取り組んだ。
+
+@ subordinate | noun | 8674 | C1
+- | 部下 | | A good manager listens to the opinions of {{subordinates}}. | よい管理職は部下の意見に耳を傾ける。
+- adjective | 下位の、従属的な | be subordinate to A | In that society, women were {{subordinate}} to men by law. | その社会では女性は法律上男性に従属していた。
+
+@ derogatory | adjective | 8662 | C1
+- | 軽蔑的な、差別的な | | The politician apologized for his {{derogatory}} remarks about immigrants. | その政治家は移民に関する差別的な発言について謝罪した。
+
+@ disprove | verb | 8664 | C1
+- | ～の誤りを証明する、反証する | | Scientists have never been able to {{disprove}} the theory. | 科学者たちはその理論が誤りだと証明できたことがない。
+
+@ severity | noun | 8686 | C1
+- | 深刻さ、厳しさ | | Doctors judge the {{severity}} of an injury before treating it. | 医師は治療する前にけがの重さを判断する。
+
+@ analytical | adjective | 8677 | C1
+- | 分析的な | | The job requires strong {{analytical}} skills. | その仕事には高い分析力が必要だ。
+
+@ befall | verb | 8679 | C1
+- | （災難などが）～に降りかかる | | No one could have predicted the tragedy that {{befell}} the town. | その町を襲った悲劇を予測できた者はいなかっただろう。
+
+@ avert | verb | 8678 | C1
+- | ～を回避する、（目）をそらす | | Quick action by the pilot {{averted}} a disaster. | 操縦士の素早い行動が惨事を回避した。
+
+@ validity | noun | 8688 | C1
+- | 妥当性、有効性 | | Some researchers questioned the {{validity}} of the survey. | その調査の妥当性を疑問視する研究者もいた。
+
+@ impediment | noun | 8683 | C1
+- | 障害、妨げ | an impediment to A | Lack of education is a major {{impediment}} to development. | 教育の欠如は発展の大きな障害である。
+
+@ obstruct | verb | 8684 | C1
+- | ～を妨げる、ふさぐ | | A fallen tree {{obstructed}} the road, so the ambulance had to take another route. | 倒れた木が道路をふさいでいたので、救急車は別の道を通らなければならなかった。
+
+@ adhere | verb | 8689 | C1
+- | （規則などを）守る、固執する | adhere to A | All members must {{adhere}} to the rules of the club. | 全会員はクラブの規則を守らなければならない。
+
+@ correlation | noun | 8694 | C1
+- | 相関関係 | correlation between A and B | There is a strong {{correlation}} between education and income. | 教育と収入の間には強い相関関係がある。
+
+@ undue | adjective | 8704 | C1
+- | 過度の、不当な | | The new rules place {{undue}} pressure on small farmers. | 新しい規則は小規模農家に過度の負担をかけている。
+
+@ sustenance | noun | 8012 | C1
+- | 栄養物、生命を支えるもの | | The river provided {{sustenance}} for the villages along its banks. | その川は流域の村々の暮らしを支えていた。
+
+@ sovereignty | noun | 8701 | C1
+- | 主権、統治権 | | The two countries still dispute {{sovereignty}} over the islands. | 両国は今もその島々の領有権を争っている。
+
+@ aberration | noun | 8706 | C1
+- | 逸脱、異常 | | The poor result was an {{aberration}} in an otherwise successful season. | その悪い結果は、それ以外は好調だったシーズンの中での例外だった。
+
+@ incidental | adjective | 8714 | C1
+- | 付随的な、偶然の | incidental to A | The social benefits were {{incidental}} to the main purpose of the project. | 社会的な利点はその計画の主目的に付随するものだった。
+
+@ incompatible | adjective | 8715 | C1
+- | 相いれない、両立しない | incompatible with A | His behavior was {{incompatible}} with his position as a judge. | 彼の振る舞いは裁判官という立場と相いれなかった。
+
+@ synonymous | adjective | 8724 | C1
+- | 同義の、（～と）同じ意味を持つ | be synonymous with A | For many people, the brand is {{synonymous}} with quality. | 多くの人にとってそのブランドは品質の代名詞だ。
+
+@ envision | verb | 8728 | C1
+- | ～を心に描く、想像する | | Few people {{envisioned}} how quickly the internet would spread. | インターネットがどれほど速く広まるかを予想した人はほとんどいなかった。
+
+@ dissuade | verb | 8727 | C1
+- | （人）を説得して思いとどまらせる | dissuade A from doing | Her friends tried to {{dissuade}} her from quitting school. | 友人たちは彼女に退学を思いとどまらせようとした。
+
+@ impart | verb | 8731 | C1
+- | ～を伝える、授ける | impart A to B | Good teachers {{impart}} not only knowledge but also curiosity. | よい教師は知識だけでなく好奇心も伝える。
+
+@ obscurity | noun | 8735 | C1
+- | 無名、不明瞭 | | The painter died in {{obscurity}}, and became famous only later. | その画家は無名のまま亡くなり、後になって初めて有名になった。
+
+@ precedence | noun | 8736 | C1
+- | 優先、上位 | take precedence over A | In public transport, safety must always take {{precedence}} over speed and cost. | 公共交通では、安全が常に速さや費用より優先されなければならない。
+
+@ disdain | noun | 8726 | C1
+- | 軽蔑、蔑視 | disdain for A | She could not hide her {{disdain}} for dishonest politicians. | 彼女は不誠実な政治家への軽蔑を隠せなかった。
+
+@ stigma | noun | 8738 | C1
+- | 汚名、偏見 | | There is still a social {{stigma}} attached to mental illness. | 心の病には今も社会的な偏見がつきまとっている。
+
+@ intangible | adjective | 8732 | C1
+- | 無形の、触れることのできない | | Trust is an {{intangible}} asset that is hard to rebuild. | 信頼は一度失うと取り戻すのが難しい無形の財産だ。
+
+@ replenish | verb | 8756 | C1
+- | ～を補充する、再び満たす | | It takes many years to {{replenish}} underground water supplies. | 地下水を補充するには何年もかかる。
+
+@ legitimacy | noun | 8752 | C1
+- | 正当性、合法性 | | The election results gave the new leader {{legitimacy}}. | 選挙結果が新しい指導者に正統性を与えた。
+
+@ coexist | verb | 8761 | C1
+- | 共存する | coexist with A | Humans must learn to {{coexist}} with wild animals. | 人間は野生動物と共存することを学ばなければならない。
+
+@ skeptic | noun | 8772 | C1
+- | 懐疑的な人 | | Even {{skeptics}} admitted that the new method worked well. | 懐疑的な人々でさえ、その新しい方法がうまくいくことを認めた。
+
+@ suppression | noun | 8773 | C1
+- | 抑圧、鎮圧 | | The government's {{suppression}} of free speech drew international criticism. | 政府による言論の自由の抑圧は国際的な批判を招いた。
+
+@ wherein | adverb | 8778 | C1
+- | そこで、その中で | | The report describes a system {{wherein}} every citizen receives a basic income. | その報告書は、すべての市民が基本所得を受け取る仕組みを説明している。
+
+@ tenacious | adjective | 8774 | C1
+- | 粘り強い、しつこい | | Her {{tenacious}} efforts finally led to a breakthrough. | 彼女の粘り強い努力がついに突破口を開いた。
+
+@ entice | verb | 8748 | C1
+- | ～を誘い込む、そそのかす | entice A to do | Low prices {{enticed}} customers to buy more than they needed. | 安い価格につられて客は必要以上に買った。
+
+@ satire | noun | 8644 | C1
+- | 風刺 | | The novel is a sharp {{satire}} on modern consumer society. | その小説は現代の消費社会に対する鋭い風刺である。
+
+@ genome | noun | 8749 | C1
+- | ゲノム（全遺伝情報） | | Scientists completed the map of the human {{genome}} in 2003. | 科学者たちは 2003 年にヒトゲノムの解読を完了した。
+
+@ materialize | verb | 8768 | C1
+- | 実現する、具体化する | | The thousands of jobs promised by the new factory never {{materialized}}. | 新工場がもたらすと約束された何千もの雇用は結局実現しなかった。
+
+
+@ resolute | adjective | 8673 | C1
+- | 断固とした、決然とした | | The leader remained {{resolute}} in the face of strong opposition. | 強い反対に直面しても、その指導者は断固とした態度を崩さなかった。
+
+@ primate | noun | 8622 | C1
+- | 霊長類 | | Chimpanzees are among the most intelligent {{primates}}. | チンパンジーは最も知能の高い霊長類の一つである。
+
+@ appease | verb | 8759 | C1
+- | ～をなだめる、（要求に）譲歩する | | The government cut taxes to {{appease}} angry voters. | 政府は怒った有権者をなだめるために減税した。
+
+@ gullible | adjective | 8355 | C1
+- | だまされやすい | | {{Gullible}} people are easy targets for online scams. | だまされやすい人はネット詐欺の格好の標的だ。
+
+@ astute | adjective | 8451 | C1
+- | 抜け目のない、鋭い | | She was an {{astute}} observer of human nature. | 彼女は人間の本性を鋭く観察する人だった。
+
+@ callous | adjective | 8460 | C1
+- | 冷淡な、無神経な | | His {{callous}} remarks about the victims shocked the public. | 被害者についての彼の無神経な発言は世間を驚かせた。
+
+@ dismal | adjective | 8477 | C1
+- | 陰気な、惨めな | | The team's {{dismal}} performance disappointed its fans. | チームのひどい成績はファンを失望させた。
+
+@ outcast | noun | 8345 | C1
+- | 追放された人、のけ者 | | People with the disease were once treated as social {{outcasts}}. | その病気の人々はかつて社会ののけ者として扱われた。
+
+@ cosmetic | adjective | 6238 | B2
+- | 表面的な、うわべの | | The reforms were merely {{cosmetic}} and changed nothing important. | その改革は表面的なもので、重要なことは何も変えなかった。
+
+@ compulsive | adjective | 8241 | C1
+- | 強迫的な、やめられない | | Some teenagers become {{compulsive}} users of social media. | 十代の中にはソーシャルメディアをやめられなくなる者もいる。
+
+@ trafficking | noun | 8439 | C1
+- | 不正取引、密売 | human trafficking | Many countries are cooperating to fight human {{trafficking}}. | 多くの国が人身売買と闘うために協力している。
+
+@ scripture | noun | 8335 | C1
+- | 聖典、経典 | | Monks spent their days copying {{scripture}} by hand. | 修道士たちは聖典を手で書き写して日々を過ごした。
+
+@ bribery | noun | 8327 | C1
+- | 贈収賄、わいろ | | The minister was arrested on charges of {{bribery}}. | その大臣は贈収賄の容疑で逮捕された。
+
+@ delinquent | adjective | 8321 | C1
+- | 非行の、（支払いが）滞った | | The program helps {{delinquent}} teenagers return to school. | その計画は非行に走った十代が学校に戻るのを助ける。
+
+@ expendable | adjective | 8296 | C1
+- | 使い捨ての、犠牲にしてもよい | | Workers felt they were treated as {{expendable}} by the company. | 労働者たちは会社に使い捨てとして扱われていると感じた。
+
+@ observant | adjective | 8369 | C1
+- | 観察力の鋭い、よく気がつく | | An {{observant}} child noticed that the bird had a broken wing. | よく気のつく子どもが、その鳥の翼が折れていることに気づいた。
+
+@ bleak | adjective | 8416 | C1
+- | 暗い、希望のない | | Without investment, the future of the town looks {{bleak}}. | 投資がなければ、その町の未来は暗い。
+
+@ grit | noun | 8478 | C1
+- | 根性、気概 | | Success often depends more on {{grit}} than on talent. | 成功はしばしば才能よりも根性にかかっている。
+
+@ wholesome | adjective | 6337 | B2
+- | 健全な、健康によい | | Parents want {{wholesome}} entertainment for their children. | 親は子どものために健全な娯楽を望んでいる。
+
+@ stamina | noun | 6336 | B2
+- | 持久力、スタミナ | | Marathon runners need great {{stamina}} to keep a steady pace for over two hours. | マラソン選手には 2 時間以上一定のペースを保つための大きな持久力が必要だ。
+
+@ mythical | adjective | 8509 | C1
+- | 神話の、架空の | | The dragon is a {{mythical}} creature found in many cultures. | 竜は多くの文化に見られる神話上の生き物である。
+
+@ primal | adjective | 8397 | C1
+- | 原始の、根源的な | | Fear of the dark may be a {{primal}} human instinct. | 暗闇への恐怖は人間の根源的な本能なのかもしれない。
+
+@ detest | verb | 8315 | C1
+- | ～をひどく嫌う | detest doing | She {{detested}} being told what to do, so she decided to start her own company. | 彼女は指図されるのがひどく嫌いだったので、自分の会社を始めることにした。
+
+@ rotate | verb | 6194 | B2
+- | 回転する、交代で行う | | The earth {{rotates}} once every twenty-four hours, which gives us day and night. | 地球は 24 時間に 1 回自転し、それによって昼と夜が生まれる。
+
+@ atheist | noun | 8415 | C1
+- | 無神論者 | | He was raised in a religious family but became an {{atheist}}. | 彼は信心深い家庭で育ったが無神論者になった。
+
+@ enzyme | noun | 8426 | C1
+- | 酵素 | | {{Enzymes}} in the stomach help break down food so that the body can absorb it. | 胃の中の酵素は、体が吸収できるように食べ物の分解を助ける。
+
+@ inland | adverb | 6458 | B2
+- | 内陸へ、内陸に | | The settlers moved {{inland}} in search of farmland. | 入植者たちは農地を求めて内陸へ移動した。

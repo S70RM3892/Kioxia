@@ -119,6 +119,9 @@ export function parseDataFile(file: string, text: string, errors: DataError[]): 
 /** 不規則変化（例文の対象範囲が見出し語の活用形かを判定するため） */
 export const IRREGULAR: Record<string, string[]> = {
   be: ['am', 'is', 'are', 'was', 'were', 'been', 'being'],
+  weep: ['wept'],
+  dwell: ['dwelt'],
+  interweave: ['interwove', 'interwoven'],
   bear: ['bore', 'borne', 'born'],
   become: ['became'],
   begin: ['began', 'begun'],
