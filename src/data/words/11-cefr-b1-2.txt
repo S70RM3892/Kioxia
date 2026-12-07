@@ -428,7 +428,7 @@
 
 @ disturbance | noun | 3517 | B1
 -  | 騒ぎ、騒動 | cause a disturbance | Police were called to deal with a {{disturbance}} outside the bar. | 酒場の外での騒ぎに対処するため警察が呼ばれた。
--  | 妨害、乱れ | sleep disturbance | Heavy traffic at night can cause sleep {{disturbance}}. | 夜間の激しい交通は睡眠障害の原因になりうる。
+-  | 妨害、（睡眠・心身の）乱れ | sleep disturbance | Heavy traffic at night can cause sleep {{disturbance}}. | 夜間の激しい交通は睡眠障害の原因になりうる。
 
 @ dive | verb | 3518 | B1
 -  | 飛び込む、潜る | dive into A | The boy {{dived}} into the pool to rescue his little sister. | 少年は妹を助けようとプールに飛び込んだ。
