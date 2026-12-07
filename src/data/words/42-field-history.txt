@@ -34,10 +34,10 @@
 
 
 
-@ clan | noun | 4514 | 予想,B1
+@ clan | noun | 4321 | 予想,B1
 - | 氏族、一族 | | Each {{clan}} claimed descent from a different animal ancestor. | それぞれの氏族は、異なる動物の祖先の子孫であると主張していた。
 
-@ folktale | noun | 4994 | 予想,B1
+@ folktale | noun | 4993 | 予想,B1
 - | 民話、昔話 | | The same {{folktale}} appears in slightly different forms in many parts of Asia. | 同じ民話が、アジアの多くの地域で少しずつ違った形で現れる。
 
 @ literate | adjective | 7428 | 予想,B2
@@ -50,7 +50,7 @@
 @ transcribe | verb | 7793 | 予想,B2
 - | ～を書き起こす、書き写す | | Researchers {{transcribed}} the elders' stories before the last speakers of the language passed away. | 研究者たちは、その言語の最後の話者が亡くなる前に長老たちの物語を書き起こした。
 
-@ scroll | noun | 4668 | 予想,B1
+@ scroll | noun | 4556 | 予想,B1
 - | 巻物 | | The {{scroll}} was so fragile that it could only be opened with special tools. | その巻物はとてももろく、特別な道具を使わなければ開くことができなかった。
 
 @ lexicon | noun | 7781 | 予想,B2
@@ -63,7 +63,7 @@
 - | 意味の、意味に関する | | The debate was partly {{semantic}}, since the two sides defined freedom in different ways. | 両者が自由を異なる仕方で定義していたため、その論争は一部は言葉の意味をめぐるものだった。
 
 
-@ bilingual | adjective | 4945 | 予想,B1
+@ bilingual | adjective | 4937 | 予想,B1
 - | 2 か国語を話す、2 言語の | | Children raised in {{bilingual}} homes often switch between languages without effort. | 2 言語の家庭で育った子どもは、しばしば苦もなく言語を切り替える。
 
 @ multilingual | adjective | 8084 | 予想,B2
@@ -103,16 +103,16 @@
 @ allusion | noun | 7765 | 予想,B2
 - | 言及、ほのめかし | make an allusion to A | The poem is full of {{allusions}} to the Bible that modern readers may miss. | その詩は、現代の読者が見落としかねない聖書への言及に満ちている。
 
-@ symbolize | verb | 4938 | 予想,B1
+@ symbolize | verb | 4929 | 予想,B1
 - | ～を象徴する | | In many cultures, the circle {{symbolizes}} the endless cycle of life and death. | 多くの文化で、円は生と死の終わりなき循環を象徴している。
 
 @ motif | noun | 7107 | 予想,B2
 - | （芸術作品の）主題、模様、モチーフ | | The journey is a recurring {{motif}} in the stories of many cultures. | 旅は、多くの文化の物語で繰り返し現れる主題である。
 
-@ sculptor | noun | 4848 | 予想,B1
+@ sculptor | noun | 4815 | 予想,B1
 - | 彫刻家 | | The {{sculptor}} spent ten years carving a single statue from marble. | その彫刻家は、大理石から 1 体の像を彫るのに 10 年を費やした。
 
-@ canvas | noun | 4507 | 予想,B1
+@ canvas | noun | 4311 | 予想,B1
 - | 画布、キャンバス、油絵 | | The painter covered the huge {{canvas}} with layers of dark blue. | その画家は巨大な画布を濃い青の層で塗り重ねた。
 
 
@@ -157,7 +157,7 @@
 @ deity | noun | 7179 | 予想,B2
 - | 神、神格 | | Each village had its own {{deity}} who was believed to protect the harvest. | 各村には、収穫を守ると信じられた独自の神がいた。
 
-@ shrine | noun | 4597 | 予想,B1
+@ shrine | noun | 4449 | 予想,B1
 - | 神社、聖堂、聖地 | | Pilgrims walked for weeks to reach the {{shrine}} on top of the mountain. | 巡礼者たちは山頂の聖地にたどり着くため何週間も歩いた。
 
 @ diffusion | noun | 7600 | 予想,B2
@@ -183,7 +183,7 @@
 @ barbarian | noun | 6503 | 予想,B2
 - | 野蛮人、未開人 | | The Greeks called anyone who did not speak Greek a {{barbarian}}. | ギリシャ人は、ギリシャ語を話さない者を誰でも野蛮人と呼んだ。
 
-@ civilized | adjective | 4395 | 予想,B1
+@ civilized | adjective | 4120 | 予想,B1
 - | 文明化した、洗練された | | What one society considers {{civilized}} behavior may seem strange to another. | ある社会が礼儀正しいとみなす振る舞いも、別の社会には奇妙に見えるかもしれない。
 
 
@@ -193,7 +193,7 @@
 - | 物々交換 | | Before coins existed, trade was carried out largely through {{barter}}. | 硬貨が存在する前、交易は主に物々交換によって行われていた。
 - verb | 物々交換する | barter A for B | Villagers {{bartered}} fish for grain with farmers from the hills. | 村人たちは丘陵の農民と魚を穀物と交換した。
 
-@ storytelling | noun | 4922 | 予想,B1
+@ storytelling | noun | 4912 | 予想,B1
 - | 物語ること、語り | | {{Storytelling}} was the main way that history was preserved before writing. | 文字以前には、物語ることが歴史を保存する主な方法だった。
 
 @ recitation | noun | 7256 | 予想,B2
@@ -202,7 +202,7 @@
 @ mnemonic | adjective | 7253 | 予想,B2
 - | 記憶を助ける | | Rhyme and rhythm served as {{mnemonic}} devices for poets who could not write. | 韻と韻律は、文字を書けない詩人にとって記憶を助ける工夫だった。
 
-@ chant | verb | 4666 | 予想,B1
+@ chant | verb | 4554 | 予想,B1
 - | ～を唱える、詠唱する | | Priests {{chanted}} the same words every morning for centuries. | 僧侶たちは何世紀にもわたり毎朝同じ言葉を唱えた。
 - noun | 詠唱、繰り返しの叫び | | The {{chant}} of the crowd grew louder as the procession approached. | 行列が近づくにつれ、群衆の掛け声は大きくなった。
 
@@ -225,7 +225,7 @@
 @ allegory | noun | 7556 | 予想,B2
 - | 寓話、寓意 | | The story of the farm can be read as an {{allegory}} of a political revolution. | その農場の物語は、政治革命の寓話として読むことができる。
 
-@ fable | noun | 4941 | 予想,B1
+@ fable | noun | 4932 | 予想,B1
 - | 寓話、作り話 | | In the {{fable}}, a proud rabbit loses a race to a slow but steady turtle. | その寓話では、うぬぼれたウサギが、のろいが着実なカメに競走で負ける。
 
 @ parable | noun | 7680 | 予想,B2
@@ -348,7 +348,7 @@
 @ colloquial | adjective | 7896 | 予想,B2
 - | 口語の、話し言葉の | | The novel's dialogue uses {{colloquial}} expressions that are hard to translate. | その小説の会話には、翻訳しにくい口語表現が使われている。
 
-@ pronunciation | noun | 4920 | 予想,B1
+@ pronunciation | noun | 4910 | 予想,B1
 - | 発音 | | The spelling of English words often no longer reflects their {{pronunciation}}. | 英単語の綴りは、もはや発音を反映していないことが多い。
 
 
@@ -368,7 +368,7 @@
 - | ～を解放する | emancipate A from B | Reading {{emancipated}} many workers from complete dependence on their employers' opinions. | 読書は、多くの労働者を雇い主の意見への全面的な依存から解き放った。
 
 
-@ elder | noun | 4354 | 予想,B1
+@ elder | noun | 4050 | 予想,B1
 - | 長老、年長者 | | The village {{elders}} met to decide how the water would be shared. | 村の長老たちが集まり、水をどう分けるかを決めた。
 
 @ craftsmanship | noun | 7116 | 予想,B2
@@ -427,7 +427,7 @@
 
 
 
-@ hand down | phrase | 4257 | 予想,B1
+@ hand down | phrase | 3872 | 予想,B1
 - | ～を（後世に）伝える | hand down A to B | The recipe was {{handed down}} from mother to daughter for generations. | その料理法は何世代にもわたって母から娘へと伝えられた。
 
 @ bear witness to | phrase | 6539 | 予想,B2

@@ -1,6 +1,6 @@
 # 分野別の補充: 技術・AI・教育（語義・例文は自作）
 
-@ artificial intelligence | phrase | 4980 | 予想,B1
+@ artificial intelligence | phrase | 4976 | 予想,B1
 - | 人工知能 | | Some people fear that {{artificial intelligence}} will one day make human judgment unnecessary. | 人工知能がいつの日か人間の判断を不要にしてしまうのではないかと恐れる人もいる。
 
 @ machine learning | phrase | 7090 | 予想,B2
@@ -40,7 +40,7 @@
 @ computational | adjective | 7996 | 予想,B2
 - | 計算の、コンピューターを用いた | | Modern weather forecasting depends on enormous {{computational}} power. | 現代の天気予報は膨大な計算能力に依存している。
 
-@ database | noun | 3728 | 予想,B1
+@ database | noun | 4161 | 予想,B1
 - | データベース | | The library has put its entire catalog into an online {{database}}. | その図書館は蔵書目録すべてをオンラインのデータベースに入れた。
 
 
@@ -75,7 +75,7 @@
 @ do away with | phrase | 5560 | 予想,B2
 - | ～を廃止する、なくす | | Some schools have decided to {{do away with}} written exams altogether. | 筆記試験を完全に廃止することに決めた学校もある。
 
-@ take over | phrase | 3918 | 予想,B1
+@ take over | phrase | 3171 | 予想,B1
 - | ～を引き継ぐ、～に取って代わる | | Machines have {{taken over}} many tasks once performed by clerks. | かつて事務員が行っていた多くの仕事を機械が引き継いだ。
 
 
@@ -88,7 +88,7 @@
 @ malfunction | noun | 6239 | 予想,B2
 - | 故障、不具合 | | A minor {{malfunction}} in the software caused the entire system to stop. | ソフトウェアのささいな不具合でシステム全体が止まった。
 
-@ bug | noun | 3400 | 予想,B1
+@ bug | noun | 3416 | 予想,B1
 - | （プログラムの）欠陥、不具合 | | Engineers spent weeks searching for the {{bug}} that crashed the program. | 技術者たちはプログラムを停止させた欠陥を何週間も探した。
 
 @ seamless | adjective | 7457 | 予想,B2
@@ -149,10 +149,10 @@
 
 
 
-@ fall behind | phrase | 4528 | 予想,B1
+@ fall behind | phrase | 4342 | 予想,B1
 - | 遅れる、ついていけなくなる | | Students who miss a few lessons can quickly {{fall behind}}. | 授業を何回か休んだ生徒はすぐについていけなくなることがある。
 
-@ keep up with | phrase | 4010 | 予想,B1
+@ keep up with | phrase | 3369 | 予想,B1
 - | ～に遅れずについていく | | It is hard for older people to {{keep up with}} constantly changing software. | 絶えず変わるソフトウェアについていくのは高齢者には難しい。
 
 @ on the verge of | phrase | 7796 | 予想,B2
@@ -174,7 +174,7 @@
 - | 不可解な、理解できない | | The reasons behind the machine's decisions are often {{inscrutable}} even to its designers. | その機械の判断の理由は、設計者にさえ理解できないことが多い。
 
 
-@ biased | adjective | 4844 | 予想,B1
+@ biased | adjective | 4806 | 予想,B1
 - | 偏った、偏見のある | be biased against A | If the training data is {{biased}}, the program's decisions will be too. | 学習に使うデータが偏っていれば、プログラムの判断も偏ったものになる。
 
 @ discriminatory | adjective | 7706 | 予想,B2
@@ -231,10 +231,10 @@
 @ textual | adjective | 8107 | 予想,B2
 - | 文章の、本文の | | Young people today often prefer images to {{textual}} information. | 今日の若者はしばしば文字による情報よりも画像を好む。
 
-@ handwritten | adjective | 4950 | 予想,B1
+@ handwritten | adjective | 4943 | 予想,B1
 - | 手書きの | | A {{handwritten}} letter carries a warmth that an e-mail cannot. | 手書きの手紙には電子メールにはない温かみがある。
 
-@ photography | noun | 3515 | 予想,B1
+@ photography | noun | 4347 | 予想,B1
 - | 写真術、写真撮影 | | {{Photography}} changed the way painters thought about their art. | 写真の登場は画家たちの芸術観を変えた。
 
 
@@ -259,10 +259,10 @@
 @ intermediary | noun | 7427 | 予想,B2
 - | 仲介者、媒介 | | Search engines act as {{intermediaries}} between readers and information. | 検索エンジンは読者と情報の間の仲介役を果たしている。
 
-@ out of date | phrase | 4478 | 予想,B1
+@ out of date | phrase | 4263 | 予想,B1
 - | 時代遅れの、古くなった | | The textbook was already {{out of date}} when it was printed. | その教科書は印刷された時点ですでに古くなっていた。
 
-@ up to date | phrase | 4480 | 予想,B1
+@ up to date | phrase | 4265 | 予想,B1
 - | 最新の、最新情報に通じた | keep A up to date | Doctors must keep their knowledge {{up to date}} throughout their careers. | 医師は職業人生を通じて知識を最新に保たなければならない。
 
 @ information overload | phrase | 7886 | 予想,B2
@@ -280,7 +280,7 @@
 @ immersive | adjective | 8074 | 予想,B2
 - | 没入感のある、（その中に）入り込んだような | | {{Immersive}} games can make players forget the passage of time. | 没入感のあるゲームは、遊ぶ人に時間の経過を忘れさせることがある。
 
-@ virtual reality | phrase | 4999 | 予想,B1
+@ virtual reality | phrase | 4998 | 予想,B1
 - | 仮想現実 | | {{Virtual reality}} allows students to walk through ancient cities. | 仮想現実によって、生徒は古代の都市を歩き回ることができる。
 
 
@@ -331,7 +331,7 @@
 - | 暗記 | | Education once relied heavily on the {{memorization}} of facts. | 教育はかつて事実の暗記に大きく頼っていた。
 
 
-@ by heart | phrase | 4310 | 予想,B1
+@ by heart | phrase | 3963 | 予想,B1
 - | 暗記して、そらで | learn A by heart | She knew the whole poem {{by heart}}. | 彼女はその詩全体をそらで覚えていた。
 
 @ drill | noun | 5645 | 予想,B2

@@ -5,6 +5,9 @@
 export const CONFUSABLE_PAIRS: [string, string][] = [
   ['exact', 'identical'],
   ['measure', 'policy'],
+  ['appear', 'seem'],
+  ['appear', 'sound'],
+  ['seem', 'sound'],
   ['primary', 'vital'],
   ['primary', 'crucial'],
   ['primary', 'essential'],

@@ -11,7 +11,7 @@
 - | 出生率、繁殖力 | | Falling {{fertility}} rates are changing the age structure of many societies. | 出生率の低下が多くの社会の年齢構成を変えつつある。
 - | （土地の）肥沃さ | | The {{fertility}} of the soil allowed farmers to grow two crops a year. | 土地が肥沃だったので、農民は年に二度作物を育てられた。
 
-@ creativity | noun | 3689 | B1
+@ creativity | noun | 4624 | B1
 - | 創造性、独創力 | | Too many rules at school may discourage {{creativity}} in young children. | 学校の規則が多すぎると幼い子どもの創造性を損なうかもしれない。
 
 @ humanitarian | adjective | 8317 | C1

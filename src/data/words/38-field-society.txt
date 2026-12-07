@@ -24,7 +24,7 @@
 @ sensationalism | noun | 7759 | 予想,B2
 - | 扇情主義、興味本位の報道 | | Critics blame {{sensationalism}} for making the public more fearful than the facts justify. | 批評家たちは、扇情的な報道のせいで人々が事実以上に恐れていると非難する。
 
-@ feed | verb | 3922 | 予想,B1
+@ feed | verb | 3179 | 予想,B1
 - | ～に食べ物を与える、～を養う | feed A on B / feed on A | It is not easy for a single income to {{feed}} a family of five. | 一人の収入で 5 人家族を養うのは容易ではない。
 - | （情報・燃料など）を供給する、～を助長する | feed A into B / feed into A | Constant bad news can {{feed}} a sense that the world is getting worse. | 絶え間ない悪いニュースは、世界が悪くなっているという感覚を助長しうる。
 - noun | （SNS などの）表示欄、投稿の流れ | | She checks her {{feed}} dozens of times a day without really reading anything. | 彼女は実際には何も読まずに、一日に何十回も投稿の流れを確認する。
@@ -77,7 +77,7 @@
 @ readership | noun | 7616 | 予想,B2
 - | 読者層、読者数 | | As its {{readership}} moved online, the paper struggled to earn enough from ads. | 読者層がネットに移るにつれ、その新聞は広告で十分な収入を得るのに苦労した。
 
-@ subscription | noun | 4787 | 予想,B1
+@ subscription | noun | 4732 | 予想,B1
 - | 定期購読、（定額の）利用契約 | | Many news sites now depend on {{subscriptions}} rather than advertising. | 多くのニュースサイトは、今では広告よりも定期購読に頼っている。
 
 @ pundit | noun | 8029 | 予想,B2

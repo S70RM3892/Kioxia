@@ -43,6 +43,12 @@ export interface Question {
 
 /** 語義の頭に付く句の但し書き（「（back and forth で）」など、英字を含む「〜で」） */
 const PHRASE_NOTE = /（[^）]*[A-Za-z][^）]*で）/;
+const plainPools = new WeakMap<Candidate[], Candidate[]>();
+function plainPoolOf(pool: Candidate[]): Candidate[] {
+  let p = plainPools.get(pool);
+  if (!p) plainPools.set(pool, (p = pool.filter((c) => !PHRASE_NOTE.test(c.meaning))));
+  return p;
+}
 
 export function senseCandidate(word: Word, sense: Sense): Candidate {
   return {
@@ -251,13 +257,15 @@ function buildWithStyle(
   const example = exs.length ? rotate(exs, n) : undefined;
   const audioOnly = card.mode === 'listen' || (card.mode === 'en2ja' && !!opts.audioOnly);
   const base = { card, word, sense, variant, showExample, style, example, audioOnly, ...(context && core ? { core } : {}) };
+  // 「（point out で）～を指摘する」のような句の但し書きつきの訳は、他の語の誤答に混ぜると一目で外せる
+  const plain = PHRASE_NOTE.test(sense.meaning) ? pool : plainPoolOf(pool);
   const siblings = distinct.map((s) => senseCandidate(word, s));
 
   switch (style) {
     case 'ja4': {
       const distractors = context
-        ? selectContextDistractors({ answer, siblings, answerWordMeanings, answerWordCores, avoidHeadwords, pool, rng })
-        : selectDistractors({ answer, answerWordMeanings, answerWordCores, avoidHeadwords, pool, mode: card.mode, rng });
+        ? selectContextDistractors({ answer, siblings, answerWordMeanings, answerWordCores, avoidHeadwords, pool: plain, rng })
+        : selectDistractors({ answer, answerWordMeanings, answerWordCores, avoidHeadwords, pool: plain, mode: card.mode, rng });
       const glossMode = card.mode !== 'ja2en' && card.mode !== 'cloze' && opts.rotateGlosses;
       if (!glossMode) {
         const choices = buildChoices(answer, distractors, rng);

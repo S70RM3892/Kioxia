@@ -1,67 +1,67 @@
 # 語彙の抜けを埋める追加分 5
 
-@ yet | adverb | 3059 | B1
+@ yet | adverb | 3000 | B1
 - | （否定文で）まだ、（疑問文で）もう | not yet | The results of the survey have not {{yet}} been made public. | その調査の結果はまだ公表されていない。
 - conjunction | しかし、それでも | A, yet B | The plan was simple, {{yet}} few people believed it would work. | その計画は単純だったが、うまくいくと信じる人はほとんどいなかった。
 
-@ least | adverb | 3117 | B1
+@ least | adverb | 3005 | B1
 - | 最も～でない、少なくとも（at least の形で） | at least / not in the least | Learning a language takes {{at least}} several years of steady practice. | 言語を身につけるには少なくとも数年の着実な練習が必要だ。
 
-@ against | preposition | 3069 | B1
+@ against | preposition | 3006 | B1
 - | ～に反対して、～に逆らって | be against A | Many residents were strongly {{against}} the construction of the new airport. | 多くの住民が新空港の建設に強く反対していた。
 - | ～に対して、～を背景にして | against the background of A | The castle stood out clearly {{against}} the evening sky. | 城は夕空を背景にくっきりと浮かび上がっていた。
 
-@ almost | adverb | 2008 | A2
+@ almost | adverb | 2012 | A2
 - | ほとんど、もう少しで | almost all A（almost A は不可） | {{Almost}} all the students in the class passed the final examination. | クラスのほとんどすべての生徒が期末試験に合格した。
 
-@ handle | verb | 3166 | B1
+@ handle | verb | 3030 | B1
 - | ～を扱う、処理する | | She {{handled}} the difficult situation with remarkable calm. | 彼女はその難しい状況を驚くほど冷静に処理した。
 
-@ expect | verb | 3136 | B1
+@ expect | verb | 3033 | B1
 - | ～を予期する、期待する | expect A to do / expect that | Few economists {{expected}} prices to rise so quickly this year. | 今年これほど急速に物価が上がると予想した経済学者はほとんどいなかった。
 
-@ court | noun | 3138 | B1
+@ court | noun | 3035 | B1
 - | 裁判所、法廷 | take A to court | The company was finally taken to {{court}} by its former employees. | その会社はついに元従業員たちに訴えられた。
 
-@ record | verb | 3000 | B1
+@ record | verb | 3047 | B1
 - | ～を記録する、録音する | | Scientists have {{recorded}} the temperature of the lake every day since 1950. | 科学者たちは 1950 年以来毎日その湖の水温を記録してきた。
 - noun | 記録、最高記録 | break a record | Last summer's heat broke the {{record}} set thirty years earlier. | 昨夏の暑さは 30 年前に樹立された記録を破った。
 
-@ instead | adverb | 3133 | B1
+@ instead | adverb | 3059 | B1
 - | 代わりに、そうではなく | instead of A / instead of doing | {{Instead of}} blaming others, we should examine our own behavior. | 他人を責める代わりに、自分自身の行動を見直すべきだ。
 
-@ upset | adjective | 3866 | B1
+@ upset | adjective | 3071 | B1
 - | 動揺した、取り乱した | be upset about A | She was deeply {{upset}} by the unkind comments about her work. | 彼女は自分の作品に対する心ない意見にひどく動揺した。
 - verb | ～を動揺させる、～を狂わせる | | The sudden rain {{upset}} our plans for the weekend. | 突然の雨で週末の計画が台無しになった。
 
-@ agree | verb | 2029 | A2
+@ agree | verb | 2025 | A2
 - | 同意する、意見が一致する | agree with A（人・意見） / agree to A（提案） / agree on A | Most researchers {{agree}} that sleep plays a key role in memory. | 睡眠が記憶において重要な役割を果たすという点で、ほとんどの研究者の意見は一致している。
 
 @ upon | preposition | 5049 | B2
 - | ～の上に、～に基づいて | depend upon A / upon doing（～するとすぐに） | {{Upon}} arriving at the station, he called his mother. | 駅に着くとすぐに、彼は母親に電話をかけた。
 
-@ admit | verb | 3891 | B1
+@ admit | verb | 3111 | B1
 - | ～を認める | admit doing / admit that | The minister finally {{admitted}} that the policy had failed. | 大臣はついにその政策が失敗だったことを認めた。
 - | ～の入場（入学）を許す | be admitted to A | Only a few students are {{admitted}} to the program each year. | 毎年そのプログラムへの参加を認められる学生はわずかだ。
 
-@ blame | verb | 3142 | B1
+@ blame | verb | 3115 | B1
 - | ～を責める、～のせいにする | blame A for B / blame B on A | People often {{blame}} the media for the decline in public trust. | 人々は世間の信頼の低下をしばしばメディアのせいにする。
 
-@ accept | verb | 3195 | B1
+@ accept | verb | 3133 | B1
 - | ～を受け入れる、受け取る | accept that | It took him years to {{accept}} that his dream would not come true. | 夢がかなわないと受け入れるのに彼は何年もかかった。
 
-@ complete | adjective | 3082 | B1
+@ complete | adjective | 3137 | B1
 - | 完全な、まったくの | | The meeting was a {{complete}} waste of time. | その会議はまったくの時間の無駄だった。
 - verb | ～を完成させる、終える | | The bridge is expected to be {{completed}} by the end of next year. | その橋は来年末までに完成する予定だ。
 
-@ necessary | adjective | 3146 | B1
+@ necessary | adjective | 3157 | B1
 - | 必要な | It is necessary for A to do（人を主語にしない） | It is {{necessary}} for every citizen to understand how the law works. | すべての市民が法律の仕組みを理解することが必要だ。
 
-@ correct | adjective | 3162 | B1
+@ correct | adjective | 3163 | B1
 - | 正しい、適切な | | There is no single {{correct}} answer to this ethical question. | この倫理的な問いにただ一つの正しい答えはない。
 - verb | ～を訂正する | | The teacher {{corrected}} several mistakes in my essay. | 先生は私の作文のいくつかの誤りを訂正してくれた。
 
-@ opinion | noun | 3171 | B1
+@ opinion | noun | 3181 | B1
 - | 意見、見解 | in my opinion / public opinion | Public {{opinion}} on the issue has changed dramatically in recent years. | その問題に関する世論は近年劇的に変化した。
 
 @ military | adjective | 5058 | B2
@@ -70,121 +70,121 @@
 @ attorney | noun | 5506 | B2
 - | 弁護士、代理人 | | She hired an {{attorney}} to help her deal with the contract dispute. | 彼女は契約をめぐる争いに対処するため弁護士を雇った。
 
-@ suggest | verb | 3109 | B1
+@ suggest | verb | 3191 | B1
 - | ～を提案する | suggest doing / suggest that A (should) do | My doctor {{suggested}} that I walk for thirty minutes every day. | 医者は私に毎日 30 分歩くよう勧めた。
 - | ～を示唆する、それとなく示す | suggest that | Recent studies {{suggest}} that early reading habits shape later success. | 最近の研究は、幼い頃の読書習慣がのちの成功を左右することを示唆している。
 
-@ several | adjective | 2023 | A2
+@ several | adjective | 2033 | A2
 - | いくつかの、数個の | | The experiment was repeated {{several}} times to confirm the results. | 結果を確かめるため、その実験は何度か繰り返された。
 
-@ remind | verb | 3426 | B1
+@ remind | verb | 3207 | B1
 - | ～に思い出させる、気づかせる | remind A of B / remind A to do | This song always {{reminds}} me of my childhood in the countryside. | この歌を聞くといつも田舎で過ごした子ども時代を思い出す。
 
-@ unit | noun | 3431 | B1
+@ unit | noun | 3214 | B1
 - | 単位、構成単位 | | The family has long been regarded as the basic {{unit}} of society. | 家族は長らく社会の基本単位とみなされてきた。
 
-@ regular | adjective | 3438 | B1
+@ regular | adjective | 3236 | B1
 - | 定期的な、規則正しい、通常の | on a regular basis | {{Regular}} exercise reduces the risk of many serious diseases. | 定期的な運動は多くの深刻な病気の危険を減らす。
 
-@ prepare | verb | 3176 | B1
+@ prepare | verb | 3239 | B1
 - | ～を準備する、備える | prepare for A / be prepared to do | Schools should {{prepare}} students for a rapidly changing world. | 学校は急速に変化する世界に向けて生徒に備えさせるべきだ。
 
-@ prefer | verb | 3221 | B1
+@ prefer | verb | 3250 | B1
 - | ～をより好む | prefer A to B / prefer to do | Many young people {{prefer}} online communication to talking face to face. | 多くの若者は対面で話すよりもオンラインでのやりとりを好む。
 
 @ harm | noun | 5111 | B2
 - | 害、損害 | do A harm / do harm to A | Too much screen time may do {{harm}} to children's eyesight. | 画面を見る時間が長すぎると子どもの視力に害を及ぼすかもしれない。
 - verb | ～を害する、傷つける | | Chemicals from the factory have {{harmed}} the local wildlife. | 工場からの化学物質が地域の野生生物に害を与えてきた。
 
-@ appointment | noun | 3963 | B1
+@ appointment | noun | 3269 | B1
 - | （面会の）約束、予約 | make an appointment with A | I have an {{appointment}} with the dentist at three this afternoon. | 今日の午後 3 時に歯医者の予約がある。
 
-@ attractive | adjective | 3505 | B1
+@ attractive | adjective | 3349 | B1
 - | 魅力的な | | Lower taxes made the city an {{attractive}} place for new businesses. | 税金が低いことで、その都市は新しい企業にとって魅力的な場所になった。
 
-@ effect | noun | 3011 | B1
+@ effect | noun | 3359 | B1
 - | 影響、効果、結果 | have an effect on A / in effect / take effect | Social media has had a profound {{effect}} on how we read news. | ソーシャルメディアは私たちのニュースの読み方に大きな影響を与えてきた。
 
-@ unusual | adjective | 4005 | B1
+@ unusual | adjective | 3362 | B1
 - | 珍しい、普通でない | It is unusual for A to do | It is {{unusual}} for snow to fall in this region in October. | この地域で 10 月に雪が降るのは珍しい。
 
 @ committee | noun | 5573 | B2
 - | 委員会 | | The {{committee}} will announce its decision next month. | 委員会は来月その決定を発表する。
 
-@ panic | noun | 4021 | B1
+@ panic | noun | 3390 | B1
 - | パニック、恐慌 | | News of the bank's failure caused {{panic}} among investors. | その銀行の破綻の知らせは投資家の間に恐慌を引き起こした。
 - verb | うろたえる、あわてる | | Try not to {{panic}} if you forget a word during your speech. | スピーチ中に言葉を忘れてもあわてないようにしなさい。
 
-@ disappear | verb | 3530 | B1
+@ disappear | verb | 3415 | B1
 - | 消える、姿を消す | | Many traditional crafts are slowly {{disappearing}} from rural Japan. | 多くの伝統工芸が日本の農村から徐々に姿を消しつつある。
 
 @ therefore | adverb | 5068 | B2
 - | それゆえ、したがって | | The data were incomplete, and the conclusion is {{therefore}} uncertain. | データが不完全だったため、結論は確かなものではない。
 
-@ nation | noun | 3287 | B1
+@ nation | noun | 3426 | B1
 - | 国家、国民 | | The whole {{nation}} watched the ceremony on television. | 国民全体がその式典をテレビで見た。
 
-@ effort | noun | 3154 | B1
+@ effort | noun | 3455 | B1
 - | 努力、骨折り | make an effort to do | The government has made great {{efforts}} to reduce poverty. | 政府は貧困を減らすために大きな努力をしてきた。
 
-@ site | noun | 3419 | B1
+@ site | noun | 3460 | B1
 - | 場所、用地、遺跡 | | Archaeologists discovered ancient tools at the {{site}} of the old village. | 考古学者たちは古い村の跡地で古代の道具を発見した。
 
-@ smooth | adjective | 4061 | B1
+@ smooth | adjective | 3485 | B1
 - | なめらかな、順調な | | Good planning ensured a {{smooth}} transition to the new system. | 入念な計画のおかげで新しい制度への移行は円滑に進んだ。
 
-@ argument | noun | 3439 | B1
+@ argument | noun | 3511 | B1
 - | 論拠、主張、議論 | argument for A / argument against A | The author presents a strong {{argument}} against nuclear power. | 著者は原子力発電に反対する説得力のある主張を示している。
 - | 口論 | have an argument with A | He had an {{argument}} with his brother about money. | 彼は金のことで兄と口論した。
 
 @ tone | noun | 5063 | B2
 - | 口調、調子、論調 | | The {{tone}} of the article was surprisingly optimistic. | その記事の論調は驚くほど楽観的だった。
 
-@ solution | noun | 3323 | B1
+@ solution | noun | 3555 | B1
 - | 解決策、答え | solution to A | There is no simple {{solution}} to the problem of climate change. | 気候変動の問題に簡単な解決策はない。
 
-@ uncomfortable | adjective | 4096 | B1
+@ uncomfortable | adjective | 3563 | B1
 - | 居心地の悪い、不快な | | Many people feel {{uncomfortable}} when they are asked about their income. | 収入について尋ねられると居心地悪く感じる人は多い。
 
-@ mysterious | adjective | 3580 | B1
+@ mysterious | adjective | 3584 | B1
 - | 神秘的な、謎めいた | | The origin of human language remains {{mysterious}} even today. | 人間の言語の起源は今日でも謎に包まれている。
 
-@ similar | adjective | 3316 | B1
+@ similar | adjective | 3636 | B1
 - | 似ている、同様の | be similar to A | The two languages are {{similar}} in grammar but different in sound. | その二つの言語は文法は似ているが音は異なる。
 
-@ intelligent | adjective | 3595 | B1
+@ intelligent | adjective | 3639 | B1
 - | 知能の高い、聡明な | | Crows are among the most {{intelligent}} birds in the world. | カラスは世界で最も知能の高い鳥の一つだ。
 
-@ prevent | verb | 3271 | B1
+@ prevent | verb | 3661 | B1
 - | ～を防ぐ、妨げる | prevent A from doing | Heavy snow {{prevented}} us from reaching the summit. | 大雪のせいで私たちは山頂にたどり着けなかった。
 
-@ award | noun | 4147 | B1
+@ award | noun | 3669 | B1
 - | 賞 | win an award | The novel won an {{award}} for its vivid portrait of postwar life. | その小説は戦後の暮らしを生き生きと描いたことで賞を受けた。
 - verb | ～を授与する | award A B / award B to A | She was {{awarded}} a scholarship to study abroad. | 彼女は留学するための奨学金を授与された。
 
 @ swallow | verb | 5661 | B2
 - | ～を飲み込む、うのみにする | | You should not {{swallow}} everything you read on the internet. | ネットで読むことを何でもうのみにすべきではない。
 
-@ advise | verb | 4168 | B1
+@ advise | verb | 3706 | B1
 - | ～に助言する、忠告する | advise A to do / advise A against doing | Doctors {{advise}} patients to avoid eating late at night. | 医師は患者に夜遅くに食べるのを避けるよう助言する。
 
 @ bargain | noun | 5679 | B2
 - | 掘り出し物、取引 | | The old desk I bought at the market was a real {{bargain}}. | 市場で買った古い机は本当に掘り出し物だった。
 
-@ appearance | noun | 3383 | B1
+@ appearance | noun | 3741 | B1
 - | 外見、見かけ | judge by appearance | We should not judge people by their {{appearance}} alone. | 人を外見だけで判断すべきではない。
 - | 出現、登場 | | The {{appearance}} of the smartphone changed daily life dramatically. | スマートフォンの登場は日常生活を劇的に変えた。
 
-@ chemical | noun | 3620 | B1
+@ chemical | noun | 3752 | B1
 - | 化学物質、化学薬品 | | Farmers are using fewer {{chemicals}} on their fields than before. | 農家は以前よりも畑で使う化学薬品を減らしている。
 
-@ rhythm | noun | 3393 | B1
+@ rhythm | noun | 3779 | B1
 - | リズム、周期 | | Working at night can disturb the body's natural {{rhythm}}. | 夜間に働くと体の自然なリズムが乱れることがある。
 
-@ salary | noun | 4203 | B1
+@ salary | noun | 3785 | B1
 - | 給料、月給 | | She accepted a lower {{salary}} in exchange for more free time. | 彼女は自由な時間を増やす代わりに低い給料を受け入れた。
 
-@ confident | adjective | 3630 | B1
+@ confident | adjective | 3791 | B1
 - | 自信のある、確信している | be confident of A / be confident that | The coach is {{confident}} that the team will win the championship. | コーチはチームが優勝すると確信している。
 
 @ unlike | preposition | 5210 | B2
@@ -196,7 +196,7 @@
 @ random | adjective | 5069 | B2
 - | 無作為の、でたらめな | at random | Participants in the study were chosen at {{random}} from the population. | その研究の参加者は住民の中から無作為に選ばれた。
 
-@ celebration | noun | 4234 | B1
+@ celebration | noun | 3837 | B1
 - | 祝賀、祝い | | The whole town joined in the {{celebration}} of the festival. | 町全体がその祭りの祝賀に加わった。
 
 @ vicious | adjective | 8022 | C1
@@ -205,16 +205,16 @@
 @ forbid | verb | 5228 | B2
 - | ～を禁じる | forbid A to do / forbid A from doing | The law {{forbids}} companies from selling personal data without consent. | 法律は企業が同意なしに個人情報を売ることを禁じている。
 
-@ communicate | verb | 3665 | B1
+@ communicate | verb | 3935 | B1
 - | 意思を伝え合う、～を伝える | communicate with A | Bees {{communicate}} with each other through a special kind of dance. | ミツバチは特殊な踊りによって互いに意思を伝え合う。
 
-@ skill | noun | 2037 | A2
+@ skill | noun | 2045 | A2
 - | 技能、腕前 | | Reading critically is a {{skill}} that must be practiced. | 批判的に読むことは練習を要する技能だ。
 
-@ addition | noun | 3518 | B1
+@ addition | noun | 3988 | B1
 - | 追加、加えられたもの | in addition / in addition to A | {{In addition to}} English, she speaks French and Chinese. | 英語に加えて、彼女はフランス語と中国語を話す。
 
-@ recipe | noun | 4329 | B1
+@ recipe | noun | 3998 | B1
 - | 調理法、秘訣 | a recipe for A | Hard work alone is not a {{recipe}} for success. | 勤勉だけでは成功の秘訣にはならない。
 
 @ brutal | adjective | 5809 | B2
@@ -232,7 +232,7 @@
 @ colony | noun | 5266 | B2
 - | 植民地、（生物の）群れ | | The country was a British {{colony}} until the middle of the twentieth century. | その国は 20 世紀半ばまでイギリスの植民地だった。
 
-@ divide | verb | 3469 | B1
+@ divide | verb | 4149 | B1
 - | ～を分ける、分割する | divide A into B | The teacher {{divided}} the class into four small groups. | 先生はクラスを四つの小グループに分けた。
 
 @ vacuum | noun | 5901 | B2
@@ -244,7 +244,7 @@
 @ defensive | adjective | 5924 | B2
 - | 防御の、むきになって弁解する | | He became {{defensive}} when his boss questioned his decision. | 上司に判断を問われると、彼はむきになって弁解した。
 
-@ spice | noun | 4447 | B1
+@ spice | noun | 4208 | B1
 - | 香辛料、趣、面白み | | Trade in {{spices}} once linked Europe with distant parts of Asia. | かつて香辛料の交易がヨーロッパとアジアの遠い地域を結んでいた。
 
 @ sole | adjective | 5948 | B2
@@ -256,13 +256,13 @@
 @ fragile | adjective | 5957 | B2
 - | 壊れやすい、もろい | | The peace between the two countries remains {{fragile}}. | 両国間の平和はいまだにもろい。
 
-@ publish | verb | 3502 | B1
+@ publish | verb | 4224 | B1
 - | ～を出版する、公表する | | Her first novel was {{published}} when she was only nineteen. | 彼女の最初の小説はわずか 19 歳のときに出版された。
 
 @ static | adjective | 8151 | C1
 - | 静的な、変化のない | | Culture is not {{static}} but constantly changing. | 文化は静的なものではなく、絶えず変化している。
 
-@ lifestyle | noun | 3746 | B1
+@ lifestyle | noun | 4236 | B1
 - | 生活様式 | | A healthy {{lifestyle}} includes good food, exercise, and enough sleep. | 健康的な生活様式には良い食事、運動、十分な睡眠が含まれる。
 
 @ reckless | adjective | 5978 | B2
@@ -271,7 +271,7 @@
 @ numb | adjective | 5986 | B2
 - | 感覚を失った、まひした | | My fingers were {{numb}} with cold after the long walk. | 長く歩いたあと、指が寒さでかじかんでいた。
 
-@ suitable | adjective | 4473 | B1
+@ suitable | adjective | 4251 | B1
 - | 適した、ふさわしい | be suitable for A | This book is not {{suitable}} for young children. | この本は幼い子どもには適していない。
 
 @ commence | verb | 8157 | C1
@@ -304,7 +304,7 @@
 @ peasant | noun | 6073 | B2
 - | 小作農、農民 | | Most {{peasants}} in medieval Europe could neither read nor write. | 中世ヨーロッパの農民のほとんどは読み書きができなかった。
 
-@ dislike | verb | 4530 | B1
+@ dislike | verb | 4344 | B1
 - | ～を嫌う | dislike doing | Many students {{dislike}} speaking in front of a large audience. | 多くの学生は大勢の前で話すのを嫌がる。
 
 @ experimental | adjective | 5315 | B2
@@ -325,7 +325,7 @@
 @ indication | noun | 5208 | B2
 - | 兆候、しるし | indication that | There is every {{indication}} that the economy is beginning to recover. | 経済が回復し始めているという兆候はいたるところにある。
 
-@ countryside | noun | 4554 | B1
+@ countryside | noun | 4378 | B1
 - | 田舎、田園地帯 | | Young people are leaving the {{countryside}} for jobs in the cities. | 若者たちは都市の仕事を求めて田舎を離れつつある。
 
 @ premature | adjective | 8188 | C1
@@ -346,13 +346,13 @@
 @ prototype | noun | 8196 | C1
 - | 試作品、原型 | | The engineers tested the {{prototype}} for months before production began. | 生産が始まる前に技術者たちは何か月も試作品を試験した。
 
-@ educational | adjective | 3572 | B1
+@ educational | adjective | 4403 | B1
 - | 教育の、教育的な | | Museums play an important {{educational}} role in society. | 博物館は社会で重要な教育的役割を果たしている。
 
 @ diabetes | noun | 6179 | B2
 - | 糖尿病 | | Eating too much sugar increases the risk of {{diabetes}}. | 砂糖をとりすぎると糖尿病の危険が高まる。
 
-@ tropical | adjective | 4581 | B1
+@ tropical | adjective | 4418 | B1
 - | 熱帯の | | {{Tropical}} rainforests are home to more than half of all species. | 熱帯雨林には全生物種の半分以上が生息している。
 
 @ contractor | noun | 8205 | C1
@@ -373,7 +373,7 @@
 @ collision | noun | 8051 | C1
 - | 衝突 | | Two ships were damaged in a {{collision}} in thick fog. | 濃い霧の中の衝突で 2 隻の船が損傷した。
 
-@ dishonest | adjective | 4619 | B1
+@ dishonest | adjective | 4490 | B1
 - | 不誠実な、不正直な | | It would be {{dishonest}} to present the data without its limitations. | 限界に触れずにそのデータを示すのは不誠実だろう。
 
 @ rebellion | noun | 6306 | B2
@@ -397,7 +397,7 @@
 @ hypothetical | adjective | 8059 | C1
 - | 仮定の、仮説の | | The professor posed a {{hypothetical}} question to the class. | 教授はクラスに仮定の質問を投げかけた。
 
-@ homesick | adjective | 4650 | B1
+@ homesick | adjective | 4530 | B1
 - | 故郷を恋しがる、ホームシックの | | During her first year abroad, she was often {{homesick}}. | 留学 1 年目、彼女はよくホームシックになった。
 
 @ preach | verb | 8258 | C1
@@ -453,7 +453,7 @@
 @ solitude | noun | 8304 | C1
 - | 孤独、ひとりでいること | | Some writers need long periods of {{solitude}} to create their work. | 作品を生み出すのに長い孤独の時間を必要とする作家もいる。
 
-@ teamwork | noun | 4694 | B1
+@ teamwork | noun | 4598 | B1
 - | 協力、チームワーク | | The project succeeded because of excellent {{teamwork}}. | その計画はすばらしい協力のおかげで成功した。
 
 @ perceptive | adjective | 8308 | C1

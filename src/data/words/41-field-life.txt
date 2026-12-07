@@ -40,7 +40,7 @@
 @ gregarious | adjective | 7957 | 予想,B2
 - | 群居性の、社交的な | | Unlike solitary tigers, lions are {{gregarious}} animals that live in groups. | 単独で暮らすトラと違い、ライオンは群れで生活する群居性の動物だ。
 
-@ migrate | verb | 4936 | 予想,B1
+@ migrate | verb | 4927 | 予想,B1
 - | 移動する、移住する | | Every autumn these birds {{migrate}} thousands of kilometers to warmer regions. | 毎年秋になると、この鳥たちは何千キロも移動して暖かい地域へ渡る。
 
 @ migratory | adjective | 7510 | 予想,B2
@@ -49,13 +49,13 @@
 @ hibernate | verb | 7642 | 予想,B2
 - | 冬眠する | | Bears {{hibernate}} through the winter, living on the fat they stored in autumn. | クマは秋に蓄えた脂肪で生き延びながら冬じゅう冬眠する。
 
-@ chimpanzee | noun | 3885 | 予想,B1
+@ chimpanzee | noun | 4750 | 予想,B1
 - | チンパンジー | | Researchers observed a {{chimpanzee}} using a stick to pull insects out of a nest. | 研究者たちは、チンパンジーが棒を使って巣から虫を引き出すのを観察した。
 
-@ octopus | noun | 4701 | 予想,B1
+@ octopus | noun | 4607 | 予想,B1
 - | タコ | | The {{octopus}} can solve simple puzzles despite having a brain very unlike ours. | タコは、脳が私たちのものとまったく異なるにもかかわらず、簡単な問題を解くことができる。
 
-@ crow | noun | 4497 | 予想,B1
+@ crow | noun | 4290 | 予想,B1
 - | カラス | | Some {{crows}} drop nuts onto roads so that passing cars will crack them open. | カラスの中には、通る車に割らせるために木の実を道路に落とすものがいる。
 
 @ rodent | noun | 6510 | 予想,B2
@@ -76,13 +76,13 @@
 @ dexterity | noun | 7314 | 予想,B2
 - | 器用さ | | The {{dexterity}} of the human hand made the use of complex tools possible. | 人間の手の器用さが、複雑な道具の使用を可能にした。
 
-@ feed on | phrase | 4778 | 予想,B1
+@ feed on | phrase | 4716 | 予想,B1
 - | ～を餌にする | | Many birds {{feed on}} insects that would otherwise damage the crops. | 多くの鳥は、放っておけば作物を傷める昆虫を餌にしている。
 
 @ prey on | phrase | 7661 | 予想,B2
 - | ～を捕食する、～を食い物にする | | Owls {{prey on}} mice and other small animals at night. | フクロウは夜間にネズミなどの小動物を捕食する。
 
-@ in the wild | phrase | 4708 | 予想,B1
+@ in the wild | phrase | 4619 | 予想,B1
 - | 野生で、自然の状態で | | Fewer than a thousand of these tigers survive {{in the wild}} today. | 今日、野生で生き残っているこのトラは千頭に満たない。
 
 @ survival of the fittest | phrase | 7989 | 予想,B2
@@ -131,15 +131,15 @@
 @ susceptibility | noun | 7832 | 予想,B2
 - | 感染［影響］しやすさ | susceptibility to A | Stress can increase our {{susceptibility}} to colds and other infections. | ストレスは風邪などの感染症へのかかりやすさを高めることがある。
 
-@ pass down | phrase | 4547 | 予想,B1
+@ pass down | phrase | 4370 | 予想,B1
 - | ～を（次の世代に）伝える | | Songbirds {{pass down}} their songs from one generation to the next. | 鳴き鳥は世代から世代へと歌を受け継いでいく。
 
 
 
-@ die out | phrase | 3662 | 予想,B1
+@ die out | phrase | 3921 | 予想,B1
 - | 絶滅する、消えていく | | Without protection, the species could {{die out}} within a few decades. | 保護がなければ、その種は数十年のうちに絶滅しかねない。
 
-@ wipe out | phrase | 4905 | 予想,B1
+@ wipe out | phrase | 4891 | 予想,B1
 - | ～を全滅させる | | A single disease could {{wipe out}} a crop grown from identical plants. | 同一の株から育てた作物は、たった一つの病気で全滅しかねない。
 
 @ symbiosis | noun | 7654 | 予想,B2
@@ -166,10 +166,10 @@
 @ flora | noun | 6384 | 予想,B2
 - | 植物相（ある地域の植物全体） | | The island's {{flora}} includes many plants found nowhere else on earth. | その島の植物相には、地球上の他のどこにも見られない植物が多く含まれる。
 
-@ food chain | phrase | 4877 | 予想,B1
+@ food chain | phrase | 4853 | 予想,B1
 - | 食物連鎖 | | Toxic chemicals become more concentrated as they move up the {{food chain}}. | 有毒な化学物質は、食物連鎖を上がっていくにつれてより濃縮される。
 
-@ endangered | adjective | 4635 | 予想,B1
+@ endangered | adjective | 4508 | 予想,B1
 - | 絶滅の危機にある | | The park was created to protect {{endangered}} species such as the snow leopard. | その公園は、ユキヒョウなどの絶滅危惧種を守るためにつくられた。
 
 @ coexistence | noun | 7632 | 予想,B2
@@ -231,7 +231,7 @@
 @ algae | noun | 7287 | 予想,B2
 - | 藻類 | | Warm water fertilized by farm runoff allows {{algae}} to grow out of control. | 農地からの流出水で富栄養化した温かい水では、藻類が手に負えないほど繁殖する。
 
-@ bloom | verb | 4430 | 予想,B1
+@ bloom | verb | 4186 | 予想,B1
 - | 花が咲く、栄える | | Warmer springs cause many plants to {{bloom}} earlier than they used to. | 春が暖かくなり、多くの植物が以前より早く花を咲かせるようになっている。
 
 @ mitigate | verb | 7319 | 予想,B2
@@ -240,7 +240,7 @@
 @ mitigation | noun | 7917 | 予想,B2
 - | 緩和、軽減 | | Climate policy involves both {{mitigation}} and adaptation to changes already under way. | 気候政策には、緩和と、すでに進行中の変化への適応の両方が含まれる。
 
-@ renewable | adjective | 4984 | 予想,B1
+@ renewable | adjective | 4981 | 予想,B1
 - | 再生可能な | | The country aims to produce half of its electricity from {{renewable}} sources by 2035. | その国は、2035 年までに電力の半分を再生可能な資源から生み出すことを目指している。
 
 @ sustainability | noun | 7932 | 予想,B2
@@ -252,13 +252,13 @@
 @ depletion | noun | 7524 | 予想,B2
 - | 枯渇、減少 | | The {{depletion}} of groundwater threatens farming in many dry regions. | 地下水の枯渇が、多くの乾燥地域で農業を脅かしている。
 
-@ pollute | verb | 4929 | 予想,B1
+@ pollute | verb | 4920 | 予想,B1
 - | ～を汚染する | | Factories once {{polluted}} the river so badly that no fish could survive. | かつて工場がその川をひどく汚染したため、魚は 1 匹も生きられなかった。
 
-@ greenhouse gas | phrase | 5003 | 予想,B1
+@ greenhouse gas | phrase | 5002 | 予想,B1
 - | 温室効果ガス | | Cattle farming is a major source of {{greenhouse gas}} emissions. | 牛の飼育は温室効果ガスの主要な排出源である。
 
-@ fossil fuel | phrase | 5008 | 予想,B1
+@ fossil fuel | phrase | 5007 | 予想,B1
 - | 化石燃料 | | Burning {{fossil fuel}} releases carbon that was stored underground for millions of years. | 化石燃料を燃やすと、何百万年も地下に蓄えられていた炭素が放出される。
 
 @ tipping point | phrase | 7938 | 予想,B2
@@ -270,10 +270,10 @@
 @ thaw | verb | 6591 | 予想,B2
 - | 解ける、～を解かす | | As the frozen ground {{thaws}}, it releases gases that further warm the planet. | 凍った地面が解けるにつれて、さらに地球を温暖化させる気体が放出される。
 
-@ wildfire | noun | 4837 | 予想,B1
+@ wildfire | noun | 4797 | 予想,B1
 - | 山火事、森林火災 | | Longer dry seasons have made {{wildfires}} more frequent and more destructive. | 乾季が長くなり、山火事がより頻繁かつ破壊的になった。
 
-@ heatwave | noun | 4995 | 予想,B1
+@ heatwave | noun | 4994 | 予想,B1
 - | 熱波 | | The {{heatwave}} last summer led to thousands of deaths among the elderly. | 昨夏の熱波は、高齢者の間で何千人もの死者を出した。
 
 @ submerge | verb | 7358 | 予想,B2
@@ -340,7 +340,7 @@
 @ digestive | adjective | 6946 | 予想,B2
 - | 消化の | | Bacteria in the {{digestive}} system help break down fiber that we cannot digest alone. | 消化器系の細菌は、人間だけでは消化できない繊維の分解を助ける。
 
-@ allergy | noun | 4735 | 予想,B1
+@ allergy | noun | 4660 | 予想,B1
 - | アレルギー | allergy to A | Some researchers link the rise in {{allergies}} to overly clean environments. | アレルギーの増加を清潔すぎる環境と結びつける研究者もいる。
 
 @ gut | noun | 5723 | 予想,B2
@@ -368,7 +368,7 @@
 @ clinician | noun | 7895 | 予想,B2
 - | 臨床医 | | {{Clinicians}} must balance the benefits of a treatment against its risks. | 臨床医は、治療の利益とその危険性とを比較して判断しなければならない。
 
-@ healthcare | noun | 4902 | 予想,B1
+@ healthcare | noun | 4888 | 予想,B1
 - | 医療、保健 | | An aging population puts growing pressure on the {{healthcare}} system. | 人口の高齢化は、医療制度にますます大きな負担をかけている。
 
 @ overdose | noun | 6285 | 予想,B2
@@ -389,16 +389,16 @@
 @ resistant | adjective | 6941 | 予想,B2
 - | 抵抗力のある、耐性のある | be resistant to A | Overuse of antibiotics has produced bacteria that are {{resistant}} to most drugs. | 抗生物質の使いすぎが、大半の薬に耐性のある細菌を生み出した。
 
-@ side effect | phrase | 4861 | 予想,B1
+@ side effect | phrase | 4834 | 予想,B1
 - | 副作用 | | The drug works well, but it has a serious {{side effect}} in some patients. | その薬はよく効くが、一部の患者には深刻な副作用がある。
 
-@ life expectancy | phrase | 5011 | 予想,B1
+@ life expectancy | phrase | 5010 | 予想,B1
 - | 平均余命、平均寿命 | | Clean water did more to raise {{life expectancy}} than any new medicine. | きれいな水は、どんな新薬よりも平均寿命を延ばすのに貢献した。
 
 @ risk factor | phrase | 7554 | 予想,B2
 - | 危険因子 | | Smoking is the most important {{risk factor}} for lung cancer. | 喫煙は肺がんの最も重要な危険因子である。
 
-@ immune system | phrase | 4985 | 予想,B1
+@ immune system | phrase | 4982 | 予想,B1
 - | 免疫系 | | Lack of sleep can weaken the {{immune system}} and make us more likely to fall ill. | 睡眠不足は免疫系を弱め、病気にかかりやすくすることがある。
 
 @ ward off | phrase | 7233 | 予想,B2
@@ -437,7 +437,7 @@
 @ degenerative | adjective | 7565 | 予想,B2
 - | 退行性の、進行性の | | Alzheimer's is a {{degenerative}} disease that slowly destroys memory. | アルツハイマー病は、ゆっくりと記憶を破壊していく進行性の病気だ。
 
-@ aging | noun | 4625 | 予想,B1
+@ aging | noun | 4496 | 予想,B1
 - | 老化、高齢化 | | Scientists are studying why some animals show almost no signs of {{aging}}. | 科学者たちは、なぜ一部の動物にはほとんど老化の兆候が見られないのかを研究している。
 
 @ lifespan | noun | 7401 | 予想,B2
@@ -452,7 +452,7 @@
 @ physiological | adjective | 7125 | 予想,B2
 - | 生理的な、生理学の | | Fear produces {{physiological}} changes such as a faster heartbeat. | 恐怖は、心拍が速くなるといった生理的な変化を引き起こす。
 
-@ pregnancy | noun | 4376 | 予想,B1
+@ pregnancy | noun | 4088 | 予想,B1
 - | 妊娠（期間） | | Smoking during {{pregnancy}} can harm the development of the unborn child. | 妊娠中の喫煙は、胎児の発育に害を与えうる。
 
 @ neuroscience | noun | 7965 | 予想,B2

@@ -99,7 +99,7 @@
 @ reconstruct | verb | 6815 | 予想,B2
 - | ～を再構成する、～を復元する | | Rather than replaying the past, we {{reconstruct}} it each time we remember. | 私たちは過去を再生するのではなく、思い出すたびに再構成している。
 
-@ forgetful | adjective | 4871 | 予想,B1
+@ forgetful | adjective | 4845 | 予想,B1
 - | 忘れっぽい | | My grandfather became more {{forgetful}} in his eighties but kept his sense of humor. | 祖父は八十代になって忘れっぽくなったが、ユーモアのセンスは失わなかった。
 
 @ eyewitness | noun | 6079 | 予想,B2
@@ -228,7 +228,7 @@
 @ by definition | phrase | 7657 | 予想,B2
 - | 定義上、当然 | | A mystery that has been fully explained is, {{by definition}}, no longer a mystery. | 完全に説明された謎は、定義上もはや謎ではない。
 
-@ to some extent | phrase | 4987 | 予想,B1
+@ to some extent | phrase | 4986 | 予想,B1
 - | ある程度 | | Our personalities are shaped {{to some extent}} by the language we speak. | 私たちの性格は、話す言語によってある程度形づくられる。
 
 @ rule of thumb | phrase | 7336 | 予想,B2

@@ -7,10 +7,10 @@
 @ confrontation | noun | 6461 | B2
 - | 対立、衝突、対決 | | Both governments wanted to avoid a direct military {{confrontation}} at the border. | 両政府とも国境での直接の軍事衝突は避けたかった。
 
-@ respectful | adjective | 4711 | B1
+@ respectful | adjective | 4622 | B1
 - | 敬意を示す、礼儀正しい | be respectful of A | Visitors should be {{respectful}} of local customs when they enter a temple. | 寺に入るとき、訪問者は地元の慣習に敬意を払うべきだ。
 
-@ pollution | noun | 4710 | B1
+@ pollution | noun | 4621 | B1
 - | 汚染、公害 | | Air {{pollution}} in large cities has been linked to serious breathing problems. | 大都市の大気汚染は深刻な呼吸器の問題と関連づけられてきた。
 
 @ accomplishment | noun | 6474 | B2
@@ -44,7 +44,7 @@
 @ thrive | verb | 5403 | B2
 - | 繁栄する、よく育つ | thrive on A | Some plants {{thrive}} in dry soil where others would quickly die. | ほかの植物ならすぐ枯れてしまう乾いた土壌でもよく育つ植物がある。
 
-@ upcoming | adjective | 4730 | B1
+@ upcoming | adjective | 4654 | B1
 - | 来たるべき、近く行われる | | The candidates are preparing for the {{upcoming}} election in March. | 候補者たちは 3 月に行われる選挙に向けて準備している。
 
 @ visualize | verb | 5406 | B2
@@ -178,13 +178,13 @@
 @ intake | noun | 6725 | B2
 - | 摂取（量）、取り入れ | | Doctors advise reducing your daily {{intake}} of salt and sugar. | 医者は 1 日の塩分と糖分の摂取量を減らすよう勧める。
 
-@ harmful | adjective | 4790 | B1
+@ harmful | adjective | 4736 | B1
 - | 有害な | be harmful to A | Too much screen time may be {{harmful}} to children's sleep. | 画面を見る時間が長すぎると子どもの睡眠に有害かもしれない。
 
 @ elimination | noun | 6723 | B2
 - | 除去、排除、撤廃 | | The treaty called for the complete {{elimination}} of chemical weapons. | その条約は化学兵器の完全な廃絶を求めた。
 
-@ prediction | noun | 3878 | B1
+@ prediction | noun | 4737 | B1
 - | 予測、予言 | make a prediction | Economists made gloomy {{predictions}} about next year's growth. | 経済学者たちは来年の成長について悲観的な予測をした。
 
 @ landfill | noun | 6728 | B2
@@ -275,7 +275,7 @@
 @ faction | noun | 8447 | C1
 - | 派閥、党派 | | Rival {{factions}} within the party fought over the choice of leader. | 党内の対立する派閥が党首の選出をめぐって争った。
 
-@ disadvantage | noun | 4815 | B1
+@ disadvantage | noun | 4768 | B1
 - | 不利、不利な点 | at a disadvantage | Children without internet access are at a {{disadvantage}} in online learning. | インターネットを使えない子どもはオンライン学習で不利な立場に置かれる。
 
 @ defiance | noun | 8453 | C1
