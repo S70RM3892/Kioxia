@@ -513,6 +513,7 @@ export default function Study({
         {answered && (
           <>
             {!answeredCorrect &&
+              settings.wrongFlash !== false &&
               createPortal(
                 <div key={`flash:${currentId}:${session.answered}`} className="wrong-flash" aria-hidden="true">
                   <span>{question.style === 'self' ? '忘れてた' : '不正解'}</span>

@@ -279,6 +279,8 @@ export interface Settings extends SyncFields {
   studyMix?: StudyMix;
   /** 炎のエフェクト（連続正解・ランキング上位）を出す。未設定は出す */
   flames?: boolean;
+  /** 不正解のとき画面を赤く光らせて大きく表示する（未設定は入） */
+  wrongFlash?: boolean;
   /** 入試日（YYYY-MM-DD、端末の暦の日付）。1 日の量と目標定着率の提案、ホームの残り日数に使う。空・未設定なら使わない */
   examDate?: string;
 }

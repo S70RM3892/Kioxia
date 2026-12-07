@@ -428,6 +428,11 @@ export default function SettingsScreen({
         <span>炎のエフェクト</span>
       </label>
       <p className="muted small">連続正解のときと、ランキング上位 3 人の名前に出る炎。切ると文字だけになる。</p>
+      <label className="toggle">
+        <input type="checkbox" checked={settings.wrongFlash !== false} onChange={(e) => onChange({ wrongFlash: e.target.checked })} />
+        <span>不正解を大きく知らせる</span>
+      </label>
+      <p className="muted small">間違えたとき、画面の縁が赤く光って中央に「不正解」と出る。切ると下の判定の文字だけになる。</p>
       <div className="field">
         <span>選択肢の並べ方</span>
         <div className="segmented" role="radiogroup" aria-label="選択肢の並べ方">
