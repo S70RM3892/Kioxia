@@ -239,14 +239,16 @@ function SignatureSheet({ row, onClose }: { row: RankedRow; onClose: () => void 
           ))}
         </div>
         <dl className="signature-legend">
-          <dt>突起</dt>
-          <dd>日ごとの解答数（7 方向。解かなかった日はへこむ）</dd>
-          <dt>表面</dt>
-          <dd>正答率 {pct(row.accuracy)}（間違いが多いほど、ささくれる）</dd>
-          <dt>色</dt>
-          <dd>定着率 {pct(row.retention ?? row.accuracy)}（低いほど赤い）</dd>
-          <dt>ねじれ</dt>
-          <dd>その人固有。同じ成績でも同じ形にはならない</dd>
+          <dt>太いトゲ</dt>
+          <dd>日ごとの解答数（7 本。解かなかった日は切り株）</dd>
+          <dt>細いトゲ</dt>
+          <dd>7 日の解答数（多いほど密に生える）</dd>
+          <dt>曲がり</dt>
+          <dd>正答率 {pct(row.accuracy)}（正確ならまっすぐ鋭く、誤答が多い日は曲がって不ぞろい）</dd>
+          <dt>鮮やかさ</dt>
+          <dd>定着率 {pct(row.retention ?? row.accuracy)}（低いほどくすむ）</dd>
+          <dt>体つき</dt>
+          <dd>色あい・トゲの角数と太さ・並び方・渦はその人固有</dd>
         </dl>
         <button className="btn big" onClick={onClose}>
           閉じる

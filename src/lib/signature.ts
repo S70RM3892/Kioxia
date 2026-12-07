@@ -2,10 +2,11 @@
  * シグネチャー物体: その人の直近 7 日の正誤から決まる 3D の形（純粋関数）。
  *
  * 形の読み方（見れば学習の様子が分かるように、すべて数字から決める）:
- * - 突起の数と長さ … 日ごとの解答数（7 日 = 7 方向。解いていない日はへこむ）
- * - 表面のなめらかさ … 正答率（間違いが多いほど、ささくれ立つ）
- * - 色 … 定着率（復習の正答率。高いほどアクセント色、低いほど赤み）
- * - ねじれと細部 … その人固有（ID から決まる）。同じ成績でも同じ形にはならない
+ * - 太いトゲ 7 本の長さ … 日ごとの解答数（解いていない日は短い切り株）
+ * - 細いトゲの本数 … 7 日の解答数（多いほど密）
+ * - トゲの曲がり・不ぞろい … その日の誤答率（正確ならまっすぐ鋭い）
+ * - 色の鮮やかさ … 定着率（復習の正答率）
+ * - 色あい・トゲの角数・太さ・並び方（円盤〜ウニ〜紡錘）・渦 … その人固有（ID から決まる）
  */
 import type { RankingRow } from './ranking';
 
@@ -25,6 +26,8 @@ export interface SignatureParams {
   retention: number;
   /** 全体の大きさ（解答数が多いほど大きい、0.75〜1.15） */
   scale: number;
+  /** トゲの密度（7 日の解答数、0〜1） */
+  density: number;
   /** 固有の値（0〜1 を 4 つ） */
   seed: [number, number, number, number];
 }
@@ -79,87 +82,175 @@ export function signatureParams(row: Pick<RankingRow, 'user_id' | 'answers' | 'c
     roughness: 1 - acc,
     retention: rv > 0 ? Math.min(1, (row.review_correct ?? 0) / rv) : acc,
     scale: 0.75 + 0.4 * Math.min(1, Math.log10(1 + row.answers) / 3),
+    density: Math.min(1, Math.log10(1 + row.answers) / 3),
     seed: seedOf(row.user_id),
   };
 }
 
-// 決定的な値ノイズ（球面上の荒れに使う）
-function hash3(x: number, y: number, z: number, s: number): number {
-  const n = Math.sin(x * 127.1 + y * 311.7 + z * 74.7 + s * 913.3) * 43758.5453;
-  return n - Math.floor(n);
-}
-function noise3(x: number, y: number, z: number, s: number): number {
-  const xi = Math.floor(x), yi = Math.floor(y), zi = Math.floor(z);
-  const xf = x - xi, yf = y - yi, zf = z - zi;
-  const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf), w = zf * zf * (3 - 2 * zf);
-  const l = (a: number, b: number, t: number) => a + (b - a) * t;
-  return l(
-    l(l(hash3(xi, yi, zi, s), hash3(xi + 1, yi, zi, s), u), l(hash3(xi, yi + 1, zi, s), hash3(xi + 1, yi + 1, zi, s), u), v),
-    l(l(hash3(xi, yi, zi + 1, s), hash3(xi + 1, yi, zi + 1, s), u), l(hash3(xi, yi + 1, zi + 1, s), hash3(xi + 1, yi + 1, zi + 1, s), u), v),
-    w,
-  );
+type V3 = [number, number, number];
+
+function mulberry(a: number): () => number {
+  return () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
 }
 
-/**
- * 方向（単位ベクトル）ごとの半径。
- * 7 つの突起は赤道より少し上下にずらしてらせん状に並べ、緯度でねじる（ねじれの向き・強さは固有）。
- */
-export function radiusAt(p: SignatureParams, x: number, y: number, z: number): number {
-  const lon = Math.atan2(z, x);
-  const lat = Math.asin(Math.max(-1, Math.min(1, y)));
-  const twist = (p.seed[0] - 0.5) * 2.4;
-  const sharp = 2.2 + p.seed[1] * 1.6;
-  let bump = 0;
-  let rough = 0;
-  let wsum = 0;
-  for (let i = 0; i < 7; i++) {
-    const a = (i / 7) * Math.PI * 2 + p.seed[2] * Math.PI * 2 + lat * twist;
-    const tilt = Math.sin(i * 2.4 + p.seed[3] * 6.28) * 0.5;
-    let d = Math.abs(lon - a) % (Math.PI * 2);
-    if (d > Math.PI) d = Math.PI * 2 - d;
-    const w = Math.exp(-(d * d) * sharp) * Math.exp(-((lat - tilt) * (lat - tilt)) * 1.6);
-    bump += w * (p.lobes[i] - 0.35);
-    rough += w * p.rough[i];
-    wsum += w;
-  }
-  const localRough = wsum > 0 ? rough / wsum : p.roughness;
-  // 誤答が多い方向ほど細かくささくれる
-  const r = Math.min(1, 0.35 * p.roughness + 0.9 * localRough);
-  const n = noise3(x * 5 + 3, y * 5 + 7, z * 5 + 11, p.seed[1] * 10) - 0.5;
-  const fine = noise3(x * 13, y * 13, z * 13, p.seed[2] * 10) - 0.5;
-  return p.scale * (0.62 + 0.55 * bump + r * (0.34 * n + 0.22 * fine));
+const norm = (v: V3): V3 => {
+  const l = Math.hypot(v[0], v[1], v[2]) || 1;
+  return [v[0] / l, v[1] / l, v[2] / l];
+};
+const cross = (a: V3, b: V3): V3 => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+
+/** その人固有の「体つき」（ID だけで決まる。成績が変わっても変わらない） */
+export interface SignatureTraits {
+  /** トゲの断面の角数（3〜6） */
+  sides: number;
+  /** 並び方: 1 未満は円盤・王冠、1 付近はウニ、1 より上は紡錘 */
+  flat: number;
+  /** トゲの根元の太さ */
+  fat: number;
+  /** 細いトゲの長さの比 */
+  minor: number;
+  /** 渦（全部のトゲが同じ向きに流れる量。符号で向き） */
+  curl: number;
+  /** トゲ自身のねじれ */
+  twist: number;
+  /** 色あい（0〜360） */
+  hue: number;
+}
+
+export function traitsOf(seed: SignatureParams['seed']): SignatureTraits {
+  return {
+    sides: 3 + Math.floor(seed[1] * 4),
+    flat: Math.exp((seed[0] - 0.5) * 2.4),
+    fat: 0.045 + 0.085 * seed[2],
+    minor: 0.3 + 0.45 * ((seed[0] * 7.3 + seed[3] * 3.1) % 1),
+    curl: (((seed[1] * 5.7 + seed[2] * 2.3) % 1) - 0.5) * 0.9,
+    twist: (((seed[2] * 9.1 + seed[3] * 4.7) % 1) - 0.5) * 2.4,
+    hue: seed[3] * 360,
+  };
 }
 
 export interface Mesh {
   /** 頂点（x, y, z を並べたもの） */
   positions: Float32Array;
-  /** 三角形（頂点番号 3 つずつ） */
+  /** 三角形（頂点番号 3 つずつ、外向きが表） */
   indices: Uint16Array;
+  /** 面ごとの明るさの足し（芯 0 〜 トゲの先 1） */
+  tones: Float32Array;
+  /** 太いトゲ 7 本の先端（テスト・検証用） */
+  tips: V3[];
 }
 
-/** 緯度経度の格子から面を作る */
-export function buildMesh(p: SignatureParams, rows = 30, cols = 44): Mesh {
-  const positions = new Float32Array((rows + 1) * (cols + 1) * 3);
-  let k = 0;
-  for (let i = 0; i <= rows; i++) {
-    const th = (i / rows) * Math.PI;
-    for (let j = 0; j <= cols; j++) {
-      const ph = (j / cols) * Math.PI * 2;
-      const x = Math.sin(th) * Math.cos(ph), y = Math.cos(th), z = Math.sin(th) * Math.sin(ph);
-      const r = Math.max(0.12, radiusAt(p, x, y, z));
-      positions[k++] = x * r;
-      positions[k++] = y * r;
-      positions[k++] = z * r;
+/** 芯（面取りした球）＋ 太いトゲ 7 本（日）＋ 細いトゲ（解答数ぶん）を組み立てる */
+export function buildMesh(p: SignatureParams): Mesh {
+  const t = traitsOf(p.seed);
+  const rand = mulberry(Math.floor(p.seed[0] * 65536) * 65536 + Math.floor(p.seed[1] * 65536));
+  const pos: number[] = [];
+  const idx: number[] = [];
+  const tones: number[] = [];
+  const vert = (v: V3) => (pos.push(v[0], v[1], v[2]), pos.length / 3 - 1);
+  /** inside から見て外向きになる順で面を足す */
+  const tri = (a: number, b: number, c: number, inside: V3, tone: number) => {
+    const A: V3 = [pos[a * 3], pos[a * 3 + 1], pos[a * 3 + 2]];
+    const u: V3 = [pos[b * 3] - A[0], pos[b * 3 + 1] - A[1], pos[b * 3 + 2] - A[2]];
+    const w: V3 = [pos[c * 3] - A[0], pos[c * 3 + 1] - A[1], pos[c * 3 + 2] - A[2]];
+    const n = cross(u, w);
+    const out = n[0] * (A[0] - inside[0]) + n[1] * (A[1] - inside[1]) + n[2] * (A[2] - inside[2]);
+    if (out >= 0) idx.push(a, b, c);
+    else idx.push(a, c, b);
+    tones.push(tone);
+  };
+
+  // --- 芯: 正二十面体を 1 回割って、頂点を少しずらす ---
+  const coreR = 0.27 * p.scale;
+  const g = (1 + Math.sqrt(5)) / 2;
+  let cv: V3[] = ([[-1, g, 0], [1, g, 0], [-1, -g, 0], [1, -g, 0], [0, -1, g], [0, 1, g], [0, -1, -g], [0, 1, -g], [g, 0, -1], [g, 0, 1], [-g, 0, -1], [-g, 0, 1]] as V3[]).map(norm);
+  let cf: V3[] = [[0, 11, 5], [0, 5, 1], [0, 1, 7], [0, 7, 10], [0, 10, 11], [1, 5, 9], [5, 11, 4], [11, 10, 2], [10, 7, 6], [7, 1, 8], [3, 9, 4], [3, 4, 2], [3, 2, 6], [3, 6, 8], [3, 8, 9], [4, 9, 5], [2, 4, 11], [6, 2, 10], [8, 6, 7], [9, 8, 1]];
+  {
+    const mid = new Map<string, number>();
+    const m = (a: number, b: number) => {
+      const k = a < b ? `${a}_${b}` : `${b}_${a}`;
+      let i = mid.get(k);
+      if (i === undefined) {
+        i = cv.push(norm([cv[a][0] + cv[b][0], cv[a][1] + cv[b][1], cv[a][2] + cv[b][2]])) - 1;
+        mid.set(k, i);
+      }
+      return i;
+    };
+    const nf: V3[] = [];
+    for (const [a, b, c] of cf) {
+      const ab = m(a, b), bc = m(b, c), ca = m(c, a);
+      nf.push([a, ab, ca], [b, bc, ab], [c, ca, bc], [ab, bc, ca]);
     }
+    cf = nf;
   }
-  const indices = new Uint16Array(rows * cols * 6);
-  k = 0;
-  for (let i = 0; i < rows; i++) {
-    for (let j = 0; j < cols; j++) {
-      const a = i * (cols + 1) + j, b = a + cols + 1;
-      indices[k++] = a; indices[k++] = b; indices[k++] = a + 1;
-      indices[k++] = a + 1; indices[k++] = b; indices[k++] = b + 1;
+  cv = cv.map((v) => {
+    const r = coreR * (0.88 + 0.24 * rand());
+    return [v[0] * r, v[1] * r, v[2] * r];
+  });
+  const base = cv.map(vert);
+  for (const [a, b, c] of cf) tri(base[a], base[b], base[c], [0, 0, 0], 0);
+
+  // --- トゲの向き ---
+  const yaw = p.seed[2] * Math.PI * 2;
+  const fib = (i: number, n: number, jitter: number): V3 => {
+    const y = 1 - (2 * (i + 0.5)) / n;
+    const r = Math.sqrt(Math.max(0, 1 - y * y));
+    const a = i * 2.39996323 + yaw + (rand() - 0.5) * jitter;
+    // 並び方（円盤〜紡錘）は y を伸び縮みさせてから向きに直す
+    return norm([Math.cos(a) * r, (y + (rand() - 0.5) * jitter * 0.3) * t.flat, Math.sin(a) * r]);
+  };
+  const dayDir = Array.from({ length: 7 }, (_, i) => fib(i, 7, 0.5));
+
+  const spike = (d: V3, len: number, rb: number, miss: number, tone: number): V3 => {
+    const ref: V3 = Math.abs(d[1]) < 0.9 ? [0, 1, 0] : [1, 0, 0];
+    const u = norm(cross(ref, d));
+    const v = cross(d, u);
+    // 渦は y 軸まわりの接線方向、誤答ぶんはでたらめな向きへ曲がる
+    const swirl = norm(cross([0, 1, 0], d));
+    const ra = rand() * Math.PI * 2;
+    const bend: V3 = [0, 1, 2].map((k) => (swirl[k] * t.curl + (u[k] * Math.cos(ra) + v[k] * Math.sin(ra)) * miss * 0.75) * len) as V3;
+    const start = coreR * 0.7;
+    const at = (h: number, off: number): V3 => [d[0] * (start + h) + bend[0] * off, d[1] * (start + h) + bend[1] * off, d[2] * (start + h) + bend[2] * off];
+    const ring = (c: V3, r: number, rot: number) =>
+      Array.from({ length: t.sides }, (_, k) => {
+        const a = (k / t.sides) * Math.PI * 2 + rot;
+        return vert([c[0] + (u[0] * Math.cos(a) + v[0] * Math.sin(a)) * r, c[1] + (u[1] * Math.cos(a) + v[1] * Math.sin(a)) * r, c[2] + (u[2] * Math.cos(a) + v[2] * Math.sin(a)) * r]);
+      });
+    const c0 = at(0, 0), c1 = at(len * 0.5, 0.3), tipP = at(len, 1);
+    const r0 = ring(c0, rb, 0), r1 = ring(c1, rb * 0.42, t.twist);
+    const tip = vert(tipP);
+    for (let k = 0; k < t.sides; k++) {
+      const n = (k + 1) % t.sides;
+      tri(r0[k], r0[n], r1[k], c0, tone * 0.45);
+      tri(r0[n], r1[n], r1[k], c1, tone * 0.45);
+      tri(r1[k], r1[n], tip, c1, tone);
     }
+    return tipP;
+  };
+
+  // 太いトゲ（日）: 解いていない日は切り株
+  const tips = dayDir.map((d, i) => spike(d, p.scale * (0.1 + 0.7 * p.lobes[i]), p.scale * t.fat * (0.8 + 0.5 * p.lobes[i]), p.rough[i], 1));
+
+  // 細いトゲ: いちばん近い日に属し、その日の量と誤答率を受け継ぐ
+  const count = Math.round((8 + 30 * p.density) * (0.6 + 0.8 * rand()));
+  for (let j = 0; j < count; j++) {
+    const d = fib(j, count, 1.2);
+    let best = 0, bd = -2;
+    for (let i = 0; i < 7; i++) {
+      const dot = d[0] * dayDir[i][0] + d[1] * dayDir[i][1] + d[2] * dayDir[i][2];
+      if (dot > bd) (bd = dot), (best = i);
+    }
+    if (bd > 0.93) continue; // 太いトゲと重なる
+    const miss = p.rough[best];
+    // 誤答が多い日は長さが不ぞろいになる
+    const len = p.scale * (0.08 + 0.7 * p.lobes[best] * t.minor) * (1 - miss * rand() * 0.7) * (0.75 + 0.25 * rand());
+    spike(d, len, p.scale * t.fat * 0.55, miss, 0.7);
   }
-  return { positions, indices };
+
+  return { positions: new Float32Array(pos), indices: new Uint16Array(idx), tones: new Float32Array(tones), tips };
 }

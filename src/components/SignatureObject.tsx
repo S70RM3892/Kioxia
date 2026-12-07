@@ -3,17 +3,14 @@
  * ゆっくり自転し、ドラッグで回せる。動きを減らす設定の端末では自転しない。
  */
 import { useEffect, useMemo, useRef } from 'react';
-import { buildMesh, type SignatureParams } from '../lib/signature';
+import { buildMesh, traitsOf, type SignatureParams } from '../lib/signature';
 
-function parseColor(s: string, fallback: [number, number, number]): [number, number, number] {
-  const m = s.trim().match(/^#([0-9a-f]{6})$/i);
-  if (m) return [parseInt(m[1].slice(0, 2), 16), parseInt(m[1].slice(2, 4), 16), parseInt(m[1].slice(4, 6), 16)];
-  const r = s.match(/rgba?\(([^)]+)\)/);
-  if (r) {
-    const p = r[1].split(/[ ,/]+/).map(Number);
-    if (p.length >= 3 && p.slice(0, 3).every(Number.isFinite)) return [p[0], p[1], p[2]];
-  }
-  return fallback;
+function hsl(h: number, s: number, l: number): [number, number, number] {
+  const f = (n: number) => {
+    const k = (n + h / 30) % 12;
+    return 255 * (l - s * Math.min(l, 1 - l) * Math.max(-1, Math.min(k - 3, 9 - k, 1)));
+  };
+  return [f(0), f(8), f(4)];
 }
 
 export function SignatureObject({ params, size = 260 }: { params: SignatureParams; size?: number }) {
@@ -28,15 +25,12 @@ export function SignatureObject({ params, size = 260 }: { params: SignatureParam
     const px = Math.round(size * dpr);
     cv.width = px;
     cv.height = px;
-    const css = getComputedStyle(cv);
-    const accent = parseColor(css.getPropertyValue('--accent'), [200, 240, 80]);
-    const low: [number, number, number] = [255, 86, 72];
-    // 定着率 60% 以下は赤、95% 以上はアクセント色
+    // 色あいはその人固有。定着率 60% 以下はくすみ、95% 以上で鮮やか
     const t = Math.max(0, Math.min(1, (params.retention - 0.6) / 0.35));
-    const base = accent.map((c, i) => low[i] + (c - low[i]) * t);
+    const base = hsl(traitsOf(params.seed).hue, 0.22 + 0.73 * t, 0.4 + 0.14 * t);
     const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-    const { positions, indices } = mesh;
+    const { positions, indices, tones } = mesh;
     const nv = positions.length / 3;
     const nf = indices.length / 3;
     const tx = new Float32Array(nv * 3);
@@ -78,12 +72,14 @@ export function SignatureObject({ params, size = 260 }: { params: SignatureParam
         if (nz < 0) continue; // 裏向きの面は描かない
         // 左上手前からの光＋ふちの明るさ
         const diff = Math.max(0, nx * -0.45 + ny * 0.6 + nz * 0.66);
-        const rim = Math.pow(1 - nz, 3) * 0.5;
+        const rim = Math.pow(1 - nz, 3) * 0.3;
         const l = 0.16 + 0.84 * diff;
-        const col = `rgb(${Math.min(255, base[0] * l + 255 * rim) | 0},${Math.min(255, base[1] * l + 255 * rim) | 0},${Math.min(255, base[2] * l + 255 * rim) | 0})`;
+        const hi = 255 * (rim + tones[f] * 0.3 * l);
+        const col = `rgb(${Math.min(255, base[0] * l + hi) | 0},${Math.min(255, base[1] * l + hi) | 0},${Math.min(255, base[2] * l + hi) | 0})`;
         ctx.fillStyle = col;
         ctx.strokeStyle = col;
-        ctx.lineWidth = dpr * 0.6;
+        ctx.lineWidth = dpr * 0.5;
+        ctx.lineJoin = 'round';
         ctx.beginPath();
         ctx.moveTo(c + tx[a] * s, c - tx[a + 1] * s);
         ctx.lineTo(c + tx[b] * s, c - tx[b + 1] * s);

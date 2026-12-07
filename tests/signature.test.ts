@@ -1,49 +1,44 @@
 import { describe, expect, it } from 'vitest';
-import { buildMesh, daysOf, radiusAt, seedOf, signatureParams } from '../src/lib/signature';
+import { buildMesh, daysOf, seedOf, signatureParams, traitsOf } from '../src/lib/signature';
 
 const row = (id: string, answers: number, correct: number) => ({ user_id: id, answers, correct, review_answers: 40, review_correct: 30 });
 const week = (n: number[], acc = 1) => n.map((a) => ({ answers: a, correct: Math.round(a * acc) }));
 
 describe('signature object', () => {
-  it('同じ人・同じ成績なら同じ形、人が違えば違う形', () => {
+  it('同じ人・同じ成績なら同じ形、人が違えば体つきが違う', () => {
     const d = week([10, 20, 0, 40, 5, 30, 60], 0.8);
     const a = buildMesh(signatureParams(row('user-a', 165, 132), d));
     const a2 = buildMesh(signatureParams(row('user-a', 165, 132), d));
-    const b = buildMesh(signatureParams(row('user-b', 165, 132), d));
     expect(Array.from(a.positions)).toEqual(Array.from(a2.positions));
-    let diff = 0;
-    for (let i = 0; i < a.positions.length; i++) diff += Math.abs(a.positions[i] - b.positions[i]);
-    expect(diff).toBeGreaterThan(5);
     expect(seedOf('user-a')).not.toEqual(seedOf('user-b'));
     for (const v of seedOf('user-a')) expect(v).toBeGreaterThanOrEqual(0), expect(v).toBeLessThan(1);
+    // 100 人ぶんで、角数は 3〜6 の全種類、色あいと並び方は広くばらける
+    const ts = Array.from({ length: 100 }, (_, i) => traitsOf(seedOf(`user-${i}-x`)));
+    expect(new Set(ts.map((t) => t.sides)).size).toBe(4);
+    expect(new Set(ts.map((t) => Math.floor(t.hue / 60))).size).toBe(6);
+    expect(Math.min(...ts.map((t) => t.flat))).toBeLessThan(0.5);
+    expect(Math.max(...ts.map((t) => t.flat))).toBeGreaterThan(2);
   });
 
-  it('間違いが多いほど表面が荒れる（半径のばらつきが大きい）', () => {
-    const spread = (acc: number) => {
+  it('誤答が多いほどトゲが曲がる（先端が軸からずれる）', () => {
+    const off = (acc: number) => {
       const p = signatureParams(row('u', 700, 700 * acc), week([100, 100, 100, 100, 100, 100, 100], acc));
-      // 近い方向どうしの半径の差（細かい凹凸）
-      let s = 0;
-      for (let i = 0; i < 400; i++) {
-        const t = i * 0.37, u = i * 0.11;
-        const x = Math.sin(u) * Math.cos(t), y = Math.cos(u), z = Math.sin(u) * Math.sin(t);
-        const e = 0.03;
-        const x2 = Math.sin(u + e) * Math.cos(t + e), y2 = Math.cos(u + e), z2 = Math.sin(u + e) * Math.sin(t + e);
-        s += Math.abs(radiusAt(p, x, y, z) - radiusAt(p, x2, y2, z2));
-      }
-      return s;
+      const straight = buildMesh({ ...p, rough: p.rough.map(() => 0) }).tips;
+      return buildMesh(p).tips.reduce((s, t, i) => s + Math.hypot(t[0] - straight[i][0], t[1] - straight[i][1], t[2] - straight[i][2]), 0);
     };
-    expect(spread(0.5)).toBeGreaterThan(spread(1) * 2);
+    expect(off(1)).toBe(0);
+    expect(off(0.5)).toBeGreaterThan(off(0.9) * 2);
   });
 
-  it('解いた日は突起、解いていない日はへこむ。面の数と値は有限', () => {
+  it('解いた日は長いトゲ、解いていない日は切り株。値は有限で面と明るさの数が合う', () => {
     const p = signatureParams(row('u', 300, 300), week([0, 0, 0, 300, 0, 0, 0]));
     expect(p.lobes).toEqual([0, 0, 0, 1, 0, 0, 0]);
-    const m = buildMesh(p, 12, 16);
-    expect(m.indices.length).toBe(12 * 16 * 6);
+    const m = buildMesh(p);
+    expect(m.tones.length).toBe(m.indices.length / 3);
     expect(Array.from(m.positions).every(Number.isFinite)).toBe(true);
-    const rs: number[] = [];
-    for (let i = 0; i < m.positions.length; i += 3) rs.push(Math.hypot(m.positions[i], m.positions[i + 1], m.positions[i + 2]));
-    expect(Math.max(...rs)).toBeGreaterThan(Math.min(...rs) * 1.8);
+    const len = m.tips.map((t) => Math.hypot(t[0], t[1], t[2]));
+    expect(len[3]).toBeGreaterThan(Math.max(...len.filter((_, i) => i !== 3)) * 2);
+    expect(Math.max(...len)).toBeLessThan(1.25);
   });
 
   it('days 列を今日までの 7 日に並べる（無い日は 0、壊れた値は無視）', () => {
