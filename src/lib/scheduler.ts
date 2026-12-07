@@ -4,6 +4,12 @@
 import { createEmptyCard, fsrs, Rating, type Card as FsrsCard, type Grade } from 'ts-fsrs';
 import type { Card, CardMode, FsrsState, RatingValue } from '../db/types';
 import { cardId } from './ids';
+import { dayStart } from './session';
+
+const DAY_MS = 24 * 3600 * 1000;
+
+/** 覚え始めの手順（ts-fsrs の既定は ['1m', '10m']） */
+export const LEARNING_STEPS = ['1m'] as const;
 
 /** 正誤とユーザーの上書き評価から FSRS の評価を決める */
 export type RatingOverride = 'hard' | 'good' | 'easy';
@@ -72,7 +78,10 @@ export function applyReview(
   desiredRetention: number,
   correct: boolean,
 ): ReviewResult {
-  const scheduler = fsrs({ request_retention: desiredRetention, enable_fuzz: true });
+  // 覚え始めの手順は 1 段だけ: 間違えた語は、同じ回の中で 1 回正解したら今日は終わり（次は翌日）。
+  // 既定の 2 段（1 分 → 10 分）だと、正解した語が 10 分後にもう一度戻ってきて、1 日の解答が大きく膨らむ。
+  // 定着は翌日以降の間隔を空けた復習で確かめる（同じ日のうちの繰り返しは、記憶の強さをほとんど伸ばさない）
+  const scheduler = fsrs({ request_retention: desiredRetention, enable_fuzz: true, learning_steps: LEARNING_STEPS });
   const { card: next, log } = scheduler.next(toFsrs(card), new Date(now), rating as Grade);
   return {
     stateBefore: card.state,
@@ -97,11 +106,22 @@ export function applyReview(
 }
 
 /**
- * 同じ語義の別形式（きょうだいカード）を、1 つの日程にそろえる。
+ * 正解で一緒に進める（クレジットする）きょうだいの範囲: 今日か明日（午前 4 時区切り）までに期日が来るもの。
+ * 「24 時間以内」を含み、日付の区切りで少しずれた期日（ばらつき）も拾う。
+ * これより先のきょうだいは記憶の状態を変えない。
+ */
+export function creditHorizon(now: number): number {
+  return dayStart(now) + 2 * DAY_MS;
+}
+
+/**
+ * 同じ語義の別形式（きょうだいカード）を、1 つの日程にそろえる（記録は書かない。解答数・正答率・連続日数には数えない）。
  * 4 つの形式は同じ記憶を確かめているのに別々の日程を持つと、1 語義の解答が何倍にもなる。
  * - まだ始めていない形式: 復習段階に入ったカードの記憶の状態をそのまま写す。
  *   形式ごとの「新規として覚え直す」手順は踏まない（次の復習がその形式で出るだけ）。
- * - 復習段階の形式: 復習段階のカードへの正解なら、同じ評価の復習を適用する。
+ * - 復習段階の形式: 復習段階のカードへの正解なら、期日が近い（creditHorizon より前の）きょうだいに同じ評価の復習を適用し、
+ *   期日を解答したカードにそろえる（ばらつきで期日がずれて、別々の日に出るのを防ぐ）。
+ *   それより先のきょうだいは記憶の状態はそのまま、解答したカードの期日より前なら期日だけ後ろへ送る。
  *   覚え直しから戻った正解（rating が null）なら、期日だけをそのカードに合わせて後ろへ送る。
  * 次に期日が来たときは「いちばん長く出していない形式」で出す（session.ts の持ち回り）。
  * 正解回数・出題した時刻は、実際に出したカードだけが持つ。
@@ -126,9 +146,11 @@ export function mirrorReview(sibling: Card, source: Card, rating: RatingValue | 
     };
   }
   if (sibling.state !== 2) return null;
-  // 覚え直して復習段階に戻ったとき: きょうだいは、戻ったカードの期日より前には出さない
+  // 期日の遠いきょうだい・覚え直して復習段階に戻ったとき: きょうだいは、解答したカードの期日より前には出さない
   // （別の形式で翌日・翌々日と立て続けに確かめ直すのを防ぐ。記憶の強さは変えない）
-  if (rating === null) return sibling.due < source.due ? { ...sibling, due: source.due, updatedAt: now } : null;
+  if (rating === null || sibling.due >= creditHorizon(now)) {
+    return sibling.due < source.due ? { ...sibling, due: source.due, updatedAt: now } : null;
+  }
   const next = applyReview(sibling, rating, now, desiredRetention, true).card;
-  return { ...next, correctCount: sibling.correctCount, firstCorrectAt: sibling.firstCorrectAt };
+  return { ...next, due: source.due, correctCount: sibling.correctCount, firstCorrectAt: sibling.firstCorrectAt };
 }

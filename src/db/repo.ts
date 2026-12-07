@@ -22,11 +22,12 @@ import {
   type Sense,
   type Settings,
   type Word,
+  quizModesOf,
 } from './types';
 import { newId, builtinSenseId, builtinWordId, cardId } from '../lib/ids';
 import { hasMark } from '../lib/example';
 import { applyReview, newCard, mirrorReview, outcomeToRating, type RatingOverride } from '../lib/scheduler';
-import { buildQueue, dayStart, isDue, type CardInfo } from '../lib/session';
+import { buildQueue, dayStart, selectDue, type CardInfo, type QueueInput } from '../lib/session';
 
 const DAY_MS = 24 * 3600 * 1000;
 import { countToday, effectiveLogs, type TodayCounts } from '../lib/logs';
@@ -482,8 +483,6 @@ export interface StudyData {
   sensesByWord: Map<string, Sense[]>;
   /** セッション候補: 期日の来た復習カード ＋ 新規カード候補 */
   cards: Card[];
-  /** 語義 id → 期日前のきょうだいカード（復習段階）。期日の来た語義をどの形式で出すかの持ち回りに使う */
-  rotation?: Map<string, Card[]>;
   /** 語義 id → en2ja に初めて正解した時刻 */
   firstCorrect: Map<string, number>;
   today: TodayCounts;
@@ -543,27 +542,11 @@ export async function refreshStudyData(
   const unlockCards = (await db.cards.bulkGet(unlockIds)).filter((c): c is Card => !!c && c.state === 0);
 
   const cards = [...dueCards, ...newEn2ja, ...unlockCards].filter((c) => !c.deleted && base.senses.has(c.senseId));
-  // 出題形式の持ち回り: 期日の来た復習カードの、まだ期日でないきょうだい（復習段階）も読んでおく
-  const have = new Set(cards.map((c) => c.id));
-  const sibIds = new Set<string>();
-  for (const c of cards) {
-    if (c.state !== 2 || c.recheck) continue;
-    for (const m of ALL_MODES) {
-      const id = cardId(c.senseId, m);
-      if (!have.has(id)) sibIds.add(id);
-    }
-  }
-  const rotation = new Map<string, Card[]>();
-  for (const s of await db.cards.bulkGet([...sibIds])) {
-    if (!s || s.deleted || s.state !== 2 || s.recheck) continue;
-    rotation.set(s.senseId, [...(rotation.get(s.senseId) ?? []), s]);
-  }
   return {
     words: base.words,
     senses: base.senses,
     sensesByWord: base.sensesByWord,
     cards,
-    rotation,
     firstCorrect,
     today: countToday(await todayLogs(now)),
   };
@@ -629,8 +612,36 @@ export interface StreamOptions {
  * ただし dailyNewLimit が 0 なら「復習だけ」（夜の区切り後と同じ: 新しい語義・新しい出題形式を出さない）。
  * 解放の規則（1 単語 1 日 1 語義、日→英・穴埋めは翌日以降）はそのまま。
  */
-export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.now(), opts: StreamOptions = {}): Card[] {
+/**
+ * 復習段階のカードとして出してよい形式か: 設定で選んだ出題形式（音声が使えなければリスニングを除く）。
+ * 選んだ形式のカードが 1 つもない語義（例文のない語義で穴埋めだけを選んだ など）は、その語義のどの形式でもよい
+ * （画面側が選んだ形式で作れなければ、カード自身の形式で出す）
+ */
+export function modeFilter(data: Pick<StudyData, 'senses'>, settings: Settings, allowListen: boolean): (c: Card) => boolean {
+  const modes = quizModesOf(settings).filter((m) => m !== 'listen' || allowListen);
+  const enabled = modes.length ? modes : (['en2ja'] as CardMode[]);
+  return (c) => {
+    if (enabled.includes(c.mode)) return true;
+    const sense = data.senses.get(c.senseId);
+    return !!sense && !modesForSense(sense).some((m) => enabled.includes(m));
+  };
+}
+
+/** 期日の来た出題を選ぶ条件（学習の流れとホームの「復習 n」で同じものを使う） */
+function dueInput(data: StudyData, settings: Settings, now: number, opts: StreamOptions) {
   const queued = new Set((opts.queued ?? []).map((c) => c.id));
+  const allowListen = opts.allowListen ?? true;
+  return {
+    cards: queued.size ? data.cards.filter((c) => !queued.has(c.id)) : data.cards,
+    now,
+    answeredSensesToday: data.today.answeredSenses,
+    queuedSenses: new Set((opts.queued ?? []).map((c) => c.senseId)),
+    allowListen,
+    modeOk: modeFilter(data, settings, allowListen),
+  } satisfies Partial<QueueInput>;
+}
+
+export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.now(), opts: StreamOptions = {}): Card[] {
   const introduced = new Set(data.today.introducedWords);
   for (const c of opts.queued ?? []) if (c.state === 0 && c.mode === 'en2ja') introduced.add(c.wordId);
   const mix = settings.studyMix ?? 'balanced';
@@ -639,20 +650,20 @@ export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.
   // 新単語寄り: 復習は 1 回のまとまりで新しい語義と同じ数まで、交互に出す（復習だけの日・夜の区切り後は全部出す）
   const newHeavy = mix === 'new' && !reviewsOnly;
   return buildQueue({
-    cards: queued.size ? data.cards.filter((c) => !queued.has(c.id)) : data.cards,
+    ...dueInput(data, settings, now, opts),
     firstCorrect: data.firstCorrect,
     info: cardInfoFor(data),
-    now,
     newRemaining: batch,
     unlockRemaining: batch,
     ...(newHeavy ? { dueLimit: STREAM_BATCH, interleaveNew: true } : {}),
     introducedWordsToday: introduced,
-    answeredSensesToday: data.today.answeredSenses,
-    rotation: data.rotation,
-    queuedSenses: new Set((opts.queued ?? []).map((c) => c.senseId)),
-    allowListen: opts.allowListen ?? true,
     inStage: stageFilter(data, settings.stage),
   });
+}
+
+/** 今日これから出る復習の数（1 語義 1 問。覚え始め・覚え直しの途中のカードは 1 枚ずつ）。ホームの「復習 n」 */
+export function countDue(data: StudyData, settings: Settings, now = Date.now(), opts: StreamOptions = {}): number {
+  return selectDue(dueInput(data, settings, now, opts)).length;
 }
 
 export interface RecordedReview {
@@ -660,6 +671,26 @@ export interface RecordedReview {
   log: ReviewLog;
   /** レビュー前のカード（評価の訂正に使う） */
   before: Card;
+  /** 同じ語義の別形式の、レビュー前の状態（評価の訂正で、きょうだいに映した復習も付け直す） */
+  siblingsBefore?: Card[];
+}
+
+/** きょうだいに映す復習を計算する（記録は書かない）。sourceBefore はレビュー前の解答したカード */
+function siblingUpdates(
+  siblings: (Card | undefined)[],
+  source: Card,
+  sourceBefore: Card,
+  rating: RatingValue,
+  now: number,
+  desiredRetention: number,
+  updatedAt = now,
+): Card[] {
+  const out: Card[] = [];
+  for (const sib of siblings) {
+    const next = sib && mirrorReview(sib, source, sourceBefore.state === 2 ? rating : null, now, desiredRetention);
+    if (next) out.push({ ...next, updatedAt });
+  }
+  return out;
 }
 
 /**
@@ -730,19 +761,21 @@ export async function recordReview(params: {
     updatedAt: now,
     deleted: 0,
   };
-  // 復習段階のカードに正解したら、同じ語義の別形式にも同じ復習を映す（1 語義 1 つの日程にそろえる）
+  // 復習段階のカードに正解したら、同じ語義の別形式で期日の近いものにも同じ復習を映す（1 語義 1 つの日程にそろえる）。
+  // 映した分は記録（reviewLogs）を書かない: 解答数・正答率・連続日数・ランキングには数えない。updatedAt は進むので同期される。
+  // 不正解ならきょうだいには触れない（今日はその語義の別の形式も出さない: session.ts の answeredSensesToday）
   const mirror = params.correct && res.card.state === 2;
+  let siblingsBefore: Card[] | undefined;
   await db.transaction('rw', db.cards, db.reviewLogs, async () => {
     await db.cards.put(res.card);
     await db.reviewLogs.add(log);
     if (!mirror) return;
     const ids = ALL_MODES.filter((m) => m !== params.card.mode).map((m) => cardId(params.card.senseId, m));
-    for (const sib of await db.cards.bulkGet(ids)) {
-      const next = sib && mirrorReview(sib, res.card, params.card.state === 2 ? rating : null, now, params.desiredRetention);
-      if (next) await db.cards.put(next);
-    }
+    siblingsBefore = (await db.cards.bulkGet(ids)).filter((c): c is Card => !!c);
+    const updates = siblingUpdates(siblingsBefore, res.card, params.card, rating, now, params.desiredRetention);
+    if (updates.length) await db.cards.bulkPut(updates);
   });
-  return { card: res.card, log, before: params.card };
+  return { card: res.card, log, before: params.card, ...(siblingsBefore ? { siblingsBefore } : {}) };
 }
 
 /**
@@ -775,8 +808,13 @@ export async function amendReview(
   await db.transaction('rw', db.cards, db.reviewLogs, async () => {
     await db.cards.put(card);
     await db.reviewLogs.add(log);
+    // きょうだいに映した復習も、訂正した評価で付け直す（レビュー前の状態から同じ時刻で）
+    if (prev.siblingsBefore?.length) {
+      const updates = siblingUpdates(prev.siblingsBefore, card, prev.before, rating, at, desiredRetention, now);
+      if (updates.length) await db.cards.bulkPut(updates);
+    }
   });
-  return { card, log, before: prev.before };
+  return { card, log, before: prev.before, ...(prev.siblingsBefore ? { siblingsBefore: prev.siblingsBefore } : {}) };
 }
 
 /** 連続学習日数（午前 4 時区切り）。今日まだなら昨日までの連続を数える。 */
@@ -803,7 +841,7 @@ export async function getStreak(now = Date.now()): Promise<number> {
 }
 
 export interface HomeStats {
-  /** 期日が来ている復習カード */
+  /** 今日これから出る復習（1 語義 1 問として数える） */
   due: number;
   /** 今日導入した新しい語義 */
   newToday: number;
@@ -820,8 +858,8 @@ export async function getHomeStats(settings: Settings, now = Date.now(), opts: S
   const data = await loadStudyData(now);
   const allowListen = opts.allowListen ?? true;
   return {
-    // 復習段階は 1 語義 1 問（形式は持ち回り）なので、語義で数える
-    due: new Set(data.cards.filter((c) => isDue(c, now) && (allowListen || c.mode !== 'listen')).map((c) => (c.state === 2 ? c.senseId : c.id))).size,
+    // 実際に出る数: 復習段階は 1 語義 1 問（形式は持ち回り）、選んでいない形式・今日ほかの形式に答えた語義は数えない
+    due: countDue(data, settings, now, { ...opts, allowListen }),
     newToday: data.today.newSenses,
     unlockedToday: data.today.unlocked,
     canStudy: buildTodayQueue(data, settings, now, opts).length > 0,

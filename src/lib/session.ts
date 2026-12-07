@@ -97,8 +97,16 @@ export interface QueueInput {
   introducedWordsToday?: Set<string>;
   /** 今日すでに解答した語義 id → 解答したカード id。同じ語義を同じ日に別の形式で出さない */
   answeredSensesToday?: Map<string, Set<string>>;
-  /** 語義 id → 期日前のきょうだいカード（復習段階）。期日の来た語義を、いちばん長く出していない形式で出す */
+  /**
+   * 旧: 語義 id → 期日前のきょうだいカード。いまは使わない（持ち回りは期日の来たきょうだいの中だけで行う。
+   * 正解すれば期日の来たきょうだいは一緒に進み、期日もそろうので、次もそろって期日が来る）
+   */
   rotation?: Map<string, Card[]>;
+  /**
+   * 復習段階のカードとして出してよい形式か（設定で選んでいない形式は出さない）。既定はすべて可。
+   * 覚え始め・覚え直しの途中のカードと新しい語義（英→日）には使わない（画面側で選んだ形式に置き換えて出す）
+   */
+  modeOk?: (card: Card) => boolean;
   /** すでにこの回の列にある語義（別の形式を重ねない） */
   queuedSenses?: Set<string>;
   /** リスニング問題を出せるか（音声合成が使えるか）。既定 true */
@@ -130,46 +138,74 @@ export function isNewCardUnlocked(
   return correctBeforeToday(firstCorrect, card.senseId, now);
 }
 
-export function buildQueue(input: QueueInput): Card[] {
-  const { info, now, firstCorrect } = input;
-  const introduced = input.introducedWordsToday ?? new Set<string>();
+/**
+ * 期日の来た出題（buildQueue の復習部分。ホームの「復習 n」もこれで数える）。
+ * - 覚え始め・覚え直しの途中（state 1/3）のカードはすべて出す（そのカード自身の続き）。その語義の復習段階のカードは出さない
+ * - 復習段階（state 2）は 1 語義 1 問: 期日の来たきょうだい（出してよい形式）のうち、
+ *   いちばん長く出していない形式（shownAt が古い順、同じなら英→日・日→英・穴埋め・リスニングの順）を 1 枚。
+ *   その形式で間違えたまま（recheck）のカードがあれば、それ自身を出す
+ * - 今日すでにほかの形式に答えた語義・すでに列にある語義は出さない
+ * 並びは期日順（語義の中でいちばん早い期日）。dueLimit は適用しない
+ */
+export function selectDue(
+  input: Pick<QueueInput, 'cards' | 'now' | 'answeredSensesToday' | 'queuedSenses' | 'allowListen' | 'modeOk'>,
+): Card[] {
+  const { now } = input;
   const cards = input.allowListen === false ? input.cards.filter((c) => c.mode !== 'listen') : input.cards;
-
-  // 同じ語義は 1 日に 1 つの形式だけ。
-  // 英→日・日→英・穴埋め・リスニングは同じ記憶を確かめているのに、形式ごとに別々の復習日程を持つ。
-  // 重ねて出すと、忘却曲線が求める回数の何倍も同じ語を見ることになる（Anki が「きょうだいカード」を翌日に回すのと同じ考え）。
-  // 例外: 覚え始め・覚え直しの途中（10 分後の再確認など）は、そのカード自身の続きなので出す
   const answeredToday = input.answeredSensesToday ?? new Map<string, Set<string>>();
   const claimed = new Set(input.queuedSenses ?? []);
-  const midStep = (c: Card) => c.state === 1 || c.state === 3;
   const siblingDoneToday = (c: Card) => {
     const set = answeredToday.get(c.senseId);
     if (!set) return false;
     for (const id of set) if (id !== c.id) return true;
     return false;
   };
-  const allDue = cards
-    .filter((c) => isDue(c, now))
-    .sort((a, b) => Number(midStep(b)) - Number(midStep(a)) || a.due - b.due || a.id.localeCompare(b.id));
-  // 出題形式の持ち回り: 期日の来た語義は、復習段階のきょうだいのうちいちばん長く出していない形式で確かめる
-  // （正解すれば全形式に同じ復習が映る）。この形式で間違えたままのカードは、必ずそれ自身で確かめる
-  const rotate = (c: Card): Card => {
-    if (c.state !== 2 || c.recheck) return c;
-    const sibs = [...allDue.filter((x) => x.senseId === c.senseId && x.id !== c.id), ...(input.rotation?.get(c.senseId) ?? [])].filter(
-      (x) => x.state === 2 && !x.recheck && (input.allowListen !== false || x.mode !== 'listen'),
-    );
-    let best = c;
-    for (const x of sibs) if ((x.shownAt ?? 0) < (best.shownAt ?? 0)) best = x;
-    // 並び順と「期日が来ている」扱いは元のカードの期日で
-    return best === c ? c : { ...best, due: Math.min(best.due, c.due) };
-  };
-  const due: Card[] = [];
-  for (const c of allDue) {
-    if (!midStep(c) && (siblingDoneToday(c) || claimed.has(c.senseId))) continue;
+  const due = cards.filter((c) => isDue(c, now));
+  const byDue = (a: Card, b: Card) => a.due - b.due || a.id.localeCompare(b.id);
+  const out: { card: Card; key: number }[] = [];
+  // 覚え始め・覚え直しの途中は必ず出す（10 分後の再確認など）。その語義はこの回の復習を出さない
+  for (const c of due.filter(midStep).sort(byDue)) {
     claimed.add(c.senseId);
-    due.push(rotate(c));
+    out.push({ card: c, key: c.due });
   }
-  due.sort((a, b) => a.due - b.due || a.id.localeCompare(b.id));
+  const groups = new Map<string, Card[]>();
+  for (const c of due) {
+    if (c.state !== 2 || claimed.has(c.senseId)) continue;
+    if (input.modeOk && !input.modeOk(c)) continue;
+    const g = groups.get(c.senseId);
+    if (g) g.push(c);
+    else groups.set(c.senseId, [c]);
+  }
+  for (const g of groups.values()) {
+    const pick = pickRotation(g);
+    if (siblingDoneToday(pick)) continue;
+    out.push({ card: pick, key: Math.min(...g.map((c) => c.due)) });
+  }
+  return out.sort((a, b) => a.key - b.key || a.card.id.localeCompare(b.card.id)).map((x) => x.card);
+}
+
+const midStep = (c: Card) => c.state === 1 || c.state === 3;
+
+/**
+ * 期日の来た同じ語義の復習カードから、出す 1 枚を選ぶ（出題形式の持ち回り）。
+ * 間違えたまま（recheck）のカードがあればそれ。なければ実際に出した時刻（shownAt）がいちばん古いもの。
+ * lastReview は使わない: 正解のたびにきょうだいへ同じ復習を映す（lastReview が一斉に新しくなる）ため、持ち回りの手がかりにならない
+ */
+export function pickRotation(group: Card[]): Card {
+  const recheck = group.filter((c) => c.recheck).sort((a, b) => a.due - b.due || MODE_ORDER[a.mode] - MODE_ORDER[b.mode]);
+  if (recheck.length) return recheck[0];
+  return [...group].sort((a, b) => (a.shownAt ?? 0) - (b.shownAt ?? 0) || MODE_ORDER[a.mode] - MODE_ORDER[b.mode])[0];
+}
+
+export function buildQueue(input: QueueInput): Card[] {
+  const { info, now, firstCorrect } = input;
+  const introduced = input.introducedWordsToday ?? new Set<string>();
+  const cards = input.allowListen === false ? input.cards.filter((c) => c.mode !== 'listen') : input.cards;
+
+  // 同じ語義は 1 日に 1 つの形式だけ。
+  // 英→日・日→英・穴埋め・リスニングは同じ記憶を確かめている。形式ごとに出すと、忘却曲線が求める回数の何倍も同じ語を見ることになる。
+  // 正解すれば、期日の来たきょうだいにも同じ復習が映る（scheduler.ts の mirrorReview）
+  const due = selectDue(input);
   // 新単語寄り: 復習は期日の古い順に dueLimit 語義まで（残りは次のまとまりで出る）
   if (input.dueLimit !== undefined) {
     let kept = 0;

@@ -1,7 +1,8 @@
 import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { AppDB, getDb, setDb } from '../src/db/db';
-import { buildTodayQueue, ensureSeed, getSettings, loadStudyData, recordReview, type SeedFile } from '../src/db/repo';
+import { amendReview, buildTodayQueue, countDue, ensureSeed, getHomeStats, getSettings, loadStudyData, recordReview, saveSettings, type SeedFile } from '../src/db/repo';
+import { countToday } from '../src/lib/logs';
 import { flagForRecheck } from '../src/db/extras';
 import { builtinSenseId, builtinWordId, cardId } from '../src/lib/ids';
 import { dayStart, isDue, isPracticeAnswer } from '../src/lib/session';
@@ -114,10 +115,10 @@ describe('同じ語義の別形式は 1 つの日程で持ち回り', () => {
     const wrong = await answer(id, false, t0);
     expect(wrong.state).toBe(1);
     expect((await get(cid('alpha', 'ja2en'))).state).toBe(0);
-    let c = await answer(id, true, t0 + MIN);
-    expect((await get(cid('alpha', 'ja2en'))).state).toBe(0);
-    c = await answer(id, true, c.due);
+    // 覚え始めの手順は 1 段: 間違えたあと 1 回正解すれば復習段階へ（10 分後の再確認はない）
+    const c = await answer(id, true, t0 + MIN);
     expect(c.state).toBe(2);
+    expect(c.due - (t0 + MIN)).toBeGreaterThanOrEqual(DAY - 1000);
     expect((await get(cid('alpha', 'ja2en'))).due).toBe(c.due);
     expect((await get(cid('alpha', 'ja2en'))).state).toBe(2);
   });
@@ -206,5 +207,89 @@ describe('テストで外したカード', () => {
     const fresh = await get(cid('gamma', 'en2ja'));
     await flagForRecheck(fresh.id, now);
     expect(await get(fresh.id)).toEqual(fresh);
+  });
+});
+
+describe('正解で期日の近いきょうだいも進める（クレジット）', () => {
+  const t0 = new Date(2026, 5, 10, 12).getTime();
+  async function setup() {
+    await ensureSeed(SEED, 0);
+    const a = await graduate(cid('alpha', 'en2ja'), t0);
+    return { a, at: a.due };
+  }
+
+  it('正解: 期日が来ている・近いきょうだいは同じ評価で進み、期日がそろう。記録は 1 件だけ（解答数に数えない）', async () => {
+    const { a, at } = await setup();
+    const far = { ...(await get(cid('alpha', 'listen'))), due: at + 10 * DAY };
+    await getDb().cards.put(far);
+    const before = await get(cid('alpha', 'ja2en'));
+    const logs = await getDb().reviewLogs.count();
+    const r = await recordReview({ card: await get(a.id), correct: true, chosen: 'x', responseMs: 1, desiredRetention: 0.9, now: at });
+    const ja = await get(cid('alpha', 'ja2en'));
+    const cloze = await get(cid('alpha', 'cloze'));
+    for (const c of [ja, cloze]) {
+      expect([c.lastReview, c.due, c.updatedAt]).toEqual([at, r.card.due, at]);
+      expect(c.stability).toBeGreaterThan(before.stability);
+      expect([c.correctCount, c.shownAt]).toEqual([0, undefined]);
+    }
+    // 期日の遠いきょうだいは記憶の状態を変えない
+    const listen = await get(far.id);
+    expect([listen.stability, listen.lastReview, listen.reps]).toEqual([far.stability, far.lastReview, far.reps]);
+    expect(await getDb().reviewLogs.count()).toBe(logs + 1);
+    const today = countToday(await getDb().reviewLogs.where('reviewedAt').aboveOrEqual(at - 1).toArray());
+    expect(today.answers).toBe(1);
+    expect([...(today.answeredSenses.get(sense('alpha')) ?? [])]).toEqual([a.id]);
+    // 次の期日まで、この語義は出ない
+    const s = await getSettings();
+    const next = at + DAY;
+    expect(buildTodayQueue(await loadStudyData(next), s, next).filter((c) => c.senseId === sense('alpha'))).toHaveLength(0);
+  });
+
+  it('不正解: きょうだいの日程には触れず、今日はほかの形式も出さない', async () => {
+    const { a, at } = await setup();
+    const sibs = await Promise.all((['ja2en', 'cloze', 'listen'] as CardMode[]).map((m) => get(cid('alpha', m))));
+    await answer(a.id, false, at);
+    for (const c of sibs) expect(await get(c.id)).toEqual(c);
+    const s = await getSettings();
+    const later = at + 30 * MIN;
+    const q = buildTodayQueue(await loadStudyData(later), s, later).filter((c) => c.senseId === sense('alpha'));
+    // 出るのは覚え直し中の英→日だけ
+    expect(q.map((c) => [c.mode, c.state])).toEqual([['en2ja', 3]]);
+  });
+
+  it('評価を「簡単」に訂正すると、きょうだいに映した復習も付け直す', async () => {
+    const { a, at } = await setup();
+    const r = await recordReview({ card: await get(a.id), correct: true, chosen: 'x', responseMs: 1, desiredRetention: 0.9, now: at });
+    const good = await get(cid('alpha', 'ja2en'));
+    const amended = await amendReview(r, 'easy', 0.9, at + 5000);
+    const easy = await get(cid('alpha', 'ja2en'));
+    expect(amended.card.due).toBeGreaterThan(r.card.due);
+    expect(easy.due).toBe(amended.card.due);
+    expect(easy.stability).toBeGreaterThan(good.stability);
+    expect(easy.updatedAt).toBe(at + 5000);
+  });
+
+  it('選んでいない形式は出さない。ホームの「復習 n」は出る数（語義の数）と同じ', async () => {
+    await ensureSeed(SEED, 0);
+    await saveSettings({ quizModes: ['en2ja', 'ja2en'] });
+    const s = await getSettings();
+    for (const w of ['alpha', 'beta', 'gamma']) await graduate(cid(w, 'en2ja'), t0);
+    const seen: CardMode[] = [];
+    for (let round = 0; round < 4; round++) {
+      const now = Math.min(...(await formats('alpha')).map((c) => c.due));
+      const data = await loadStudyData(now);
+      const q = buildTodayQueue(data, { ...s, studyMix: 'review' }, now).filter((c) => c.state !== 0);
+      expect(q).toHaveLength(3); // 3 語義 × 1 問（4 形式あっても）
+      expect(countDue(data, s, now)).toBe(3);
+      expect((await getHomeStats(s, now)).due).toBe(3);
+      for (const c of q) {
+        expect(['en2ja', 'ja2en']).toContain(c.mode);
+        if (c.senseId === sense('alpha')) seen.push(c.mode);
+        await answer(c.id, true, now);
+      }
+      // 答えたあとは、今日はもう出ない
+      expect(countDue(await loadStudyData(now + 1000), s, now + 1000)).toBe(0);
+    }
+    expect(seen).toEqual(['ja2en', 'en2ja', 'ja2en', 'en2ja']); // 選んだ 2 形式を交互に
   });
 });

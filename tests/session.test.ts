@@ -9,6 +9,7 @@ import {
   REQUEUE_MAX,
   REQUEUE_MIN,
   requeueGap,
+  selectDue,
 } from '../src/lib/session';
 import { newCard } from '../src/lib/scheduler';
 import type { Card, CardMode } from '../src/db/types';
@@ -304,5 +305,62 @@ describe('学習の配分（新単語寄り）', () => {
     const relearn = card('z', 'z/0', 'en2ja', { state: 3, due: NOW - 1000, reps: 4 });
     const out = buildQueue({ cards: [...dues, relearn], info, now: NOW, firstCorrect: new Map(), newRemaining: 0, unlockRemaining: 0, dueLimit: 1 });
     expect(out.map((c) => c.wordId).sort()).toEqual(['ra', 'z']);
+  });
+});
+
+describe('復習は 1 語義 1 問（形式は持ち回り）', () => {
+  const all = (sense: string, due: number, patch: (m: CardMode) => Partial<Card> = () => ({})) =>
+    (['en2ja', 'ja2en', 'cloze', 'listen'] as CardMode[]).map((m) => review('a', sense, m, due, patch(m)));
+
+  it('期日の来た同じ語義の 4 枚からは 1 枚だけ', () => {
+    const out = q([...all('0', NOW - 1000), ...all('1', NOW - 2000)], { newRemaining: 0 });
+    expect(out).toHaveLength(2);
+    expect(new Set(out.map((c) => c.senseId)).size).toBe(2);
+    expect(selectDue({ cards: all('0', NOW - 1000), now: NOW })).toHaveLength(1);
+  });
+
+  it('いちばん長く出していない形式（shownAt が古い）を選ぶ。同じなら英→日・日→英・穴埋め・リスニングの順', () => {
+    const shown: Record<CardMode, number | undefined> = { en2ja: NOW - DAY, ja2en: NOW - 3 * DAY, cloze: NOW - 2 * DAY, listen: NOW - 4 * DAY + 1 };
+    expect(q(all('0', NOW - 1000, (m) => ({ shownAt: shown[m] })), { newRemaining: 0 }).map((c) => c.mode)).toEqual(['listen']);
+    // listen を出した後: 次は ja2en
+    shown.listen = NOW;
+    expect(q(all('0', NOW - 1000, (m) => ({ shownAt: shown[m] })), { newRemaining: 0 }).map((c) => c.mode)).toEqual(['ja2en']);
+    // 一度も出していない形式が並べば、形式の順番
+    expect(q(all('0', NOW - 1000), { newRemaining: 0 }).map((c) => c.mode)).toEqual(['en2ja']);
+    expect(q(all('0', NOW - 1000, (m) => (m === 'en2ja' ? { shownAt: NOW - DAY } : {})), { newRemaining: 0 }).map((c) => c.mode)).toEqual(['ja2en']);
+    // 間違えたまま（recheck）の形式があれば、それ自身で確かめる
+    expect(q(all('0', NOW - 1000, (m) => (m === 'cloze' ? { recheck: 1, shownAt: NOW - 1000 } : {})), { newRemaining: 0 }).map((c) => c.mode)).toEqual(['cloze']);
+  });
+
+  it('期日前のきょうだいは持ち回りの候補にしない（期日の来たカードの中から選ぶ）', () => {
+    const cards = [review('a', '0', 'en2ja', NOW - 1000, { shownAt: NOW - DAY }), review('a', '0', 'ja2en', NOW + 5 * DAY)];
+    expect(q(cards, { newRemaining: 0 }).map((c) => c.mode)).toEqual(['en2ja']);
+  });
+
+  it('設定で選んでいない形式は、新規でも期日でも出さない（modeOk）', () => {
+    const enabled = new Set<CardMode>(['en2ja', 'ja2en']);
+    const modeOk = (c: Card) => enabled.has(c.mode);
+    const cards = [
+      ...all('0', NOW - 1000, (m) => ({ shownAt: m === 'cloze' || m === 'listen' ? undefined : NOW - DAY })),
+      review('b', '0', 'cloze', NOW - 1000),
+      review('c', '0', 'listen', NOW - 1000),
+      card('d', '0', 'ja2en'),
+      card('d', '0', 'cloze'),
+    ];
+    const out = buildQueue({ cards, info, now: NOW, firstCorrect: new Map([['d/0', THREE_DAYS_AGO]]), newRemaining: 10, unlockRemaining: 10, modeOk });
+    expect(out.map((c) => `${c.senseId}:${c.mode}`)).toEqual(['a/0:en2ja']);
+    expect(selectDue({ cards, now: NOW, modeOk })).toHaveLength(1);
+  });
+
+  it('覚え始め・覚え直しの途中のカードがある語義は、復習のカードを別に出さない', () => {
+    const relearn = review('a', '0', 'ja2en', NOW - 60_000, { state: 3 });
+    const cards = [relearn, review('a', '0', 'en2ja', NOW - DAY), review('a', '0', 'cloze', NOW - DAY)];
+    expect(q(cards, { newRemaining: 0 }).map((c) => c.id)).toEqual([relearn.id]);
+  });
+
+  it('今日その語義のどれかの形式に答えた（間違えた）なら、ほかの形式は今日は出さない', () => {
+    const answered = new Map([['a/0', new Set(['a/0:ja2en'])]]);
+    expect(q(all('0', NOW - 1000), { newRemaining: 0, answeredSensesToday: answered })).toHaveLength(0);
+    expect(selectDue({ cards: all('0', NOW - 1000), now: NOW, answeredSensesToday: answered })).toHaveLength(0);
   });
 });
