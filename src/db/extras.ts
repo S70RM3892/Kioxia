@@ -177,7 +177,8 @@ export async function triageCandidates(limit = 30, stage?: Stage, data?: StudyDa
     .sort((a, b) => {
       const ia = info(a);
       const ib = info(b);
-      return (ia.level ?? -1) - (ib.level ?? -1) || ia.rank - ib.rank;
+      // 学習の流れと同じく頻度順（レベル順にしない: B1 を全部仕分けるまで B2 が出なくなる）
+      return ia.rank - ib.rank || a.wordId.localeCompare(b.wordId);
     });
   for (const c of cands) {
     const w = d.words.get(c.wordId)!;

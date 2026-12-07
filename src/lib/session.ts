@@ -65,6 +65,8 @@ export const EASY_SHARE = 0.2;
 /** B1 を「標準」、B2 以上を「発展」として、新しい語義の枠を分け合う（標準の割合。残りが発展） */
 export const MID_LEVEL = 2;
 export const MID_SHARE = 0.4;
+/** 仕分けで「知ってる」とした語の確認問題を、1 回のまとまりに出す数 */
+export const VERIFY_BATCH = 10;
 /** 同じ単語の次の語義は、前の語義に初めて正解してからこの日数は空ける */
 export const NEXT_SENSE_GAP_DAYS = 3;
 
@@ -180,9 +182,11 @@ export function buildQueue(input: QueueInput): Card[] {
   const fresh = cards.filter((c) => c.state === 0 && isNewCardUnlocked(c, firstCorrect, info(c), now)).sort(byTriage);
 
   // 仕分けで「知ってる」とした語の確認問題: 新規の枚数とは別に、次のまとまりで必ず出す
-  const verify = fresh.filter((c) => c.mode === 'en2ja' && c.triage === 'known');
+  // 仕分けは何百語でも続けられるので、確認問題は 1 回のまとまりに VERIFY_BATCH 語まで（残りは次のまとまりで）
+  const allVerify = fresh.filter((c) => c.mode === 'en2ja' && c.triage === 'known');
+  const verify = allVerify.slice(0, VERIFY_BATCH);
   const wordsTaken = new Set(introduced);
-  for (const c of verify) wordsTaken.add(c.wordId);
+  for (const c of allVerify) wordsTaken.add(c.wordId);
 
   // 新しい語義: 1 単語 1 日 1 語義まで。
   // 枠を 3 つの帯で分け合う: やさしい語（A1・A2）の難しい語義 / 標準（B1）/ 発展（B2 以上）。

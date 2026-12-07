@@ -4024,3 +4024,9 @@ html[data-skin='glass'] .ranking-table tr.top td.num {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
+
+.triage-stop {
+  display: block;
+  margin: 10px auto 0;
+  font-size: 0.86rem;
+}
