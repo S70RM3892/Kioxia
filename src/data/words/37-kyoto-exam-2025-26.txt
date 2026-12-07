@@ -1,0 +1,142 @@
+# 京大の過去問（2025・2026）に実際に出てアプリに無かった語句（語義・例文は自作）
+
+@ linguistic | adjective | 3950 | 京大,B2
+- | 言語の、言語学の | | The islands are famous for their {{linguistic}} diversity, with dozens of languages still spoken. | その島々は言語の多様性で知られ、今も数十の言語が話されている。
+
+@ at present | phrase | 3951 | 京大,B1
+- | 現在のところ、目下 | | {{At present}}, there is no cure for the disease, but research is advancing quickly. | 現在のところその病気の治療法はないが、研究は急速に進んでいる。
+
+@ hunter-gatherer | noun | 3952 | 京大,B2
+- | 狩猟採集民 | | For most of human history, people lived as {{hunter-gatherers}} in small groups. | 人類史の大半において、人々は小さな集団の狩猟採集民として暮らしていた。
+
+@ rugged | adjective | 3953 | 京大,B2
+- | 〈地形が〉険しい、ごつごつした | | The {{rugged}} coastline made it difficult for ships to land. | 険しい海岸線のせいで、船が接岸するのは難しかった。
+
+@ go some way | phrase | 3954 | 京大,B2
+- | （～に）ある程度役立つ、いくらか説明になる | go some way to doing / toward A | The new evidence {{goes some way}} to explaining why the bridge collapsed. | その新しい証拠は、橋が崩落した理由をある程度説明してくれる。
+
+@ testable | adjective | 3955 | 京大,B2
+- | 検証可能な | | A good scientific theory must make {{testable}} predictions. | 優れた科学理論は検証可能な予測を立てなければならない。
+
+@ decode | verb | 3956 | 京大,B2
+- | ～を解読する | | It took scholars decades to {{decode}} the ancient writing system. | 学者たちがその古代の文字体系を解読するのに数十年かかった。
+
+@ full circle | phrase | 3957 | 京大,B2
+- | 一巡して元の所に（戻る） | come full circle | Fashion has come {{full circle}}, and the styles of the 1970s are popular again. | 流行は一巡して、1970 年代のスタイルが再び人気になっている。
+
+@ the like | phrase | 3958 | 京大,B2
+- | 同類のもの、そのようなもの | A, B, and the like | The shop sells pens, notebooks, and {{the like}}. | その店はペンやノートなどの類いを売っている。
+
+@ adaptive | adjective | 3959 | 京大,B2
+- | 適応性のある、適応の | | Fear is an {{adaptive}} response that helped our ancestors avoid danger. | 恐怖は、私たちの祖先が危険を避けるのに役立った適応的な反応だ。
+
+@ inferiority | noun | 3960 | 京大,B2
+- | 劣っていること、劣等 | a sense of inferiority | He struggled with a sense of {{inferiority}} whenever he compared himself with his brother. | 彼は兄と自分を比べるたびに劣等感に苦しんだ。
+
+@ disparity | noun | 3961 | 京大,B2
+- | 格差、不均衡 | disparity between A and B | The report highlights the growing {{disparity}} between rich and poor regions. | その報告書は、豊かな地域と貧しい地域の間で広がる格差を浮き彫りにしている。
+
+@ median | adjective | 3962 | 京大,B2
+- | 中央値の | | The {{median}} age of the population has risen steadily for decades. | 人口の年齢の中央値は数十年にわたり着実に上がってきた。
+
+@ mother tongue | noun | 3963 | 京大,B1
+- | 母語 | | Children learn their {{mother tongue}} without any formal teaching. | 子どもは正式に教わらなくても母語を身につける。
+
+@ a whole host of | phrase | 3964 | 京大,B2
+- | 実に多くの～ | | The change created {{a whole host of}} new problems that nobody had expected. | その変更は、誰も予想しなかった実に多くの新たな問題を生んだ。
+
+@ no amount of | phrase | 3965 | 京大,B2
+- | どれほどの～でも…ない | | {{No amount of}} money can make up for the loss of a language. | どれほどのお金でも、言語が失われたことの埋め合わせにはならない。
+
+@ salvage | verb | 3966 | 京大,B2
+- | ～を救い出す、（失敗から）取り戻す | | Researchers are trying to {{salvage}} what they can of the damaged records. | 研究者たちは損傷した記録からできる限りのものを救い出そうとしている。
+
+@ for the sake of | phrase | 3967 | 京大,B1
+- | ～のために、～の利益のために | for the sake of A / for A's sake | They agreed to end the dispute {{for the sake of}} the children. | 彼らは子どもたちのためにその争いを終わらせることで合意した。
+
+@ creed | noun | 3968 | 京大,B2
+- | 信条、信念 | | People of every race and {{creed}} are welcome at the festival. | その祭りは、あらゆる人種と信条の人を歓迎している。
+
+@ stamp out | phrase | 3969 | 京大,B2
+- | ～を根絶する、撲滅する | | The government tried for years to {{stamp out}} the local dialects. | 政府は何年にもわたってその地方の方言を根絶しようとした。
+
+@ stigmatize | verb | 3970 | 京大,B2
+- | ～に汚名を着せる、非難の烙印を押す | | Speakers of the dialect were {{stigmatized}} as uneducated. | その方言の話者は、無教養だという烙印を押された。
+
+@ archipelago | noun | 3971 | 京大,B2
+- | 群島、列島 | | The {{archipelago}} consists of more than a thousand small islands. | その群島は千を超える小さな島々から成る。
+
+@ stalwart | noun | 3972 | 京大,B2
+- | 忠実で頼りになる支持者 | | She has been a {{stalwart}} of the local history society for thirty years. | 彼女は 30 年にわたり地元の歴史協会を支えてきた頼れる会員だ。
+
+@ be stuck with | phrase | 3973 | 京大,B2
+- | （望まないもの）を押しつけられる、抱え込む | | We may {{be stuck with}} this old system for another ten years. | 私たちはこの古い仕組みをさらに 10 年抱え続けることになるかもしれない。
+
+@ in brief | phrase | 3974 | 京大,B1
+- | 要するに、手短に言えば | | {{In brief}}, the experiment failed because the sample was too small. | 要するに、標本が小さすぎたために実験は失敗した。
+
+@ bolster | verb | 3975 | 京大,B2
+- | ～を強化する、支える | | The discovery {{bolstered}} the theory that life began in the deep sea. | その発見は、生命が深海で始まったという説を補強した。
+
+@ bemoan | verb | 3976 | 京大,B2
+- | ～を嘆く | | Teachers often {{bemoan}} the fact that students read fewer books than before. | 教師たちは、生徒が以前ほど本を読まなくなったことをよく嘆く。
+
+@ grapple with | phrase | 3977 | 京大,B2
+- | 〈難問〉に取り組む、格闘する | | Scientists are still {{grappling with}} the question of how memory is stored. | 科学者たちは、記憶がどう蓄えられるのかという問いに今も取り組んでいる。
+
+@ stagnant | adjective | 3978 | 京大,B2
+- | 停滞した、よどんだ | | Wages have remained {{stagnant}} for years while prices have kept rising. | 物価が上がり続ける一方で、賃金は何年も停滞したままだ。
+
+@ kick-start | verb | 3979 | 京大,B2
+- | ～に弾みをつける、始動させる | | The grant helped to {{kick-start}} research in a long-neglected field. | その助成金は、長く顧みられなかった分野の研究に弾みをつけた。
+
+@ come of age | phrase | 3980 | 京大,B2
+- | 成熟する、一人前になる、成年に達する | | The field has {{come of age}} and now attracts researchers from around the world. | その分野は成熟し、今では世界中から研究者を引きつけている。
+
+@ it is high time | phrase | 3981 | 京大,B2
+- | もう～してよい頃だ | it is high time (that) S + 過去形 | {{It is high time}} we took the problem of plastic waste seriously. | プラスチックごみの問題に、もう本気で取り組むべき時だ。
+
+@ constraint | noun | 3982 | 京大,B2
+- | 制約、制限 | constraint on A | Time {{constraints}} forced the team to drop the second experiment. | 時間の制約のため、チームは 2 つ目の実験を断念せざるを得なかった。
+
+@ airborne | adjective | 3983 | 京大,B2
+- | 空気中を運ばれる、空中の | | The illness is spread by {{airborne}} particles too small to see. | その病気は、目に見えないほど小さな空気中の粒子によって広がる。
+
+@ subterranean | adjective | 3984 | 京大,B2
+- | 地下の | | The city is supplied by a {{subterranean}} river that flows beneath the desert. | その都市は、砂漠の下を流れる地下の川から水を得ている。
+
+@ unforgiving | adjective | 3985 | 京大,B2
+- | 〈環境などが〉過酷な、容赦のない | | Few plants can survive in the {{unforgiving}} climate of the high plateau. | 高原の過酷な気候の中で生き延びられる植物はほとんどない。
+
+@ stand the test of time | phrase | 3986 | 京大,B2
+- | 時の試練に耐える、長く価値を保つ | | Very few inventions have {{stood the test of time}} as well as the wheel. | 車輪ほど時の試練に耐えてきた発明はごくわずかだ。
+
+@ durability | noun | 3987 | 京大,B2
+- | 耐久性 | | Stone was chosen for its {{durability}} rather than its beauty. | 石は美しさよりも耐久性を理由に選ばれた。
+
+@ resurrect | verb | 3988 | 京大,B2
+- | ～を復活させる、よみがえらせる | | The community is working to {{resurrect}} a language that no one has spoken for decades. | その共同体は、何十年も誰も話していない言語を復活させようと取り組んでいる。
+
+@ evolve into | phrase | 3989 | 京大,B1
+- | ～へと進化する、発展する | | The small trading post gradually {{evolved into}} a major port city. | その小さな交易所は、次第に大きな港湾都市へと発展した。
+
+@ under pressure | phrase | 3990 | 京大,B1
+- | 圧力を受けて、追い詰められて | | Small languages are {{under pressure}} from the spread of national languages. | 小さな言語は、国語の広がりによって圧力を受けている。
+
+@ before long | phrase | 3991 | 京大,B1
+- | まもなく、やがて | | {{Before long}}, the new method was being used in laboratories everywhere. | まもなく、その新しい方法は至る所の研究室で使われるようになった。
+
+@ time span | noun | 3992 | 京大,B2
+- | 期間、時間の幅 | | Over such a long {{time span}}, even the hardest stone wears away. | それほど長い期間のうちには、最も硬い石でさえすり減る。
+
+@ snatch | verb | 3993 | 京大,B2
+- | ～をひったくる、さっとつかむ | | A strong wind {{snatched}} the map out of her hands. | 強風が彼女の手から地図をさらっていった。
+
+@ scoop up | phrase | 3994 | 京大,B2
+- | ～をすくい上げる | | The children {{scooped up}} handfuls of sand and let it run through their fingers. | 子どもたちは砂を両手ですくい上げ、指の間からこぼした。
+
+@ as needed | phrase | 3995 | 京大,B2
+- | 必要に応じて | | Speakers switch between the two languages {{as needed}}. | 話者は必要に応じて 2 つの言語を切り替える。
+
+@ pulsate | verb | 3996 | 京大,B2
+- | 脈打つ、規則的に明滅・振動する | | The star {{pulsates}} every few seconds, growing brighter and then dimmer. | その星は数秒ごとに脈動し、明るくなっては暗くなる。

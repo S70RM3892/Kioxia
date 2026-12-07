@@ -1,20 +1,20 @@
 # 語彙の抜けを埋める追加分 6
 
-@ since | conjunction | 3058 | B1
+@ since | conjunction | 3055 | B1
 - | ～なので | | {{Since}} the museum was closed on Monday, we visited the park instead. | 月曜日は博物館が休みだったので、代わりに公園を訪れた。
 - | ～して以来 | | Much has changed in the town {{since}} the factory closed ten years ago. | 10 年前に工場が閉鎖されて以来、町では多くのことが変わった。
 
-@ far | adverb | 3068 | B1
+@ far | adverb | 3065 | B1
 - | はるかに、ずっと | by far / far from A | This book is {{far}} more difficult than the one we read last term. | この本は先学期読んだ本よりもはるかに難しい。
 - | （範囲・程度が）～まで | as far as ~ | As {{far}} as I know, nobody has ever solved this problem completely. | 私の知る限り、この問題を完全に解いた人はいない。
 
-@ ahead | adverb | 3082 | B1
+@ ahead | adverb | 3085 | B1
 - | 前方に、先に、前もって | ahead of A | Scientists must think several steps {{ahead}} when they plan long-term experiments. | 科学者は長期の実験を計画するとき、何手も先を考えなければならない。
 
 @ human | adjective | 3064 | B1
 - | 人間の、人間的な | | Language is often said to be the most distinctive feature of {{human}} beings. | 言語はしばしば人間の最も際立った特徴だと言われる。
 
-@ wonder | verb | 3221 | B1
+@ wonder | verb | 3231 | B1
 - | ～かしらと思う、不思議に思う | wonder if ~ / wonder wh- ~ | I often {{wonder}} whether our ancestors felt the same anxieties that we do. | 私たちの祖先も私たちと同じ不安を感じていたのだろうかとよく思う。
 - noun | 驚き、不思議 | no wonder ~ | It is no {{wonder}} that children are fascinated by the night sky. | 子どもたちが夜空に魅了されるのも不思議ではない。
 
@@ -22,386 +22,386 @@
 - | ～を報告する、～を報道する | be reported to do | The newspaper {{reported}} that the number of foreign tourists had doubled. | 新聞は外国人観光客の数が倍増したと報じた。
 - noun | 報告、報告書、報道 | | According to a recent {{report}}, most teenagers sleep less than seven hours a night. | 最近の報告によると、大半の十代は一晩に 7 時間未満しか眠っていない。
 
-@ choice | noun | 3083 | B1
+@ choice | noun | 3087 | B1
 - | 選択、選択肢 | make a choice / have no choice but to do | When the river flooded, the villagers had no {{choice}} but to leave their homes. | 川が氾濫したとき、村人たちは家を離れるほかなかった。
 
-@ quit | verb | 3818 | B1
+@ quit | verb | 3848 | B1
 - | ～をやめる、辞める | quit doing | After reading the report, he decided to {{quit}} smoking for the sake of his family. | その報告を読んで、彼は家族のためにたばこをやめることにした。
 
-@ accident | noun | 3186 | B1
+@ accident | noun | 3191 | B1
 - | 事故、偶然 | by accident | Many important discoveries in science were made by {{accident}} rather than by design. | 科学における重要な発見の多くは、計画ではなく偶然になされた。
 
-@ difference | noun | 3081 | B1
+@ difference | noun | 3083 | B1
 - | 違い、差 | make a difference | Even a small act of kindness can make a real {{difference}} in someone's life. | 小さな親切の行いでさえ、誰かの人生に大きな違いをもたらしうる。
 
-@ age | noun | 3077 | B1
+@ age | noun | 3074 | B1
 - | 年齢 | at the age of A | Many children in this country begin to read at the {{age}} of five or six. | この国の多くの子どもは 5、6 歳で字を読み始める。
 - | 時代 | | We live in an {{age}} when information spreads around the world in seconds. | 私たちは情報が数秒で世界中に広まる時代に生きている。
 
-@ attack | verb | 3120 | B1
+@ attack | verb | 3124 | B1
 - | ～を攻撃する、～を非難する | | Critics {{attacked}} the government for ignoring the warnings of scientists. | 批評家たちは科学者の警告を無視したとして政府を非難した。
 - noun | 攻撃、発作 | | He suffered a heart {{attack}} while climbing the steep mountain path. | 彼は険しい山道を登っている最中に心臓発作を起こした。
 
-@ single | adjective | 3107 | B1
+@ single | adjective | 3086 | B1
 - | ただ一つの、独身の | not a single A | Not a {{single}} student in the class could answer the professor's question. | クラスの学生の誰一人として教授の質問に答えられなかった。
 
-@ favor | noun | 3201 | B1
+@ favor | noun | 3209 | B1
 - | 好意、親切な行為 | ask A a favor | May I ask you a {{favor}} before you leave the office today? | 今日退社される前にお願いを一つしてもよろしいですか。
 - | 支持、賛成 | in favor of A | Most residents voted in {{favor}} of building a new library in the town. | 大半の住民が町に新しい図書館を建てることに賛成票を投じた。
 
-@ type | noun | 3175 | B1
+@ type | noun | 3181 | B1
 - | 型、種類、タイプ | a type of A | This {{type}} of research requires years of careful observation in the field. | この種の研究には何年にもわたる注意深い現地観察が必要だ。
 
-@ reach | verb | 3100 | B1
+@ reach | verb | 3084 | B1
 - | ～に着く、～に達する | reach a conclusion | After months of debate, the committee finally {{reached}} an agreement on the new policy. | 何か月もの議論の末、委員会はついに新しい方針について合意に達した。
 - | 手を伸ばす | reach for A | She {{reached}} for the dictionary on the top shelf but could not get it. | 彼女は一番上の棚の辞書に手を伸ばしたが、取れなかった。
 
-@ track | noun | 5054 | B2
+@ track | noun | 5051 | B2
 - | 跡、軌道 | keep track of A / lose track of A | It is easy to lose {{track}} of time when you are absorbed in a good book. | 良い本に夢中になっていると時間の感覚を失いやすい。
 - verb | ～の跡をたどる、～を追跡する | | Researchers {{tracked}} the movements of the birds using small electronic devices. | 研究者たちは小型の電子機器を使って鳥の移動を追跡した。
 
-@ steal | verb | 3867 | B1
+@ steal | verb | 3897 | B1
 - | ～を盗む | steal A from B（rob B of A と区別） | Someone {{stole}} my bicycle from in front of the station last night. | 昨夜、誰かが駅前から私の自転車を盗んだ。
 
-@ further | adverb | 3131 | B1
+@ further | adverb | 3135 | B1
 - | さらに、それ以上 | | The problem needs to be studied {{further}} before any decision can be made. | 何らかの決定を下す前に、その問題はさらに研究される必要がある。
 
-@ support | verb | 3133 | B1
+@ support | verb | 3127 | B1
 - | ～を支える、～を支持する | | Few people {{support}} the idea of raising taxes during an economic crisis. | 経済危機の最中に増税するという考えを支持する人はほとんどいない。
 - | ～を養う | | She worked two jobs to {{support}} her family after her father died. | 父親が亡くなった後、彼女は家族を養うために二つの仕事をした。
 - noun | 支持、支援 | | The project could not have succeeded without the {{support}} of local volunteers. | その計画は地元のボランティアの支援なしには成功しなかっただろう。
 
-@ asleep | adjective | 3870 | B1
+@ asleep | adjective | 3900 | B1
 - | 眠って | fall asleep | The lecture was so boring that several students fell {{asleep}} in their seats. | 講義があまりに退屈だったので、何人かの学生が席で眠り込んだ。
 
-@ sight | noun | 3205 | B1
+@ sight | noun | 3213 | B1
 - | 視力、見ること | at first sight / catch sight of A | She fell in love with the old house at first {{sight}}. | 彼女はその古い家にひと目ぼれした。
 - | 光景、眺め | | The sunrise over the mountains was one of the most beautiful {{sights}} I have ever seen. | 山々の上の日の出は、これまで見た中で最も美しい光景の一つだった。
 
-@ pretend | verb | 3389 | B1
+@ pretend | verb | 3406 | B1
 - | ～のふりをする | pretend to do / pretend that ~ | He {{pretended}} not to notice the mistake so that his friend would not feel embarrassed. | 友人が恥ずかしい思いをしないように、彼はその間違いに気づかないふりをした。
 
-@ strength | noun | 3296 | B1
+@ strength | noun | 3303 | B1
 - | 力、強さ、長所 | | Every person has both {{strengths}} and weaknesses, and knowing them is the first step. | 誰にでも長所と短所があり、それを知ることが第一歩だ。
 
 @ release | verb | 5050 | B2
 - | ～を解放する、～を放出する | release A from B | Factories {{release}} large amounts of carbon dioxide into the atmosphere every year. | 工場は毎年大量の二酸化炭素を大気中に放出している。
 - | ～を公開する、～を発売する | | The company will {{release}} its new smartphone in several countries next spring. | その会社は来春、新しいスマートフォンを数か国で発売する。
 
-@ base | verb | 3092 | B1
+@ base | verb | 3094 | B1
 - | ～の基礎を置く | be based on A | The film is {{based}} on a true story about a doctor in a remote village. | その映画は、ある辺境の村の医師についての実話に基づいている。
 - noun | 基礎、土台、基地 | | A good education provides a solid {{base}} for a successful career. | 良い教育は成功する職業人生のための確かな土台となる。
 
-@ social | adjective | 3106 | B1
+@ social | adjective | 3104 | B1
 - | 社会の、社会的な、社交的な | | Poverty is a {{social}} problem that cannot be solved by individuals alone. | 貧困は個人だけでは解決できない社会問題である。
 
-@ research | noun | 3097 | B1
+@ research | noun | 3100 | B1
 - | 研究、調査 | do research on A | Recent {{research}} suggests that sleep plays a key role in forming memories. | 最近の研究は、睡眠が記憶の形成に重要な役割を果たすことを示唆している。
 
-@ society | noun | 3122 | B1
+@ society | noun | 3126 | B1
 - | 社会、協会 | | In modern {{society}}, people depend on strangers for almost everything they need. | 現代社会では、人々は必要なもののほとんどすべてを見知らぬ他人に頼っている。
 
-@ desert | noun | 3230 | B1
+@ desert | noun | 3241 | B1
 - | 砂漠 | | Very few plants can survive in the dry heat of the {{desert}}. | 砂漠の乾いた暑さの中で生き延びられる植物はごくわずかだ。
 - verb | ～を見捨てる、～を放棄する | | Many farmers {{deserted}} their villages and moved to the cities in search of work. | 多くの農民が村を捨て、仕事を求めて都市へ移った。
 
 @ physical | adjective | 3123 | B1
 - | 身体の、物理的な、物質的な | | Regular {{physical}} exercise is good for both the body and the mind. | 定期的な運動は身体と心の両方に良い。
 
-@ grateful | adjective | 3948 | B1
+@ grateful | adjective | 3975 | B1
 - | 感謝している | be grateful to A for B | I am deeply {{grateful}} to my teachers for their patience and encouragement. | 先生方の忍耐と励ましに深く感謝しています。
 
-@ row | noun | 3952 | B1
+@ row | noun | 3979 | B1
 - | 列、並び | in a row | Our team has won the championship three years in a {{row}}. | 私たちのチームは 3 年連続で優勝している。
 
-@ negative | adjective | 3468 | B1
+@ negative | adjective | 3497 | B1
 - | 否定的な、悪い、消極的な | | Too much screen time can have a {{negative}} effect on children's sleep. | 画面を見る時間が長すぎると子どもの睡眠に悪影響を及ぼしうる。
 
-@ path | noun | 3297 | B1
+@ path | noun | 3304 | B1
 - | 小道、進路、道筋 | | There is no single {{path}} to happiness that works for everyone. | 誰にでも当てはまる幸福への唯一の道などない。
 
-@ mirror | verb | 5009 | B2
+@ mirror | verb | 5011 | B2
 - | ～を反映する、～を映す | | The language of a nation often {{mirrors}} the values of its people. | 国の言語はしばしばその国民の価値観を映し出す。
 - noun | 鏡 | | She checked her hair in the {{mirror}} before going out for the interview. | 彼女は面接に出かける前に鏡で髪を確かめた。
 
-@ performance | noun | 3214 | B1
+@ performance | noun | 3223 | B1
 - | 成績、性能、遂行 | | Students' {{performance}} on the test improved after the school changed its teaching methods. | 学校が教え方を変えた後、生徒の試験の成績は向上した。
 - | 上演、演奏、演技 | | The orchestra's {{performance}} of the symphony was praised by every critic. | そのオーケストラの交響曲の演奏はあらゆる批評家に称賛された。
 
-@ value | noun | 3181 | B1
+@ value | noun | 3186 | B1
 - | 価値 | | The true {{value}} of education cannot be measured in money alone. | 教育の真の価値はお金だけでは測れない。
 - | 価値観 | | Young people do not always share the {{values}} of their parents' generation. | 若者は必ずしも親の世代の価値観を共有しているわけではない。
 - verb | ～を重んじる、～を評価する | | Japanese culture has long {{valued}} harmony within the group over individual expression. | 日本の文化は長い間、個人の表現よりも集団内の調和を重んじてきた。
 
-@ bury | verb | 4006 | B1
+@ bury | verb | 3532 | B1
 - | ～を埋める、～を埋葬する | | The ancient king was {{buried}} with gold, weapons, and food for the next world. | その古代の王は、来世のための金や武器、食べ物とともに埋葬された。
 
-@ exchange | noun | 3321 | B1
+@ exchange | noun | 3331 | B1
 - | 交換、交流 | in exchange for A | Cultural {{exchange}} between nations can help people overcome their prejudices about others. | 国家間の文化交流は、人々が他者に対する偏見を克服する助けになりうる。
 - verb | ～を交換する、～を両替する | exchange A for B | Travelers can {{exchange}} their yen for dollars at most airports and banks. | 旅行者はたいていの空港や銀行で円をドルに両替できる。
 
-@ argue | verb | 3398 | B1
+@ argue | verb | 3412 | B1
 - | ～と主張する、論じる | argue that ~ | Some scholars {{argue}} that the internet has made us less patient readers. | インターネットのせいで私たちは辛抱強く読めなくなったと主張する学者もいる。
 - | 言い争う | argue with A about B | The two brothers often {{argued}} about who should do the dishes. | その二人の兄弟は誰が皿を洗うべきかでよく言い争った。
 
-@ slave | noun | 4023 | B1
+@ slave | noun | 4049 | B1
 - | 奴隷 | be a slave to A | Many people today have become {{slaves}} to their smartphones without realizing it. | 今日多くの人が気づかないうちにスマートフォンの奴隷になっている。
 
-@ express | verb | 3238 | B1
+@ express | verb | 3248 | B1
 - | ～を表現する、～を述べる | express oneself | It is not always easy to {{express}} complex feelings in a foreign language. | 複雑な感情を外国語で表現するのは必ずしも容易ではない。
 
-@ lack | noun | 3177 | B1
+@ lack | noun | 3183 | B1
 - | 不足、欠如 | for lack of A | The project failed because of a {{lack}} of funding and public interest. | その計画は資金と世間の関心の不足のために失敗した。
 - verb | ～を欠いている | lack A（他動詞なので of は不要） | Many young workers {{lack}} the experience needed for leadership positions. | 多くの若い労働者は指導的な地位に必要な経験を欠いている。
 
-@ provide | verb | 3145 | B1
+@ provide | verb | 3152 | B1
 - | ～を提供する、～を与える | provide A with B / provide B for A | The local government {{provides}} poor families with free medical care and education. | 地方自治体は貧しい家庭に無料の医療と教育を提供している。
 
-@ describe | verb | 3184 | B1
+@ describe | verb | 3189 | B1
 - | ～を描写する、～を説明する | describe A as B | The author {{describes}} the city as a place where nobody ever feels lonely. | 著者はその都市を誰も孤独を感じることのない場所として描いている。
 
-@ international | adjective | 3565 | B1
+@ international | adjective | 3587 | B1
 - | 国際的な | | Climate change is an {{international}} problem that requires cooperation among all nations. | 気候変動はすべての国の協力を必要とする国際的な問題だ。
 
-@ episode | noun | 5632 | B2
+@ episode | noun | 5654 | B2
 - | 出来事、（番組の）1 回分 | | The author recalls an {{episode}} from her childhood that changed her view of the world. | 著者は自分の世界観を変えた子ども時代のある出来事を回想している。
 
-@ labor | noun | 5635 | B2
+@ labor | noun | 5657 | B2
 - | 労働、労働力 | | Machines have replaced much of the human {{labor}} once needed on farms. | かつて農場で必要だった人間の労働の多くを機械が置き換えた。
 
-@ scientific | adjective | 3172 | B1
+@ scientific | adjective | 3175 | B1
 - | 科学的な、科学の | | There is little {{scientific}} evidence to support this popular belief. | この広く信じられている考えを裏づける科学的証拠はほとんどない。
 
-@ disturb | verb | 4167 | B1
+@ disturb | verb | 4189 | B1
 - | ～の邪魔をする、～を不安にさせる | | Please do not {{disturb}} the students while they are taking the exam. | 生徒が試験を受けている間は邪魔をしないでください。
 
-@ tool | noun | 3341 | B1
+@ tool | noun | 3320 | B1
 - | 道具、手段 | | Language is not only a {{tool}} for communication but also a way of thinking. | 言語は伝達の道具であるだけでなく、思考の方法でもある。
 
-@ root | noun | 3435 | B1
+@ root | noun | 3453 | B1
 - | 根、根源 | the root of A | Many experts believe that poverty is the {{root}} of most social problems. | 多くの専門家は、貧困がたいていの社会問題の根源だと考えている。
 
-@ fee | noun | 5687 | B2
+@ fee | noun | 5708 | B2
 - | 料金、手数料、謝礼 | | Students from low-income families do not have to pay the entrance {{fee}}. | 低所得家庭の学生は入学金を払う必要がない。
 
-@ envy | noun | 5691 | B2
+@ envy | noun | 5712 | B2
 - | ねたみ、うらやましさ | | She could not hide her {{envy}} when her friend won the scholarship. | 友人が奨学金を得たとき、彼女はうらやましさを隠せなかった。
 - verb | ～をうらやむ | envy A B | I {{envy}} people who can fall asleep the moment they lie down. | 横になった瞬間に眠れる人がうらやましい。
 
-@ civilian | noun | 5204 | B2
+@ civilian | noun | 5218 | B2
 - | 民間人、一般市民 | | Thousands of {{civilians}} lost their lives during the long civil war. | 長い内戦の間に何千人もの民間人が命を落とした。
 
-@ symbol | noun | 3638 | B1
+@ symbol | noun | 3660 | B1
 - | 象徴、記号 | | The dove has long been used as a {{symbol}} of peace. | ハトは長い間、平和の象徴として使われてきた。
 
-@ spill | verb | 5719 | B2
+@ spill | verb | 5739 | B2
 - | ～をこぼす、こぼれる | | He accidentally {{spilled}} coffee all over the important documents on his desk. | 彼はうっかり机の上の大事な書類一面にコーヒーをこぼした。
 
-@ improve | verb | 3252 | B1
+@ improve | verb | 3262 | B1
 - | ～を改善する、向上する | | Reading widely is one of the best ways to {{improve}} your writing. | 幅広く読むことは文章力を上げる最良の方法の一つだ。
 
-@ confidential | adjective | 8125 | C1
+@ confidential | adjective | 8132 | C1
 - | 秘密の、内密の | | Doctors must keep their patients' medical records strictly {{confidential}} at all times. | 医師は患者の医療記録を常に厳重に秘密にしておかなければならない。
 
-@ innocence | noun | 5798 | B2
+@ innocence | noun | 5819 | B2
 - | 無罪、無邪気さ | | The new evidence finally proved the {{innocence}} of the man who had spent years in prison. | 新しい証拠によって、何年も服役していたその男性の無罪がついに証明された。
 
-@ naive | adjective | 5802 | B2
+@ naive | adjective | 5823 | B2
 - | 世間知らずの、考えの甘い | | It would be {{naive}} to think that technology alone can solve environmental problems. | 技術だけで環境問題を解決できると考えるのは甘いだろう。
 
-@ scenario | noun | 5813 | B2
+@ scenario | noun | 5834 | B2
 - | 筋書き、想定される事態 | | In the worst-case {{scenario}}, sea levels could rise by more than a meter. | 最悪の場合、海面が 1 メートル以上上昇する可能性がある。
 
-@ explore | verb | 3532 | B1
+@ explore | verb | 3551 | B1
 - | ～を探検する、～を探究する | | This book {{explores}} the relationship between language and thought in great detail. | この本は言語と思考の関係を非常に詳しく探究している。
 
-@ elsewhere | adverb | 5820 | B2
+@ elsewhere | adverb | 5841 | B2
 - | どこかほかで、ほかの場所で | | If the store does not have what you need, you will have to look {{elsewhere}}. | その店に必要なものがなければ、ほかを探さなければならないだろう。
 
-@ fiction | noun | 3692 | B1
+@ fiction | noun | 3716 | B1
 - | 小説、作り話 | | Reading {{fiction}} may help us understand the feelings of people unlike ourselves. | 小説を読むことは、自分とは違う人々の気持ちを理解する助けになるかもしれない。
 
-@ encourage | verb | 3588 | B1
+@ encourage | verb | 3609 | B1
 - | ～を励ます、～を促す | encourage A to do | Good teachers {{encourage}} their students to ask questions without fear of being wrong. | 良い教師は、間違いを恐れずに質問するよう生徒を促す。
 
-@ satisfy | verb | 3495 | B1
+@ satisfy | verb | 3518 | B1
 - | ～を満足させる、（条件）を満たす | be satisfied with A | No single plan can {{satisfy}} the needs of every group in society. | 一つの計画で社会のあらゆる集団の要求を満たすことはできない。
 
-@ prey | noun | 5189 | B2
+@ prey | noun | 5201 | B2
 - | 獲物、えじき | fall prey to A | Lions usually hunt their {{prey}} in groups rather than alone. | ライオンはたいてい単独ではなく集団で獲物を狩る。
 
-@ acceptable | adjective | 4417 | B1
+@ acceptable | adjective | 4434 | B1
 - | 受け入れられる、容認できる | | Behavior that is {{acceptable}} in one culture may be considered rude in another. | ある文化で容認される振る舞いが、別の文化では無礼とみなされることもある。
 
-@ greet | verb | 4418 | B1
+@ greet | verb | 4435 | B1
 - | ～に挨拶する、～を迎える | | The host {{greeted}} each guest at the door with a warm smile. | 主人は戸口で温かい笑顔で客一人ひとりを迎えた。
 
-@ tribute | noun | 8140 | C1
+@ tribute | noun | 8028 | C1
 - | 賛辞、敬意の印 | pay tribute to A | The museum opened a new exhibition as a {{tribute}} to the late artist. | 美術館は亡くなった画家に敬意を表して新しい展覧会を開いた。
 
-@ diplomatic | adjective | 5920 | B2
+@ diplomatic | adjective | 5938 | B2
 - | 外交の、如才ない | | The two countries finally restored {{diplomatic}} relations after twenty years of silence. | 両国は 20 年の断絶の後、ついに外交関係を回復した。
 
-@ restless | adjective | 5937 | B2
+@ restless | adjective | 5955 | B2
 - | 落ち着かない、そわそわした | | The children grew {{restless}} after sitting in the car for several hours. | 子どもたちは車に何時間も座っていてそわそわし始めた。
 
-@ irony | noun | 8153 | C1
+@ irony | noun | 8159 | C1
 - | 皮肉、皮肉な事態 | | The {{irony}} is that the invention meant to save time has made us busier than ever. | 皮肉なことに、時間を節約するための発明が私たちをかつてないほど忙しくした。
 
-@ inconvenience | noun | 5973 | B2
+@ inconvenience | noun | 5990 | B2
 - | 不便、迷惑 | | We apologize for any {{inconvenience}} caused by the delay of the train. | 列車の遅れによりご迷惑をおかけしたことをおわび申し上げます。
 
-@ diagnosis | noun | 5985 | B2
+@ diagnosis | noun | 6002 | B2
 - | 診断 | | Early {{diagnosis}} greatly increases the chances of recovering from the disease. | 早期の診断はその病気から回復する可能性を大いに高める。
 
-@ betrayal | noun | 5993 | B2
+@ betrayal | noun | 6010 | B2
 - | 裏切り | | For many voters, the broken promise felt like a {{betrayal}} of their trust. | 多くの有権者にとって、破られた約束は信頼への裏切りのように感じられた。
 
-@ morale | noun | 8161 | C1
+@ morale | noun | 8167 | C1
 - | 士気、意欲 | | Praise from the manager greatly improved the {{morale}} of the team. | 上司からの称賛がチームの士気を大いに高めた。
 
-@ elderly | adjective | 4482 | B1
+@ elderly | adjective | 4496 | B1
 - | 年配の、高齢の | the elderly | As the population ages, more care will be needed for {{elderly}} people living alone. | 人口の高齢化に伴い、一人暮らしの高齢者へのより多くの介護が必要になるだろう。
 
-@ harvest | noun | 5300 | B2
+@ harvest | noun | 5315 | B2
 - | 収穫、収穫物 | | A poor {{harvest}} that year left many families without enough food for the winter. | その年の不作のせいで、多くの家族が冬を越すのに十分な食料を持てなかった。
 - verb | ～を収穫する | | In this region, farmers {{harvest}} rice in early autumn before the typhoons arrive. | この地方では農家は台風が来る前の初秋に米を収穫する。
 
-@ journalism | noun | 6044 | B2
+@ journalism | noun | 6061 | B2
 - | 報道、ジャーナリズム | | Good {{journalism}} depends on careful research and a commitment to the truth. | 優れた報道は、入念な調査と真実への献身にかかっている。
 
-@ menace | noun | 8173 | C1
+@ menace | noun | 8179 | C1
 - | 脅威、厄介者 | | Plastic waste in the ocean has become a serious {{menace}} to marine life. | 海洋のプラスチックごみは海の生物にとって深刻な脅威となっている。
 
-@ machinery | noun | 6063 | B2
+@ machinery | noun | 6079 | B2
 - | 機械類、機構 | | The factory replaced its old {{machinery}} to reduce both energy costs and noise. | 工場はエネルギー費と騒音の両方を減らすために古い機械類を入れ替えた。
 
-@ jeopardy | noun | 8184 | C1
+@ jeopardy | noun | 8190 | C1
 - | 危険 | in jeopardy | The scandal put the young minister's entire political career in {{jeopardy}}. | その不祥事は若い大臣の政治生命全体を危うくした。
 
-@ incapable | adjective | 6095 | B2
+@ incapable | adjective | 6110 | B2
 - | ～できない | be incapable of doing | Some people seem {{incapable}} of admitting that they have made a mistake. | 自分が間違えたと認めることができないように見える人もいる。
 
-@ crust | noun | 6113 | B2
+@ crust | noun | 6128 | B2
 - | 地殻、（パンの）皮、外皮 | | Earthquakes occur when large pieces of the earth's {{crust}} suddenly move. | 地震は地殻の大きな断片が突然動くときに起こる。
 
-@ tenant | noun | 6144 | B2
+@ tenant | noun | 6158 | B2
 - | 借家人、賃借人 | | The landlord raised the rent, and several {{tenants}} decided to move out. | 家主が家賃を上げたので、何人かの借家人は出ていくことにした。
 
-@ veil | noun | 8207 | C1
+@ veil | noun | 8213 | C1
 - | ベール、覆い隠すもの | | A {{veil}} of secrecy still surrounds the government's decision to close the factory. | 工場を閉鎖するという政府の決定は、いまだ秘密のベールに包まれている。
 
-@ transaction | noun | 6163 | B2
+@ transaction | noun | 6177 | B2
 - | 取引、売買 | | More and more {{transactions}} are now made online without any cash. | 今ではますます多くの取引が現金なしでオンラインで行われている。
 
-@ isolate | verb | 5326 | B2
+@ isolate | verb | 5344 | B2
 - | ～を孤立させる、～を隔離する | isolate A from B | High mountains {{isolated}} the village from the rest of the country for centuries. | 高い山々のせいで、その村は何世紀にもわたって国のほかの地域から孤立していた。
 
-@ dwell | verb | 8045 | C1
+@ dwell | verb | 8047 | C1
 - | 住む | | In ancient times, many people {{dwelt}} in caves along the river valley. | 古代には、多くの人々が川の谷沿いの洞窟に住んでいた。
 - | くよくよ考える | dwell on A | It does no good to {{dwell}} on past failures; learn from them and move on. | 過去の失敗をくよくよ考えても何にもならない。そこから学び、先へ進もう。
 
-@ threshold | noun | 8217 | C1
+@ threshold | noun | 8223 | C1
 - | 敷居、入り口、境目 | on the threshold of A | Humanity may be on the {{threshold}} of a new era in medicine. | 人類は医学の新時代の入り口に立っているのかもしれない。
 
-@ domain | noun | 8230 | C1
+@ domain | noun | 8236 | C1
 - | 領域、分野 | | Education was once considered the {{domain}} of the family rather than the state. | 教育はかつて国家ではなく家庭の領域だと考えられていた。
 
-@ tolerance | noun | 6230 | B2
+@ tolerance | noun | 6244 | B2
 - | 寛容、耐性 | tolerance for A | A healthy democracy requires {{tolerance}} for opinions that differ from our own. | 健全な民主主義には、自分と異なる意見への寛容さが必要だ。
 
-@ sway | verb | 8236 | C1
+@ sway | verb | 8242 | C1
 - | ～を揺さぶる、～を左右する | | Voters are easily {{swayed}} by emotional appeals rather than careful arguments. | 有権者は慎重な議論よりも感情的な訴えに左右されやすい。
 - | 揺れる | | The tall trees {{swayed}} gently in the cool evening breeze by the lake. | 湖のほとりの涼しい夕風に、高い木々がゆっくりと揺れた。
 
-@ annoy | verb | 3777 | B1
+@ annoy | verb | 3804 | B1
 - | ～をいらいらさせる | be annoyed with A / at A | It {{annoys}} me when people talk loudly on their phones on the train. | 電車の中で大声で電話する人がいると私はいらいらする。
 
-@ synthetic | adjective | 5336 | B2
+@ synthetic | adjective | 5356 | B2
 - | 合成の、人工の | | Clothes made from {{synthetic}} fibers often release tiny pieces of plastic when washed. | 合成繊維でできた衣服は、洗濯すると微小なプラスチック片をしばしば放出する。
 
-@ provoke | verb | 5339 | B2
+@ provoke | verb | 5359 | B2
 - | ～を引き起こす、～を挑発する | | The new law {{provoked}} angry protests throughout the entire country last summer. | 昨夏、その新法は全国で怒りの抗議を引き起こした。
 
-@ precedent | noun | 8244 | C1
+@ precedent | noun | 8250 | C1
 - | 前例、先例 | set a precedent / without precedent | The court's decision may set a {{precedent}} for similar cases in the future. | その裁判所の判決は、将来の同様の訴訟の先例となるかもしれない。
 
-@ uphold | verb | 8251 | C1
+@ uphold | verb | 8257 | C1
 - | ～を支持する、～を守る | | Judges have a duty to {{uphold}} the law even when it is unpopular. | 裁判官には、たとえ評判が悪くても法を守る義務がある。
 
-@ viable | adjective | 8258 | C1
+@ viable | adjective | 8264 | C1
 - | 実行可能な、存続できる | | Solar power has become a {{viable}} alternative to oil in many countries. | 多くの国で、太陽光発電は石油に代わる実現可能な選択肢になった。
 
-@ utmost | adjective | 8061 | C1
+@ utmost | adjective | 8063 | C1
 - | 最大限の、最高の | do one's utmost / of the utmost importance | This matter is of the {{utmost}} importance to the future of our company. | この件は我が社の将来にとってこの上なく重要である。
 
-@ withdrawn | adjective | 8266 | C1
+@ withdrawn | adjective | 8272 | C1
 - | 内気な、引きこもった | | After moving to a new school, the boy became quiet and {{withdrawn}}. | 新しい学校に移ってから、その少年は無口で内にこもるようになった。
 
-@ gauge | verb | 8273 | C1
+@ gauge | verb | 8278 | C1
 - | ～を測る、～を判断する | | It is difficult to {{gauge}} public opinion from a small number of interviews. | 少数の聞き取りから世論を判断するのは難しい。
 - noun | 計器、尺度 | | Sales are often used as a {{gauge}} of how well the economy is doing. | 売上はしばしば経済の調子を測る尺度として用いられる。
 
-@ civic | adjective | 8280 | C1
+@ civic | adjective | 8285 | C1
 - | 市民の、市の | | Voting is one of the most basic {{civic}} duties in a democracy. | 投票は民主主義における最も基本的な市民の義務の一つだ。
 
 @ enlighten | verb | 8005 | C1
 - | ～を啓発する、～に教える | | The documentary {{enlightened}} many viewers about the dangers of air pollution. | そのドキュメンタリーは多くの視聴者に大気汚染の危険を気づかせた。
 
-@ candid | adjective | 8297 | C1
+@ candid | adjective | 8301 | C1
 - | 率直な、遠慮のない | | I appreciate your {{candid}} opinion, even though it was hard to hear. | 聞くのはつらかったが、率直なご意見に感謝します。
 
-@ livestock | noun | 5359 | B2
+@ livestock | noun | 5381 | B2
 - | 家畜 | | Raising {{livestock}} produces a large share of the world's greenhouse gases. | 家畜の飼育は世界の温室効果ガスの大きな部分を生み出している。
 
 @ neural | adjective | 8019 | C1
 - | 神経の | | Learning a new skill creates new {{neural}} connections in the brain. | 新しい技能を学ぶと脳内に新しい神経のつながりが生まれる。
 
-@ talent | noun | 3462 | B1
+@ talent | noun | 3489 | B1
 - | 才能、才能のある人 | a talent for A | She showed a remarkable {{talent}} for music at a very young age. | 彼女はごく幼いころから音楽に並外れた才能を示した。
 
-@ solve | verb | 3191 | B1
+@ solve | verb | 3197 | B1
 - | ～を解決する、～を解く | | No country can {{solve}} the problem of global warming on its own. | どの国も地球温暖化の問題を単独では解決できない。
 
-@ arrive | verb | 3409 | B1
+@ arrive | verb | 3424 | B1
 - | 到着する、（結論に）達する | arrive at A / arrive in A | After long discussion, they {{arrived}} at the conclusion that the plan was too risky. | 長い議論の末、彼らはその計画は危険すぎるという結論に達した。
 
-@ double | verb | 3313 | B1
+@ double | verb | 3322 | B1
 - | 倍になる、～を倍にする | | The population of the city has {{doubled}} over the past thirty years. | その都市の人口はこの 30 年で倍増した。
 
-@ rent | noun | 3904 | B1
+@ rent | noun | 3935 | B1
 - | 家賃、賃貸料 | | Many young people cannot afford the high {{rent}} in the center of Tokyo. | 多くの若者は東京の中心部の高い家賃を払う余裕がない。
 - verb | ～を賃借りする、～を賃貸しする | | We {{rented}} a small car to travel around the island for a week. | 私たちは 1 週間島を回るために小型車を借りた。
 
-@ uniform | adjective | 5524 | B2
+@ uniform | adjective | 5548 | B2
 - | 一様な、均一の | | The houses in the new suburb are so {{uniform}} that they are hard to tell apart. | 新しい郊外の家々はあまりに画一的で見分けにくい。
 
-@ orphan | noun | 5853 | B2
+@ orphan | noun | 5872 | B2
 - | 孤児 | | The war left thousands of children {{orphans}}, with no one to care for them. | 戦争で何千人もの子どもが孤児となり、世話をしてくれる人もいなかった。
 
-@ plantation | noun | 6102 | B2
+@ plantation | noun | 6117 | B2
 - | 大農園、植林地 | | Coffee and sugar were grown on large {{plantations}} that depended on cheap labor. | コーヒーや砂糖は、安い労働力に頼る大農園で栽培されていた。
 
-@ counterfeit | adjective | 8204 | C1
+@ counterfeit | adjective | 8210 | C1
 - | 偽造の、にせの | | Police discovered thousands of {{counterfeit}} bills hidden in the basement of the shop. | 警察はその店の地下室に隠された何千枚もの偽札を発見した。
 
-@ pest | noun | 6176 | B2
+@ pest | noun | 6190 | B2
 - | 害虫、厄介者 | | Farmers once relied on chemicals to protect their crops from {{pests}}. | 農家はかつて作物を害虫から守るために化学薬品に頼っていた。
 
-@ velocity | noun | 8216 | C1
+@ velocity | noun | 8222 | C1
 - | 速度 | | The {{velocity}} of a falling object increases until air resistance balances its weight. | 落下する物体の速度は、空気抵抗が重さとつり合うまで増加する。
 
-@ missionary | noun | 6324 | B2
+@ missionary | noun | 6337 | B2
 - | 宣教師 | | European {{missionaries}} brought not only religion but also printing technology to Japan. | ヨーロッパの宣教師たちは宗教だけでなく印刷技術も日本にもたらした。
 
-@ anatomy | noun | 8195 | C1
+@ anatomy | noun | 8201 | C1
 - | 解剖学、（体の）構造 | | Medical students spend many hours studying human {{anatomy}} in their first year. | 医学生は 1 年目に人体の構造の勉強に多くの時間を費やす。
 
-@ sabotage | verb | 8169 | C1
+@ sabotage | verb | 8175 | C1
 - | ～を妨害する、～の破壊工作をする | | Some workers secretly {{sabotaged}} the machines to protest against their low wages. | 一部の労働者は低賃金に抗議して、こっそり機械を壊した。
 
-@ secrecy | noun | 8183 | C1
+@ secrecy | noun | 8189 | C1
 - | 秘密主義、秘密にすること | | The project was carried out in great {{secrecy}}, and few officials knew about it. | その計画は極秘のうちに進められ、知っている官僚はほとんどいなかった。
 
-@ swap | verb | 6068 | B2
+@ swap | verb | 6084 | B2
 - | ～を交換する | swap A for B | The children {{swapped}} stickers with their classmates during lunch break. | 子どもたちは昼休みにクラスメートとシールを交換した。
