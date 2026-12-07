@@ -213,7 +213,7 @@ export default function Home({
           登録語数 {stats.words}・1 日の目安:{' '}
           {isReviewsOnlyLimit(settings)
             ? '復習だけ'
-            : `新しい語義 ${settings.dailyNewLimit}・新形式 ${settings.dailyUnlockLimit}`}
+            : `新しい語義 ${settings.dailyNewLimit}`}
         </p>
       )}
 

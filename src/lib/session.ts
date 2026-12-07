@@ -61,7 +61,12 @@ export interface CardInfo {
 
 /** やさしい語（A1 = 0, A2 = 1）とみなすレベルの上限と、新しい語義の枠に占める割合の上限 */
 export const EASY_MAX_LEVEL = 1;
-export const EASY_SHARE = 0.25;
+export const EASY_SHARE = 0.2;
+/** B1 を「標準」、B2 以上を「発展」として、新しい語義の枠を分け合う（標準の割合。残りが発展） */
+export const MID_LEVEL = 2;
+export const MID_SHARE = 0.4;
+/** 同じ単語の次の語義は、前の語義に初めて正解してからこの日数は空ける */
+export const NEXT_SENSE_GAP_DAYS = 3;
 
 const MODE_ORDER: Record<CardMode, number> = { en2ja: 0, ja2en: 1, cloze: 2, listen: 3 };
 
@@ -93,9 +98,9 @@ export interface QueueInput {
   inStage?: (card: Card) => boolean;
 }
 
-function correctBeforeToday(firstCorrect: Map<string, number>, senseId: string, now: number): boolean {
+function correctBeforeToday(firstCorrect: Map<string, number>, senseId: string, now: number, gapDays = 1): boolean {
   const t = firstCorrect.get(senseId);
-  return t !== undefined && t < dayStart(now);
+  return t !== undefined && t < dayStart(now) - (gapDays - 1) * DAY_MS;
 }
 
 /**
@@ -111,7 +116,7 @@ export function isNewCardUnlocked(
   now: number,
 ): boolean {
   if (card.mode === 'en2ja') {
-    return info.prevSenseId === null || correctBeforeToday(firstCorrect, info.prevSenseId, now);
+    return info.prevSenseId === null || correctBeforeToday(firstCorrect, info.prevSenseId, now, NEXT_SENSE_GAP_DAYS);
   }
   return correctBeforeToday(firstCorrect, card.senseId, now);
 }
@@ -160,9 +165,9 @@ export function buildQueue(input: QueueInput): Card[] {
   const byRank = (a: Card, b: Card) => {
     const ia = info(a);
     const ib = info(b);
+    // レベル順にはしない: B1 を全部終えるまで B2（compensate など入試の標準語）が 1 語も出なくなるため
     return (
       Number(!!ia.late) - Number(!!ib.late) ||
-      (ia.level ?? -1) - (ib.level ?? -1) ||
       ia.rank - ib.rank ||
       a.wordId.localeCompare(b.wordId) ||
       ia.senseOrder - ib.senseOrder ||
@@ -180,38 +185,35 @@ export function buildQueue(input: QueueInput): Card[] {
   for (const c of verify) wordsTaken.add(c.wordId);
 
   // 新しい語義: 1 単語 1 日 1 語義まで。
-  // やさしい語（A1・A2）の難しい語義は、1 回の枠の EASY_SHARE までにする。
-  // レベル順に上から詰めるだけだと、最初の何日も very・run・work… のような基本語の多義ばかりになるため。
-  // 残りはその上のレベル（と自分で追加した語）から取り、足りなければやさしい語で埋める
+  // 枠を 3 つの帯で分け合う: やさしい語（A1・A2）の難しい語義 / 標準（B1）/ 発展（B2 以上）。
+  // どれか 1 つの帯を終えるまで次へ進まない並べ方だと、何百問解いても入試の標準語に届かない。
+  // 自分で追加した語（レベルなし）は帯に関係なく最優先。帯の中は頻度順、後回しの語義は最後
   const candidates = fresh.filter((c) => c.mode === 'en2ja' && c.triage !== 'known' && (!input.inStage || input.inStage(c)));
-  const isEasy = (c: Card) => {
+  const band = (c: Card) => {
     const l = info(c).level;
-    return l !== undefined && l <= EASY_MAX_LEVEL;
+    return l === undefined ? 0 : l <= EASY_MAX_LEVEL ? 1 : l <= MID_LEVEL ? 2 : 3;
   };
-  const easyCap = Math.ceil(input.newRemaining * EASY_SHARE);
+  const n = Math.max(0, input.newRemaining);
+  const quota = [n, Math.ceil(n * EASY_SHARE), Math.ceil(n * MID_SHARE), n];
+  const taken = [0, 0, 0, 0];
   const newSenses: Card[] = [];
-  let easy = 0;
+  // 1 巡目は帯ごとの上限を守り、2 巡目で余った枠を頻度順に埋める。発展（3）から先に取って枠を確保する
   for (const capped of [true, false]) {
-    for (const c of candidates) {
-      if (newSenses.length >= input.newRemaining) break;
-      if (wordsTaken.has(c.wordId)) continue;
-      if (capped && isEasy(c) && easy >= easyCap) continue;
-      if (isEasy(c)) easy++;
-      wordsTaken.add(c.wordId);
-      newSenses.push(c);
+    for (const b of [0, 3, 2, 1]) {
+      for (const c of candidates) {
+        if (newSenses.length >= n) break;
+        if (band(c) !== b || wordsTaken.has(c.wordId)) continue;
+        if (capped && (taken[b] >= quota[b] || (b === 3 && taken[3] >= n - quota[1] - quota[2]))) break;
+        taken[b]++;
+        wordsTaken.add(c.wordId);
+        newSenses.push(c);
+      }
     }
   }
-  // 新しい出題形式（別枠）
-  const unlocked: Card[] = [];
-  for (const c of fresh) {
-    if (c.mode === 'en2ja') continue;
-    if (unlocked.length >= Math.max(0, input.unlockRemaining)) break;
-    if (claimed.has(c.senseId) || answeredToday.has(c.senseId)) continue;
-    claimed.add(c.senseId);
-    unlocked.push(c);
-  }
 
-  return spreadByWord([...due, ...verify, ...[...newSenses, ...unlocked].sort(byRank)]);
+  // 日→英・穴埋め・リスニングは「新規」としては出さない: 英→日が復習段階に入った時点で同じ日程に乗り、
+  // 復習のたびに形式を持ち回る（scheduler.ts の mirrorReview）
+  return spreadByWord([...due, ...verify, ...newSenses.sort(byRank)]);
 }
 
 /** 同じ単語のカードの間に最低何枚はさむか（可能な範囲で） */

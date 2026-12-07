@@ -69,7 +69,11 @@ describe('triage (swipe sort)', () => {
       return answer(en2ja(5), true, t0);
     })();
     expect(verified.triage).toBeUndefined();
-    expect(verified.scheduledDays).toBeGreaterThan(normal.scheduledDays);
+    // 確認問題に正解 → Easy で復習段階へ。仕分けていない語も、一発正解なら同じ扱い（知っている語に時間を使わない）
+    expect(verified.state).toBe(2);
+    expect(verified.scheduledDays).toBeGreaterThanOrEqual(5);
+    expect(normal.state).toBe(2);
+    expect(normal.scheduledDays).toBeGreaterThanOrEqual(5);
     const logs = await getDb().reviewLogs.where('cardId').equals(en2ja(0)).toArray();
     expect(logs[0].rating).toBe(4);
 
@@ -92,7 +96,7 @@ describe('triage (swipe sort)', () => {
 });
 
 describe('daily new limit 0 = reviews only', () => {
-  it('stops new senses and new formats but keeps due reviews; any other limit gives a full batch', async () => {
+  it('stops new senses but keeps due reviews (one question per sense); any other limit gives a full batch', async () => {
     await ensureSeed(SEED, 0);
     for (let i = 0; i < 3; i++) await answer(en2ja(i), true, DAY);
     const later = 40 * DAY;
@@ -101,7 +105,8 @@ describe('daily new limit 0 = reviews only', () => {
     const zero = await planQueue({ kind: 'normal' }, data, { ...base, dailyNewLimit: 0 }, { allowListen: true, now: later });
     expect(zero.length).toBeGreaterThan(0);
     expect(zero.every((c) => c.state !== 0)).toBe(true);
-    expect(zero.map((c) => c.id).sort()).toEqual([en2ja(0), en2ja(1), en2ja(2)].sort());
+    // 復習は 1 語義 1 問。形式は持ち回りなので、英→日とは限らない
+    expect(zero.map((c) => c.senseId).sort()).toEqual([0, 1, 2].map((i) => builtinSenseId(wid(i), 0)).sort());
     expect(isReviewsOnlyLimit({ dailyNewLimit: 0 })).toBe(true);
     expect(isReviewsOnlyLimit({ dailyNewLimit: 1 })).toBe(false);
 
@@ -177,27 +182,27 @@ describe('session kinds', () => {
     expect(q.map((c) => c.id)).toEqual([en2ja(4), en2ja(5)]);
   });
 
-  it('リスニングは音声が使えない端末では出ない', async () => {
+  it('リスニングは音声が使えない端末では出ない（復習の形式の持ち回りでも代わりに立てない）', async () => {
     const sense = builtinSenseId(wid(0), 0);
     const s = await getSettings();
-    let sawListen = false;
-    // 同じ語義は 1 日 1 形式ずつ解放されるので、数日かけてリスニングまで進める
-    for (let d = 1; d <= 12 && !sawListen; d++) {
-      const t = d * DAY;
+    // 一発正解で全形式が同じ日程に乗る。以後、期日のたびに「いちばん長く出していない形式」で出る
+    await answer(en2ja(0), true, DAY);
+    const seen: string[] = [];
+    for (let round = 0; round < 6 && !seen.includes('listen'); round++) {
+      const mineCards = (await getDb().cards.where('senseId').equals(sense).toArray()).filter((c) => !c.deleted && c.state === 2);
+      const t = Math.min(...mineCards.map((c) => c.due));
       const data = await loadStudyData(t);
       const withAudio = await planQueue({ kind: 'normal' }, data, s, { allowListen: true, now: t });
       const without = await planQueue({ kind: 'normal' }, data, s, { allowListen: false, now: t });
       expect(without.some((c) => c.mode === 'listen')).toBe(false);
+      expect(without.filter((c) => c.senseId === sense)).toHaveLength(1); // 語義そのものは別の形式で出る
       const mine = withAudio.filter((c) => c.senseId === sense);
-      expect(mine.length).toBeLessThanOrEqual(1);
-      if (mine.some((c) => c.mode === 'listen')) sawListen = true;
-      const id = mine[0]?.id ?? (d === 1 ? en2ja(0) : null);
-      if (id) {
-        await answer(id, true, t);
-        await answer(id, true, t + 11 * 60_000); // 学習ステップを卒業させる
-      }
+      expect(mine).toHaveLength(1);
+      seen.push(mine[0].mode);
+      await answer(mine[0].id, true, t);
     }
-    expect(sawListen).toBe(true);
+    expect(seen).toContain('listen');
+    expect(new Set(seen).size).toBe(seen.length); // 同じ形式が続かない
   });
 
   it('night cutoff: after the cutoff, no new cards are offered but reviews still are', async () => {
@@ -278,12 +283,17 @@ describe('endless study stream', () => {
     expect(shown.filter((c) => c.id === firstId).length).toBeGreaterThanOrEqual(2);
   });
 
-  it('the next day, the second senses and the new formats join the stream', async () => {
+  it('second senses wait 3 days; other formats never appear as new cards', async () => {
     const settings = await getSettings();
     const t0 = new Date(2026, 0, 20, 10).getTime();
     await runStream(settings, t0, () => true);
-    const t1 = new Date(2026, 0, 21, 10).getTime();
-    const { shown } = await runStream(settings, t1, () => true, 200);
+    // 翌日・翌々日: 一発正解した語は復習がまだ先、次の語義も間を空けるので、何も出ない
+    for (const d of [21, 22]) {
+      const { shown } = await runStream(settings, new Date(2026, 0, d, 10).getTime(), () => true, 200);
+      expect(shown).toHaveLength(0);
+    }
+    // 3 日後: 2 つ目の語義が出る
+    const { shown } = await runStream(settings, new Date(2026, 0, 23, 10).getTime(), () => true, 200);
     const sensesByMode = new Map<string, Set<string>>();
     for (const c of shown) {
       if (!sensesByMode.has(c.senseId)) sensesByMode.set(c.senseId, new Set());
@@ -291,9 +301,10 @@ describe('endless study stream', () => {
     }
     // 同じ語義を 1 日に 2 つ以上の形式では出さない
     expect([...sensesByMode.values()].every((m) => m.size === 1)).toBe(true);
-    const newSecond = shown.filter((c) => c.state === 0 && c.mode === 'en2ja');
-    expect(newSecond.length).toBe(30);
-    expect(newSecond.every((c) => c.senseId === builtinSenseId(c.wordId, 1))).toBe(true);
+    const newCards = shown.filter((c) => c.state === 0);
+    expect(newCards.every((c) => c.mode === 'en2ja')).toBe(true); // 新規として出るのは英→日だけ
+    expect(newCards.length).toBe(30);
+    expect(newCards.every((c) => c.senseId === builtinSenseId(c.wordId, 1))).toBe(true);
   });
 
   it('after the night cutoff the stream offers reviews only and ends when they run out', async () => {
@@ -327,7 +338,10 @@ describe('test mode', () => {
     await answer(en2ja(1), false, DAY);
     const data = await loadStudyData(DAY);
     const pool = await testPool(data, true);
-    expect(pool.map((c) => c.id).sort()).toEqual([en2ja(0), en2ja(1)].sort());
+    // 正解した語義は全形式が同じ日程に乗るが、テストでは 1 語義 1 問。間違えた語義は英→日（学習中）
+    const s0 = builtinSenseId(wid(0), 0);
+    expect(pool.map((c) => c.senseId).sort()).toEqual([s0, builtinSenseId(wid(1), 0)].sort());
+    expect((await testPool(data, false)).some((c) => c.mode === 'listen')).toBe(false);
     await saveTestRun({ kind: 'sudden-death', startedAt: 1, finishedAt: 2, score: 7, total: 8 });
     await saveTestRun({ kind: 'sudden-death', startedAt: 3, finishedAt: 4, score: 12, total: 13 });
     await saveTestRun({ kind: 'twenty', startedAt: 5, finishedAt: 6, score: 18, total: 20 });
@@ -402,13 +416,17 @@ describe('stats', () => {
       log({ reviewedAt: now - 20 * DAY, correct: true, stateBefore: 0, wasNew: true }),
       log({ reviewedAt: now - 60 * DAY, correct: true }),
     ];
-    const card = (p: Partial<Card>) => ({ mode: 'en2ja', state: 2, scheduledDays: 5, due: now, deleted: 0, ...p }) as Card;
+    let k = 0;
+    const card = (p: Partial<Card>) => ({ senseId: `s${k++}`, mode: 'en2ja', state: 2, scheduledDays: 5, due: now, deleted: 0, ...p }) as Card;
     const cards = [
       card({ state: 0 }),
       card({ state: 1 }),
       card({ state: 2, scheduledDays: 3, due: now - 5 * DAY }),
-      card({ state: 2, scheduledDays: 40, due: now + 3 * DAY }),
+      card({ senseId: 'shared', state: 2, scheduledDays: 40, due: now + 3 * DAY }),
       card({ mode: 'ja2en', state: 2, due: now + 30 * DAY }),
+      // 同じ語義の別形式は持ち回りで 1 問: 期日予報では早い方の 1 回だけ数える（語義の状態は英→日だけで数える）
+      card({ senseId: 'shared', mode: 'cloze', state: 2, scheduledDays: 40, due: now + 3 * DAY }),
+      card({ senseId: 'shared', mode: 'listen', state: 2, scheduledDays: 40, due: now + 5 * DAY }),
     ];
     const s = computeStats(logs, cards, now);
     expect(s.today.reviews).toBe(1);
@@ -426,6 +444,7 @@ describe('stats', () => {
     // 今日: 期日超過 1 + 今日 1（学習中）+ 新規以外の今日期日
     expect(s.forecast[0].due).toBe(2);
     expect(s.forecast[3].due).toBe(1);
+    expect(s.forecast[5].due).toBe(0);
   });
 });
 

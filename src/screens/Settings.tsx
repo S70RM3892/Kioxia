@@ -185,20 +185,9 @@ export default function SettingsScreen({
         <span className="muted small">目安です。この数で学習は止まりません（超えたときに学習画面で一度だけ知らせます）。0 にすると復習だけになります</span>
       </label>
 
-      <label className="field">
-        <span>1 日の目安: 新しい出題形式（日→英・穴埋めの新規カード）</span>
-        <input
-          className="input"
-          type="number"
-          min={0}
-          value={settings.dailyUnlockLimit}
-          onChange={(e) => {
-            const n = Math.max(0, Math.floor(Number(e.target.value) || 0));
-            onChange({ dailyUnlockLimit: n });
-          }}
-        />
-        <span className="muted small">目安です。この数で学習は止まりません。英→日に正解した語義は、翌日以降に日→英・穴埋めでも出ます</span>
-      </label>
+      <p className="muted small">
+        日→英・穴埋め・リスニングは、新しい問題としては出ません。英→日で覚えた語義の復習が、回ごとに形式を変えて出ます。初めて見た語義に一発で正解したら、次は約 1 週間後です。
+      </p>
 
       <label className="toggle">
         <input

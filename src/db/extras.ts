@@ -219,7 +219,9 @@ export async function testPool(data: StudyData, allowListen: boolean, rng: () =>
     const j = Math.floor(rng() * (i + 1));
     [cards[i], cards[j]] = [cards[j], cards[i]];
   }
-  return spreadByWord(cards);
+  // 同じ語義の別形式は同じ記憶なので、1 回のテストでは 1 語義 1 問（形式は混ぜた順で先に来たもの）
+  const seen = new Set<string>();
+  return spreadByWord(cards.filter((c) => !seen.has(c.senseId) && !!seen.add(c.senseId)));
 }
 
 /**

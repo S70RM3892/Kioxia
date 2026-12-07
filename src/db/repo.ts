@@ -692,8 +692,10 @@ export async function recordReview(params: {
 }): Promise<RecordedReview> {
   const db = getDb();
   const now = params.now ?? Date.now();
-  // 仕分けで「知ってる」とした語の確認問題に正解したら Easy（長めの初回間隔）で卒業させる
-  const verified = params.correct && params.card.triage === 'known' && params.card.state === 0;
+  // 初めて見た語義に一発で正解したら Easy（10 分後の確認を省き、長めの初回間隔）で復習段階へ。
+  // すでに知っている語に何度も時間を使わず、知らない語（間違えた語）だけを繰り返すため。
+  // まぐれ当たりは次の復習（別の形式で出る）で落ちて、そこから覚え直しに入る
+  const verified = params.correct && params.card.state === 0;
   const rating = capBinaryRating(params.card, params.style, outcomeToRating(params.correct, verified ? 'easy' : undefined));
   const res = applyReview(params.card, rating, now, params.desiredRetention, params.correct);
   res.card = withStyleFields(res.card, params.card, params.style, params.correct);
@@ -720,14 +722,14 @@ export async function recordReview(params: {
     deleted: 0,
   };
   // 復習段階のカードに正解したら、同じ語義の別形式にも同じ復習を映す（1 語義 1 つの日程にそろえる）
-  const mirror = params.correct && params.card.state === 2;
+  const mirror = params.correct && res.card.state === 2;
   await db.transaction('rw', db.cards, db.reviewLogs, async () => {
     await db.cards.put(res.card);
     await db.reviewLogs.add(log);
     if (!mirror) return;
     const ids = ALL_MODES.filter((m) => m !== params.card.mode).map((m) => cardId(params.card.senseId, m));
     for (const sib of await db.cards.bulkGet(ids)) {
-      const next = sib && mirrorReview(sib, rating, now, params.desiredRetention);
+      const next = sib && mirrorReview(sib, res.card, params.card.state === 2 ? rating : null, now, params.desiredRetention);
       if (next) await db.cards.put(next);
     }
   });
@@ -809,7 +811,8 @@ export async function getHomeStats(settings: Settings, now = Date.now(), opts: S
   const data = await loadStudyData(now);
   const allowListen = opts.allowListen ?? true;
   return {
-    due: data.cards.filter((c) => isDue(c, now) && (allowListen || c.mode !== 'listen')).length,
+    // 復習段階は 1 語義 1 問（形式は持ち回り）なので、語義で数える
+    due: new Set(data.cards.filter((c) => isDue(c, now) && (allowListen || c.mode !== 'listen')).map((c) => (c.state === 2 ? c.senseId : c.id))).size,
     newToday: data.today.newSenses,
     unlockedToday: data.today.unlocked,
     canStudy: buildTodayQueue(data, settings, now, opts).length > 0,

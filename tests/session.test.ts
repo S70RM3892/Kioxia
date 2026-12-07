@@ -30,6 +30,8 @@ const info = (c: Card) => {
 };
 const YESTERDAY = dayStart(NOW) - 1000;
 const TODAY = dayStart(NOW) + 1000;
+/** 次の語義が出せるだけ前（NEXT_SENSE_GAP_DAYS = 3 日の区切りより前） */
+const THREE_DAYS_AGO = dayStart(NOW) - 2 * DAY - 1000;
 
 function q(cards: Card[], opts: Partial<{ firstCorrect: Map<string, number>; newRemaining: number; unlockRemaining: number; introduced: Set<string>; answeredSensesToday: Map<string, Set<string>>; queuedSenses: Set<string> }> = {}) {
   return buildQueue({
@@ -75,15 +77,12 @@ describe('buildQueue', () => {
     expect(q(cards).map((c) => c.mode)).toEqual(['en2ja']);
   });
 
-  it('unlocks ja2en/cloze only after en2ja was answered correctly on an earlier day, one format per day', () => {
-    const cards = [card('a', '0', 'ja2en'), card('a', '0', 'cloze')];
+  it('ja2en/cloze/listen are never queued as new cards, even after en2ja was answered correctly on an earlier day', () => {
+    // 別の形式は「新規」としては導入しない: 英→日が復習段階に入ったとき同じ日程に乗り、復習のたびに持ち回る
+    const cards = [card('a', '0', 'ja2en'), card('a', '0', 'cloze'), card('a', '0', 'listen')];
     expect(q(cards, { firstCorrect: new Map([['a/0', TODAY]]) })).toHaveLength(0);
-    // 同じ語義は 1 日 1 形式まで: 2 つ同時には解放しない
-    expect(q(cards, { firstCorrect: new Map([['a/0', YESTERDAY]]) }).map((c) => c.mode)).toEqual(['ja2en']);
-    // 今日すでに別の形式に答えた語義は、新しい形式を解放しない
-    expect(
-      q(cards, { firstCorrect: new Map([['a/0', YESTERDAY]]), answeredSensesToday: new Map([['a/0', new Set(['a/0:en2ja'])]]) }),
-    ).toHaveLength(0);
+    expect(q(cards, { firstCorrect: new Map([['a/0', YESTERDAY]]) })).toHaveLength(0);
+    expect(q(cards, { firstCorrect: new Map([['a/0', THREE_DAYS_AGO]]), unlockRemaining: 100 })).toHaveLength(0);
     expect(q(cards)).toHaveLength(0);
   });
 
@@ -95,40 +94,41 @@ describe('buildQueue', () => {
     expect(isNewCardUnlocked(c1, fc, info(c1), NOW)).toBe(false);
   });
 
-  it('introduces at most one new sense per word per day; the next sense waits for a correct answer on an earlier day', () => {
+  it('introduces at most one new sense per word per day; the next sense waits 3 days after the first correct answer', () => {
     const senses = [card('a', '0', 'en2ja'), card('a', '1', 'en2ja'), card('a', '2', 'en2ja')];
     // 何も学んでいない: 先頭の語義だけ
     expect(q(senses).map((c) => c.senseId)).toEqual(['a/0']);
     // 語義 0 に今日正解: 語義 1 はまだ
     const rest = senses.slice(1);
     expect(q(rest, { firstCorrect: new Map([['a/0', TODAY]]) })).toHaveLength(0);
-    // 語義 0 に昨日正解: 語義 1 だけ（語義 2 は語義 1 待ち）
-    expect(q(rest, { firstCorrect: new Map([['a/0', YESTERDAY]]) }).map((c) => c.senseId)).toEqual(['a/1']);
+    // 語義 0 に昨日・おととい正解: まだ間を空ける（同じ単語が毎日出てこないように）
+    expect(q(rest, { firstCorrect: new Map([['a/0', YESTERDAY]]) })).toHaveLength(0);
+    expect(q(rest, { firstCorrect: new Map([['a/0', dayStart(NOW) - DAY - 1000]]) })).toHaveLength(0);
+    // 3 日前の区切りより前に正解: 語義 1 だけ（語義 2 は語義 1 待ち）
+    expect(q(rest, { firstCorrect: new Map([['a/0', THREE_DAYS_AGO]]) }).map((c) => c.senseId)).toEqual(['a/1']);
     // 今日すでにこの単語の新しい語義を導入済みなら出さない
-    expect(q(rest, { firstCorrect: new Map([['a/0', YESTERDAY]]), introduced: new Set(['a']) })).toHaveLength(0);
+    expect(q(rest, { firstCorrect: new Map([['a/0', THREE_DAYS_AGO]]), introduced: new Set(['a']) })).toHaveLength(0);
   });
 
   it('even with inconsistent data, never queues two new senses of one word', () => {
     // 前の語義の条件を満たした語義が 2 つある（語義の削除などで起こりうる）
-    const fc = new Map([['a/0', YESTERDAY], ['a/1', YESTERDAY]]);
+    const fc = new Map([['a/0', THREE_DAYS_AGO], ['a/1', THREE_DAYS_AGO]]);
     const out = q([card('a', '1', 'en2ja'), card('a', '2', 'en2ja')], { firstCorrect: fc });
     expect(out).toHaveLength(1);
   });
 
-  it('uses separate budgets for new senses and newly unlocked modes', () => {
-    const fc = new Map(['b', 'c', 'd'].map((w) => [`${w}/0`, YESTERDAY] as [string, number]));
+  it('the batch size limits new senses only; other formats never take or add slots', () => {
+    const fc = new Map(['b', 'c', 'd'].map((w) => [`${w}/0`, THREE_DAYS_AGO] as [string, number]));
     const cards = [
       card('a', '0', 'en2ja'),
       card('e', '0', 'en2ja'),
       ...['b', 'c', 'd'].flatMap((w) => [card(w, '0', 'ja2en'), card(w, '0', 'cloze')]),
     ];
     const out = q(cards, { firstCorrect: fc, newRemaining: 1, unlockRemaining: 2 });
-    expect(out.filter((c) => c.mode === 'en2ja').map((c) => c.wordId)).toEqual(['a']);
-    expect(out.filter((c) => c.mode !== 'en2ja')).toHaveLength(2);
-    // 解放枠が大きくても新しい語義の枠は食わない
+    expect(out.map((c) => `${c.wordId}:${c.mode}`)).toEqual(['a:en2ja']);
+    // 解放枠（旧仕様）は無視される: 別の形式は新規としては出ない
     const out2 = q(cards, { firstCorrect: fc, newRemaining: 2, unlockRemaining: 100 });
-    expect(out2.filter((c) => c.mode === 'en2ja')).toHaveLength(2);
-    expect(out2.filter((c) => c.mode !== 'en2ja')).toHaveLength(3); // 1 語義 1 形式
+    expect(out2.map((c) => `${c.wordId}:${c.mode}`).sort()).toEqual(['a:en2ja', 'e:en2ja']);
   });
 
   it('never places two cards of the same word back to back when avoidable', () => {
@@ -218,23 +218,46 @@ describe('spreadByWord window', () => {
   });
 });
 
-describe('新しい語義の枠: やさしい語（A1・A2）の割合', () => {
-  // e0〜e9 = A1（やさしい語の多義）、m0〜m19 = B1
-  const lv = (c: Card) => ({ rank: Number(c.wordId.slice(1)), senseOrder: 0, prevSenseId: null, level: c.wordId[0] === 'e' ? 0 : 2 });
-  const easy = Array.from({ length: 10 }, (_, i) => card(`e${i}`, '0', 'en2ja'));
-  const main = Array.from({ length: 20 }, (_, i) => card(`m${i}`, '0', 'en2ja'));
+describe('新しい語義の枠: やさしい語（A1・A2）・標準（B1）・発展（B2 以上）で分け合う', () => {
+  // e = A1（やさしい語の多義）、m = B1、h = B2、u = 自分で追加した語（レベルなし）。数字が頻度順位
+  const LEVEL: Record<string, number | undefined> = { e: 0, m: 2, h: 3, u: undefined };
+  const lv = (c: Card) => ({ rank: Number(c.wordId.slice(1)), senseOrder: 0, prevSenseId: null, level: LEVEL[c.wordId[0]] });
+  const mk = (prefix: string, n: number, from = 0) => Array.from({ length: n }, (_, i) => card(`${prefix}${from + i}`, '0', 'en2ja'));
+  const easy = mk('e', 10);
+  const main = mk('m', 20);
+  const high = mk('h', 20, 100); // 頻度順位はどれも B1 より後ろ
   const run = (cards: Card[], newRemaining: number) =>
     buildQueue({ cards, info: lv, now: NOW, firstCorrect: new Map(), newRemaining, unlockRemaining: 0 });
+  const count = (out: Card[], p: string) => out.filter((c) => c.wordId[0] === p).length;
 
-  it('やさしい語は枠の 4 分の 1 まで。残りは上のレベルから取る', () => {
+  it('やさしい語は枠の 5 分の 1 まで。残りは上のレベルから取る', () => {
     const out = run([...easy, ...main], 20);
     expect(out).toHaveLength(20);
-    expect(out.filter((c) => c.wordId[0] === 'e')).toHaveLength(5);
+    expect(count(out, 'e')).toBe(4);
+  });
+  it('発展（B2 以上）は、標準（B1）が残っていても最初の枠から出る', () => {
+    const out = run([...easy, ...main, ...high], 10);
+    expect(out).toHaveLength(10);
+    expect([count(out, 'e'), count(out, 'm'), count(out, 'h')]).toEqual([2, 4, 4]);
+    // 帯の中は頻度順（上から）
+    expect(out.filter((c) => c.wordId[0] === 'h').map((c) => c.wordId).sort()).toEqual(['h100', 'h101', 'h102', 'h103']);
+    expect(out.filter((c) => c.wordId[0] === 'm').map((c) => c.wordId).sort()).toEqual(['m0', 'm1', 'm2', 'm3']);
+  });
+  it('自分で追加した語は帯に関係なく最優先', () => {
+    const out = run([...easy, ...main, ...high, ...mk('u', 3, 9000)], 10);
+    expect(count(out, 'u')).toBe(3);
+    expect(out).toHaveLength(10);
+  });
+  it('並びはレベル順ではなく頻度順（後回しの語義は最後）', () => {
+    const info = (c: Card) => ({ ...lv(c), late: c.wordId === 'm0' });
+    const cards = [card('h5', '0', 'en2ja'), card('m0', '0', 'en2ja'), card('m9', '0', 'en2ja'), card('e7', '0', 'en2ja')];
+    const out = buildQueue({ cards, info, now: NOW, firstCorrect: new Map(), newRemaining: 10, unlockRemaining: 0 });
+    expect(out.map((c) => c.wordId)).toEqual(['h5', 'e7', 'm9', 'm0']);
   });
   it('上のレベルが足りなければ、やさしい語で埋める', () => {
     const out = run([...easy, ...main.slice(0, 3)], 10);
     expect(out).toHaveLength(10);
-    expect(out.filter((c) => c.wordId[0] === 'm')).toHaveLength(3);
+    expect(count(out, 'm')).toBe(3);
   });
   it('やさしい語しか無ければ、そのまま枠いっぱい出す', () => {
     expect(run(easy, 8)).toHaveLength(8);

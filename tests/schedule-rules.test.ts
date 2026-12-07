@@ -28,11 +28,14 @@ const get = async (id: string) => (await getDb().cards.get(id))!;
 async function answer(id: string, correct: boolean, at: number): Promise<Card> {
   return (await recordReview({ card: await get(id), correct, chosen: 'x', responseMs: 500, desiredRetention: 0.9, now: at })).card;
 }
-/** 2 回正解して復習段階へ */
+/** 一発正解で復習段階へ（Easy。10 分後の確認は無い） */
 async function graduate(id: string, at: number): Promise<Card> {
-  await answer(id, true, at);
-  return answer(id, true, at + 11 * MIN);
+  const c = await answer(id, true, at);
+  expect(c.state).toBe(2);
+  return c;
 }
+const MODES: CardMode[] = ['en2ja', 'ja2en', 'cloze', 'listen'];
+const formats = async (w: string) => Promise.all(MODES.map((m) => get(cid(w, m))));
 
 describe('期日は日単位（復習段階）', () => {
   const evening = new Date(2026, 5, 10, 21, 0).getTime();
@@ -58,10 +61,11 @@ describe('期日は日単位（復習段階）', () => {
     const dueDayMorning = dayStart(c.due) + 3 * 3600 * 1000; // 期日の日の朝 7 時
     expect(dueDayMorning).toBeLessThan(c.due);
     const s = await getSettings();
-    const q = buildTodayQueue(await loadStudyData(dueDayMorning), s, dueDayMorning);
-    expect(q.some((x) => x.id === c.id)).toBe(true);
+    // 出る形式は持ち回りなので、語義で確かめる
+    const reviewOf = (q: Card[]) => q.filter((x) => x.senseId === c.senseId && x.state === 2);
+    expect(reviewOf(buildTodayQueue(await loadStudyData(dueDayMorning), s, dueDayMorning))).toHaveLength(1);
     const dayBefore = dueDayMorning - DAY;
-    expect(buildTodayQueue(await loadStudyData(dayBefore), s, dayBefore).some((x) => x.id === c.id)).toBe(false);
+    expect(reviewOf(buildTodayQueue(await loadStudyData(dayBefore), s, dayBefore))).toHaveLength(0);
   });
 });
 
@@ -87,69 +91,103 @@ describe('間違えた直後の出し直しは記録しない', () => {
 });
 
 describe('同じ語義の別形式は 1 つの日程で持ち回り', () => {
+  it('一発正解で復習段階に入ると、まだ始めていない形式にも同じ記憶の状態が写る', async () => {
+    const t0 = 100 * DAY + 12 * 3600 * 1000;
+    await ensureSeed(SEED, 0);
+    const untouched = await formats('beta');
+    const a = await graduate(cid('alpha', 'en2ja'), t0);
+    expect((await getDb().reviewLogs.toArray()).map((l) => l.rating)).toEqual([4]);
+    for (const c of await formats('alpha')) {
+      expect([c.state, c.due, c.stability, c.difficulty, c.lastReview]).toEqual([2, a.due, a.stability, a.difficulty, t0]);
+    }
+    // 正解回数・出した時刻・初めて正解した時刻は、実際に出したカードだけ
+    const sibs = (await formats('alpha')).filter((c) => c.mode !== 'en2ja');
+    expect(sibs.map((c) => [c.correctCount, c.firstCorrectAt, c.shownAt])).toEqual(sibs.map(() => [0, null, undefined]));
+    expect([a.correctCount, a.firstCorrectAt, a.shownAt]).toEqual([1, t0, t0]);
+    expect(await formats('beta')).toEqual(untouched); // ほかの語は関係ない
+  });
+
+  it('間違えてから覚えたカードは、復習段階に入った時点できょうだいに写る（それまでは写らない）', async () => {
+    const t0 = 100 * DAY;
+    await ensureSeed(SEED, 0);
+    const id = cid('alpha', 'en2ja');
+    const wrong = await answer(id, false, t0);
+    expect(wrong.state).toBe(1);
+    expect((await get(cid('alpha', 'ja2en'))).state).toBe(0);
+    let c = await answer(id, true, t0 + MIN);
+    expect((await get(cid('alpha', 'ja2en'))).state).toBe(0);
+    c = await answer(id, true, c.due);
+    expect(c.state).toBe(2);
+    expect((await get(cid('alpha', 'ja2en'))).due).toBe(c.due);
+    expect((await get(cid('alpha', 'ja2en'))).state).toBe(2);
+  });
+
   it('復習段階のカードに正解すると、復習段階のきょうだいにも同じ復習が映る（記録・正解回数は増えない）', async () => {
     const t0 = 100 * DAY + 12 * 3600 * 1000;
     await ensureSeed(SEED, 0);
     const a = await graduate(cid('alpha', 'en2ja'), t0);
-    const b = await graduate(cid('alpha', 'ja2en'), t0 + DAY);
     const other = await graduate(cid('beta', 'en2ja'), t0);
+    const before = await get(cid('alpha', 'ja2en'));
     const logs = await getDb().reviewLogs.count();
-    const t = Math.max(a.due, b.due);
+    const t = a.due;
     const a1 = await answer(a.id, true, t);
-    const b1 = await get(b.id);
+    const b1 = await get(cid('alpha', 'ja2en'));
     expect(b1.lastReview).toBe(t);
-    expect(b1.stability).toBeGreaterThan(b.stability);
+    expect(b1.stability).toBeGreaterThan(before.stability);
     expect(b1.due).toBeGreaterThan(t + 5 * DAY);
-    expect(b1.correctCount).toBe(b.correctCount);
-    expect(b1.shownAt).toBe(b.shownAt); // 実際に出したのは英→日だけ
+    expect(b1.correctCount).toBe(0);
+    expect(b1.shownAt).toBeUndefined(); // 実際に出したのは英→日だけ
     expect(a1.shownAt).toBe(t);
     expect(await getDb().reviewLogs.count()).toBe(logs + 1);
     expect(await get(other.id)).toEqual(other); // ほかの語は関係ない
-    expect((await get(cid('alpha', 'cloze'))).state).toBe(0); // まだ始めていない形式には映さない
   });
 
-  it('間違えた形式はそれ自身で確かめ直すまで、きょうだいの正解では進まない', async () => {
+  it('間違えた形式はそれ自身で確かめ直すまで、きょうだいの正解では進まない。戻ったらきょうだいの期日をそろえる', async () => {
     const t0 = 100 * DAY + 12 * 3600 * 1000;
     await ensureSeed(SEED, 0);
     const a = await graduate(cid('alpha', 'en2ja'), t0);
-    const b = await graduate(cid('alpha', 'ja2en'), t0 + DAY);
-    const t = Math.max(a.due, b.due);
-    const lapsed = await answer(b.id, false, t);
+    const bId = cid('alpha', 'ja2en');
+    const t = a.due;
+    const lapsed = await answer(bId, false, t);
     expect(lapsed.recheck).toBe(1);
-    expect((await get(a.id)).due).toBe(a.due); // 不正解は映さない
-    const back = await answer(b.id, true, lapsed.due); // 覚え直し → 復習段階に戻るが、まだ印つき… ではなく自分で正解したので外れる
+    expect(lapsed.state).toBe(3);
+    expect(await get(a.id)).toEqual(a); // 不正解は映さない
+    // 印がついている間は、きょうだいの正解が映らない
+    const frozen = await get(bId);
+    const a1 = await answer(a.id, true, t + 1000);
+    expect(await get(bId)).toEqual(frozen);
+    // 自分で正解して復習段階に戻る → 印が外れる。きょうだいは記憶の強さはそのまま、期日が戻ったカードより前にならない
+    const early = { ...(await get(cid('alpha', 'cloze'))), due: t + 2000 };
+    await getDb().cards.put(early);
+    const back = await answer(bId, true, lapsed.due);
+    expect(back.state).toBe(2);
     expect(back.recheck).toBeUndefined();
-    // 印がついている間は映らない
-    const lapsed2 = await answer(b.id, false, back.due);
-    const frozen = await get(b.id);
-    await answer(a.id, true, back.due + 1000);
-    expect(await get(b.id)).toEqual(frozen);
-    expect(lapsed2.recheck).toBe(1);
+    const cloze = await get(cid('alpha', 'cloze'));
+    expect(cloze.due).toBe(back.due);
+    expect([cloze.stability, cloze.lastReview]).toEqual([early.stability, early.lastReview]);
+    expect((await get(a.id)).due).toBe(a1.due); // すでに先のきょうだいは動かさない
+    expect(a1.due).toBeGreaterThan(back.due);
   });
 
-  it('期日が来た語義は、いちばん長く出していない形式で出る', async () => {
+  it('期日が来た語義は 1 問だけ、いちばん長く出していない形式で出る（4 回で全形式を一巡）', async () => {
     const t0 = new Date(2026, 5, 10, 12).getTime();
     await ensureSeed(SEED, 0);
     const s = await getSettings();
-    const a = await graduate(cid('alpha', 'en2ja'), t0);
-    const b = await graduate(cid('alpha', 'ja2en'), t0 + DAY);
-    const mine = async (now: number) => buildTodayQueue(await loadStudyData(now), s, now).filter((c) => c.senseId === sense('alpha') && c.state === 2);
-    // 1 回目: 期日が先に来る英→日（出した時刻も古い）
-    let now = a.due;
-    let q = await mine(now);
-    expect(q.map((c) => c.mode)).toEqual(['en2ja']);
-    await answer(q[0].id, true, now);
-    // 2 回目: どちらの期日が先でも、前回出していない日→英
-    now = Math.min((await get(a.id)).due, (await get(b.id)).due);
-    q = await mine(now);
-    expect(q.map((c) => c.mode)).toEqual(['ja2en']);
-    await answer(q[0].id, true, now);
-    // 3 回目: 英→日に戻る
-    now = Math.min((await get(a.id)).due, (await get(b.id)).due);
-    q = await mine(now);
-    expect(q.map((c) => c.mode)).toEqual(['en2ja']);
-    // 音声が使えない端末では、リスニングを代わりに立てない
-    expect(q).toHaveLength(1);
+    await graduate(cid('alpha', 'en2ja'), t0);
+    const seen: CardMode[] = ['en2ja'];
+    for (let round = 0; round < 4; round++) {
+      const now = Math.min(...(await formats('alpha')).map((c) => c.due));
+      const q = buildTodayQueue(await loadStudyData(now), s, now).filter((c) => c.senseId === sense('alpha'));
+      expect(q).toHaveLength(1);
+      // 音声が使えない端末では、リスニングを代わりに立てない（語義は別の形式で出る）
+      const silent = buildTodayQueue(await loadStudyData(now), s, now, { allowListen: false }).filter((c) => c.senseId === sense('alpha'));
+      expect(silent).toHaveLength(1);
+      expect(silent[0].mode).not.toBe('listen');
+      seen.push(q[0].mode);
+      await answer(q[0].id, true, now);
+    }
+    expect([...seen.slice(0, 4)].sort()).toEqual([...MODES].sort()); // 4 回で 4 形式
+    expect(seen[4]).toBe('en2ja'); // 5 回目は最初の形式に戻る
   });
 });
 
@@ -163,7 +201,7 @@ describe('テストで外したカード', () => {
     const after = await get(c.id);
     expect(after.due).toBe(now);
     expect([after.state, after.stability, after.lapses, after.reps]).toEqual([c.state, c.stability, c.lapses, c.reps]);
-    expect(await getDb().reviewLogs.count()).toBe(2);
+    expect(await getDb().reviewLogs.count()).toBe(1);
     // 新規カードには何もしない
     const fresh = await get(cid('gamma', 'en2ja'));
     await flagForRecheck(fresh.id, now);

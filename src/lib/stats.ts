@@ -106,9 +106,16 @@ export function computeStats(rawLogs: ReviewLog[], cards: Card[], now = Date.now
   const forecast: Stats['forecast'] = [];
   for (let i = 0; i < 14; i++) forecast.push({ day: dayStart(today + i * DAY + DAY / 2), due: 0 });
   const end = forecast[13].day + DAY;
+  // 同じ語義の別形式は 1 つの日程で持ち回るので、語義ごとに「いちばん早い期日」の 1 問として数える
+  const firstDue = new Map<string, number>();
   for (const c of cards) {
-    if (c.deleted || c.state === 0 || c.due >= end) continue;
-    const d = c.due < today ? today : dayStart(c.due);
+    if (c.deleted || c.state === 0) continue;
+    const prev = firstDue.get(c.senseId);
+    if (prev === undefined || c.due < prev) firstDue.set(c.senseId, c.due);
+  }
+  for (const due of firstDue.values()) {
+    if (due >= end) continue;
+    const d = due < today ? today : dayStart(due);
     const slot = forecast.find((f) => f.day === d);
     if (slot) slot.due++;
   }

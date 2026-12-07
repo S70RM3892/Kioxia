@@ -20,7 +20,7 @@ import {
   type SeedFile,
 } from '../src/db/repo';
 import { parseWordCsv } from '../src/lib/csv';
-import { DEFAULT_SETTINGS } from '../src/db/types';
+import { DEFAULT_SETTINGS, type Card } from '../src/db/types';
 import { builtinSenseId, builtinWordId, cardId } from '../src/lib/ids';
 import { effectiveLogs } from '../src/lib/logs';
 import seedV1 from './fixtures/seed-v1.json';
@@ -149,7 +149,7 @@ describe('basic senses and stages', () => {
     expect(data.words.size).toBe(1); // 単語一覧・検索には残る
   });
 
-  it('stage filter limits new words by level; order is level then rank', async () => {
+  it('stage filter limits new words by level; order is by rank, not by level', async () => {
     await ensureSeed(
       {
         version: 1,
@@ -164,7 +164,7 @@ describe('basic senses and stages', () => {
     const data = await loadStudyData(2000);
     const heads = (stage: 'all' | 'kyotsu' | 'niji' | 'sainankan') =>
       buildTodayQueue(data, { ...DEFAULT_SETTINGS, updatedAt: 0, stage }, 2000).map((c) => data.words.get(c.wordId)!.headword);
-    expect(heads('all')).toEqual(['keep', 'maintain', 'odd']);
+    expect(heads('all')).toEqual(['odd', 'maintain', 'keep']);
     expect(heads('kyotsu')).toEqual(['keep']);
     expect(heads('niji')).toEqual(['maintain']);
     expect(heads('sainankan')).toEqual(['odd']);
@@ -234,16 +234,20 @@ describe('reviews: save on answer, amend, export/import', () => {
     const en = data.cards.find((c) => c.mode === 'en2ja')!;
     const t = Date.now();
     const r = await recordReview({ card: en, correct: true, chosen: '変える', responseMs: 1234, desiredRetention: 0.9, now: t });
-    expect(r.log).toMatchObject({ correct: true, rating: 3, wasNew: true, mode: 'en2ja', responseMs: 1234, variant: 'standard' });
+    // 初めて見た語義に一発で正解 → Easy で復習段階へ（10 分後の確認を省く）
+    expect(r.log).toMatchObject({ correct: true, rating: 4, wasNew: true, mode: 'en2ja', responseMs: 1234, variant: 'standard' });
+    expect(r.card.state).toBe(2);
     expect((await getDb().cards.get(en.id))?.reps).toBe(1);
+    // 同じ評価への訂正は何もしない
+    expect(await amendReview(r, 'easy', 0.9, t + 4000)).toBe(r);
 
-    const easy = await amendReview(r, 'easy', 0.9, t + 5000);
+    const easy = await amendReview(r, 'hard', 0.9, t + 5000);
     expect(easy.log.supersedes).toBe(r.log.id);
-    expect(easy.log.rating).toBe(4);
+    expect(easy.log.rating).toBe(2);
     const stored = (await getDb().cards.get(en.id))!;
     expect(stored.reps).toBe(1); // 2 回分にならない
     expect(stored.correctCount).toBe(1);
-    expect(stored.due).toBeGreaterThanOrEqual(r.card.due);
+    expect(stored.due).toBeLessThan(r.card.due); // 「難しかった」なら早く戻ってくる
     const logs = await getDb().reviewLogs.toArray();
     expect(logs).toHaveLength(2); // 元の行は残る（追記のみ）
     expect(effectiveLogs(logs).map((l) => l.id)).toEqual([easy.log.id]);
@@ -274,7 +278,7 @@ describe('reviews: save on answer, amend, export/import', () => {
 });
 
 describe('session through the repository', () => {
-  it('next day: unlocks ja2en/cloze and the next sense of the word, one new sense per word per day', async () => {
+  it('after a first-try correct answer: all formats share one schedule; the next sense waits 3 days; reviews rotate formats', async () => {
     await ensureSeed(seedV1 as SeedFile);
     const s = await getSettings();
     const t0 = new Date(2026, 11, 6, 21).getTime();
@@ -293,15 +297,30 @@ describe('session through the repository', () => {
     // 導入した分だけ減るのではなく、次のまとまりがまた満杯で出る
     expect(sameDay.filter((c) => c.state === 0)).toHaveLength(STREAM_BATCH);
 
-    const t1 = t0 + DAY;
-    data = await loadStudyData(t1);
-    const nextDay = buildTodayQueue(data, s, t1);
-    const mine = nextDay.filter((c) => c.wordId === first.wordId);
+    // 一発正解 → 復習段階へ。まだ始めていない別の形式も同じ記憶の状態・期日になる（新規としては出さない）
+    const stored = (await getDb().cards.get(first.id))!;
+    expect(stored.state).toBe(2);
+    const formats = (await getDb().cards.where('senseId').equals(first.senseId).toArray()).filter((c) => !c.deleted);
+    expect(formats.length).toBeGreaterThan(1);
+    for (const c of formats) expect([c.state, c.due, c.stability]).toEqual([2, stored.due, stored.stability]);
+    expect(formats.filter((c) => c.shownAt !== undefined).map((c) => c.mode)).toEqual(['en2ja']);
+
     const sense1 = data.sensesByWord.get(first.wordId)![1];
-    expect(mine.map((c) => `${c.senseId === first.senseId ? 's0' : c.senseId === sense1?.id ? 's1' : '?'}:${c.mode}`).sort()).toEqual(
-      // s0:en2ja は復習（学習中カードの期日）。同じ語義は 1 日 1 形式なので s0 の別形式は今日は出ない。s1 の en2ja が新規
-      ['s0:en2ja', 's1:en2ja'].filter((x) => sense1 || !x.startsWith('s1')),
-    );
+    const label = (c: Card) => `${c.senseId === first.senseId ? 's0' : c.senseId === sense1?.id ? 's1' : '?'}:${c.mode}`;
+    const mineAt = async (t: number) => {
+      const d = await loadStudyData(t);
+      return buildTodayQueue(d, s, t).filter((c) => c.wordId === first.wordId);
+    };
+    // 翌日: この単語は出ない（復習は先、次の語義は 3 日空ける）
+    expect(await mineAt(t0 + DAY)).toHaveLength(0);
+    expect(await mineAt(t0 + 2 * DAY)).toHaveLength(0);
+    // 3 日後: 次の語義だけ
+    expect((await mineAt(t0 + 3 * DAY)).map(label)).toEqual(sense1 ? ['s1:en2ja'] : []);
+    // 期日の日: 最初の語義が 1 問だけ、まだ出していない形式で出る
+    const onDue = (await mineAt(stored.due)).filter((c) => c.senseId === first.senseId);
+    expect(onDue).toHaveLength(1);
+    expect(onDue[0].mode).not.toBe('en2ja');
+    expect(onDue[0].state).toBe(2);
   });
 
   it('loads only due and candidate cards, not the whole table', async () => {

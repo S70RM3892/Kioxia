@@ -97,15 +97,38 @@ export function applyReview(
 }
 
 /**
- * 同じ語義の別形式（きょうだいカード）に、同じ復習を映す。
- * 4 つの形式は同じ記憶を確かめているのに別々の日程を持つので、放っておくと 1 語義の復習が約 4 倍になる。
- * 復習段階のカードに正解したら、復習段階にいるきょうだいにも同じ評価の復習を適用して日程をそろえ、
- * 次に期日が来たときは「いちばん長く出していない形式」で出す（session.ts の出題形式の持ち回り）。
- * 映すのは記憶の状態と期日だけ。正解回数・出題した時刻は、実際に出したカードだけが持つ。
+ * 同じ語義の別形式（きょうだいカード）を、1 つの日程にそろえる。
+ * 4 つの形式は同じ記憶を確かめているのに別々の日程を持つと、1 語義の解答が何倍にもなる。
+ * - まだ始めていない形式: 復習段階に入ったカードの記憶の状態をそのまま写す。
+ *   形式ごとの「新規として覚え直す」手順は踏まない（次の復習がその形式で出るだけ）。
+ * - 復習段階の形式: 復習段階のカードへの正解なら、同じ評価の復習を適用する。
+ *   覚え直しから戻った正解（rating が null）なら、期日だけをそのカードに合わせて後ろへ送る。
+ * 次に期日が来たときは「いちばん長く出していない形式」で出す（session.ts の持ち回り）。
+ * 正解回数・出題した時刻は、実際に出したカードだけが持つ。
  * その形式で間違えたまま（recheck）のカードには映さない: 自分自身で確かめ直すまで日程を進めない。
  */
-export function mirrorReview(sibling: Card, rating: RatingValue, now: number, desiredRetention: number): Card | null {
-  if (sibling.state !== 2 || sibling.recheck || sibling.deleted) return null;
+export function mirrorReview(sibling: Card, source: Card, rating: RatingValue | null, now: number, desiredRetention: number): Card | null {
+  if (sibling.deleted || sibling.recheck) return null;
+  if (sibling.state === 0) {
+    return {
+      ...sibling,
+      due: source.due,
+      stability: source.stability,
+      difficulty: source.difficulty,
+      elapsedDays: source.elapsedDays,
+      scheduledDays: source.scheduledDays,
+      learningSteps: source.learningSteps,
+      reps: source.reps,
+      lapses: 0,
+      state: source.state,
+      lastReview: source.lastReview,
+      updatedAt: now,
+    };
+  }
+  if (sibling.state !== 2) return null;
+  // 覚え直して復習段階に戻ったとき: きょうだいは、戻ったカードの期日より前には出さない
+  // （別の形式で翌日・翌々日と立て続けに確かめ直すのを防ぐ。記憶の強さは変えない）
+  if (rating === null) return sibling.due < source.due ? { ...sibling, due: source.due, updatedAt: now } : null;
   const next = applyReview(sibling, rating, now, desiredRetention, true).card;
   return { ...next, correctCount: sibling.correctCount, firstCorrectAt: sibling.firstCorrectAt };
 }
