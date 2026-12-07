@@ -32,3 +32,39 @@
 
 @ polarize | verb | 4388 | B2
 - | ～を二極化させる、対立させる | | The proposal {{polarized}} public opinion, leaving little room for compromise. | その提案は世論を二分し、歩み寄りの余地をほとんど残さなかった。
+
+@ at times | phrase | 4389 | 京大,B1
+- | 時には、ときどき | | The work is rewarding, though it can be exhausting {{at times}}. | その仕事はやりがいがあるが、時にはひどく疲れることもある。
+
+@ all too | phrase | 4390 | 京大,B2
+- | あまりにも、残念なほど | all too often / all too easily | Such warnings are {{all too}} easily forgotten once the danger has passed. | そうした警告は、危険が去るとあまりにもたやすく忘れられてしまう。
+
+@ for sure | phrase | 4391 | 京大,B1
+- | 確かに、確実に | | Nobody knows {{for sure}} how the ancient stones were moved. | その古代の石がどう運ばれたのか、確かなことは誰にも分からない。
+
+@ sooner or later | phrase | 4392 | 京大,B1
+- | 遅かれ早かれ、いずれは | | {{Sooner or later}}, every growing city has to deal with traffic problems. | 遅かれ早かれ、成長する都市はどこも交通問題に対処しなければならなくなる。
+
+@ in progress | phrase | 4393 | 京大,B2
+- | 進行中で | | Please do not enter the room while an examination is {{in progress}}. | 試験の進行中は部屋に入らないでください。
+
+@ in a sense | phrase | 4394 | 京大,B1
+- | ある意味では | | {{In a sense}}, every translation is a new work of its own. | ある意味では、どの翻訳もそれ自体が新しい作品だ。
+
+@ it is one thing to | phrase | 4395 | 京大,B2
+- | ～するのと…するのとは別の話だ | it is one thing to A; it is (quite) another to B | {{It is one thing to}} make a plan; it is quite another to carry it out. | 計画を立てることと、それを実行することとはまったく別の話だ。
+
+@ leave behind | phrase | 4396 | 京大,B1
+- | ～を置き去りにする、取り残す | leave A behind / get left behind | Workers without digital skills are being {{left behind}} by rapid changes in technology. | デジタル技術を持たない労働者は、技術の急速な変化に取り残されつつある。
+
+@ a wide range of | phrase | 4397 | 京大,B1
+- | 幅広い～、広範囲の～ | | The library offers {{a wide range of}} books on local history. | その図書館は郷土史に関する幅広い本をそろえている。
+
+@ misinterpret | verb | 4398 | 京大,B2
+- | ～を誤って解釈する、誤解する | | His silence was {{misinterpreted}} as a sign of agreement. | 彼の沈黙は同意のしるしだと誤解された。
+
+@ inaccessible | adjective | 4399 | 京大,B2
+- | 近づきにくい、利用しにくい、理解しにくい | inaccessible to A | The village is {{inaccessible}} by road during the winter months. | その村は冬の間、道路では行くことができない。
+
+@ forward-looking | adjective | 4379 | 京大,B2
+- | 前向きな、将来を見据えた | | The company is known for its {{forward-looking}} approach to energy use. | その会社はエネルギー利用に対する将来を見据えた取り組みで知られている。
