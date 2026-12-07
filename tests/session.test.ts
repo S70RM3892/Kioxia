@@ -279,3 +279,30 @@ describe('新しい語義の枠: やさしい語（A1・A2）・標準（B1）�
     expect(run(easy, 8)).toHaveLength(8);
   });
 });
+
+describe('学習の配分（新単語寄り）', () => {
+  const words = ['a', 'b', 'c', 'd', 'e'];
+  const dues = words.map((w, i) => review(`r${w}`, `r${w}/0`, 'en2ja', NOW - (10 - i) * DAY));
+  const news = words.map((w) => card(w, `${w}/0`, 'en2ja'));
+  const build = (extra: Partial<Parameters<typeof buildQueue>[0]>) =>
+    buildQueue({ cards: [...dues, ...news], info, now: NOW, firstCorrect: new Map(), newRemaining: 3, unlockRemaining: 3, ...extra });
+
+  it('既定は復習を全部出してから新しい語義', () => {
+    const out = build({});
+    expect(out.slice(0, 5).every((c) => c.state === 2)).toBe(true);
+    expect(out.slice(5).map((c) => c.state)).toEqual([0, 0, 0]);
+  });
+
+  it('新単語寄りは新しい語義から始めて交互に出し、復習は古い順に上限まで', () => {
+    const out = build({ dueLimit: 3, interleaveNew: true });
+    expect(out.map((c) => c.state)).toEqual([0, 2, 0, 2, 0, 2]);
+    // 期日の古い 3 つだけ（残り 2 つは次のまとまり）
+    expect(out.filter((c) => c.state === 2).map((c) => c.wordId)).toEqual(['ra', 'rb', 'rc']);
+  });
+
+  it('覚え直しの途中のカードは上限に数えず必ず出す', () => {
+    const relearn = card('z', 'z/0', 'en2ja', { state: 3, due: NOW - 1000, reps: 4 });
+    const out = buildQueue({ cards: [...dues, relearn], info, now: NOW, firstCorrect: new Map(), newRemaining: 0, unlockRemaining: 0, dueLimit: 1 });
+    expect(out.map((c) => c.wordId).sort()).toEqual(['ra', 'z']);
+  });
+});

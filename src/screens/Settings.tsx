@@ -1,7 +1,7 @@
 import { PresetPicker } from '../components/PresetPicker';
 import { playSfx, sfxSupported } from '../lib/sfx';
 import { lazy, Suspense, useEffect, useState } from 'react';
-import { ALL_MODES, ALL_STYLES, MODE_LABELS, quizModesOf, STYLE_LABELS, type AnswerStyle, type Settings, LAYOUT_LABELS, SKIN_HELP, SKIN_LABELS, skinOf, type ChoiceLayout, type Skin } from '../db/types';
+import { ALL_MODES, ALL_STYLES, MODE_LABELS, quizModesOf, STYLE_LABELS, type AnswerStyle, type Settings, LAYOUT_LABELS, MIX_HELP, MIX_LABELS, type StudyMix, SKIN_HELP, SKIN_LABELS, skinOf, type ChoiceLayout, type Skin } from '../db/types';
 import { exportAll, getPaceInputs, importAll, type PaceInputs } from '../db/repo';
 import { PHASE_LABELS, suggestPace, FINISH_BEFORE_DAYS } from '../lib/pace';
 import { speak, speechSupported } from '../lib/speech';
@@ -152,6 +152,24 @@ export default function SettingsScreen({
         />
         <span className="muted small">目安です。この数で学習は止まりません（超えたときに学習画面で一度だけ知らせます）。0 にすると復習だけになります</span>
       </label>
+
+      <div className="field">
+        <span>学習の配分</span>
+        <div className="segmented" role="radiogroup" aria-label="学習の配分">
+          {(Object.keys(MIX_LABELS) as StudyMix[]).map((k) => (
+            <button
+              key={k}
+              role="radio"
+              aria-checked={(settings.studyMix ?? 'balanced') === k}
+              className={(settings.studyMix ?? 'balanced') === k ? 'seg on' : 'seg'}
+              onClick={() => onChange({ studyMix: k })}
+            >
+              {MIX_LABELS[k]}
+            </button>
+          ))}
+        </div>
+        <span className="muted small">{MIX_HELP[settings.studyMix ?? 'balanced']}</span>
+      </div>
 
       <label className="field">
         <span>夜の区切り</span>

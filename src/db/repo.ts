@@ -606,6 +606,8 @@ export function stageFilter(data: StudyData, stage: Stage | undefined): ((c: Car
 
 /** 学習の流れで、1 回の補充で出す新しい語義・新しい出題形式の枚数 */
 export const STREAM_BATCH = 10;
+/** 復習寄りのとき、1 回の補充で出す新しい語義の数 */
+export const REVIEW_HEAVY_NEW = 3;
 
 /** 1 日の目安を 0 にした＝復習だけ */
 export function isReviewsOnlyLimit(settings: Pick<Settings, 'dailyNewLimit'>): boolean {
@@ -631,7 +633,11 @@ export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.
   const queued = new Set((opts.queued ?? []).map((c) => c.id));
   const introduced = new Set(data.today.introducedWords);
   for (const c of opts.queued ?? []) if (c.state === 0 && c.mode === 'en2ja') introduced.add(c.wordId);
-  const batch = opts.reviewsOnly || isReviewsOnlyLimit(settings) ? 0 : STREAM_BATCH;
+  const mix = settings.studyMix ?? 'balanced';
+  const reviewsOnly = opts.reviewsOnly || isReviewsOnlyLimit(settings);
+  const batch = reviewsOnly ? 0 : mix === 'review' ? REVIEW_HEAVY_NEW : STREAM_BATCH;
+  // 新単語寄り: 復習は 1 回のまとまりで新しい語義と同じ数まで、交互に出す（復習だけの日・夜の区切り後は全部出す）
+  const newHeavy = mix === 'new' && !reviewsOnly;
   return buildQueue({
     cards: queued.size ? data.cards.filter((c) => !queued.has(c.id)) : data.cards,
     firstCorrect: data.firstCorrect,
@@ -639,6 +645,7 @@ export function buildTodayQueue(data: StudyData, settings: Settings, now = Date.
     now,
     newRemaining: batch,
     unlockRemaining: batch,
+    ...(newHeavy ? { dueLimit: STREAM_BATCH, interleaveNew: true } : {}),
     introducedWordsToday: introduced,
     answeredSensesToday: data.today.answeredSenses,
     rotation: data.rotation,

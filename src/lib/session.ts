@@ -84,6 +84,13 @@ export interface QueueInput {
   now: number;
   /** このまとまりで導入する新しい語義（新規 en2ja）の最大枚数 */
   newRemaining: number;
+  /**
+   * 期日の来た復習を 1 回のまとまりで何語義まで出すか（未指定 = すべて）。
+   * 覚え始め・覚え直しの途中（10 分後の再確認など）は数えず、必ず出す
+   */
+  dueLimit?: number;
+  /** 新しい語義を復習の後ろに回さず、交互にはさむ（新単語寄り） */
+  interleaveNew?: boolean;
   /** このまとまりで解放する新規 ja2en / cloze / listen の最大枚数 */
   unlockRemaining: number;
   /** 今日すでに新しい語義を導入した単語 */
@@ -163,6 +170,13 @@ export function buildQueue(input: QueueInput): Card[] {
     due.push(rotate(c));
   }
   due.sort((a, b) => a.due - b.due || a.id.localeCompare(b.id));
+  // 新単語寄り: 復習は期日の古い順に dueLimit 語義まで（残りは次のまとまりで出る）
+  if (input.dueLimit !== undefined) {
+    let kept = 0;
+    const limited = due.filter((c) => midStep(c) || kept++ < input.dueLimit!);
+    due.length = 0;
+    due.push(...limited);
+  }
 
   const byRank = (a: Card, b: Card) => {
     const ia = info(a);
@@ -217,7 +231,17 @@ export function buildQueue(input: QueueInput): Card[] {
 
   // 日→英・穴埋め・リスニングは「新規」としては出さない: 英→日が復習段階に入った時点で同じ日程に乗り、
   // 復習のたびに形式を持ち回る（scheduler.ts の mirrorReview）
-  return spreadByWord([...due, ...verify, ...newSenses.sort(byRank)]);
+  newSenses.sort(byRank);
+  if (input.interleaveNew) {
+    // 新しい語義から始めて、復習と 1 枚ずつ交互に
+    const mixed: Card[] = [];
+    for (let i = 0; i < Math.max(newSenses.length, due.length); i++) {
+      if (i < newSenses.length) mixed.push(newSenses[i]);
+      if (i < due.length) mixed.push(due[i]);
+    }
+    return spreadByWord([...verify, ...mixed]);
+  }
+  return spreadByWord([...due, ...verify, ...newSenses]);
 }
 
 /** 同じ単語のカードの間に最低何枚はさむか（可能な範囲で） */

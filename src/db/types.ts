@@ -275,11 +275,22 @@ export interface Settings extends SyncFields {
   skin?: Skin;
   /** 選択肢の並べ方 */
   choiceLayout?: ChoiceLayout;
+  /** 学習の配分（未設定 = バランス） */
+  studyMix?: StudyMix;
   /** 炎のエフェクト（連続正解・ランキング上位）を出す。未設定は出す */
   flames?: boolean;
   /** 入試日（YYYY-MM-DD、端末の暦の日付）。1 日の量と目標定着率の提案、ホームの残り日数に使う。空・未設定なら使わない */
   examDate?: string;
 }
+
+/** 新しい語義と復習の配分 */
+export type StudyMix = 'review' | 'balanced' | 'new';
+export const MIX_LABELS: Record<StudyMix, string> = { review: '復習寄り', balanced: 'バランス', new: '新単語寄り' };
+export const MIX_HELP: Record<StudyMix, string> = {
+  review: '期日の来た復習を全部出してから、新しい語義を少しだけ（1 回に 3 語）。定着を固めたいとき・入試直前向き',
+  balanced: '期日の来た復習を全部出してから、新しい語義を 10 語ずつ',
+  new: '新しい語義から始めて、復習と 1 問ずつ交互に出す。復習は古い順に少しずつ消化する。語数を早く増やしたいとき向き。復習が溜まると忘れる語が増える',
+};
 
 export type Skin = 'mono' | 'bento' | 'glass';
 export const SKIN_LABELS: Record<Skin, string> = { mono: 'モノ', bento: 'ベントー', glass: 'グラス' };
