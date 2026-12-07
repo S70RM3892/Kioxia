@@ -198,6 +198,8 @@ export default function App() {
   if (onboarding) {
     return (
       <Onboarding
+        settings={settings}
+        onPreset={updateSettings}
         onDone={() => {
           setOnboarding(false);
           void getDb().meta.put({ key: 'onboarded', value: Date.now() });

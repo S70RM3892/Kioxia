@@ -1,3 +1,4 @@
+import { PresetPicker } from '../components/PresetPicker';
 import { playSfx, sfxSupported } from '../lib/sfx';
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { ALL_MODES, ALL_STYLES, MODE_LABELS, quizModesOf, STYLE_LABELS, type AnswerStyle, type Settings, LAYOUT_LABELS, SKIN_HELP, SKIN_LABELS, skinOf, type ChoiceLayout, type Skin } from '../db/types';
@@ -73,6 +74,11 @@ export default function SettingsScreen({
   return (
     <div className="screen settings">
       <h2>設定</h2>
+      <section className="group">
+        <h3>おすすめ設定</h3>
+        <p className="muted small">自分に近いものを選ぶと、下の「学習の計画」「出題」「音声」の関係する項目がまとめて切り替わる。あとから個別に変えてよい。</p>
+        <PresetPicker settings={settings} onPick={onChange} />
+      </section>
       <section className="group">
       <h3>学習の計画</h3>
 

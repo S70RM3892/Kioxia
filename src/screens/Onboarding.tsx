@@ -2,6 +2,8 @@
  * 初回の案内（3 枚まで、いつでも飛ばせる）。
  */
 import { useState } from 'react';
+import { PresetPicker } from '../components/PresetPicker';
+import type { Settings } from '../db/types';
 
 const PAGES = [
   {
@@ -31,27 +33,40 @@ const PAGES = [
   },
 ];
 
-export default function Onboarding({ onDone }: { onDone: () => void }) {
+export default function Onboarding({ onDone, settings, onPreset }: { onDone: () => void; settings?: Partial<Settings>; onPreset?: (patch: Partial<Settings>) => void }) {
   const [i, setI] = useState(0);
-  const p = PAGES[i];
-  const last = i === PAGES.length - 1;
+  // 0 枚目は「どう使うか」を選ぶ（選ばなくても進める）
+  const pick = !!(settings && onPreset);
+  const total = PAGES.length + (pick ? 1 : 0);
+  const p = PAGES[pick ? i - 1 : i];
+  const last = i === total - 1;
   return (
     <div className="onboarding" role="dialog" aria-modal="true" aria-label="はじめに">
       <div className="onboarding-top">
         <span className="muted small">
-          {i + 1} / {PAGES.length}
+          {i + 1} / {total}
         </span>
         <button className="btn ghost" onClick={onDone}>
           スキップ
         </button>
       </div>
       <div className="onboarding-body">
-        <h2>{p.title}</h2>
-        <ul>
-          {p.body.map((b) => (
-            <li key={b}>{b}</li>
-          ))}
-        </ul>
+        {!p ? (
+          <>
+            <h2>どう使う？</h2>
+            <p className="muted">近いものを 1 つ選ぶと、設定がまとめて決まる。選ばなくても始められるし、あとで設定から変えられる。</p>
+            <PresetPicker settings={settings!} onPick={onPreset!} />
+          </>
+        ) : (
+          <>
+            <h2>{p.title}</h2>
+            <ul>
+              {p.body.map((b) => (
+                <li key={b}>{b}</li>
+              ))}
+            </ul>
+          </>
+        )}
       </div>
       <div className="dock">
         <div className="row gap">

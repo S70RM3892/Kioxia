@@ -6,7 +6,9 @@ import {
   isNewCardUnlocked,
   spreadByWord,
   startSession,
-  REQUEUE_GAP,
+  REQUEUE_MAX,
+  REQUEUE_MIN,
+  requeueGap,
 } from '../src/lib/session';
 import { newCard } from '../src/lib/scheduler';
 import type { Card, CardMode } from '../src/db/types';
@@ -183,10 +185,24 @@ describe('advanceSession', () => {
   });
 
   it('re-inserts a wrong card a few positions later', () => {
-    const s = advanceSession({ queue: ['c1', 'c2', 'c3', 'c4', 'c5', 'c6'], answered: 0, wrong: 0 }, false, wordOf);
-    expect(s.queue.indexOf('c1')).toBe(REQUEUE_GAP);
+    const s = advanceSession({ queue: ['c1', 'c2', 'c3', 'c4', 'c5', 'c6'], answered: 0, wrong: 0 }, false, wordOf, 4);
+    expect(s.queue.indexOf('c1')).toBe(4);
     expect(s.queue).toHaveLength(6);
     expect(s.wrong).toBe(1);
+  });
+
+  it('re-queue distance varies within the range instead of a fixed position', () => {
+    const seen = new Set<number>();
+    for (let i = 0; i < 60; i++) seen.add(requeueGap(() => i / 60));
+    expect(Math.min(...seen)).toBe(REQUEUE_MIN);
+    expect(Math.max(...seen)).toBe(REQUEUE_MAX);
+    expect(seen.size).toBe(REQUEUE_MAX - REQUEUE_MIN + 1);
+    expect(requeueGap(() => 0.999999)).toBe(REQUEUE_MAX);
+    const q = Array.from({ length: 12 }, (_, i) => `x${i}`);
+    const pos = new Set<number>();
+    for (let i = 0; i < 200; i++) pos.add(advanceSession({ queue: q, answered: 0, wrong: 0 }, false, (id) => id).queue.indexOf('x0'));
+    expect(pos.size).toBeGreaterThan(2);
+    for (const p of pos) expect(p).toBeGreaterThanOrEqual(REQUEUE_MIN), expect(p).toBeLessThanOrEqual(REQUEUE_MAX);
   });
 
   it('re-inserts at the end when the queue is short', () => {
@@ -196,7 +212,7 @@ describe('advanceSession', () => {
 
   it('avoids placing the re-queued card next to another card of the same word', () => {
     // c7 も単語 a。GAP 位置の隣に c7 があるときは後ろにずらす
-    const s = advanceSession({ queue: ['c1', 'c2', 'c3', 'c4', 'c7', 'c5', 'c6'], answered: 0, wrong: 0 }, false, wordOf);
+    const s = advanceSession({ queue: ['c1', 'c2', 'c3', 'c4', 'c7', 'c5', 'c6'], answered: 0, wrong: 0 }, false, wordOf, 4);
     const i = s.queue.indexOf('c1');
     expect(wordOf(s.queue[i - 1])).not.toBe('a');
     if (i + 1 < s.queue.length) expect(wordOf(s.queue[i + 1])).not.toBe('a');

@@ -253,8 +253,12 @@ function greedySpread<T extends { wordId: string }>(items: T[], window: number):
   return out;
 }
 
-/** 間違えたカードを何枚後に再出題するか */
-export const REQUEUE_GAP = 4;
+/** 間違えたカードを何枚後に再出題するか（この幅の中で毎回変える。決まった位置だと「4 問後に来る」と身構えて答えられてしまう） */
+export const REQUEUE_MIN = 3;
+export const REQUEUE_MAX = 8;
+export function requeueGap(rand: () => number = Math.random): number {
+  return REQUEUE_MIN + Math.min(REQUEUE_MAX - REQUEUE_MIN, Math.floor(rand() * (REQUEUE_MAX - REQUEUE_MIN + 1)));
+}
 
 export interface SessionState {
   /** 残りのカード ID（先頭が現在のカード） */
@@ -269,12 +273,13 @@ export function startSession(cards: Card[]): SessionState {
 
 /**
  * 現在のカード（queue[0]）に解答したあとの状態を返す。
- * 不正解なら REQUEUE_GAP 枚後（同じ単語の隣は避ける）に差し戻す。
+ * 不正解なら gap 枚後（既定は REQUEUE_MIN〜REQUEUE_MAX のどこか。同じ単語の隣は避ける）に差し戻す。
  */
 export function advanceSession(
   state: SessionState,
   correct: boolean,
   wordIdOf: (cardId: string) => string,
+  gap: number = requeueGap(),
 ): SessionState {
   const [current, ...rest] = state.queue;
   if (current === undefined) return state;
@@ -282,7 +287,7 @@ export function advanceSession(
     return { queue: rest, answered: state.answered + 1, wrong: state.wrong };
   }
   const w = wordIdOf(current);
-  let pos = Math.min(REQUEUE_GAP, rest.length);
+  let pos = Math.min(gap, rest.length);
   // 前後が同じ単語にならない位置を後ろ方向に探す
   const ok = (p: number) =>
     (p === 0 || wordIdOf(rest[p - 1]) !== w) && (p >= rest.length || wordIdOf(rest[p]) !== w);

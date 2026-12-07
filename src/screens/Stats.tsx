@@ -10,6 +10,9 @@ import { computeStats, MATURE_DAYS, RETENTION_LABELS, type PeriodStats, type Ret
 import { ALL_STYLES, MODE_LABELS, STYLE_LABELS, type Card, type Sense, type Word } from '../db/types';
 import { Columns, ForgettingCurve, Heatmap, Legend, Line, Meters, Ring, Stack } from '../components/Charts';
 import type { AnswerStyle } from '../db/types';
+import { SignatureObject } from '../components/SignatureObject';
+import { signatureParams, type SignatureParams } from '../lib/signature';
+import { effectiveLogs } from '../lib/logs';
 
 const pct = (p: PeriodStats) => (p.accuracy === null ? '–' : `${Math.round(p.accuracy * 100)}%`);
 const md = (t: number) => {
@@ -32,13 +35,30 @@ export default function StatsScreen({ onStudyWeak }: { onStudyWeak: () => void }
   const [weak, setWeak] = useState<Weak[]>([]);
   const [measured, setMeasured] = useState<RetentionBucket[]>([]);
   const [target, setTarget] = useState(0.9);
+  const [sig, setSig] = useState<SignatureParams | null>(null);
   const curve = useMemo(() => modelCurve(target, 60), [target]);
 
   useEffect(() => {
     (async () => {
       const db = getDb();
       const [logs, cards, data] = await Promise.all([db.reviewLogs.toArray(), db.cards.toArray(), loadStudyData()]);
-      setStats(computeStats(logs, cards));
+      const st = computeStats(logs, cards);
+      setStats(st);
+      // 自分の形: ランキングと同じ作り（直近 7 日の日ごとの解答と正解、復習の正答率、固有の種）
+      const week = st.daily.slice(-7);
+      const since = week[0].day;
+      const rv = effectiveLogs(logs).filter((l) => l.reviewedAt >= since && l.stateBefore !== 0);
+      const sigOf = (seedId: string) =>
+        signatureParams(
+          { user_id: seedId, answers: st.week.reviews, correct: st.week.correct, review_answers: rv.length, review_correct: rv.filter((l) => l.correct).length },
+          week.map((d) => ({ answers: d.reviews, correct: d.correct })),
+        );
+      setSig(sigOf('この端末'));
+      // 同期している人は、ランキングで見えるのと同じ種（利用者 ID）に差し替える。待たずに進める
+      void import('../sync/supabase')
+        .then((m) => m.currentUser())
+        .then((u) => u && setSig(sigOf(u.id)))
+        .catch(() => undefined);
       setMeasured(measuredRetention(logs));
       setTarget((await getSettings()).desiredRetention);
       const w: Weak[] = [];
@@ -89,6 +109,19 @@ export default function StatsScreen({ onStudyWeak }: { onStudyWeak: () => void }
           </div>
         ))}
       </div>
+
+      {sig && stats.week.reviews > 0 && (
+        <section className="my-signature">
+          <div className="my-signature-stage">
+            <SignatureObject params={sig} size={150} />
+          </div>
+          <div>
+            <h3>自分の形</h3>
+            <p className="chart-sub">直近 7 日の正誤から決まる。ランキングで他の人に見えるのと同じ形</p>
+            <p className="muted small">太いトゲ＝日ごとの量、細いトゲ＝7 日の量、曲がり＝誤答、鮮やかさ＝定着率。回せる。</p>
+          </div>
+        </section>
+      )}
 
       <section>
         <h3>毎日の解答</h3>
