@@ -688,6 +688,8 @@ export async function recordReview(params: {
   desiredRetention: number;
   variant?: QuestionVariant;
   style?: AnswerStyle;
+  /** 実際に見せた出題形式（設定で形式を絞っていると、カードの形式と違うことがある）。記録の集計に使う */
+  shownMode?: CardMode;
   now?: number;
 }): Promise<RecordedReview> {
   const db = getDb();
@@ -705,7 +707,7 @@ export async function recordReview(params: {
     cardId: params.card.id,
     senseId: params.card.senseId,
     wordId: params.card.wordId,
-    mode: params.card.mode,
+    mode: params.shownMode ?? params.card.mode,
     reviewedAt: now,
     rating,
     responseMs: Math.round(params.responseMs),

@@ -1,6 +1,7 @@
 /**
  * カードから出題内容（問題文と 4 択）を組み立てる。
  */
+import { coreFor, type CoreMap } from './cores';
 import type { AnswerStyle, Card, QuestionVariant, Sense, Word } from '../db/types';
 import {
   buildChoices,
@@ -34,6 +35,8 @@ export interface Question {
   example?: { en: string; ja: string };
   /** つづりを隠して音だけで出す（リスニング、または英→日の「発音のみ」） */
   audioOnly: boolean;
+  /** 核のイメージ（文脈で選ぶ問題のヒントに出す。核から、この文での意味を考えさせる） */
+  core?: string;
 }
 
 export function senseCandidate(word: Word, sense: Sense): Candidate {
@@ -65,12 +68,13 @@ export const CONTEXT_MIN_CORRECT = 2;
 /**
  * 多義語の en2ja で、例文があり、その語義に 2 回以上正解していれば「文脈で選ぶ」問題にする。
  */
-export function isContextVariant(card: Card, sense: Sense, wordSenseCount: number): boolean {
+export function isContextVariant(card: Card, sense: Sense, wordSenseCount: number, hasCore = false): boolean {
   return (
     card.mode === 'en2ja' &&
     wordSenseCount >= 2 &&
     hasMark(sense.exampleEn) &&
-    (card.correctCount ?? 0) >= CONTEXT_MIN_CORRECT
+    // 核のある語は最初から: 訳語を見つける問題ではなく、核からこの文での意味を考える問題にする
+    (hasCore || (card.correctCount ?? 0) >= CONTEXT_MIN_CORRECT)
   );
 }
 
@@ -85,6 +89,8 @@ export interface QuestionOptions {
   rotateGlosses?: boolean;
   /** 英→日を「発音のみ」で出す（音声が使える端末のときだけ true を渡す） */
   audioOnly?: boolean;
+  /** 核のイメージの表（読み込み済みなら渡す）。核のある多義語は、文脈で選ぶ問題にして核をヒントに出す */
+  cores?: CoreMap | null;
 }
 
 type Data = { words: Map<string, Word>; senses: Map<string, Sense>; sensesByWord: Map<string, Sense[]> };
@@ -208,7 +214,10 @@ function buildWithStyle(
   const wordSenses = data.sensesByWord.get(word.id) ?? [sense];
   const answerWordMeanings = wordSenses.map((s) => s.meaning);
   const n = card.reps; // このカードを何回出したか（訳語・ラベルの出し分けに使う）
-  const context = !opts.noHints && (style === 'ja4' || style === 'kanji') && isContextVariant(card, sense, wordSenses.length);
+  const coreEntry = opts.noHints ? null : coreFor(opts.cores ?? null, word, wordSenses);
+  // 同綴異義（核とは無関係）の語義には、核をヒントにしない
+  const core = coreEntry && !coreEntry.branches[wordSenses.indexOf(sense)]?.unrelated ? coreEntry.core : undefined;
+  const context = !opts.noHints && (style === 'ja4' || style === 'kanji') && isContextVariant(card, sense, wordSenses.length, !!core);
   const variant: QuestionVariant = context ? 'context' : 'standard';
   // 多義語は例文（訳なし）を添えて、どの語義を問うているか分かるようにする（判定問題は文そのものを見せる）
   const showExample =
@@ -217,7 +226,7 @@ function buildWithStyle(
   const exs = senseExamples(sense);
   const example = exs.length ? rotate(exs, n) : undefined;
   const audioOnly = card.mode === 'listen' || (card.mode === 'en2ja' && !!opts.audioOnly);
-  const base = { card, word, sense, variant, showExample, style, example, audioOnly };
+  const base = { card, word, sense, variant, showExample, style, example, audioOnly, ...(context && core ? { core } : {}) };
   const siblings = wordSenses.filter((s) => s.id !== sense.id).map((s) => senseCandidate(word, s));
 
   switch (style) {

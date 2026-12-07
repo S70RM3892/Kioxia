@@ -1,6 +1,6 @@
 import { playSfx, sfxSupported } from '../lib/sfx';
 import { lazy, Suspense, useEffect, useState } from 'react';
-import { ALL_STYLES, STYLE_LABELS, type AnswerStyle, type Settings, LAYOUT_LABELS, SKIN_HELP, SKIN_LABELS, skinOf, type ChoiceLayout, type Skin } from '../db/types';
+import { ALL_MODES, ALL_STYLES, MODE_LABELS, quizModesOf, STYLE_LABELS, type AnswerStyle, type Settings, LAYOUT_LABELS, SKIN_HELP, SKIN_LABELS, skinOf, type ChoiceLayout, type Skin } from '../db/types';
 import { exportAll, getPaceInputs, importAll, type PaceInputs } from '../db/repo';
 import { PHASE_LABELS, suggestPace, FINISH_BEFORE_DAYS } from '../lib/pace';
 import { speak, speechSupported } from '../lib/speech';
@@ -27,6 +27,7 @@ export default function SettingsScreen({
   onFeedback: () => void;
 }) {
   const styles = settings.answerStyles ?? ['ja4'];
+  const modes = quizModesOf(settings);
   const [msg, setMsg] = useState<string | null>(null);
   const [advanceText, setAdvanceText] = useState(() => String(settings.autoAdvanceMs / 1000));
   // 入試日からの提案に使う数（未学習の語義・復習の量）。入試日を決めているときだけ読む
@@ -73,46 +74,7 @@ export default function SettingsScreen({
     <div className="screen settings">
       <h2>設定</h2>
       <section className="group">
-      <h3>見た目</h3>
-      <div className="skin-picker" role="radiogroup" aria-label="スキン">
-        {(Object.keys(SKIN_LABELS) as Skin[]).map((k) => (
-          <button
-            key={k}
-            role="radio"
-            aria-checked={skinOf(settings) === k}
-            className={skinOf(settings) === k ? `skin-opt on sw-${k}` : `skin-opt sw-${k}`}
-            onClick={() => onChange({ skin: k, theme: k === 'bento' ? 'light' : 'dark' })}
-          >
-            <span className="skin-swatch" aria-hidden>
-              <i />
-              <i />
-              <i />
-            </span>
-            <span className="skin-name">{SKIN_LABELS[k]}</span>
-          </button>
-        ))}
-      </div>
-      <p className="muted small">{SKIN_HELP[skinOf(settings)]}</p>
-      <div className="field">
-        <span>選択肢の並べ方</span>
-        <div className="segmented" role="radiogroup" aria-label="選択肢の並べ方">
-          {(Object.keys(LAYOUT_LABELS) as ChoiceLayout[]).map((k) => (
-            <button
-              key={k}
-              role="radio"
-              aria-checked={(settings.choiceLayout ?? 'auto') === k}
-              className={(settings.choiceLayout ?? 'auto') === k ? 'seg on' : 'seg'}
-              onClick={() => onChange({ choiceLayout: k })}
-            >
-              {LAYOUT_LABELS[k]}
-            </button>
-          ))}
-        </div>
-        <span className="muted small">おまかせ: 文の選択肢は縦、漢字ラベル・絵文字は 2×2。二択と ○× はいつも横並び</span>
-      </div>
-      </section>
-      <section className="group">
-      <h3>学習量</h3>
+      <h3>学習の計画</h3>
 
       <label className="field">
         <span>入試日（任意）</span>
@@ -185,9 +147,53 @@ export default function SettingsScreen({
         <span className="muted small">目安です。この数で学習は止まりません（超えたときに学習画面で一度だけ知らせます）。0 にすると復習だけになります</span>
       </label>
 
-      <p className="muted small">
-        日→英・穴埋め・リスニングは、新しい問題としては出ません。英→日で覚えた語義の復習が、回ごとに形式を変えて出ます。初めて見た語義に一発で正解したら、次は約 1 週間後です。
-      </p>
+      <label className="field">
+        <span>夜の区切り</span>
+        <input
+          className="input"
+          type="time"
+          value={settings.nightCutoff}
+          onChange={(e) => onChange({ nightCutoff: e.target.value })}
+        />
+        <span className="muted small">
+          この時刻を過ぎたら、ホームは新しい語を勧めず「今日はここまで」と表示します（復習はできます）。空欄で無効。
+        </span>
+      </label>
+      {settings.nightCutoff && (
+        <button className="btn ghost small" onClick={() => onChange({ nightCutoff: '' })}>
+          夜の区切りを無効にする
+        </button>
+      )}
+
+      </section>
+      <section className="group">
+      <h3>出題</h3>
+      <fieldset className="quiz-modes">
+        <legend>出す形式</legend>
+        <div className="chip-row">
+          {ALL_MODES.map((m) => {
+            const on = modes.includes(m);
+            const blocked = m === 'listen' && !speechSupported();
+            return (
+              <label key={m} className={on && !blocked ? 'chip-check on' : 'chip-check'}>
+                <input
+                  type="checkbox"
+                  checked={on && !blocked}
+                  disabled={blocked || (on && modes.length === 1)}
+                  onChange={(e) =>
+                    onChange({ quizModes: ALL_MODES.filter((x) => (x === m ? e.target.checked : modes.includes(x))), noListen: false })
+                  }
+                />
+                {MODE_LABELS[m]}
+              </label>
+            );
+          })}
+        </div>
+        <span className="muted small">
+          選んだ形式だけで出します（日→英だけ、なども可）。新しい語義も復習も、選んだ形式を順番に回します。最低 1 つは必要です
+          {!speechSupported() && '。この端末は読み上げが使えないのでリスニングは出ません'}
+        </span>
+      </fieldset>
 
       <label className="toggle">
         <input
@@ -201,9 +207,58 @@ export default function SettingsScreen({
         </span>
       </label>
 
-      </section>
-      <section className="group">
-      <h3>回答方式</h3>
+      <label className="field">
+        <span>正解したら自動で次へ</span>
+        <span className="num-row">
+          <input
+            className="input num"
+            type="number"
+            inputMode="decimal"
+            min={0}
+            max={10}
+            step={0.1}
+            value={advanceText}
+            onChange={(e) => {
+              setAdvanceText(e.target.value);
+              const sec = Number(e.target.value);
+              if (e.target.value !== '' && Number.isFinite(sec)) onChange({ autoAdvanceMs: Math.round(Math.min(10, Math.max(0, sec)) * 1000) });
+            }}
+            onBlur={() => setAdvanceText(String(settings.autoAdvanceMs / 1000))}
+          />
+          <span>秒後（0 = 自動で進まない）</span>
+        </span>
+        <span className="muted small">画面に触れると止まり、「難しかった」「簡単」を選べます</span>
+      </label>
+
+      <label className="toggle">
+        <input type="checkbox" checked={settings.rotateGlosses} onChange={(e) => onChange({ rotateGlosses: e.target.checked })} />
+        <span>
+          訳語を毎回変える
+          <span className="muted small block">
+            「維持する、保つ」のような意味から毎回 1 つだけを順番に見せます（形で覚えてしまわないように）。解答後は全部表示します
+          </span>
+        </span>
+      </label>
+
+      <label className="toggle">
+        <input
+          type="checkbox"
+          checked={settings.audioOnly && speechSupported()}
+          disabled={!speechSupported()}
+          onChange={(e) => onChange({ audioOnly: e.target.checked })}
+        />
+        <span>
+          発音のみ
+          <span className="muted small block">
+            {speechSupported()
+              ? '英→日の問題（どの回答方式でも）でつづりを隠し、音だけで出します。解答後につづりを表示。ON の間はリスニング問題を別には出しません'
+              : 'この端末・ブラウザでは読み上げが使えないため使えません（つづりを表示して出題します）'}
+          </span>
+        </span>
+      </label>
+
+      <details className="more-settings">
+        <summary>英→日の回答方式（{styles.length || 1} 個を使用中）</summary>
       <p className="muted small">
         英→日の問題の出し方。いくつでも選べます。複数選ぶと、そのカードで使えるものを順番に出します（使えるものが無ければ日本語の4択）。
         どの方式も同じカードの別の見せ方で、結果は同じように記録されます。
@@ -241,42 +296,10 @@ export default function SettingsScreen({
           <span className="muted small">この回数続けて「覚えてた」にしたカードは、次は選択式で確かめます</span>
         </label>
       )}
-      <label className="toggle">
-        <input type="checkbox" checked={settings.rotateGlosses} onChange={(e) => onChange({ rotateGlosses: e.target.checked })} />
-        <span>
-          訳語を毎回変える
-          <span className="muted small block">
-            「維持する、保つ」のような意味から毎回 1 つだけを順番に見せます（形で覚えてしまわないように）。解答後は全部表示します
-          </span>
-        </span>
-      </label>
-
-      <label className="toggle">
-        <input type="checkbox" checked={!!settings.noListen} onChange={(e) => onChange({ noListen: e.target.checked })} />
-        <span>
-          リスニング問題を出さない
-          <span className="muted small block">
-            音だけ聞いて意味を選ぶ形式を、学習・復習・テストから外します。音を出せない場所で使うとき用。OFF に戻せば続きから出ます
-          </span>
-        </span>
-      </label>
-
-      <label className="toggle">
-        <input
-          type="checkbox"
-          checked={settings.audioOnly && speechSupported()}
-          disabled={!speechSupported()}
-          onChange={(e) => onChange({ audioOnly: e.target.checked })}
-        />
-        <span>
-          発音のみ
-          <span className="muted small block">
-            {speechSupported()
-              ? '英→日の問題（どの回答方式でも）でつづりを隠し、音だけで出します。解答後につづりを表示。ON の間はリスニング問題を別には出しません'
-              : 'この端末・ブラウザでは読み上げが使えないため使えません（つづりを表示して出題します）'}
-          </span>
-        </span>
-      </label>
+      </details>
+      <p className="muted small">
+        日→英・穴埋め・リスニングは、新しい問題としては出ません。英→日で覚えた語義の復習が、回ごとに形式を変えて出ます。初めて見た語義に一発で正解したら、次は約 1 週間後です。
+      </p>
 
       </section>
       <section className="group">
@@ -356,55 +379,43 @@ export default function SettingsScreen({
 
       </section>
       <section className="group">
-      <h3>操作</h3>
-      <label className="field">
-        <span>正解したら自動で次へ</span>
-        <span className="num-row">
-          <input
-            className="input num"
-            type="number"
-            inputMode="decimal"
-            min={0}
-            max={10}
-            step={0.1}
-            value={advanceText}
-            onChange={(e) => {
-              setAdvanceText(e.target.value);
-              const sec = Number(e.target.value);
-              if (e.target.value !== '' && Number.isFinite(sec)) onChange({ autoAdvanceMs: Math.round(Math.min(10, Math.max(0, sec)) * 1000) });
-            }}
-            onBlur={() => setAdvanceText(String(settings.autoAdvanceMs / 1000))}
-          />
-          <span>秒後（0 = 自動で進まない）</span>
-        </span>
-        <span className="muted small">画面に触れると止まり、「難しかった」「簡単」を選べます</span>
-      </label>
-
-      </section>
-      <section className="group">
-      <h3>夜</h3>
-      <label className="field">
-        <span>夜の区切り</span>
-        <input
-          className="input"
-          type="time"
-          value={settings.nightCutoff}
-          onChange={(e) => onChange({ nightCutoff: e.target.value })}
-        />
-        <span className="muted small">
-          この時刻を過ぎたら、ホームは新しい語を勧めず「今日はここまで」と表示します（復習はできます）。空欄で無効。
-        </span>
-      </label>
-      {settings.nightCutoff && (
-        <button className="btn ghost small" onClick={() => onChange({ nightCutoff: '' })}>
-          夜の区切りを無効にする
-        </button>
-      )}
-
-      <button className="btn ghost small" onClick={onShowOnboarding}>
-        はじめにの案内をもう一度見る
-      </button>
-
+      <h3>見た目</h3>
+      <div className="skin-picker" role="radiogroup" aria-label="スキン">
+        {(Object.keys(SKIN_LABELS) as Skin[]).map((k) => (
+          <button
+            key={k}
+            role="radio"
+            aria-checked={skinOf(settings) === k}
+            className={skinOf(settings) === k ? `skin-opt on sw-${k}` : `skin-opt sw-${k}`}
+            onClick={() => onChange({ skin: k, theme: k === 'bento' ? 'light' : 'dark' })}
+          >
+            <span className="skin-swatch" aria-hidden>
+              <i />
+              <i />
+              <i />
+            </span>
+            <span className="skin-name">{SKIN_LABELS[k]}</span>
+          </button>
+        ))}
+      </div>
+      <p className="muted small">{SKIN_HELP[skinOf(settings)]}</p>
+      <div className="field">
+        <span>選択肢の並べ方</span>
+        <div className="segmented" role="radiogroup" aria-label="選択肢の並べ方">
+          {(Object.keys(LAYOUT_LABELS) as ChoiceLayout[]).map((k) => (
+            <button
+              key={k}
+              role="radio"
+              aria-checked={(settings.choiceLayout ?? 'auto') === k}
+              className={(settings.choiceLayout ?? 'auto') === k ? 'seg on' : 'seg'}
+              onClick={() => onChange({ choiceLayout: k })}
+            >
+              {LAYOUT_LABELS[k]}
+            </button>
+          ))}
+        </div>
+        <span className="muted small">おまかせ: 文の選択肢は縦、漢字ラベル・絵文字は 2×2。二択と ○× はいつも横並び</span>
+      </div>
       </section>
       <section className="group" id="sync">
       <h3>同期</h3>
@@ -429,11 +440,15 @@ export default function SettingsScreen({
 
       </section>
       <section className="group">
-      <h3>意見</h3>
+      <h3>その他</h3>
       <p className="muted small">使いにくい所、おかしい所、ほしい機能。サインインなしで送れます。</p>
       <button className="btn" onClick={onFeedback}>
         意見・文句を送る
       </button>
+      <button className="btn ghost small" onClick={onShowOnboarding}>
+        はじめにの案内をもう一度見る
+      </button>
+
       </section>
       <section className="group">
       <h3>クレジット</h3>

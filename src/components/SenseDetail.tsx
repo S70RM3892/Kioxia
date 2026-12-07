@@ -3,6 +3,8 @@ import type { Sense, Word } from '../db/types';
 import { POS_LABELS } from '../db/types';
 import { ExampleText } from './ExampleText';
 import { senseExamples } from '../lib/example';
+import { coreFor, useCores } from '../lib/cores';
+import { CoreImage } from './CoreImage';
 
 /** 語義の例文。問題に使った例文があれば先頭に */
 function orderedExamples(s: Sense, first?: string) {
@@ -34,6 +36,7 @@ export function SenseDetail({
   useEffect(() => {
     ref.current?.querySelector('.sense.current')?.scrollIntoView?.({ block: 'nearest' });
   }, [currentId]);
+  const core = coreFor(useCores(), word, senses);
   return (
     <section className="detail" aria-label="語義の詳細" ref={ref}>
       <div className="detail-head">
@@ -44,14 +47,20 @@ export function SenseDetail({
         {word.level && <span className="level-chip">{word.level}</span>}
         <StarButton wordId={word.id} />
       </div>
+      {core && <CoreImage entry={core} />}
       <ol className="sense-list">
-        {senses.map((s) => (
+        {senses.map((s, si) => (
           <li key={s.id} className={['sense', s.id === currentId && 'current', s.basic && 'basic'].filter(Boolean).join(' ')}>
             <div className="sense-meaning">
               {s.basic && <span className="basic-chip">基本</span>}
               {s.pos && s.pos !== word.pos && <span className="pos-chip small">{POS_LABELS[s.pos]}</span>}
               {s.meaning}
             </div>
+            {core && (
+              <div className={core.branches[si].unrelated ? 'sense-branch unrelated' : 'sense-branch'}>
+                {core.branches[si].unrelated ? '別の語（核とは無関係）' : core.branches[si].text}
+              </div>
+            )}
             {s.usage && <div className="sense-usage">語法: {s.usage}</div>}
             {orderedExamples(s, s.id === currentId ? askedExample : undefined).map((ex) => (
               <div key={ex.en} className="sense-example">

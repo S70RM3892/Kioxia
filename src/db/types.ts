@@ -248,8 +248,10 @@ export interface Settings extends SyncFields {
   soundEffects?: boolean;
   /** 効果音の音量 0〜1。未設定は 0.6 */
   soundVolume?: number;
-  /** リスニング問題（音だけ聞いて意味を選ぶ形式）を出さない */
+  /** リスニング問題を出さない（旧設定。いまは quizModes で決める。未設定の端末のために残す） */
   noListen?: boolean;
+  /** 出す出題形式（未設定 = すべて）。日→英だけ、なども選べる */
+  quizModes?: CardMode[];
   /** 読み上げの速さ（0.6〜1.4） */
   speechRate: number;
   /** 正解したら自動で次へ進むまでの時間（ms、0 で無効） */
@@ -361,4 +363,11 @@ export interface ReadingRun {
   parseScore?: number;
   /** 全文訳の自己採点（できた・惜しい・できなかった の数） */
   selfGrades?: { good: number; close: number; miss: number };
+}
+
+/** 設定で選んだ出題形式（未設定ならすべて。旧設定の「リスニングを出さない」も反映）。空にはならない */
+export function quizModesOf(settings: Pick<Settings, 'quizModes' | 'noListen'>): CardMode[] {
+  const base = settings.quizModes?.length ? ALL_MODES.filter((m) => settings.quizModes!.includes(m)) : ALL_MODES;
+  const modes = settings.noListen ? base.filter((m) => m !== 'listen') : base;
+  return modes.length ? modes : ['en2ja'];
 }

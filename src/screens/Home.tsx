@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { STAGE_LABELS, type Sense, type Settings, type Stage, type Word } from '../db/types';
+import { quizModesOf, STAGE_LABELS, type Sense, type Settings, type Stage, type Word } from '../db/types';
 import { getHomeStats, isReviewsOnlyLimit, listWords, liveSenses, type HomeStats } from '../db/repo';
 import { daysUntilExam } from '../lib/pace';
 import { isPastNightCutoff, liveStarIds, pendingVerificationCount, type SessionPlan } from '../db/extras';
@@ -71,7 +71,7 @@ export default function Home({
   const night = isPastNightCutoff(settings);
 
   useEffect(() => {
-    getHomeStats(settings, Date.now(), { reviewsOnly: night, allowListen: speechSupported() && !settings.audioOnly && !settings.noListen }).then((st) => {
+    getHomeStats(settings, Date.now(), { reviewsOnly: night, allowListen: speechSupported() && !settings.audioOnly && quizModesOf(settings).includes('listen') }).then((st) => {
       lastStats = st;
       setStats(st);
     });

@@ -6,7 +6,7 @@
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Card, Settings, TestKind, TestRun } from '../db/types';
-import { MODE_LABELS } from '../db/types';
+import { MODE_LABELS, quizModesOf } from '../db/types';
 import { loadStudyData, type StudyData } from '../db/repo';
 import { flagForRecheck, personalBest, saveTestRun, TEST_SECONDS, TEST_SIZE, testHistory, testPool } from '../db/extras';
 import { buildCandidatePool, buildQuestion, type Question } from '../lib/question';
@@ -48,7 +48,7 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
     (async () => {
       const d = await loadStudyData();
       setData(d);
-      setAvailable((await testPool(d, speechSupported() && !settings.noListen)).length);
+      setAvailable((await testPool(d, speechSupported() && quizModesOf(settings).includes('listen'))).length);
     })();
   }, [refreshHistory]);
 
@@ -56,7 +56,7 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
 
   const start = async (k: TestKind) => {
     if (!data) return;
-    const all = await testPool(data, speechSupported() && !settings.noListen);
+    const all = await testPool(data, speechSupported() && quizModesOf(settings).includes('listen'));
     setCards(k === 'twenty' ? all.slice(0, TEST_SIZE) : all);
     setKind(k);
     setIdx(0);
@@ -91,7 +91,11 @@ export default function TestMode({ settings, onExit }: { settings: Settings; onE
       void finish(score, idx);
       return;
     }
-    const q = buildQuestion(card, data, pool, Math.random, { noHints: true, rotateGlosses: settings.rotateGlosses, audioOnly: settings.audioOnly && speechSupported() });
+    // 設定で選んだ出題形式だけで出す（作れない形式なら元の形式で）
+    const modes = quizModesOf(settings).filter((m) => m !== 'listen' || speechSupported());
+    const shown = modes.length && !modes.includes(card.mode) ? { ...card, mode: modes[idx % modes.length] } : card;
+    const q = buildQuestion(shown, data, pool, Math.random, { noHints: true, rotateGlosses: settings.rotateGlosses, audioOnly: settings.audioOnly && speechSupported() })
+      ?? buildQuestion(card, data, pool, Math.random, { noHints: true, rotateGlosses: settings.rotateGlosses, audioOnly: settings.audioOnly && speechSupported() });
     setQuestion(q);
     setChosen(null);
     setTimeUp(false);

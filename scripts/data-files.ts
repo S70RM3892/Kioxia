@@ -8,6 +8,9 @@ import {
   parseDataFile,
   parseExamplesFile,
   parseExtrasFile,
+  parseCoresFile,
+  buildCores,
+  type CoreEntry,
   validateWords,
   type DataError,
   type ParsedWord,
@@ -50,4 +53,14 @@ export function loadAllData(dataDir: string): { words: ParsedWord[]; errors: Dat
   for (const f of exampleFiles) if (!existsSync(join(dir, f))) errors.push({ file: `examples/${f}`, line: 0, message: '対応する単語ファイルがない' });
   errors.push(...validateWords(words));
   return { words, errors, extrasFiles: extrasFiles.size, exampleFiles: exampleFiles.size };
+}
+
+/** 核のイメージ（src/data/cores）を読み込んで単語と突き合わせる */
+export function loadCores(dataDir: string, words: ParsedWord[]): { cores: Record<string, CoreEntry>; errors: DataError[]; files: number } {
+  const dir = join(dataDir, 'cores');
+  const errors: DataError[] = [];
+  if (!existsSync(dir)) return { cores: {}, errors, files: 0 };
+  const files = listDataFiles(dir);
+  const parsed = files.flatMap((f) => parseCoresFile(`cores/${f}`, readFileSync(join(dir, f), 'utf8'), errors));
+  return { cores: buildCores(parsed, words, errors), errors, files: files.length };
 }

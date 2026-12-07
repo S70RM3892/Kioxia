@@ -9,12 +9,12 @@
  * 「学習をはじめる」は終わりのない流れ: キューが残り少なくなったら次のまとまりを補充して続ける。
  * 終わるのは出せるカードが本当になくなったときだけ（夜の区切り後は復習がなくなったとき）。
  */
-import { skinOf } from '../db/types';
+import { quizModesOf, skinOf } from '../db/types';
 import { playSfx } from '../lib/sfx';
 import { Flame } from '../components/Flame';
 import { NO_HEAT, nextHeat, type Heat } from '../lib/heat';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import type { AnswerStyle, Card, Settings } from '../db/types';
+import type { AnswerStyle, Card, CardMode, Settings } from '../db/types';
 import { MODE_LABELS, POS_LABELS, STYLE_LABELS } from '../db/types';
 import { amendReview, loadStudyData, recordReview, refreshStudyData, type RecordedReview, type StudyData } from '../db/repo';
 import { isPastNightCutoff, isStreamPlan, planQueue, type SessionPlan } from '../db/extras';
@@ -25,6 +25,7 @@ import { speak, speechSupported, stopSpeaking } from '../lib/speech';
 import { useSwipe } from '../lib/useSwipe';
 import { ExampleText } from '../components/ExampleText';
 import { SenseDetail } from '../components/SenseDetail';
+import { useCores } from '../lib/cores';
 import { SpeakButton } from '../components/SpeakButton';
 
 /** prompt: 思い出す段階 / choices: 選ぶ段階 / reveal: 自己判定で答えを見た段階 / answered: 解答後 */
@@ -75,7 +76,13 @@ export default function Study({
   const rate = settings.speechRate ?? 1;
   const canSpeak = speechSupported();
   // 「発音のみ」の間は英→日がすべて音声で出るので、リスニング問題は別に出さない
-  const allowListen = canSpeak && !settings.audioOnly && !settings.noListen;
+  // 設定で選んだ出題形式（音声が使えない・「発音のみ」ならリスニングは外す）
+  const quizModes = useMemo(() => {
+    const m = quizModesOf(settings).filter((x) => x !== 'listen' || (canSpeak && !settings.audioOnly));
+    return m.length ? m : (['en2ja'] as CardMode[]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [settings.quizModes, settings.noListen, settings.audioOnly, canSpeak]);
+  const allowListen = quizModes.includes('listen');
   const stream = isStreamPlan(plan);
   /** 今日の解答数・新しい語義の数（開始時の記録＋このセッション） */
   const [today, setToday] = useState<{ answers: number; newSenses: number } | null>(null);
@@ -139,24 +146,38 @@ export default function Study({
     return () => window.clearTimeout(t);
   }, [paceNote]);
 
+  const cores = useCores();
   const pool = useMemo(() => (data ? buildCandidatePool(data.words, data.senses.values()) : []), [data]);
   const currentId = session?.queue[0];
 
   // 出題の組み立て
   useEffect(() => {
-    if (!data || !currentId) {
+    // 核の表が読めてから組み立てる（途中で届いて選択肢が並び変わらないように）
+    if (!data || !currentId || !cores) {
       setQuestion(null);
       return;
     }
     const card = cardsRef.current.get(currentId);
-    const q = card
-      ? buildQuestion(card, data, pool, Math.random, {
-          styles: settings.answerStyles,
-          selfGradeLimit: settings.selfGradeLimit,
-          rotateGlosses: settings.rotateGlosses,
-          audioOnly: settings.audioOnly && canSpeak,
-        })
-      : null;
+    const qOpts = {
+      styles: settings.answerStyles,
+      selfGradeLimit: settings.selfGradeLimit,
+      rotateGlosses: settings.rotateGlosses,
+      audioOnly: settings.audioOnly && canSpeak,
+      cores,
+    };
+    // カードの形式が設定で選ばれていなければ、選ばれた形式で出す（記録はこのカードに付く。
+    // 同じ語義の形式は 1 つの日程を共有しているので、どの形式で確かめても同じ復習）。
+    // 選ばれた形式の中では解答回数で順番に回し、その語義で作れない形式（例文のない穴埋めなど）は飛ばす
+    let q: Question | null = null;
+    if (card) {
+      const start = quizModes.includes(card.mode) ? quizModes.indexOf(card.mode) : card.reps % quizModes.length;
+      const order = [...quizModes.slice(start), ...quizModes.slice(0, start)];
+      for (const m of order) {
+        q = buildQuestion(m === card.mode ? card : { ...card, mode: m }, data, pool, Math.random, qOpts);
+        if (q) break;
+      }
+      q ??= buildQuestion(card, data, pool, Math.random, qOpts);
+    }
     setQuestion(q);
     setChosen(null);
     setSaveError(null);
@@ -165,7 +186,7 @@ export default function Study({
     setPhase(recall ? 'prompt' : 'choices');
     shownAt.current = performance.now();
     if (q && (q.audioOnly || (settings.autoPlay && q.card.mode === 'en2ja'))) speak(q.word.headword, rate);
-  }, [data, pool, currentId, session?.answered, settings.recallFirst, settings.autoPlay, settings.answerStyles, settings.selfGradeLimit, settings.rotateGlosses, settings.audioOnly, canSpeak, rate]);
+  }, [data, pool, currentId, session?.answered, settings.recallFirst, settings.autoPlay, settings.answerStyles, settings.selfGradeLimit, settings.rotateGlosses, settings.audioOnly, canSpeak, rate, quizModes, cores]);
 
   const cancelAuto = useCallback(() => {
     if (autoTimer.current !== null) window.clearTimeout(autoTimer.current);
@@ -220,10 +241,12 @@ export default function Study({
       pendingNext.current = null;
       answeredDuringRefill.current?.add(question.card.id);
       // 新しい語義を導入した数（目安を超えたら一度だけ知らせる。止めはしない）
-      const introduces = question.card.state === 0 && question.card.mode === 'en2ja';
+      // 記録は実際のカードに（出題は別の形式で見せていることがある）
+      const real = cardsRef.current.get(question.card.id) ?? question.card;
+      const introduces = real.state === 0 && real.mode === 'en2ja';
       // 間違えた直後の出し直し（覚え直しの時刻より前）は確認だけ。記録すると 10 分後の確認を飛ばしてしまう
-      if (isPracticeAnswer(question.card, Date.now())) {
-        recorded.current = { card: question.card, before: question.card, log: { correct } as RecordedReview['log'] };
+      if (isPracticeAnswer(real, Date.now())) {
+        recorded.current = { card: real, before: real, log: { correct } as RecordedReview['log'] };
         if (settings.autoPlay && question.card.mode !== 'en2ja' && question.card.mode !== 'listen') speak(question.word.headword, rate);
         if (correct && settings.autoAdvanceMs > 0) {
           setAutoNext(true);
@@ -244,7 +267,8 @@ export default function Study({
       setSaving(true);
       try {
         const r = await recordReview({
-          card: question.card,
+          card: real,
+          shownMode: question.card.mode,
           correct,
           chosen: self ? (correct ? '（覚えてた）' : '（忘れてた）') : question.choices[i],
           responseMs,
@@ -258,7 +282,7 @@ export default function Study({
         // 保存に失敗しても学習は止めない（記録されなかった旨を出し、次へ進めるようにする）
         console.error('解答を保存できませんでした', e);
         setSaveError(String(e));
-        recorded.current = { card: question.card, before: question.card, log: { correct } as RecordedReview['log'] };
+        recorded.current = { card: real, before: real, log: { correct } as RecordedReview['log'] };
       } finally {
         setSaving(false);
       }
@@ -431,6 +455,12 @@ export default function Study({
               {/* 英語で言い換え: 問題側に日本語を出さない */}
               {!isListen && question.style !== 'paraphrase' && <div className="muted">{POS_LABELS[sense.pos ?? word.pos]}</div>}
               {question.variant === 'context' && <div className="muted small">この文での意味は？</div>}
+              {question.core && (
+                <div className="prompt-core">
+                  <span className="core-label">核</span>
+                  <strong>{question.core}</strong>
+                </div>
+              )}
               {question.style !== 'judge' && (question.showExample || question.variant === 'context') && question.example && (
                 <p className="prompt-example">
                   <ExampleText text={question.example.en} mask={hide} />

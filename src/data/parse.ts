@@ -547,3 +547,98 @@ export function attachExamples(file: string, words: ParsedWord[], extra: Example
     });
   }
 }
+
+// ---------------- 核のイメージ（src/data/cores/NN-name.txt） ----------------
+//
+// 多義語を 1 つの概念として捉えるための補助データ。単語ファイルとは別のファイル分けで、見出しで結び付ける。
+//   @ 見出し | 型（動きの型。無ければ none）
+//   core | 核のイメージ（語義を貫く 1 つの像）
+//   - 核からこの語義への道筋 → 短い訳語      （単語ファイルの語義と同じ順番・同じ数）
+//   - * 別の語（核とは無関係） → 短い訳語     （つづりが同じだけの別の語。無理に結び付けない）
+
+export const CORE_SCHEMAS = [
+  'direct', 'fit', 'hold', 'cover', 'cross', 'part', 'fill', 'draw',
+  'push', 'rise', 'fall', 'turn', 'join', 'spread', 'stand', 'mark',
+] as const;
+export type CoreSchema = (typeof CORE_SCHEMAS)[number];
+
+export interface CoreEntry {
+  /** 動きの型（無ければ省略） */
+  schema?: CoreSchema;
+  /** 核のイメージ */
+  core: string;
+  /** 語義ごとの道筋（単語の語義と同じ順番）。別の語（同綴異義）は unrelated */
+  branches: { text: string; gloss: string; unrelated?: true }[];
+}
+
+export interface ParsedCore extends CoreEntry {
+  headword: string;
+  file: string;
+  line: number;
+}
+
+export function parseCoresFile(file: string, text: string, errors: DataError[]): ParsedCore[] {
+  const out: ParsedCore[] = [];
+  let cur: ParsedCore | null = null;
+  text.split(/\r?\n/).forEach((raw, i) => {
+    const line = i + 1;
+    const t = raw.trim();
+    const err = (message: string) => void errors.push({ file, line, message });
+    if (!t || t.startsWith('#')) return;
+    if (t.startsWith('@')) {
+      const [headword, schema] = t.slice(1).split('|').map((x) => x.trim());
+      if (!headword) return err('見出しがない');
+      cur = { headword, core: '', branches: [], file, line };
+      if (schema && schema !== 'none') {
+        if ((CORE_SCHEMAS as readonly string[]).includes(schema)) cur.schema = schema as CoreSchema;
+        else err(`型が不正: ${schema}`);
+      }
+      out.push(cur);
+      return;
+    }
+    if (!cur) return err('見出しより前に行がある');
+    if (t.startsWith('core')) {
+      const core = t.split('|').slice(1).join('|').trim();
+      if (!core) return err('核が空');
+      if (cur.core) return err('核が 2 つある');
+      cur.core = core;
+      return;
+    }
+    if (t.startsWith('-')) {
+      let body = t.slice(1).trim();
+      const unrelated = body.startsWith('*');
+      if (unrelated) body = body.slice(1).trim();
+      const at = body.lastIndexOf('→');
+      if (at < 0) return err('「→ 訳語」がない');
+      const branch = { text: body.slice(0, at).trim(), gloss: body.slice(at + 1).trim() };
+      if (!branch.text || !branch.gloss) return err('道筋か訳語が空');
+      cur.branches.push(unrelated ? { ...branch, unrelated: true } : branch);
+      return;
+    }
+    err(`読めない行: ${t.slice(0, 20)}`);
+  });
+  return out;
+}
+
+/** 核のデータを単語と突き合わせて検証し、見出し → 核 の表にする */
+export function buildCores(cores: ParsedCore[], words: Pick<DataWord, 'headword' | 'senses'>[], errors: DataError[]): Record<string, CoreEntry> {
+  const byHead = new Map(words.map((w) => [w.headword, w]));
+  const out: Record<string, CoreEntry> = {};
+  for (const c of cores) {
+    const err = (message: string) => void errors.push({ file: c.file, line: c.line, message: `${c.headword}: ${message}` });
+    const w = byHead.get(c.headword);
+    if (!w) {
+      err('単語データにない見出し');
+      continue;
+    }
+    if (out[c.headword]) err('同じ見出しが 2 回ある');
+    if (!c.core) err('核がない');
+    if ([...c.core].length > 20) err(`核が長い（${[...c.core].length} 字）`);
+    if (c.branches.length !== w.senses.length) err(`道筋の数が語義の数と違う（語義 ${w.senses.length}・道筋 ${c.branches.length}）`);
+    if (c.branches.length > 0 && c.branches.every((b) => b.unrelated)) err('すべての語義が「別の語」になっている');
+    const entry: CoreEntry = { core: c.core, branches: c.branches };
+    if (c.schema) entry.schema = c.schema;
+    out[c.headword] = entry;
+  }
+  return out;
+}
