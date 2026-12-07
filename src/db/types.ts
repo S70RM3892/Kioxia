@@ -92,6 +92,8 @@ export interface Sense extends SyncFields {
   exampleJa?: string;
   /** 基本の語義（高校 1 年生なら誰でも知っている）。出題せず、全語義表示で参考として出す */
   basic?: 1;
+  /** 入試で問われにくい語義（well の「井戸」など）。出題はするが、ほかの語義を一巡した後に回す */
+  late?: 1;
   // --- 回答方式のための補助データ（組み込み語のみ。src/data/extras/）。無ければその方式は使わない ---
   /** 意味の核を表す 1〜3 文字の漢字ラベル（1〜3 通り） */
   core?: string[];

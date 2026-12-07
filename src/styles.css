@@ -3048,6 +3048,15 @@ h2 {
   fill: var(--accent);
   opacity: 0.14;
 }
+.chart-line.ghost {
+  stroke: var(--muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 2 4;
+}
+.chart-line.jump {
+  stroke-width: 1;
+  opacity: 0.45;
+}
 .chart-dot {
   fill: var(--accent);
   stroke: var(--surface);
@@ -3077,6 +3086,20 @@ h2 {
   height: 10px;
   border-radius: 3px;
   flex: none;
+}
+.legend-key.line {
+  width: 16px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--accent);
+}
+.legend-key.line.ghost {
+  background: repeating-linear-gradient(90deg, var(--muted) 0 2px, transparent 2px 6px);
+}
+.chart-h4 {
+  margin: 18px 0 2px;
+  font-size: 0.86rem;
+  font-weight: 700;
 }
 .k-main {
   background: var(--accent);
@@ -3987,4 +4010,17 @@ html[data-skin='glass'] .ranking-table tr.top td.num {
   .study.duo .choice {
     min-height: 0;
   }
+}
+
+/* 数字で指定する設定（秒数など） */
+.num-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.num-row .input.num {
+  width: 5.5em;
+  flex: none;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
 }

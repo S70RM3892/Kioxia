@@ -8,7 +8,7 @@
 @ develop | verb | 700 | 多義語,A2
 - | ～を発達させる、開発する | | The company spent years {{developing}} the new engine. | その会社は新しいエンジンの開発に何年も費やした。
 - | 〈病気〉にかかる、〈習慣・関心など〉を身につける | | He {{developed}} a serious illness after the trip. | 彼は旅行の後で重い病気にかかった。
-- | 〈写真〉を現像する | | In those days it took a week to have your film {{developed}}. | 当時はフィルムを現像してもらうのに 1 週間かかった。
+- | 〈写真〉を現像する | | In those days it took a week to have your film {{developed}}. | 当時はフィルムを現像してもらうのに 1 週間かかった。 | late
 
 @ retain | verb | 3300 | 多義語,B1
 - | ～を保持する、持ち続ける | | The village has {{retained}} its traditional way of life. | その村は伝統的な暮らし方を保ち続けている。
@@ -30,7 +30,7 @@
 @ run | verb | 300 | 多義語,A1
 - | 走る | | The boy {{ran}} all the way to the station. | その少年は駅までずっと走った。 | basic
 - | ～を経営する、運営する | | Her family has {{run}} a small hotel for three generations. | 彼女の家族は 3 代にわたって小さなホテルを経営している。
-- | （run for で）～に立候補する | run for A | He plans to {{run}} for mayor next year. | 彼は来年市長に立候補するつもりだ。
+- | （run for で）～に立候補する | run for A | He plans to {{run}} for mayor next year. | 彼は来年市長に立候補するつもりだ。 | late
 
 @ stand | verb | 500 | 多義語,A2
 - | 立つ、立っている | | An old pine tree {{stands}} in front of the temple. | 寺の前に古い松の木が立っている。 | basic
@@ -119,7 +119,7 @@
 @ note | verb | 1100 | 多義語,A1
 - noun | メモ、覚え書き | take notes | She took {{notes}} during the lecture. | 彼女は講義中にメモを取った。 | basic
 - | ～に注目する、～に気づく | note that ... | Please {{note}} that the library closes early today. | 本日は図書館が早く閉まることにご注意ください。
-- noun | 紙幣 | | He paid with a ten-thousand-yen {{note}}. | 彼は 1 万円札で支払った。
+- noun | 紙幣 | | He paid with a ten-thousand-yen {{note}}. | 彼は 1 万円札で支払った。 | late
 
 @ engage | verb | 2600 | 多義語,B1
 - | （be engaged in で）～に従事する、携わる | be engaged in A / engage in A | Many people in the town are {{engaged}} in fishing. | その町の多くの人が漁業に従事している。
@@ -147,7 +147,7 @@
 @ pass | verb | 600 | 多義語,A2
 - | 通り過ぎる、〈時が〉過ぎる | | Three years have {{passed}} since we moved here. | ここに引っ越してから 3 年が過ぎた。 | basic
 - | 〈試験〉に合格する | | She {{passed}} the entrance exam on her first try. | 彼女は 1 回目の受験で入学試験に合格した。
-- | 〈法案〉を可決する | | The new law was {{passed}} by a large majority. | その新しい法律は大差で可決された。
+- | 〈法案〉を可決する | | The new law was {{passed}} by a large majority. | その新しい法律は大差で可決された。 | late
 
 @ settle | verb | 1800 | 多義語,B1
 - | 定住する、住みつく | settle in A | His grandparents {{settled}} in Brazil in the 1930s. | 彼の祖父母は 1930 年代にブラジルに移り住んだ。
@@ -170,7 +170,7 @@
 @ serve | verb | 900 | 多義語,A2
 - | 〈食事など〉を出す | | Breakfast is {{served}} from seven to nine. | 朝食は 7 時から 9 時まで提供される。 | basic
 - | （serve as で）～として役立つ、～の役目を果たす | serve as A | The old school now {{serves}} as a community center. | その古い学校は今では公民館の役目を果たしている。
-- | ～に仕える、～のために働く | | The knight {{served}} the king faithfully for forty years. | その騎士は 40 年間忠実に王に仕えた。
+- | ～に仕える、～のために働く | | The knight {{served}} the king faithfully for forty years. | その騎士は 40 年間忠実に王に仕えた。 | late
 
 @ succeed | verb | 1500 | 多義語,A2
 - | 成功する | succeed in A / doing | She {{succeeded}} in climbing the mountain alone. | 彼女はその山の単独登頂に成功した。 | basic
@@ -179,7 +179,7 @@
 @ lose | verb | 500 | 多義語,A2
 - | ～を失う、なくす | | I {{lost}} my umbrella on the bus. | バスの中で傘をなくした。 | basic
 - | 〈試合など〉に負ける | | Our team {{lost}} the final by one point. | 私たちのチームは 1 点差で決勝に負けた。 | basic
-- | 〈時計が〉遅れる | | My old watch {{loses}} two minutes a day. | 私の古い腕時計は 1 日に 2 分遅れる。
+- | 〈時計が〉遅れる | | My old watch {{loses}} two minutes a day. | 私の古い腕時計は 1 日に 2 分遅れる。 | late
 
 @ become | verb | 300 | 多義語,A1
 - | ～になる | | She {{became}} a nurse after graduating. | 彼女は卒業後に看護師になった。 | basic

@@ -80,7 +80,7 @@ describe('levels and basic senses', () => {
     const all = errors.map((e) => e.message).join('\n');
     expect(all).toContain('CEFR レベル（A1〜C2）がちょうど 1 つ必要 (2 個)');
     expect(all).toContain('CEFR レベル（A1〜C2）がちょうど 1 つ必要 (0 個)');
-    expect(all).toContain('6 列目は basic のみ');
+    expect(all).toContain('6 列目は basic または late のみ');
     expect(words[0].level).toBe('A2');
     expect(words[0].tags).toEqual(['多義語']);
     expect(toSeedWords(words)[0].senses.map((s) => !!s.basic)).toEqual([true, false]);

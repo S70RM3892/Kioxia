@@ -60,6 +60,8 @@ export interface SenseDraft {
   exampleJa?: string;
   /** 基本の語義（出題しない） */
   basic?: boolean | 1;
+  /** 入試で問われにくい語義（後回し） */
+  late?: boolean | 1;
   core?: string[];
   contrast?: string[];
   paraphrase?: string[];
@@ -156,6 +158,7 @@ export async function saveWord(
         deleted: 0,
       };
       if (d.basic) sense.basic = 1;
+      if (d.late) sense.late = 1;
       // 編集しても意味が同じなら回答方式の補助データは引き継ぐ（意味を変えたら合わなくなるので外す）
       const before = d.id ? await db.senses.get(d.id) : undefined;
       Object.assign(sense, before && before.meaning === sense.meaning ? extrasOf(before) : extrasOf(d));
@@ -317,6 +320,7 @@ function sameSense(a: Sense, b: Sense): boolean {
     a.exampleEn === b.exampleEn &&
     a.exampleJa === b.exampleJa &&
     !!a.basic === !!b.basic &&
+    !!a.late === !!b.late &&
     sameExtras(a, b) &&
     !a.deleted
   );
@@ -411,6 +415,7 @@ async function seedChunk(seedWords: SeedFile['words'], now: number): Promise<{ a
         senseIds.push(sid);
         seedSenses.push({
           ...(s.basic ? { basic: 1 as const } : {}),
+          ...(s.late ? { late: 1 as const } : {}),
           ...extrasOf(s),
           id: sid,
           wordId: id,
@@ -564,9 +569,13 @@ export async function refreshStudyData(
   };
 }
 
-/** 出題する語義（基本の語義を除く）の中で、1 つ前の語義の id */
+/**
+ * 出題する語義（基本の語義を除く）の中で、1 つ前の語義の id。
+ * 後回しの語義（late）は順番の最後に回す: 後回しの語義が、その後ろの大事な語義の導入を止めないように。
+ */
 export function prevQuizSenseId(siblings: Sense[], senseId: string): string | null {
-  const quiz = siblings.filter((s) => !s.basic);
+  const live = siblings.filter((s) => !s.basic);
+  const quiz = [...live.filter((s) => !s.late), ...live.filter((s) => s.late)];
   const idx = quiz.findIndex((s) => s.id === senseId);
   return idx > 0 ? quiz[idx - 1].id : null;
 }
@@ -580,6 +589,7 @@ export function cardInfoFor(data: StudyData): (c: Card) => CardInfo {
       senseOrder: data.senses.get(c.senseId)?.order ?? 0,
       prevSenseId: prevQuizSenseId(data.sensesByWord.get(c.wordId) ?? [], c.senseId),
       level: word?.level ? CEFR_LEVELS.indexOf(word.level) : undefined,
+      late: !!data.senses.get(c.senseId)?.late,
     };
   };
 }

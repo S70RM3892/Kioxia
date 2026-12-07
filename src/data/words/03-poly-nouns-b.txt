@@ -40,7 +40,7 @@
 @ feature | noun | 1200 | 多義語,A2
 - | 特徴、特色 | | The most striking {{feature}} of the building is its glass roof. | その建物の最も目立つ特徴はガラスの屋根だ。
 - verb | ～を呼び物にする、大きく取り上げる | | This month's magazine {{features}} an interview with the author. | 今月号の雑誌はその作家へのインタビューを特集している。
-- | （複数形で）顔立ち | | She has her mother's delicate {{features}}. | 彼女は母親譲りの繊細な顔立ちをしている。
+- | （複数形で）顔立ち | | She has her mother's delicate {{features}}. | 彼女は母親譲りの繊細な顔立ちをしている。 | late
 
 @ nature | noun | 600 | 多義語,A2
 - | 自然 | | We should protect {{nature}} for future generations. | 私たちは将来の世代のために自然を守るべきだ。 | basic
@@ -62,7 +62,7 @@
 
 @ bank | noun | 800 | 多義語,A1
 - | 銀行 | | I need to go to the {{bank}} to pay the bill. | 料金を払いに銀行へ行かなければならない。 | basic
-- | 土手、岸 | the bank of a river | We had lunch on the {{bank}} of the Kamo River. | 私たちは鴨川の土手で昼食をとった。
+- | 土手、岸 | the bank of a river | We had lunch on the {{bank}} of the Kamo River. | 私たちは鴨川の土手で昼食をとった。 | late
 
 @ board | noun | 1100 | 多義語,A1
 - | 板、掲示板 | | The schedule is posted on the {{board}} by the entrance. | 予定表は入り口のそばの掲示板に貼ってある。 | basic
@@ -75,13 +75,13 @@
 
 @ spring | noun | 800 | 多義語,A1
 - | 春 | | Cherry trees bloom in early {{spring}} in Kyushu. | 九州では桜は早春に咲く。 | basic
-- | 泉、温泉 | hot spring | There are many hot {{springs}} in this area. | この地域には温泉がたくさんある。
-- | ばね | | The old bed had a broken {{spring}}. | その古いベッドはばねが壊れていた。
+- | 泉、温泉 | hot spring | There are many hot {{springs}} in this area. | この地域には温泉がたくさんある。 | late
+- | ばね | | The old bed had a broken {{spring}}. | その古いベッドはばねが壊れていた。 | late
 
 @ light | noun | 500 | 多義語,A1
 - | 光、明かり | | The plants grew toward the {{light}}. | 植物は光の方へ伸びた。 | basic
 - adjective | 軽い | | This bag is {{light}} enough for a child to carry. | このかばんは子どもでも運べるくらい軽い。 | basic
-- verb | ～に火をつける | | We {{lit}} a fire to keep warm. | 私たちは暖をとるために火をおこした。
+- verb | ～に火をつける | | We {{lit}} a fire to keep warm. | 私たちは暖をとるために火をおこした。 | late
 
 @ very | adverb | 200 | 多義語,A1
 - | とても、非常に | | The test was {{very}} difficult. | テストはとても難しかった。 | basic
@@ -111,7 +111,7 @@
 
 @ spot | noun | 1800 | 多義語,A1
 - | 場所、地点 | | This is a popular {{spot}} for watching the sunset. | ここは夕日を見るのに人気の場所だ。
-- | 斑点、しみ | | There was a coffee {{spot}} on his white shirt. | 彼の白いシャツにコーヒーのしみがついていた。
+- | 斑点、しみ | | There was a coffee {{spot}} on his white shirt. | 彼の白いシャツにコーヒーのしみがついていた。 | late
 - verb | ～を見つける、見抜く | | I {{spotted}} my friend in the crowd. | 人ごみの中で友人を見つけた。
 
 @ rest | noun | 900 | 多義語,B1
@@ -153,14 +153,14 @@
 @ bill | noun | 1300 | 多義語,A2
 - | 請求書、勘定 | | Can we have the {{bill}}, please? | お勘定をお願いします。
 - | 法案 | | The {{bill}} was debated in parliament for weeks. | その法案は議会で何週間も議論された。
-- | 紙幣（米） | | He pulled a twenty-dollar {{bill}} out of his wallet. | 彼は財布から 20 ドル札を取り出した。
+- | 紙幣（米） | | He pulled a twenty-dollar {{bill}} out of his wallet. | 彼は財布から 20 ドル札を取り出した。 | late
 
 @ suit | verb | 1500 | 多義語,A2
 - | 〈人〉に似合う、都合がよい | | That color really {{suits}} you. | その色は本当にあなたに似合う。
 - noun | スーツ、（服の）一揃い | | He bought a new {{suit}} for the interview. | 彼は面接のために新しいスーツを買った。 | basic
-- noun | 訴訟 | file a suit against A | The family filed a {{suit}} against the company. | その家族は会社を相手に訴訟を起こした。
+- noun | 訴訟 | file a suit against A | The family filed a {{suit}} against the company. | その家族は会社を相手に訴訟を起こした。 | late
 
 @ well | adverb | 300 | 多義語,A1
 - | よく、上手に | | She speaks English very {{well}}. | 彼女はとても上手に英語を話す。 | basic
-- noun | 井戸 | | The villagers dug a new {{well}} for drinking water. | 村人たちは飲み水のために新しい井戸を掘った。
+- noun | 井戸 | | The villagers dug a new {{well}} for drinking water. | 村人たちは飲み水のために新しい井戸を掘った。 | late
 - | （may well do で）たぶん～だろう、～するのももっともだ | may well do | It may {{well}} rain this afternoon. | 今日の午後はたぶん雨になるだろう。

@@ -1,13 +1,14 @@
 /**
  * 統計画面（遅延読み込み）。
  */
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { getDb } from '../db/db';
-import { loadStudyData } from '../db/repo';
+import { getSettings, loadStudyData } from '../db/repo';
+import { measuredRetention, modelCurve, type RetentionBucket } from '../lib/curve';
 import { weakestCards } from '../db/extras';
 import { computeStats, MATURE_DAYS, RETENTION_LABELS, type PeriodStats, type RetentionKey, type Stats } from '../lib/stats';
 import { ALL_STYLES, MODE_LABELS, STYLE_LABELS, type Card, type Sense, type Word } from '../db/types';
-import { Columns, Heatmap, Legend, Line, Meters, Ring, Stack } from '../components/Charts';
+import { Columns, ForgettingCurve, Heatmap, Legend, Line, Meters, Ring, Stack } from '../components/Charts';
 import type { AnswerStyle } from '../db/types';
 
 const pct = (p: PeriodStats) => (p.accuracy === null ? '–' : `${Math.round(p.accuracy * 100)}%`);
@@ -29,12 +30,17 @@ interface Weak {
 export default function StatsScreen({ onStudyWeak }: { onStudyWeak: () => void }) {
   const [stats, setStats] = useState<Stats | null>(null);
   const [weak, setWeak] = useState<Weak[]>([]);
+  const [measured, setMeasured] = useState<RetentionBucket[]>([]);
+  const [target, setTarget] = useState(0.9);
+  const curve = useMemo(() => modelCurve(target, 60), [target]);
 
   useEffect(() => {
     (async () => {
       const db = getDb();
       const [logs, cards, data] = await Promise.all([db.reviewLogs.toArray(), db.cards.toArray(), loadStudyData()]);
       setStats(computeStats(logs, cards));
+      setMeasured(measuredRetention(logs));
+      setTarget((await getSettings()).desiredRetention);
       const w: Weak[] = [];
       const seen = new Set<string>();
       for (const c of await weakestCards(50, data)) {
@@ -122,6 +128,46 @@ export default function StatsScreen({ onStudyWeak }: { onStudyWeak: () => void }
             readout: d.reviews ? `${md(d.day)}　${Math.round((d.correct / d.reviews) * 100)}%（${d.correct} / ${d.reviews}）` : `${md(d.day)}　解答なし`,
           }))}
         />
+      </section>
+
+      <section className="forgetting">
+        <h3>忘却曲線</h3>
+        <p className="chart-sub">覚えた語を思い出せる確率・正解し続けた場合（目標定着率 {Math.round(target * 100)}%）</p>
+        <ForgettingCurve
+          label="忘却曲線: 復習するたびに忘れにくくなる"
+          hint={`復習は ${curve.segments.slice(1).map((s) => `${s.from} 日目`).join('・')}。点を押すと間隔`}
+          segments={curve.segments}
+          noReview={curve.noReview}
+          days={curve.days}
+          target={target}
+        />
+        <Legend
+          items={[
+            { cls: 'line', label: '復習した場合' },
+            { cls: 'line ghost', label: '復習しなかった場合' },
+          ]}
+        />
+        <h4 className="chart-h4">実際の記録</h4>
+        <p className="chart-sub">前回の解答からの日数ごとの正答率。縦線は目標</p>
+        {measured.some((b) => b.reviews > 0) ? (
+          <Meters
+            rows={measured
+              .filter((b) => b.reviews > 0)
+              .map((b) => ({
+                label: b.label,
+                ratio: b.accuracy,
+                value: `${Math.round((b.accuracy ?? 0) * 100)}%`,
+                sub: `${b.reviews} 回`,
+                chance: target,
+                chanceTitle: '目標定着率',
+              }))}
+          />
+        ) : (
+          <p className="muted small">復習の記録がまだありません。2 日目以降の復習から出ます。</p>
+        )}
+        <p className="muted small">
+          棒が縦線の近くなら、予定どおりに覚えている。大きく下回る日数があれば、目標定着率を上げるか新しい語を減らす。
+        </p>
       </section>
 
       <section>

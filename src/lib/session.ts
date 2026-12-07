@@ -55,6 +55,8 @@ export interface CardInfo {
   prevSenseId: string | null;
   /** CEFR レベルの順位（A1=0 … C2=5）。自分で追加した語は無し（レベル順では先頭に置く） */
   level?: number;
+  /** 入試で問われにくい語義。新しい語義の順番で、ほかのすべての後に回す */
+  late?: boolean;
 }
 
 /** やさしい語（A1 = 0, A2 = 1）とみなすレベルの上限と、新しい語義の枠に占める割合の上限 */
@@ -159,6 +161,7 @@ export function buildQueue(input: QueueInput): Card[] {
     const ia = info(a);
     const ib = info(b);
     return (
+      Number(!!ia.late) - Number(!!ib.late) ||
       (ia.level ?? -1) - (ib.level ?? -1) ||
       ia.rank - ib.rank ||
       a.wordId.localeCompare(b.wordId) ||

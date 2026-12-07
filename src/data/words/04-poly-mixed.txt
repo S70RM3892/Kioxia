@@ -74,7 +74,7 @@
 @ poor | adjective | 800 | 多義語,A1
 - | 貧しい | | The family was too {{poor}} to buy new clothes. | その家族は貧しくて新しい服を買えなかった。 | basic
 - | 下手な、劣った、乏しい | be poor at A | I am {{poor}} at remembering people's names. | 私は人の名前を覚えるのが苦手だ。
-- | かわいそうな、気の毒な | | The {{poor}} dog had been left out in the rain. | かわいそうに、その犬は雨の中に置き去りにされていた。
+- | かわいそうな、気の毒な | | The {{poor}} dog had been left out in the rain. | かわいそうに、その犬は雨の中に置き去りにされていた。 | late
 
 @ bright | adjective | 1500 | 多義語,A1
 - | 明るい、輝いている | | The room was {{bright}} and full of sunshine. | 部屋は明るく、日の光にあふれていた。 | basic
@@ -88,7 +88,7 @@
 @ hit | verb | 800 | 多義語,A2
 - | ～を打つ、たたく、～にぶつかる | | The ball {{hit}} the window and broke it. | ボールが窓に当たり、ガラスが割れた。 | basic
 - | 〈災害・不況などが〉～を襲う | | A huge typhoon {{hit}} the island last week. | 先週、巨大な台風がその島を襲った。
-- noun | ヒット作、大当たり | | Her first song was a big {{hit}} in Asia. | 彼女の最初の曲はアジアで大ヒットした。
+- noun | ヒット作、大当たり | | Her first song was a big {{hit}} in Asia. | 彼女の最初の曲はアジアで大ヒットした。 | late
 
 @ position | noun | 900 | 多義語,A2
 - | 位置、場所 | | Mark the {{position}} of your house on this map. | この地図に自分の家の位置を書き込みなさい。
@@ -110,12 +110,12 @@
 
 @ quarter | noun | 1800 | 多義語,A1
 - | 4 分の 1、15 分 | | A {{quarter}} of the students walk to school. | 生徒の 4 分の 1 が歩いて通学している。
-- | 地区、街 | | We stayed in the old {{quarter}} of the city. | 私たちは街の旧市街地区に滞在した。
+- | 地区、街 | | We stayed in the old {{quarter}} of the city. | 私たちは街の旧市街地区に滞在した。 | late
 
 @ second | adjective | 400 | 多義語,A1
 - | 2 番目の | | This is my {{second}} visit to Hokkaido. | 今回が 2 度目の北海道訪問だ。 | basic
 - noun | 秒、ちょっとの間 | | Wait a {{second}}; I'll get my coat. | ちょっと待って。コートを取ってくるから。 | basic
-- verb | 〈動議・提案〉に賛成する、支持する | | "I {{second}} that proposal," said the vice-chair. | 「その提案に賛成します」と副議長は言った。
+- verb | 〈動議・提案〉に賛成する、支持する | | "I {{second}} that proposal," said the vice-chair. | 「その提案に賛成します」と副議長は言った。 | late
 
 @ field | noun | 900 | 多義語,A1
 - | 野原、畑 | | Cows were eating grass in the {{field}}. | 牛たちが野原で草を食べていた。 | basic

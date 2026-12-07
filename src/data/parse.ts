@@ -5,11 +5,12 @@
  * 書式:
  *   # コメント
  *   @ 見出し | 品詞 | 頻度順位 | タグ(カンマ区切り・任意) | 発音(任意)
- *   - 品詞(単語と同じなら空) | 意味 | 語法(任意) | 英語例文({{ }} で対象を囲む) | 例文の訳 [| basic]
+ *   - 品詞(単語と同じなら空) | 意味 | 語法(任意) | 英語例文({{ }} で対象を囲む) | 例文の訳 [| basic または late]
  *
  * タグには CEFR レベル（A1〜C2）をちょうど 1 つ含める（Word.level になる）。
  * 6 列目の basic は「高校 1 年生なら誰でも知っている語義」（still の「まだ」など）。
  * basic の語義は出題しない（カードを作らない）が、解答後の全語義表示には参考として出す。
+ * 6 列目の late は「入試で問われにくい語義」（well の「井戸」など）。出題はするが、ほかの語義を一巡した後に回す。
  */
 import { CEFR_LEVELS, type CefrLevel, type PartOfSpeech } from '../db/types.ts';
 import { meaningsOverlap } from '../lib/distractors.ts';
@@ -21,6 +22,7 @@ export interface DataSense {
   exampleEn: string;
   exampleJa: string;
   basic?: true;
+  late?: true;
   // 回答方式の補助データ（src/data/extras/）
   core?: string[];
   contrast?: string[];
@@ -95,7 +97,7 @@ export function parseDataFile(file: string, text: string, errors: DataError[]): 
       if (parts.length !== 5 && parts.length !== 6) return err(`語義の列数が 5（または 6）ではない (${parts.length})`);
       const [pos, meaning, usage, exampleEn, exampleJa, flag] = parts;
       if (pos && !POS.includes(pos as PartOfSpeech)) err(`品詞が不正: ${pos}`);
-      if (parts.length === 6 && flag !== 'basic') err(`6 列目は basic のみ: ${flag}`);
+      if (parts.length === 6 && flag !== 'basic' && flag !== 'late') err(`6 列目は basic または late のみ: ${flag}`);
       const sense: DataSense = {
         pos: pos && pos !== cur.pos ? (pos as PartOfSpeech) : undefined,
         meaning,
@@ -104,6 +106,7 @@ export function parseDataFile(file: string, text: string, errors: DataError[]): 
         exampleJa,
       };
       if (flag === 'basic') sense.basic = true;
+      if (flag === 'late') sense.late = true;
       cur.senses.push(sense);
       cur.senseLines.push(line);
       return;
@@ -339,6 +342,7 @@ export function toSeedWords(words: ParsedWord[]): DataWord[] {
       if (s.pos) o.pos = s.pos;
       if (s.usage) o.usage = s.usage;
       if (s.basic) o.basic = true;
+      if (s.late) o.late = true;
       if (s.core?.length) o.core = s.core;
       if (s.contrast?.length) o.contrast = s.contrast;
       if (s.paraphrase?.length) o.paraphrase = s.paraphrase;

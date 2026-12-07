@@ -47,12 +47,12 @@
 @ capital | noun | 1800 | 多義語,A2
 - | 首都 | | Canberra is the {{capital}} of Australia. | キャンベラはオーストラリアの首都だ。 | basic
 - | 資本、資金 | | They need more {{capital}} to open a second shop. | 2 号店を開くにはもっと資金が必要だ。
-- | 大文字 | | Write your name in {{capital}} letters. | 名前を大文字で書いてください。
+- | 大文字 | | Write your name in {{capital}} letters. | 名前を大文字で書いてください。 | late
 
 @ company | noun | 600 | 多義語,A2
 - | 会社 | | My father works for a small {{company}} in Osaka. | 父は大阪の小さな会社で働いている。 | basic
 - | 一緒にいること、同席 | enjoy A's company / keep A company | I always enjoy her {{company}}; she makes me laugh. | 彼女と一緒にいるのはいつも楽しい。笑わせてくれるから。
-- | 来客、仲間 | | We are expecting {{company}} this evening. | 今晩はお客さんが来ることになっている。
+- | 来客、仲間 | | We are expecting {{company}} this evening. | 今晩はお客さんが来ることになっている。 | late
 
 @ party | noun | 900 | 多義語,A1
 - | パーティー、会 | | We had a birthday {{party}} for my brother. | 弟の誕生日パーティーを開いた。 | basic
@@ -84,7 +84,7 @@
 @ even | adverb | 400 | 多義語,A2
 - | ～でさえ | | {{Even}} a child can understand this rule. | 子どもでさえこの規則は理解できる。 | basic
 - adjective | 平らな、均等な | | Spread the paint in an {{even}} layer. | 塗料をむらなく塗り広げなさい。
-- adjective | 偶数の | | Two, four and six are {{even}} numbers. | 2、4、6 は偶数だ。
+- adjective | 偶数の | | Two, four and six are {{even}} numbers. | 2、4、6 は偶数だ。 | late
 
 @ state | noun | 600 | 多義語,A2
 - | 状態、様子 | | The house was in a terrible {{state}} after the storm. | 嵐の後、その家はひどい状態だった。
@@ -138,7 +138,7 @@
 @ tip | noun | 2400 | 多義語,A2
 - | 先端、先 | | He touched the water with the {{tip}} of his finger. | 彼は指先で水に触れた。
 - | 助言、ヒント | | The teacher gave us some useful {{tips}} for the exam. | 先生は試験に役立つ助言をいくつかくれた。
-- | チップ、心付け | | In some countries it is rude not to leave a {{tip}}. | チップを置かないと失礼になる国もある。
+- | チップ、心付け | | In some countries it is rude not to leave a {{tip}}. | チップを置かないと失礼になる国もある。 | late
 
 @ vessel | noun | 4500 | 多義語,B1
 - | 船 | | Several fishing {{vessels}} were damaged in the storm. | 嵐で漁船が何隻か損傷した。
@@ -147,7 +147,7 @@
 @ article | noun | 1400 | 多義語,A1
 - | 記事 | | I read an interesting {{article}} about sleep in the newspaper. | 新聞で睡眠についての興味深い記事を読んだ。
 - | 品物、物品 | an article of clothing | The police found several stolen {{articles}} in the car. | 警察は車の中から盗品をいくつか見つけた。
-- | （法律・契約の）条、条項 | | {{Article}} 9 of the Constitution is often debated. | 憲法第 9 条はしばしば議論される。
+- | （法律・契約の）条、条項 | | {{Article}} 9 of the Constitution is often debated. | 憲法第 9 条はしばしば議論される。 | late
 
 @ minute | noun | 500 | 多義語,A1
 - | 分、ちょっとの間 | | The bus will come in five {{minutes}}. | バスは 5 分後に来る。 | basic
@@ -168,7 +168,7 @@
 @ fair | adjective | 1500 | 多義語,A1
 - | 公平な、公正な | | It isn't {{fair}} that only some students have to clean the room. | 一部の生徒だけが部屋を掃除しなければならないのは公平ではない。
 - | 〈量・程度が〉かなりの | a fair amount of A | It takes a {{fair}} amount of time to get used to city life. | 都会の生活に慣れるにはかなりの時間がかかる。
-- noun | 見本市、博覧会 | | Many companies showed their new products at the trade {{fair}}. | 多くの企業が見本市で新製品を披露した。
+- noun | 見本市、博覧会 | | Many companies showed their new products at the trade {{fair}}. | 多くの企業が見本市で新製品を披露した。 | late
 
 @ ground | noun | 700 | 多義語,A1
 - | 地面、土地 | | The {{ground}} was covered with fallen leaves. | 地面は落ち葉で覆われていた。 | basic

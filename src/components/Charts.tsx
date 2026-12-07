@@ -262,7 +262,7 @@ export function Heatmap({ days, hint }: { days: { label: string; value: number; 
 export function Meters({
   rows,
 }: {
-  rows: { label: string; ratio: number | null; value: string; sub?: string; chance?: number }[];
+  rows: { label: string; ratio: number | null; value: string; sub?: string; chance?: number; chanceTitle?: string }[];
 }) {
   return (
     <ul className="meters">
@@ -271,7 +271,7 @@ export function Meters({
           <span className="meter-label">{r.label}</span>
           <span className="meter-track">
             {r.ratio !== null && <b style={{ width: `${Math.max(1.5, r.ratio * 100)}%` }} />}
-            {r.chance !== undefined && <i className="meter-chance" style={{ left: `${r.chance * 100}%` }} title="当て推量で当たる割合" />}
+            {r.chance !== undefined && <i className="meter-chance" style={{ left: `${r.chance * 100}%` }} title={r.chanceTitle ?? '当て推量で当たる割合'} />}
           </span>
           <span className="meter-value">{r.value}</span>
           {r.sub && <span className="meter-sub">{r.sub}</span>}
@@ -318,5 +318,78 @@ export function Ring({ ratio, size = 44 }: { ratio: number | null; size?: number
         <circle cx="20" cy="20" r={r} className="ring-fg" strokeDasharray={`${c * ratio} ${c}`} transform="rotate(-90 20 20)" />
       )}
     </svg>
+  );
+}
+
+/**
+ * 忘却曲線: 復習するたびに 100% に戻り、次はゆっくり落ちる「のこぎり形」。
+ * 点線は一度覚えたきり復習しなかった場合。区間を押すとその復習の間隔が読み出しに出る。
+ */
+export function ForgettingCurve({
+  segments,
+  noReview,
+  days,
+  target,
+  hint,
+  label,
+  height = 170,
+}: {
+  segments: { from: number; to: number; interval: number; points: { day: number; r: number }[] }[];
+  noReview: { day: number; r: number }[];
+  days: number;
+  /** 目標定着率（0〜1） */
+  target: number;
+  hint: string;
+  label: string;
+  height?: number;
+}) {
+  const [sel, setSel] = useState<number | null>(null);
+  const Y_MIN = 0.4;
+  const plotW = W - LEFT - RIGHT;
+  const plotH = height - TOP - BOTTOM;
+  const x = (d: number) => LEFT + (d / days) * plotW;
+  const y = (r: number) => TOP + plotH - ((Math.max(Y_MIN, r) - Y_MIN) / (1 - Y_MIN)) * plotH;
+  const path = (pts: { day: number; r: number }[]) => pts.map((p, i) => `${i ? 'L' : 'M'}${x(p.day).toFixed(1)},${y(p.r).toFixed(1)}`).join(' ');
+  const visible = noReview.filter((p) => p.r >= Y_MIN);
+  const xTicks = [0, 15, 30, 45, 60].filter((d) => d <= days);
+  const readout = (i: number) => {
+    const s = segments[i];
+    const start = s.from === 0 ? '覚えた日' : `${s.from} 日目に復習`;
+    return `${start} → 次は ${s.interval} 日後（${s.from + s.interval} 日目）`;
+  };
+  return (
+    <figure className="chart-fig">
+      <Readout>{sel === null ? hint : readout(sel)}</Readout>
+      <svg className="chart" viewBox={`0 0 ${W} ${height}`} role="img" aria-label={label}>
+        {[0.4, 0.6, 0.8, 1].map((t) => (
+          <g key={t}>
+            <line x1={LEFT} x2={W - RIGHT} y1={y(t)} y2={y(t)} className="chart-grid" />
+            <text x={LEFT - 4} y={y(t) + 3} className="chart-tick" textAnchor="end">
+              {Math.round(t * 100)}%
+            </text>
+          </g>
+        ))}
+        <line x1={LEFT} x2={W - RIGHT} y1={y(target)} y2={y(target)} className="chart-guide" />
+        <text x={W - RIGHT} y={y(target) + 11} className="chart-tick" textAnchor="end">
+          目標 {Math.round(target * 100)}%
+        </text>
+        <path className="chart-line ghost" d={path(visible)} />
+        {segments.map((s, i) => (
+          <g key={i} onClick={() => setSel(sel === i ? null : i)}>
+            <rect x={x(s.from)} y={TOP} width={Math.max(1, x(s.to) - x(s.from))} height={plotH + BOTTOM} className={`chart-hit${sel === i ? ' sel' : ''}`} />
+            <path className="chart-area" d={`${path(s.points)} L${x(s.to).toFixed(1)},${TOP + plotH} L${x(s.from).toFixed(1)},${TOP + plotH} Z`} />
+            <path className="chart-line" d={path(s.points)} />
+            {i > 0 && <line className="chart-line jump" x1={x(s.from)} x2={x(s.from)} y1={y(target)} y2={y(1)} />}
+            <circle className={`chart-dot${sel === i ? ' sel' : ''}`} cx={x(s.from)} cy={y(1)} r={sel === i ? 4.5 : 3.5} />
+          </g>
+        ))}
+        {xTicks.map((d) => (
+          <text key={d} x={x(d)} y={height - 6} className="chart-tick" textAnchor={d === 0 ? 'start' : d === days ? 'end' : 'middle'}>
+            {d === 0 ? '覚えた日' : `${d} 日`}
+          </text>
+        ))}
+        <line x1={LEFT} x2={W - RIGHT} y1={TOP + plotH} y2={TOP + plotH} className="chart-axis" />
+      </svg>
+    </figure>
   );
 }

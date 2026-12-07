@@ -28,6 +28,7 @@ export default function SettingsScreen({
 }) {
   const styles = settings.answerStyles ?? ['ja4'];
   const [msg, setMsg] = useState<string | null>(null);
+  const [advanceText, setAdvanceText] = useState(() => String(settings.autoAdvanceMs / 1000));
   // 入試日からの提案に使う数（未学習の語義・復習の量）。入試日を決めているときだけ読む
   const [pace, setPace] = useState<PaceInputs | null>(null);
   const examDate = settings.examDate ?? '';
@@ -369,17 +370,24 @@ export default function SettingsScreen({
       <h3>操作</h3>
       <label className="field">
         <span>正解したら自動で次へ</span>
-        <select
-          className="input"
-          value={settings.autoAdvanceMs}
-          onChange={(e) => onChange({ autoAdvanceMs: Number(e.target.value) })}
-        >
-          <option value={0}>しない</option>
-          <option value={600}>0.6 秒後</option>
-          <option value={900}>0.9 秒後</option>
-          <option value={1500}>1.5 秒後</option>
-          <option value={2500}>2.5 秒後</option>
-        </select>
+        <span className="num-row">
+          <input
+            className="input num"
+            type="number"
+            inputMode="decimal"
+            min={0}
+            max={10}
+            step={0.1}
+            value={advanceText}
+            onChange={(e) => {
+              setAdvanceText(e.target.value);
+              const sec = Number(e.target.value);
+              if (e.target.value !== '' && Number.isFinite(sec)) onChange({ autoAdvanceMs: Math.round(Math.min(10, Math.max(0, sec)) * 1000) });
+            }}
+            onBlur={() => setAdvanceText(String(settings.autoAdvanceMs / 1000))}
+          />
+          <span>秒後（0 = 自動で進まない）</span>
+        </span>
         <span className="muted small">画面に触れると止まり、「難しかった」「簡単」を選べます</span>
       </label>
 
