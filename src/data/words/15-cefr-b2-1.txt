@@ -596,7 +596,7 @@
 -  | 植物学 | | She studied {{botany}} at university and now works at a botanical garden. | 彼女は大学で植物学を学び、今は植物園で働いている。
 
 @ bothered | adjective | 5184 | B2
--  | 気にしている、悩んでいる | be bothered about A / can't be bothered to do | Most people are not {{bothered}} by a little noise from the neighbors. | たいていの人は隣人の少しの物音など気にしない。
+-  | 気にしている、悩んでいる | be bothered about A / can't be bothered to do（面倒で～する気にならない：英・口語） | Most people are not {{bothered}} by a little noise from the neighbors. | たいていの人は隣人の少しの物音など気にしない。
 
 @ bothersome | adjective | 5185 | B2
 -  | わずらわしい、厄介な | | Filling in the same form every month is a {{bothersome}} task. | 毎月同じ書類に記入するのは面倒な作業だ。
