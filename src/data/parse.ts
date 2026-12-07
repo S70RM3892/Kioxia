@@ -569,6 +569,36 @@ export interface CoreEntry {
   core: string;
   /** 語義ごとの道筋（単語の語義と同じ順番）。別の語（同綴異義）は unrelated */
   branches: { text: string; gloss: string; unrelated?: true }[];
+  /**
+   * 近い語義の組（語義と同じ順番。同じ番号どうしはニュアンス違いにすぎない。0 = どれとも近くない）。
+   * 近い語義は「文脈で選ぶ」問題の誤答にしない（間違い探しになるため）。無ければ省略
+   */
+  near?: number[];
+}
+
+export interface ParsedNear {
+  headword: string;
+  /** 語義番号（1 始まり） */
+  senses: number[];
+  file: string;
+  line: number;
+}
+
+/** 近い語義の表: 1 行に 1 組 `見出し語 | 1 2` */
+export function parseNearFile(file: string, text: string, errors: DataError[]): ParsedNear[] {
+  const out: ParsedNear[] = [];
+  text.split(/\r?\n/).forEach((raw, i) => {
+    const t = raw.trim();
+    if (!t || t.startsWith('#')) return;
+    const [head, nums] = t.split('|').map((x) => x.trim());
+    const senses = (nums ?? '').split(/\s+/).filter(Boolean).map(Number);
+    if (!head || senses.length < 2 || senses.some((n) => !Number.isInteger(n) || n < 1) || new Set(senses).size !== senses.length) {
+      errors.push({ file, line: i + 1, message: `読めない行: ${t.slice(0, 30)}` });
+      return;
+    }
+    out.push({ headword: head, senses, file, line: i + 1 });
+  });
+  return out;
 }
 
 export interface ParsedCore extends CoreEntry {
@@ -621,7 +651,7 @@ export function parseCoresFile(file: string, text: string, errors: DataError[]):
 }
 
 /** 核のデータを単語と突き合わせて検証し、見出し → 核 の表にする */
-export function buildCores(cores: ParsedCore[], words: Pick<DataWord, 'headword' | 'senses'>[], errors: DataError[]): Record<string, CoreEntry> {
+export function buildCores(cores: ParsedCore[], words: Pick<DataWord, 'headword' | 'senses'>[], errors: DataError[], near: ParsedNear[] = []): Record<string, CoreEntry> {
   const byHead = new Map(words.map((w) => [w.headword, w]));
   const out: Record<string, CoreEntry> = {};
   for (const c of cores) {
@@ -640,5 +670,26 @@ export function buildCores(cores: ParsedCore[], words: Pick<DataWord, 'headword'
     if (c.schema) entry.schema = c.schema;
     out[c.headword] = entry;
   }
+  let group: Record<string, number> = {};
+  for (const n of near) {
+    const err = (message: string) => void errors.push({ file: n.file, line: n.line, message: `${n.headword}: ${message}` });
+    const e = out[n.headword];
+    if (!e) {
+      err('核のない見出し（近い語義は核のある多義語にだけ付けられる）');
+      continue;
+    }
+    if (n.senses.some((k) => k > e.branches.length)) {
+      err('語義番号が語義の数を超えている');
+      continue;
+    }
+    e.near ??= e.branches.map(() => 0);
+    if (n.senses.some((k) => e.near![k - 1] !== 0)) {
+      err('同じ語義が 2 つの組に入っている');
+      continue;
+    }
+    const g = (group[n.headword] = (group[n.headword] ?? 0) + 1);
+    for (const k of n.senses) e.near[k - 1] = g;
+  }
+  group = {};
   return out;
 }

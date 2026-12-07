@@ -219,7 +219,13 @@ function buildWithStyle(
   const coreEntry = opts.noHints ? null : coreFor(opts.cores ?? null, word, wordSenses);
   // 同綴異義（核とは無関係）の語義には、核をヒントにしない
   const core = coreEntry && !coreEntry.branches[wordSenses.indexOf(sense)]?.unrelated ? coreEntry.core : undefined;
-  const context = !opts.noHints && (style === 'ja4' || style === 'kanji') && isContextVariant(card, sense, wordSenses.length, !!core);
+  // ニュアンス違いにすぎない語義（discomfort の「不快感」と「居心地の悪さ」）は、文脈で選ばせても間違い探しになる。
+  // 誤答にせず、はっきり別の語義が 1 つも無い単語は文脈問題にしない
+  const nearOf = coreEntry?.near;
+  const myGroup = nearOf?.[wordSenses.indexOf(sense)] ?? 0;
+  const distinct = wordSenses.filter((s, i) => s.id !== sense.id && !(myGroup !== 0 && nearOf?.[i] === myGroup));
+  const context =
+    !opts.noHints && (style === 'ja4' || style === 'kanji') && distinct.length > 0 && isContextVariant(card, sense, wordSenses.length, !!core);
   const variant: QuestionVariant = context ? 'context' : 'standard';
   // 多義語は例文（訳なし）を添えて、どの語義を問うているか分かるようにする（判定問題は文そのものを見せる）
   const showExample =
@@ -229,7 +235,7 @@ function buildWithStyle(
   const example = exs.length ? rotate(exs, n) : undefined;
   const audioOnly = card.mode === 'listen' || (card.mode === 'en2ja' && !!opts.audioOnly);
   const base = { card, word, sense, variant, showExample, style, example, audioOnly, ...(context && core ? { core } : {}) };
-  const siblings = wordSenses.filter((s) => s.id !== sense.id).map((s) => senseCandidate(word, s));
+  const siblings = distinct.map((s) => senseCandidate(word, s));
 
   switch (style) {
     case 'ja4': {

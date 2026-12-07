@@ -9,6 +9,7 @@ import {
   parseExamplesFile,
   parseExtrasFile,
   parseCoresFile,
+  parseNearFile,
   buildCores,
   type CoreEntry,
   validateWords,
@@ -62,5 +63,8 @@ export function loadCores(dataDir: string, words: ParsedWord[]): { cores: Record
   if (!existsSync(dir)) return { cores: {}, errors, files: 0 };
   const files = listDataFiles(dir);
   const parsed = files.flatMap((f) => parseCoresFile(`cores/${f}`, readFileSync(join(dir, f), 'utf8'), errors));
-  return { cores: buildCores(parsed, words, errors), errors, files: files.length };
+  // 近い語義の組（src/data/near）。核の表に載せて一緒に配る
+  const nearDir = join(dataDir, 'near');
+  const near = existsSync(nearDir) ? listDataFiles(nearDir).flatMap((f) => parseNearFile(`near/${f}`, readFileSync(join(nearDir, f), 'utf8'), errors)) : [];
+  return { cores: buildCores(parsed, words, errors, near), errors, files: files.length };
 }
