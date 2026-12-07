@@ -4,6 +4,8 @@
  * supabase-js はサインイン済みで読むときだけ読み込む。
  */
 import { Flame } from '../components/Flame';
+import { SignatureObject } from '../components/SignatureObject';
+import { daysOf, signatureParams } from '../lib/signature';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { hasStoredSession, requestSync } from '../sync/controller';
 import {
@@ -29,9 +31,17 @@ function pct(v: number | null): string {
 }
 
 /** retention: 定着率の列があるサーバー（正答率の代わりに正解数と定着率を出す） */
-function Row({ r, own, retention }: { r: RankedRow; own: boolean; retention: boolean }) {
+function Row({ r, own, retention, onOpen }: { r: RankedRow; own: boolean; retention: boolean; onOpen: (r: RankedRow) => void }) {
   return (
-    <tr className={`${own ? 'own' : ''}${r.rank && r.rank <= 3 ? ' top' : ''}` || undefined} aria-current={own ? 'true' : undefined}>
+    <tr
+      className={`tappable ${own ? 'own' : ''}${r.rank && r.rank <= 3 ? ' top' : ''}`}
+      aria-current={own ? 'true' : undefined}
+      tabIndex={0}
+      role="button"
+      aria-label={`${r.name} の形を見る`}
+      onClick={() => onOpen(r)}
+      onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), onOpen(r))}
+    >
       <td className="num">{r.rank ?? '–'}</td>
       <td>
         {/* いまの並び順の上位 3 人は名前が燃える（1 位 = 強、2 位 = 中、3 位 = 弱） */}
@@ -60,6 +70,7 @@ export default function Ranking({ onOpenSync }: { onOpenSync: () => void }) {
   const [data, setData] = useState<Loaded | null>(null);
   const [state, setState] = useState<'idle' | 'loading' | 'error' | 'signed-out'>(signedIn ? 'loading' : 'signed-out');
   const [error, setError] = useState<string | null>(null);
+  const [opened, setOpened] = useState<RankedRow | null>(null);
 
   const load = useCallback(async () => {
     if (!hasStoredSession()) {
@@ -167,12 +178,12 @@ export default function Ranking({ onOpenSync }: { onOpenSync: () => void }) {
               </thead>
               <tbody>
                 {ranked.list.map((r) => (
-                  <Row key={r.user_id} r={r} own={r.user_id === data!.ownId} retention={hasRetention} />
+                  <Row onOpen={setOpened} key={r.user_id} r={r} own={r.user_id === data!.ownId} retention={hasRetention} />
                 ))}
               </tbody>
               {ranked.pinned && (
                 <tfoot className="ranking-own">
-                  <Row r={ranked.pinned} own retention={hasRetention} />
+                  <Row onOpen={setOpened} r={ranked.pinned} own retention={hasRetention} />
                 </tfoot>
               )}
             </table>
@@ -192,6 +203,53 @@ export default function Ranking({ onOpenSync }: { onOpenSync: () => void }) {
         {data && <span className="muted small">{hm(data.at)} に読み込み</span>}
         <button className="btn subtle" disabled={state === 'loading'} onClick={() => void load()}>
           {state === 'loading' && data ? '読み込み中…' : 'もう一度読み込む'}
+        </button>
+      </div>
+      {opened && <SignatureSheet row={opened} onClose={() => setOpened(null)} />}
+    </div>
+  );
+}
+
+/** 行を押すと出る: その人の直近 7 日の正誤から作った 3D の物体 */
+function SignatureSheet({ row, onClose }: { row: RankedRow; onClose: () => void }) {
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+  const days = useMemo(() => daysOf(row.days), [row.days]);
+  const params = useMemo(() => signatureParams(row, days), [row, days]);
+  const max = Math.max(1, ...days.map((d) => d.answers));
+  return (
+    <div className="sheet-backdrop" onClick={onClose}>
+      <div className="sheet signature" role="dialog" aria-modal="true" aria-label={`${row.name} の形`} onClick={(e) => e.stopPropagation()}>
+        <h3 className="signature-name">{row.name}</h3>
+        <p className="muted small center">直近 7 日の正誤から作った形。ドラッグで回せます</p>
+        <div className="signature-stage">
+          <SignatureObject params={params} />
+        </div>
+        <div className="signature-days" aria-label="日ごとの解答数と正答">
+          {days.map((d, i) => (
+            <span key={i} className="signature-day" title={`${d.answers} 問・正解 ${d.correct}`}>
+              <i style={{ height: `${Math.max(4, (d.answers / max) * 100)}%` }}>
+                <b style={{ height: d.answers ? `${(d.correct / d.answers) * 100}%` : 0 }} />
+              </i>
+              <em>{i === 6 ? '今日' : `${6 - i}日前`}</em>
+            </span>
+          ))}
+        </div>
+        <dl className="signature-legend">
+          <dt>突起</dt>
+          <dd>日ごとの解答数（7 方向。解かなかった日はへこむ）</dd>
+          <dt>表面</dt>
+          <dd>正答率 {pct(row.accuracy)}（間違いが多いほど、ささくれる）</dd>
+          <dt>色</dt>
+          <dd>定着率 {pct(row.retention ?? row.accuracy)}（低いほど赤い）</dd>
+          <dt>ねじれ</dt>
+          <dd>その人固有。同じ成績でも同じ形にはならない</dd>
+        </dl>
+        <button className="btn big" onClick={onClose}>
+          閉じる
         </button>
       </div>
     </div>

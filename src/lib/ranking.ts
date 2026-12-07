@@ -15,6 +15,8 @@ export interface RankingRow {
    */
   review_answers?: number;
   review_correct?: number;
+  /** 直近 7 日の日別の数（[日付, 解答, 正解, 復習, 復習の正解] の配列）。対応していないサーバーでは無い */
+  days?: unknown;
 }
 
 export type RankingKey = 'week' | 'today' | 'correct' | 'accuracy' | 'retention';
@@ -118,6 +120,7 @@ export function normalizeRow(r: Record<string, unknown>): RankingRow {
     row.review_answers = n(r.review_answers);
     row.review_correct = n(r.review_correct);
   }
+  if ('days' in r) row.days = r.days;
   return row;
 }
 

@@ -117,8 +117,10 @@ export async function fetchRanking(): Promise<{ rows: RankingRow[]; own: Ranking
       sb.from('ranking_7d').select(cols).order('answers', { ascending: false }).limit(RANKING_LIMIT),
       sb.from('ranking_7d').select(cols).eq('user_id', user.id).maybeSingle(),
     ]);
-  let [top, mine] = await read(`${base},review_answers,review_correct`);
-  // 定着率の列が無い（マイグレーション前の）サーバーでは従来の列だけ読む → 画面は従来表示になる
+  // 新しい列から順に試す: 日別の内訳（シグネチャー物体用）→ 定着率 → 従来の列だけ。
+  // 列が無い（マイグレーション前の）サーバーでは、その分だけ画面が従来表示になる
+  let [top, mine] = await read(`${base},review_answers,review_correct,days`);
+  if (isMissingColumnError(top.error) || isMissingColumnError(mine.error)) [top, mine] = await read(`${base},review_answers,review_correct`);
   if (isMissingColumnError(top.error) || isMissingColumnError(mine.error)) [top, mine] = await read(base);
   fail('ランキングの取得', top.error);
   fail('ランキングの取得', mine.error);

@@ -4249,3 +4249,82 @@ html[data-skin='glass'] .ranking-table tr.top td.num {
 .prompt-core .core-label {
   font-size: 0.72rem;
 }
+
+/* ---- ランキング: シグネチャー物体 ---- */
+.ranking-table tr.tappable {
+  cursor: pointer;
+}
+.ranking-table tr.tappable:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.sheet.signature {
+  text-align: center;
+}
+.signature-name {
+  margin: 0 0 2px;
+  font-size: 1.3rem;
+}
+.signature-stage {
+  display: grid;
+  place-items: center;
+  margin: 4px auto 8px;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 14%, transparent), transparent 72%);
+}
+.signature-canvas {
+  touch-action: none;
+  cursor: grab;
+}
+.signature-days {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 10px;
+  height: 64px;
+  margin: 0 auto 12px;
+}
+.signature-day {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100%;
+  width: 30px;
+}
+.signature-day i {
+  position: relative;
+  display: block;
+  width: 12px;
+  border-radius: 3px;
+  background: color-mix(in srgb, #ff5648 75%, var(--surface));
+  overflow: hidden;
+}
+.signature-day b {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--accent);
+}
+.signature-day em {
+  font-style: normal;
+  font-size: 0.62rem;
+  color: var(--muted);
+  margin-top: 3px;
+  white-space: nowrap;
+}
+.signature-legend {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 12px;
+  text-align: left;
+  font-size: 0.84rem;
+  margin: 0 0 14px;
+}
+.signature-legend dt {
+  font-weight: 700;
+}
+.signature-legend dd {
+  margin: 0;
+  color: var(--muted);
+}
