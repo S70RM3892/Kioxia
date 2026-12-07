@@ -10,6 +10,7 @@ import Import from './screens/Import';
 import SettingsScreen from './screens/Settings';
 import Triage from './screens/Triage';
 import Onboarding from './screens/Onboarding';
+import { setFlamesEnabled } from './components/Flame';
 import { FeedbackSheet } from './components/FeedbackSheet';
 import { flushFeedback } from './lib/feedback';
 import { installSyncTriggers, onSyncApplied, requestSync } from './sync/controller';
@@ -113,6 +114,10 @@ export default function App() {
     document.documentElement.dataset.theme = skin === 'bento' ? 'light' : 'dark';
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', skin === 'bento' ? '#f2f2f7' : skin === 'glass' ? '#0b0b14' : '#000000');
   }, [settings?.skin, settings?.theme]);
+
+  useEffect(() => {
+    if (settings) setFlamesEnabled(settings.flames !== false);
+  }, [settings?.flames]);
 
   const updateSettings = useCallback(async (patch: Partial<Settings>) => {
     setSettings(await saveSettings(patch));

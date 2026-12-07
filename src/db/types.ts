@@ -275,6 +275,8 @@ export interface Settings extends SyncFields {
   skin?: Skin;
   /** 選択肢の並べ方 */
   choiceLayout?: ChoiceLayout;
+  /** 炎のエフェクト（連続正解・ランキング上位）を出す。未設定は出す */
+  flames?: boolean;
   /** 入試日（YYYY-MM-DD、端末の暦の日付）。1 日の量と目標定着率の提案、ホームの残り日数に使う。空・未設定なら使わない */
   examDate?: string;
 }

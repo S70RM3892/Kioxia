@@ -6,7 +6,17 @@
  * - 色はスキンごと（モノ = 1 色の影 / ベントー = 2 色 + 黒い縁 / グラス = 根元から先へ色が変わる）。
  * - 画面外・タブが裏のときは描かない。「動きを減らす」設定では 1 コマだけ描いて止める。
  */
-import { useEffect, useRef, type ReactNode } from 'react';
+import { useEffect, useRef, useSyncExternalStore, type ReactNode } from 'react';
+
+// 炎を出すかどうか（設定から切り替える。切ると文字だけになる）
+let flamesOn = true;
+const flameSubs = new Set<() => void>();
+export function setFlamesEnabled(on: boolean): void {
+  if (flamesOn === on) return;
+  flamesOn = on;
+  flameSubs.forEach((f) => f());
+}
+const subscribeFlames = (f: () => void) => (flameSubs.add(f), () => void flameSubs.delete(f));
 
 const hash = (x: number, y: number) => {
   const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453;
@@ -161,7 +171,8 @@ function stop() {
 export function Flame({ level, children, className, short }: { level: number; children: ReactNode; className?: string; short?: boolean }) {
   const wrap = useRef<HTMLSpanElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
-  const lv = Math.max(0, Math.min(3, Math.round(level)));
+  const on = useSyncExternalStore(subscribeFlames, () => flamesOn);
+  const lv = on ? Math.max(0, Math.min(3, Math.round(level))) : 0;
 
   useEffect(() => {
     const el = wrap.current;

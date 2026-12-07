@@ -405,6 +405,11 @@ export default function SettingsScreen({
         ))}
       </div>
       <p className="muted small">{SKIN_HELP[skinOf(settings)]}</p>
+      <label className="toggle">
+        <input type="checkbox" checked={settings.flames !== false} onChange={(e) => onChange({ flames: e.target.checked })} />
+        <span>炎のエフェクト</span>
+      </label>
+      <p className="muted small">連続正解のときと、ランキング上位 3 人の名前に出る炎。切ると文字だけになる。</p>
       <div className="field">
         <span>選択肢の並べ方</span>
         <div className="segmented" role="radiogroup" aria-label="選択肢の並べ方">
