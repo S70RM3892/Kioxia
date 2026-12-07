@@ -1,6 +1,7 @@
 /**
  * カードから出題内容（問題文と 4 択）を組み立てる。
  */
+import { confusableWith } from '../data/confusable';
 import { coreFor, type CoreMap } from './cores';
 import type { AnswerStyle, Card, QuestionVariant, Sense, Word } from '../db/types';
 import {
@@ -201,6 +202,12 @@ export function buildQuestion(
   return null;
 }
 
+/** カタカナだけの訳語を外す（それしか無ければそのまま） */
+export function preferNonKatakana(glosses: string[]): string[] {
+  const rest = glosses.filter((g) => !/^[\p{Script=Katakana}ー・]+$/u.test(g.trim()));
+  return rest.length ? rest : glosses;
+}
+
 function buildWithStyle(
   style: AnswerStyle,
   card: Card,
@@ -215,6 +222,7 @@ function buildWithStyle(
   const wordSenses = data.sensesByWord.get(word.id) ?? [sense];
   const answerWordMeanings = wordSenses.map((s) => s.meaning);
   const answerWordCores = wordSenses.flatMap((s) => s.core ?? []);
+  const avoidHeadwords = confusableWith(word.headword);
   const n = card.reps; // このカードを何回出したか（訳語・ラベルの出し分けに使う）
   const coreEntry = opts.noHints ? null : coreFor(opts.cores ?? null, word, wordSenses);
   // 同綴異義（核とは無関係）の語義には、核をヒントにしない
@@ -240,18 +248,19 @@ function buildWithStyle(
   switch (style) {
     case 'ja4': {
       const distractors = context
-        ? selectContextDistractors({ answer, siblings, answerWordMeanings, answerWordCores, pool, rng })
-        : selectDistractors({ answer, answerWordMeanings, answerWordCores, pool, mode: card.mode, rng });
+        ? selectContextDistractors({ answer, siblings, answerWordMeanings, answerWordCores, avoidHeadwords, pool, rng })
+        : selectDistractors({ answer, answerWordMeanings, answerWordCores, avoidHeadwords, pool, mode: card.mode, rng });
       const glossMode = card.mode !== 'ja2en' && card.mode !== 'cloze' && opts.rotateGlosses;
       if (!glossMode) {
         const choices = buildChoices(answer, distractors, rng);
         return { ...base, choices: choices.map((c) => choiceText(c, card.mode)), answerIndex: choices.indexOf(answer) };
       }
       // 訳語を 1 つずつ見せる。重なりの判定は意味全体で済んでいるので、ここでは表示の重複だけ避ける
-      const shown = rotate(splitGlosses(answer.meaning), n);
+      // カタカナだけの訳語（キャビネット）は見出し語の音そのままで答えが透けるので、ほかの訳語があればそちらを見せる
+      const shown = rotate(preferNonKatakana(splitGlosses(answer.meaning)), n);
       // 同じ単語の別の語義を誤答にするとき、正解と紛らわしい訳語（「集中」に対する「集中すること」）は 1 つだけでは見せない
       const clean = (c: Candidate) => {
-        const gs = splitGlosses(c.meaning);
+        const gs = preferNonKatakana(splitGlosses(c.meaning));
         const ok = gs.filter((g) => !looksSynonymous(g, answer.meaning));
         return ok.length ? ok : gs;
       };
@@ -281,6 +290,7 @@ function buildWithStyle(
           answer,
           answerWordMeanings,
           answerWordCores,
+          avoidHeadwords,
           pool: poolsOf(pool).core,
           mode: 'en2ja',
           rng,
@@ -300,6 +310,7 @@ function buildWithStyle(
         answer,
         answerWordMeanings,
         answerWordCores,
+        avoidHeadwords,
         pool: poolsOf(pool).paraphrase,
         mode: 'en2ja',
         rng,
@@ -316,6 +327,7 @@ function buildWithStyle(
         answer,
         answerWordMeanings,
         answerWordCores,
+        avoidHeadwords,
         pool: poolsOf(pool).emoji,
         mode: 'en2ja',
         rng,

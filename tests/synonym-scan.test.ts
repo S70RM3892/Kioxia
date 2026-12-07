@@ -75,3 +75,30 @@ describe('近い語義の表', () => {
     }
   });
 });
+
+import { confusableWith } from '../src/data/confusable';
+import { preferNonKatakana } from '../src/lib/question';
+
+describe('利用者の報告から足した直し', () => {
+  it('意味が近いと報告された組は互いの誤答にしない（exact に identical を出さない）', () => {
+    const answer = pool.find((c) => c.headword === 'exact')!;
+    for (let seed = 1; seed <= 200; seed++) {
+      let s = seed;
+      const rng = () => ((s = (s * 1103515245 + 12345) % 2147483648) / 2147483648);
+      const ds = selectDistractors({ answer, answerWordMeanings: [answer.meaning], avoidHeadwords: confusableWith('exact'), pool, mode: 'en2ja', rng, nearWindow: 400 });
+      expect(ds.map((d) => d.headword)).not.toContain('identical');
+    }
+    expect(confusableWith('identical')?.has('exact')).toBe(true);
+  });
+
+  it('カタカナだけの訳語は、ほかの訳語があれば見せない', () => {
+    expect(preferNonKatakana(['戸棚', 'キャビネット'])).toEqual(['戸棚']);
+    expect(preferNonKatakana(['アイロン'])).toEqual(['アイロン']);
+    expect(preferNonKatakana(['頂点', '最高点', 'ピーク'])).toEqual(['頂点', '最高点']);
+  });
+
+  it('報告のあった語は近い語義の組に入っている', () => {
+    const c = cores as unknown as Record<string, { near?: number[] }>;
+    for (const h of ['disturbance', 'cheat', 'emotional', 'discomfort', 'dirt']) expect(c[h].near, h).toEqual([1, 1]);
+  });
+});

@@ -726,7 +726,7 @@
 -  | 二酸化炭素 | | Burning coal releases large amounts of {{carbon dioxide}} into the air. | 石炭を燃やすと大量の二酸化炭素が大気中に放出される。
 
 @ carbon footprint | noun | 5224 | B2
--  | カーボンフットプリント（活動に伴う二酸化炭素排出量） | reduce one's carbon footprint | Eating less meat is one way to reduce your {{carbon footprint}}. | 肉を食べる量を減らすことは、自分が出す二酸化炭素を減らす方法の一つだ。
+-  | （活動に伴う）二酸化炭素排出量 | reduce one's carbon footprint | Eating less meat is one way to reduce your {{carbon footprint}}. | 肉を食べる量を減らすことは、自分が出す二酸化炭素を減らす方法の一つだ。
 
 @ carbon monoxide | noun | 5225 | B2
 -  | 一酸化炭素 | | {{Carbon monoxide}} is dangerous because it has no color and no smell. | 一酸化炭素は色もにおいもないので危険だ。
@@ -784,7 +784,7 @@
 -  | 共同墓地 | | My grandparents are buried in a small {{cemetery}} on the hill. | 祖父母は丘の上の小さな墓地に埋葬されている。
 
 @ centigrade | noun | 5242 | B2
--  | 摂氏 | | At sea level, water boils at one hundred degrees {{centigrade}}. | 海抜 0 メートルでは、水は摂氏 100 度で沸騰する。
+-  | 摂氏 | = Celsius（今は degrees Celsius と言うのが普通） | At sea level, water boils at one hundred degrees {{centigrade}}. | 海抜 0 メートルでは、水は摂氏 100 度で沸騰する。
 
 @ certificate | noun | 5243 | B2
 -  | 証明書、免許状 | birth certificate（出生証明書） | You need to show your birth {{certificate}} to apply for a passport. | パスポートを申請するには出生証明書を提示する必要がある。
@@ -912,7 +912,7 @@
 -  | 偶然の一致 | by coincidence / It is no coincidence that ... | It is no {{coincidence}} that the richest countries also have the best schools. | 最も豊かな国々が最良の学校を持っているのは偶然ではない。
 
 @ collocation | noun | 5282 | B2
--  | コロケーション（語と語の慣用的な結びつき） | | "Make a mistake" is a common {{collocation}}, but "do a mistake" is not. | 「make a mistake」はよく使う語の組み合わせだが、「do a mistake」は使わない。
+-  | 語と語の慣用的な結びつき、連語 | | "Make a mistake" is a common {{collocation}}, but "do a mistake" is not. | 「make a mistake」はよく使う語の組み合わせだが、「do a mistake」は使わない。
 
 @ colonial | adjective | 5283 | B2
 -  | 植民地の | | Many buildings from the {{colonial}} period still stand in the old port. | 古い港町には植民地時代の建物が今も多く残っている。

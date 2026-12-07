@@ -12,7 +12,7 @@
 - verb | （be hooked on で）～に夢中になる、～の中毒になる | be hooked on A | Within a week, my brother was completely {{hooked}} on the online game. | 一週間もしないうちに、弟はそのオンラインゲームにすっかりはまってしまった。
 
 @ hospice | noun | 6203 | B2
--  | ホスピス（末期患者のための療養施設） |  | In her final months, my grandmother received gentle care at a local {{hospice}}. | 最期の数か月、祖母は地元のホスピスで手厚い看護を受けた。
+-  | （末期患者のための）療養施設、ホスピス |  | In her final months, my grandmother received gentle care at a local {{hospice}}. | 最期の数か月、祖母は地元のホスピスで手厚い看護を受けた。
 
 @ hospitable | adjective | 6204 | B2
 -  | もてなしのよい、親切な | be hospitable to A | The villagers were extremely {{hospitable}} and invited us to share their evening meal. | 村人たちはとても親切で、夕食を一緒にどうかと私たちを招いてくれた。

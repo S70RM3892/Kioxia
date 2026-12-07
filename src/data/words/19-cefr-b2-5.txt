@@ -110,7 +110,7 @@
 -  | 娘の夫、義理の息子 |  | The elderly couple rely on their {{son-in-law}} to help run the family farm. | その老夫婦は、家業の農場の運営を娘婿に頼っている。
 
 @ sonnet | noun | 7433 | B2
--  | ソネット（14 行詩） |  | Shakespeare wrote more than 150 {{sonnets}}, most of them about love and time. | シェイクスピアは 150 編を超えるソネットを書き、その多くは愛と時をうたったものだ。
+-  | 14 行詩、ソネット |  | Shakespeare wrote more than 150 {{sonnets}}, most of them about love and time. | シェイクスピアは 150 編を超えるソネットを書き、その多くは愛と時をうたったものだ。
 
 @ southward | adverb | 7434 | B2
 -  | 南へ、南方に |  | Every autumn the geese fly {{southward}} to escape the cold. | 毎年秋になると、ガンは寒さを逃れて南へ飛んでいく。

@@ -579,7 +579,7 @@
 -  | 厄介者、恥となるもの | an embarrassment to A | The scandal was a serious {{embarrassment}} to the government. | そのスキャンダルは政府にとって深刻な恥さらしとなった。
 
 @ emotional | adjective | 3561 | B1
--  | 感情的な、感情の |  | Children need {{emotional}} support as well as food and shelter. | 子どもには衣食住だけでなく精神的な支えも必要だ。
+-  | 感情の、精神的な、感情的な |  | Children need {{emotional}} support as well as food and shelter. | 子どもには衣食住だけでなく精神的な支えも必要だ。
 -  | 感動的な、感情を揺さぶる |  | It was an {{emotional}} moment when the soldiers returned home. | 兵士たちが帰還したときは感動的な瞬間だった。
 
 @ emotionally | adverb | 3562 | B1

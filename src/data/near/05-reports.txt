@@ -1,0 +1,4 @@
+# 利用者の報告（選択肢がおかしい）から追加
+disturbance | 1 2
+cheat | 1 2
+emotional | 1 2

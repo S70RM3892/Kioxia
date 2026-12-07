@@ -32,6 +32,8 @@ export interface DistractorInput {
   answerWordMeanings: string[];
   /** 正解の単語の全語義の概念ラベル（同じラベルを持つ語は同義語とみなして誤答にしない）。無ければ正解の語義のものだけ使う */
   answerWordCores?: string[];
+  /** 誤答にしない見出し語（意味が近いと報告された組） */
+  avoidHeadwords?: Set<string>;
   /** 候補プール（全語義）。正解自身が含まれていてもよい */
   pool: Candidate[];
   mode: CardMode;
@@ -186,6 +188,7 @@ export function selectDistractors(input: DistractorInput): Candidate[] {
   const usable = (c: Candidate) => {
     if (c.wordId === answer.wordId) return false;
     if (normalizeText(c.headword) === answerHead) return false;
+    if (input.avoidHeadwords?.has(c.headword)) return false;
     if (normalizeText(choiceText(c, mode)) === answerText) return false;
     // 意味が正解語のどれかの語義と重なる → 正解が 2 つになるので除外
     if (meanings.some((m) => looksSynonymous(m, c.meaning))) return false;
@@ -255,6 +258,7 @@ export interface ContextInput {
   /** 正解の単語の全語義の意味 */
   answerWordMeanings: string[];
   answerWordCores?: string[];
+  avoidHeadwords?: Set<string>;
   pool: Candidate[];
   count?: number;
   rng?: () => number;
@@ -283,6 +287,7 @@ export function selectContextDistractors(input: ContextInput): Candidate[] {
         answer: input.answer,
         answerWordMeanings: input.answerWordMeanings,
         answerWordCores: input.answerWordCores,
+        avoidHeadwords: input.avoidHeadwords,
         pool: input.pool,
         mode: 'en2ja',
         count: count - chosen.length,
