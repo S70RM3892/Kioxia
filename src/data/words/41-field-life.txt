@@ -1,0 +1,467 @@
+# 分野別の補充: 生物・環境・医療（語義・例文は自作）
+
+@ instinctive | adjective | 7318 | 予想,B2
+- | 本能的な、直感的な | | Young birds show an {{instinctive}} fear of shapes that resemble hawks. | 若い鳥は、タカに似た形に対して本能的な恐怖を示す。
+
+@ mimicry | noun | 7865 | 予想,B2
+- | 擬態、模倣 | | Through {{mimicry}}, some harmless insects come to look like dangerous wasps. | 擬態によって、無害な昆虫の中には危険なハチに似た姿になるものがいる。
+
+@ camouflage | noun | 6484 | 予想,B2
+- | 偽装、保護色 | | The moth's {{camouflage}} makes it almost invisible against the bark of a tree. | その蛾の保護色のおかげで、木の幹の上ではほとんど見えない。
+
+
+
+@ kin | noun | 6042 | 予想,B2
+- | 親族、血縁者 | | Many animals are more willing to help their {{kin}} than unrelated individuals. | 多くの動物は、血縁のない個体よりも親族を進んで助ける。
+
+@ kinship | noun | 7295 | 予想,B2
+- | 血縁関係、親近感 | | Some scholars argue that we should feel a sense of {{kinship}} with other species. | 他の種に対して親近感を抱くべきだと論じる学者もいる。
+
+
+
+
+
+
+@ courtship | noun | 6794 | 予想,B2
+- | 求愛（行動） | | Male birds often perform elaborate {{courtship}} displays to attract a mate. | 雄の鳥はしばしば、つがいの相手を引きつけるために手の込んだ求愛の誇示をする。
+
+@ mating | noun | 6102 | 予想,B2
+- | 交尾、つがいになること | | During the {{mating}} season, the frogs gather in huge numbers near the pond. | 繁殖期には、そのカエルが池の近くに大量に集まる。
+
+@ habituate | verb | 7908 | 予想,B2
+- | ～を慣らす | habituate A to B | Gorillas in the reserve have been {{habituated}} to the presence of human observers. | 保護区のゴリラは、人間の観察者がいることに慣らされている。
+
+@ imprinting | noun | 7532 | 予想,B2
+- | 刷り込み | | Through {{imprinting}}, a newly hatched duckling follows the first moving object it sees. | 刷り込みによって、孵化したばかりのアヒルのひなは最初に見た動くものについていく。
+
+@ predation | noun | 7756 | 予想,B2
+- | 捕食 | | On islands without {{predation}}, some birds gradually lost the ability to fly. | 捕食者のいない島では、一部の鳥がしだいに飛ぶ能力を失った。
+
+@ gregarious | adjective | 7957 | 予想,B2
+- | 群居性の、社交的な | | Unlike solitary tigers, lions are {{gregarious}} animals that live in groups. | 単独で暮らすトラと違い、ライオンは群れで生活する群居性の動物だ。
+
+@ migrate | verb | 4936 | 予想,B1
+- | 移動する、移住する | | Every autumn these birds {{migrate}} thousands of kilometers to warmer regions. | 毎年秋になると、この鳥たちは何千キロも移動して暖かい地域へ渡る。
+
+@ migratory | adjective | 7510 | 予想,B2
+- | 渡りをする、移動性の | | Rising temperatures are changing the routes of many {{migratory}} species. | 気温の上昇が、多くの渡りをする種の経路を変えつつある。
+
+@ hibernate | verb | 7642 | 予想,B2
+- | 冬眠する | | Bears {{hibernate}} through the winter, living on the fat they stored in autumn. | クマは秋に蓄えた脂肪で生き延びながら冬じゅう冬眠する。
+
+@ chimpanzee | noun | 3885 | 予想,B1
+- | チンパンジー | | Researchers observed a {{chimpanzee}} using a stick to pull insects out of a nest. | 研究者たちは、チンパンジーが棒を使って巣から虫を引き出すのを観察した。
+
+@ octopus | noun | 4701 | 予想,B1
+- | タコ | | The {{octopus}} can solve simple puzzles despite having a brain very unlike ours. | タコは、脳が私たちのものとまったく異なるにもかかわらず、簡単な問題を解くことができる。
+
+@ crow | noun | 4497 | 予想,B1
+- | カラス | | Some {{crows}} drop nuts onto roads so that passing cars will crack them open. | カラスの中には、通る車に割らせるために木の実を道路に落とすものがいる。
+
+@ rodent | noun | 6510 | 予想,B2
+- | 齧歯類（ネズミなど） | | Rats and other {{rodents}} adapt quickly to life in large cities. | ネズミなどの齧歯類は、大都市での生活にすばやく適応する。
+
+@ reptile | noun | 6672 | 予想,B2
+- | 爬虫類 | | Unlike mammals, {{reptiles}} rely on outside heat to keep their bodies warm. | 哺乳類と違い、爬虫類は体を温かく保つのに外部の熱に頼っている。
+
+@ invertebrate | noun | 8014 | 予想,B2
+- | 無脊椎動物 | | Insects, spiders and worms are all {{invertebrates}}, animals without a backbone. | 昆虫、クモ、ミミズはみな無脊椎動物、つまり背骨のない動物だ。
+
+@ carnivore | noun | 7370 | 予想,B2
+- | 肉食動物 | | Large {{carnivores}} need vast territories to find enough prey. | 大型の肉食動物は、十分な獲物を見つけるのに広大な縄張りを必要とする。
+
+@ herbivore | noun | 7775 | 予想,B2
+- | 草食動物 | | When wolves disappeared, the number of {{herbivores}} such as deer increased sharply. | オオカミがいなくなると、シカなどの草食動物の数が急増した。
+
+@ dexterity | noun | 7314 | 予想,B2
+- | 器用さ | | The {{dexterity}} of the human hand made the use of complex tools possible. | 人間の手の器用さが、複雑な道具の使用を可能にした。
+
+@ feed on | phrase | 4778 | 予想,B1
+- | ～を餌にする | | Many birds {{feed on}} insects that would otherwise damage the crops. | 多くの鳥は、放っておけば作物を傷める昆虫を餌にしている。
+
+@ prey on | phrase | 7661 | 予想,B2
+- | ～を捕食する、～を食い物にする | | Owls {{prey on}} mice and other small animals at night. | フクロウは夜間にネズミなどの小動物を捕食する。
+
+@ in the wild | phrase | 4708 | 予想,B1
+- | 野生で、自然の状態で | | Fewer than a thousand of these tigers survive {{in the wild}} today. | 今日、野生で生き残っているこのトラは千頭に満たない。
+
+@ survival of the fittest | phrase | 7989 | 予想,B2
+- | 適者生存 | | The phrase {{survival of the fittest}} is often misunderstood as meaning that the strongest always win. | 「適者生存」という言葉は、最も強い者が常に勝つという意味だとしばしば誤解されている。
+
+@ common ancestor | phrase | 7935 | 予想,B2
+- | 共通の祖先 | | Humans and chimpanzees share a {{common ancestor}} that lived several million years ago. | 人間とチンパンジーは、数百万年前に生きていた共通の祖先をもつ。
+
+@ gene pool | phrase | 7231 | 予想,B2
+- | 遺伝子プール | | A small, isolated population has a limited {{gene pool}} and is vulnerable to disease. | 孤立した小さな集団は遺伝子プールが限られており、病気に弱い。
+
+@ heredity | noun | 7531 | 予想,B2
+- | 遺伝 | | Mendel's experiments with peas revealed the basic laws of {{heredity}}. | メンデルのエンドウ豆の実験が遺伝の基本法則を明らかにした。
+
+@ heritable | adjective | 8073 | 予想,B2
+- | 遺伝しうる | | Natural selection can act only on traits that are {{heritable}}. | 自然選択は遺伝しうる形質にしか作用しない。
+
+@ recessive | adjective | 7876 | 予想,B2
+- | 劣性の、潜性の | | A {{recessive}} trait appears only when a child inherits the gene from both parents. | 潜性の形質は、子が両親の双方からその遺伝子を受け継いだときにだけ現れる。
+
+
+
+@ variant | noun | 7696 | 予想,B2
+- | 変異型、変種 | | A new {{variant}} of the virus spread more easily than the original strain. | そのウイルスの新たな変異型は、元の株よりも感染が広がりやすかった。
+
+
+@ inbreeding | noun | 7476 | 予想,B2
+- | 近親交配 | | Generations of {{inbreeding}} left the zoo animals prone to genetic disorders. | 何世代にもわたる近親交配のせいで、その動物園の動物は遺伝性疾患にかかりやすくなった。
+
+@ advantageous | adjective | 7338 | 予想,B2
+- | 有利な | be advantageous to A | A trait that is {{advantageous}} in one environment may be harmful in another. | ある環境で有利な形質が、別の環境では有害なこともある。
+
+@ confer | verb | 6720 | 予想,B2
+- | （利益など）を与える | confer A on B | Long legs may {{confer}} an advantage on animals that must escape fast predators. | 長い脚は、速い捕食者から逃げなければならない動物に有利さを与えるのかもしれない。
+
+@ domestication | noun | 8063 | 予想,B2
+- | 家畜化、栽培化 | | The {{domestication}} of wheat transformed human societies in the Middle East. | 小麦の栽培化は、中東の人間社会を一変させた。
+
+@ plasticity | noun | 7873 | 予想,B2
+- | 可塑性、柔軟性 | | The {{plasticity}} of the young brain allows children to learn languages with ease. | 若い脳の可塑性のおかげで、子どもは楽々と言語を習得できる。
+
+@ hardwired | adjective | 7774 | 予想,B2
+- | 生まれつき組み込まれた | | Some psychologists believe that a fear of snakes is {{hardwired}} into the human brain. | ヘビへの恐怖は人間の脳に生まれつき組み込まれていると考える心理学者もいる。
+
+
+@ susceptibility | noun | 7832 | 予想,B2
+- | 感染［影響］しやすさ | susceptibility to A | Stress can increase our {{susceptibility}} to colds and other infections. | ストレスは風邪などの感染症へのかかりやすさを高めることがある。
+
+@ pass down | phrase | 4547 | 予想,B1
+- | ～を（次の世代に）伝える | | Songbirds {{pass down}} their songs from one generation to the next. | 鳴き鳥は世代から世代へと歌を受け継いでいく。
+
+
+
+@ die out | phrase | 3662 | 予想,B1
+- | 絶滅する、消えていく | | Without protection, the species could {{die out}} within a few decades. | 保護がなければ、その種は数十年のうちに絶滅しかねない。
+
+@ wipe out | phrase | 4905 | 予想,B1
+- | ～を全滅させる | | A single disease could {{wipe out}} a crop grown from identical plants. | 同一の株から育てた作物は、たった一つの病気で全滅しかねない。
+
+@ symbiosis | noun | 7654 | 予想,B2
+- | 共生 | | The {{symbiosis}} between corals and tiny algae is essential to the health of the reef. | サンゴと微小な藻類の共生は、サンゴ礁の健全さに不可欠だ。
+
+@ symbiotic | adjective | 7329 | 予想,B2
+- | 共生の | | Bees and flowering plants have a {{symbiotic}} relationship that benefits both. | ハチと花を咲かせる植物は、双方に利益のある共生関係にある。
+
+@ parasitic | adjective | 7255 | 予想,B2
+- | 寄生性の | | Some {{parasitic}} worms can change the behavior of the animals they live in. | 寄生性の虫の中には、宿主の動物の行動を変えてしまうものがいる。
+
+@ pollination | noun | 8023 | 予想,B2
+- | 受粉 | | Nearly three quarters of food crops depend at least partly on {{pollination}} by animals. | 食用作物の 4 分の 3 近くが、少なくとも部分的に動物による受粉に頼っている。
+
+@ pollinator | noun | 8096 | 予想,B2
+- | 花粉媒介者 | | The decline of bees and other {{pollinators}} threatens global food production. | ハチなどの花粉媒介者の減少は、世界の食料生産を脅かしている。
+
+@ decompose | verb | 7247 | 予想,B2
+- | 分解する、腐敗する | | Fallen leaves {{decompose}} and return their nutrients to the soil. | 落ち葉は分解され、その養分を土に戻す。
+
+@ fauna | noun | 7194 | 予想,B2
+- | 動物相（ある地域の動物全体） | | The unique {{fauna}} of Australia evolved in long isolation from other continents. | オーストラリア独特の動物相は、他の大陸から長く隔絶された中で進化した。
+
+@ flora | noun | 6384 | 予想,B2
+- | 植物相（ある地域の植物全体） | | The island's {{flora}} includes many plants found nowhere else on earth. | その島の植物相には、地球上の他のどこにも見られない植物が多く含まれる。
+
+@ food chain | phrase | 4877 | 予想,B1
+- | 食物連鎖 | | Toxic chemicals become more concentrated as they move up the {{food chain}}. | 有毒な化学物質は、食物連鎖を上がっていくにつれてより濃縮される。
+
+@ endangered | adjective | 4635 | 予想,B1
+- | 絶滅の危機にある | | The park was created to protect {{endangered}} species such as the snow leopard. | その公園は、ユキヒョウなどの絶滅危惧種を守るためにつくられた。
+
+@ coexistence | noun | 7632 | 予想,B2
+- | 共存 | | Peaceful {{coexistence}} between farmers and elephants requires careful planning. | 農民とゾウの平和的な共存には、注意深い計画が必要だ。
+
+
+
+@ endemic | adjective | 7739 | 予想,B2
+- | 固有の、（病気が）地方特有の | be endemic to A | Many of the birds on these islands are {{endemic}} to a single valley. | これらの島の鳥の多くは、ただ一つの谷に固有のものだ。
+
+@ abound | verb | 7389 | 予想,B2
+- | 豊富にある、たくさんいる | abound in A | Before the dam was built, fish {{abounded}} in this river. | ダムが建設される前、この川には魚がたくさんいた。
+
+@ rebound | verb | 6256 | 予想,B2
+- | （数などが）回復する、持ち直す | | Once hunting was banned, the whale population slowly {{rebounded}}. | 捕鯨が禁止されると、クジラの個体数はゆっくりと回復した。
+
+@ cull | verb | 7846 | 予想,B2
+- | （動物）を間引く、選んで殺処分する | | Officials decided to {{cull}} the deer to protect the young trees in the forest. | 当局は森の若木を守るためにシカを間引くことにした。
+
+@ poach | verb | 7430 | 予想,B2
+- | （動物）を密猟する | | Elephants are still {{poached}} for their ivory in parts of Africa. | アフリカの一部では、象牙を目当てに今もゾウが密猟されている。
+
+@ graze | verb | 7024 | 予想,B2
+- | 草を食べる、放牧する | | Sheep {{graze}} on the hillsides throughout the summer. | 夏の間ずっと、羊が丘の斜面で草を食んでいる。
+
+@ pesticide | noun | 7405 | 予想,B2
+- | 殺虫剤、農薬 | | Heavy use of {{pesticides}} has been linked to the decline of wild bees. | 農薬の大量使用は、野生のハチの減少と関連づけられている。
+
+@ regenerate | verb | 7325 | 予想,B2
+- | 再生する、～を再生させる | | Some lizards can {{regenerate}} a lost tail within a few weeks. | トカゲの中には、失った尾を数週間で再生できるものがいる。
+
+@ reintroduce | verb | 7686 | 予想,B2
+- | （動物）を再導入する | | Wolves were {{reintroduced}} into the national park after an absence of seventy years. | 70 年間姿を消していたオオカミが、その国立公園に再導入された。
+
+@ outcompete | verb | 8087 | 予想,B2
+- | ～との競争に勝つ | | Invasive plants often {{outcompete}} native species for light and water. | 外来植物はしばしば光と水をめぐる競争で在来種に勝ってしまう。
+
+
+@ interdependent | adjective | 8012 | 予想,B2
+- | 相互に依存した | | In an ecosystem, plants and animals are {{interdependent}} in complex ways. | 生態系では、植物と動物は複雑なかたちで互いに依存し合っている。
+
+
+@ ripple effect | phrase | 7941 | 予想,B2
+- | 波及効果 | | The loss of a single species can have a {{ripple effect}} throughout the ecosystem. | たった一つの種の消失が、生態系全体に波及効果を及ぼしうる。
+
+@ conservationist | noun | 7897 | 予想,B2
+- | 自然保護活動家 | | {{Conservationists}} are working with local farmers to protect the remaining forest. | 自然保護活動家たちは、残された森を守るため地元の農家と協力している。
+
+@ stewardship | noun | 7980 | 予想,B2
+- | 管理（責任）、受託責任 | | Responsible {{stewardship}} of the land means passing it on in good condition. | 土地を責任をもって管理するとは、よい状態で次の世代に引き継ぐことだ。
+
+@ overfishing | noun | 7967 | 予想,B2
+- | 乱獲 | | {{Overfishing}} has caused cod stocks in the North Atlantic to collapse. | 乱獲によって、北大西洋のタラ資源は崩壊した。
+
+@ overpopulation | noun | 8019 | 予想,B2
+- | 人口過剰、個体数過剰 | | Some writers blamed {{overpopulation}} for the destruction of natural habitats. | 自然の生息地の破壊を人口過剰のせいにした著述家もいた。
+
+
+@ algae | noun | 7287 | 予想,B2
+- | 藻類 | | Warm water fertilized by farm runoff allows {{algae}} to grow out of control. | 農地からの流出水で富栄養化した温かい水では、藻類が手に負えないほど繁殖する。
+
+@ bloom | verb | 4430 | 予想,B1
+- | 花が咲く、栄える | | Warmer springs cause many plants to {{bloom}} earlier than they used to. | 春が暖かくなり、多くの植物が以前より早く花を咲かせるようになっている。
+
+@ mitigate | verb | 7319 | 予想,B2
+- | ～を和らげる、軽減する | | Planting trees in cities can {{mitigate}} the effects of extreme heat. | 都市に木を植えることで、猛暑の影響を和らげることができる。
+
+@ mitigation | noun | 7917 | 予想,B2
+- | 緩和、軽減 | | Climate policy involves both {{mitigation}} and adaptation to changes already under way. | 気候政策には、緩和と、すでに進行中の変化への適応の両方が含まれる。
+
+@ renewable | adjective | 4984 | 予想,B1
+- | 再生可能な | | The country aims to produce half of its electricity from {{renewable}} sources by 2035. | その国は、2035 年までに電力の半分を再生可能な資源から生み出すことを目指している。
+
+@ sustainability | noun | 7932 | 予想,B2
+- | 持続可能性 | | Consumers increasingly care about the {{sustainability}} of the products they buy. | 消費者は、買う製品の持続可能性をますます気にかけるようになっている。
+
+@ deplete | verb | 7735 | 予想,B2
+- | ～を枯渇させる、激減させる | | Intensive farming has {{depleted}} the soil of essential nutrients. | 集約農業は、土壌から必須の養分を奪ってしまった。
+
+@ depletion | noun | 7524 | 予想,B2
+- | 枯渇、減少 | | The {{depletion}} of groundwater threatens farming in many dry regions. | 地下水の枯渇が、多くの乾燥地域で農業を脅かしている。
+
+@ pollute | verb | 4929 | 予想,B1
+- | ～を汚染する | | Factories once {{polluted}} the river so badly that no fish could survive. | かつて工場がその川をひどく汚染したため、魚は 1 匹も生きられなかった。
+
+@ greenhouse gas | phrase | 5003 | 予想,B1
+- | 温室効果ガス | | Cattle farming is a major source of {{greenhouse gas}} emissions. | 牛の飼育は温室効果ガスの主要な排出源である。
+
+@ fossil fuel | phrase | 5008 | 予想,B1
+- | 化石燃料 | | Burning {{fossil fuel}} releases carbon that was stored underground for millions of years. | 化石燃料を燃やすと、何百万年も地下に蓄えられていた炭素が放出される。
+
+@ tipping point | phrase | 7938 | 予想,B2
+- | 転換点、臨界点 | | Scientists fear that the rainforest may be approaching a {{tipping point}} beyond which it turns into grassland. | 科学者たちは、その熱帯雨林が草原へと変わってしまう臨界点に近づいているのではないかと恐れている。
+
+@ methane | noun | 6811 | 予想,B2
+- | メタン | | {{Methane}} traps far more heat than carbon dioxide over a short period. | メタンは短期間では二酸化炭素よりはるかに多くの熱を閉じ込める。
+
+@ thaw | verb | 6591 | 予想,B2
+- | 解ける、～を解かす | | As the frozen ground {{thaws}}, it releases gases that further warm the planet. | 凍った地面が解けるにつれて、さらに地球を温暖化させる気体が放出される。
+
+@ wildfire | noun | 4837 | 予想,B1
+- | 山火事、森林火災 | | Longer dry seasons have made {{wildfires}} more frequent and more destructive. | 乾季が長くなり、山火事がより頻繁かつ破壊的になった。
+
+@ heatwave | noun | 4995 | 予想,B1
+- | 熱波 | | The {{heatwave}} last summer led to thousands of deaths among the elderly. | 昨夏の熱波は、高齢者の間で何千人もの死者を出した。
+
+@ submerge | verb | 7358 | 予想,B2
+- | ～を水没させる、沈める | | Rising seas could {{submerge}} several low-lying island nations by the end of the century. | 海面上昇によって、今世紀末までにいくつかの低地の島国が水没するかもしれない。
+
+@ anthropogenic | adjective | 8049 | 予想,B2
+- | 人為的な、人間活動による | | Most scientists agree that recent warming is largely {{anthropogenic}}. | 近年の温暖化の大部分が人為的なものだという点で、ほとんどの科学者の意見は一致している。
+
+
+
+
+@ biodegradable | adjective | 7629 | 予想,B2
+- | 生分解性の | | The company replaced its plastic bags with {{biodegradable}} ones made from corn. | その会社はレジ袋を、トウモロコシからつくった生分解性のものに切り替えた。
+
+@ toxicity | noun | 7259 | 予想,B2
+- | 毒性 | | The {{toxicity}} of the chemical was not recognized until decades after it was released. | その化学物質の毒性は、使用が始まって何十年もたつまで認識されなかった。
+
+@ contaminant | noun | 7898 | 予想,B2
+- | 汚染物質 | | Tests found several {{contaminants}} in the town's drinking water. | 検査の結果、町の飲料水からいくつかの汚染物質が見つかった。
+
+@ decimate | verb | 7671 | 予想,B2
+- | ～を激減させる、大量に殺す | | A fungal disease has {{decimated}} frog populations around the world. | ある真菌の病気が、世界中のカエルの個体数を激減させた。
+
+@ drastically | adverb | 7445 | 予想,B2
+- | 劇的に、大幅に | | Human activity has {{drastically}} altered the face of the planet. | 人間の活動は地球の姿を劇的に変えてしまった。
+
+
+@ pathogen | noun | 7404 | 予想,B2
+- | 病原体 | | Bats carry many {{pathogens}} without becoming ill themselves. | コウモリは自らは病気にならずに多くの病原体を保有している。
+
+@ antibody | noun | 7521 | 予想,B2
+- | 抗体 | | After infection, the body produces {{antibodies}} that recognize the virus. | 感染後、体はそのウイルスを認識する抗体をつくる。
+
+@ vaccinate | verb | 7795 | 予想,B2
+- | ～に予防接種をする | vaccinate A against B | Children in the region are now routinely {{vaccinated}} against measles. | その地域の子どもは今では定期的にはしかの予防接種を受けている。
+
+@ herd immunity | phrase | 7728 | 予想,B2
+- | 集団免疫 | | {{Herd immunity}} protects people who cannot be vaccinated for medical reasons. | 集団免疫は、医学的な理由で予防接種を受けられない人々を守る。
+
+@ microbial | adjective | 7963 | 予想,B2
+- | 微生物の | | The {{microbial}} life in our intestines influences both digestion and mood. | 腸内の微生物は、消化と気分の両方に影響を与える。
+
+@ contagion | noun | 7311 | 予想,B2
+- | 接触感染、（感情などの）伝染 | | Laughter spreads through a group by a kind of emotional {{contagion}}. | 笑いは一種の感情の伝染によって集団に広がる。
+
+@ infest | verb | 7503 | 予想,B2
+- | （害虫などが）～にはびこる | be infested with A | The old warehouse was {{infested}} with rats and insects. | その古い倉庫にはネズミや虫がはびこっていた。
+
+@ virulent | adjective | 7622 | 予想,B2
+- | 毒性の強い、悪性の | | A more {{virulent}} strain of the disease appeared in the second year. | 2 年目には、その病気のより毒性の強い株が現れた。
+
+@ asymptomatic | adjective | 7596 | 予想,B2
+- | 無症状の | | Many infected people remained {{asymptomatic}} but could still spread the virus. | 感染者の多くは無症状のままだったが、それでもウイルスを広める可能性があった。
+
+@ obesity | noun | 7321 | 予想,B2
+- | 肥満 | | Rates of childhood {{obesity}} have risen sharply in many developed countries. | 多くの先進国で子どもの肥満率が急上昇している。
+
+@ malnutrition | noun | 7275 | 予想,B2
+- | 栄養失調 | | {{Malnutrition}} in early childhood can affect brain development for life. | 幼児期の栄養失調は、生涯にわたって脳の発達に影響しうる。
+
+@ metabolic | adjective | 7007 | 予想,B2
+- | 代謝の | | Hummingbirds have an extremely high {{metabolic}} rate and must eat almost constantly. | ハチドリは代謝率が極めて高く、ほとんど絶えず食べ続けなければならない。
+
+@ digestive | adjective | 6946 | 予想,B2
+- | 消化の | | Bacteria in the {{digestive}} system help break down fiber that we cannot digest alone. | 消化器系の細菌は、人間だけでは消化できない繊維の分解を助ける。
+
+@ allergy | noun | 4735 | 予想,B1
+- | アレルギー | allergy to A | Some researchers link the rise in {{allergies}} to overly clean environments. | アレルギーの増加を清潔すぎる環境と結びつける研究者もいる。
+
+@ gut | noun | 5723 | 予想,B2
+- | 腸、消化管 | | The bacteria living in your {{gut}} may influence your mood. | 腸に住む細菌が気分に影響している可能性がある。
+- | 直感 | | Doctors are taught not to rely only on their {{gut}} feelings when making a diagnosis. | 医師は、診断を下す際に直感だけに頼らないよう教えられる。
+
+@ malignant | adjective | 6759 | 予想,B2
+- | 悪性の | | The doctors found that the tumor was {{malignant}} and needed immediate treatment. | 医師たちは、その腫瘍が悪性で即座の治療が必要だと判断した。
+
+@ relapse | noun | 6931 | 予想,B2
+- | 再発、逆戻り | | Patients who stop taking the medicine too early face a high risk of {{relapse}}. | 薬を早くやめすぎた患者は、再発の危険が高い。
+
+@ recur | verb | 7972 | 予想,B2
+- | 再発する、繰り返し起こる | | The symptoms may {{recur}} if the infection is not fully treated. | 感染が完全に治療されなければ、症状が再発するかもしれない。
+
+@ euthanasia | noun | 7268 | 予想,B2
+- | 安楽死 | | The legalization of {{euthanasia}} remains a deeply divisive issue. | 安楽死の合法化は、今も意見が深く分かれる問題である。
+
+@ palliative | adjective | 7924 | 予想,B2
+- | 緩和の、（苦痛を）和らげる | | {{Palliative}} care aims to relieve pain rather than to cure the disease. | 緩和ケアは、病気を治すことよりも痛みを和らげることを目的とする。
+
+@ caregiver | noun | 5603 | 予想,B2
+- | 介護者、世話をする人 | | Many {{caregivers}} of dementia patients are themselves elderly. | 認知症患者の介護者の多くは、自身も高齢者である。
+
+@ clinician | noun | 7895 | 予想,B2
+- | 臨床医 | | {{Clinicians}} must balance the benefits of a treatment against its risks. | 臨床医は、治療の利益とその危険性とを比較して判断しなければならない。
+
+@ healthcare | noun | 4902 | 予想,B1
+- | 医療、保健 | | An aging population puts growing pressure on the {{healthcare}} system. | 人口の高齢化は、医療制度にますます大きな負担をかけている。
+
+@ overdose | noun | 6285 | 予想,B2
+- | 過剰摂取 | | An {{overdose}} of even a common painkiller can seriously damage the liver. | ありふれた鎮痛剤でも、過剰摂取すると肝臓に深刻な害を与えうる。
+
+@ succumb | verb | 7386 | 予想,B2
+- | 屈する、（病気で）死ぬ | succumb to A | Thousands of people {{succumbed}} to the disease before a vaccine was developed. | ワクチンが開発されるまでに、何千人もの人がその病気で亡くなった。
+
+@ eradication | noun | 7470 | 予想,B2
+- | 根絶、撲滅 | | The {{eradication}} of smallpox is one of the greatest achievements of modern medicine. | 天然痘の根絶は、近代医学の最大の業績の一つである。
+
+@ screening | noun | 6159 | 予想,B2
+- | 検診、ふるい分け | | Regular {{screening}} can detect certain cancers at an early stage. | 定期的な検診によって、ある種のがんは早期に発見できる。
+
+@ carrier | noun | 5858 | 予想,B2
+- | 保菌者、媒介するもの | | A person can be a {{carrier}} of the disease without showing any symptoms. | 人は何の症状も示さずにその病気の保菌者となりうる。
+
+@ resistant | adjective | 6941 | 予想,B2
+- | 抵抗力のある、耐性のある | be resistant to A | Overuse of antibiotics has produced bacteria that are {{resistant}} to most drugs. | 抗生物質の使いすぎが、大半の薬に耐性のある細菌を生み出した。
+
+@ side effect | phrase | 4861 | 予想,B1
+- | 副作用 | | The drug works well, but it has a serious {{side effect}} in some patients. | その薬はよく効くが、一部の患者には深刻な副作用がある。
+
+@ life expectancy | phrase | 5011 | 予想,B1
+- | 平均余命、平均寿命 | | Clean water did more to raise {{life expectancy}} than any new medicine. | きれいな水は、どんな新薬よりも平均寿命を延ばすのに貢献した。
+
+@ risk factor | phrase | 7554 | 予想,B2
+- | 危険因子 | | Smoking is the most important {{risk factor}} for lung cancer. | 喫煙は肺がんの最も重要な危険因子である。
+
+@ immune system | phrase | 4985 | 予想,B1
+- | 免疫系 | | Lack of sleep can weaken the {{immune system}} and make us more likely to fall ill. | 睡眠不足は免疫系を弱め、病気にかかりやすくすることがある。
+
+@ ward off | phrase | 7233 | 予想,B2
+- | ～を防ぐ、寄せつけない | | People once believed that certain herbs could {{ward off}} the plague. | かつて人々は、ある種の薬草がペストを防ぐと信じていた。
+
+@ fight off | phrase | 5838 | 予想,B2
+- | ～を撃退する、（病気）に打ち勝つ | | A healthy body can usually {{fight off}} a mild infection within a few days. | 健康な体なら、軽い感染症はたいてい数日で撃退できる。
+
+@ epidemiology | noun | 7741 | 予想,B2
+- | 疫学 | | Modern {{epidemiology}} began when a doctor traced a cholera outbreak to a single water pump. | 近代の疫学は、ある医師がコレラの流行の原因を一つの井戸ポンプにたどったときに始まった。
+
+
+@ efficacy | noun | 7468 | 予想,B2
+- | 有効性、効き目 | | Large trials are needed to prove the {{efficacy}} of a new vaccine. | 新しいワクチンの有効性を証明するには大規模な試験が必要だ。
+
+
+
+
+
+
+@ confound | verb | 6792 | 予想,B2
+- | ～を当惑させる、（予想など）を覆す | | The animal's ability to count {{confounded}} researchers who thought only humans could do it. | その動物が数を数えられることは、人間にしかできないと考えていた研究者を当惑させた。
+
+@ detrimental | adjective | 7375 | 予想,B2
+- | 有害な | be detrimental to A | Too much screen time may be {{detrimental}} to children's sleep. | 画面を見る時間が長すぎると、子どもの睡眠に有害かもしれない。
+
+@ afflict | verb | 7839 | 予想,B2
+- | ～を苦しめる | be afflicted with A | Malaria still {{afflicts}} millions of people in tropical regions. | マラリアは今も熱帯地方の何百万もの人々を苦しめている。
+
+@ debilitating | adjective | 7162 | 予想,B2
+- | 衰弱させる、生活に支障をきたす | | Chronic pain can be {{debilitating}}, making it hard to work or sleep. | 慢性的な痛みは人を衰弱させ、働くことも眠ることも難しくしうる。
+
+@ impairment | noun | 7643 | 予想,B2
+- | 障害、（機能の）低下 | | Mild cognitive {{impairment}} does not always lead to dementia. | 軽度の認知機能の低下が、必ずしも認知症につながるわけではない。
+
+@ degenerative | adjective | 7565 | 予想,B2
+- | 退行性の、進行性の | | Alzheimer's is a {{degenerative}} disease that slowly destroys memory. | アルツハイマー病は、ゆっくりと記憶を破壊していく進行性の病気だ。
+
+@ aging | noun | 4625 | 予想,B1
+- | 老化、高齢化 | | Scientists are studying why some animals show almost no signs of {{aging}}. | 科学者たちは、なぜ一部の動物にはほとんど老化の兆候が見られないのかを研究している。
+
+@ lifespan | noun | 7401 | 予想,B2
+- | 寿命 | | Small dogs generally have a longer {{lifespan}} than large ones. | 小型犬は一般に大型犬より寿命が長い。
+
+@ dietary | adjective | 7394 | 予想,B2
+- | 食事の、食物の | | {{Dietary}} changes alone can sometimes control high blood pressure. | 食事の変化だけで高血圧を抑えられることもある。
+
+@ ingest | verb | 7273 | 予想,B2
+- | ～を摂取する、飲み込む | | Seabirds often {{ingest}} pieces of plastic, mistaking them for food. | 海鳥はしばしばプラスチックの破片を餌と間違えて飲み込む。
+
+@ physiological | adjective | 7125 | 予想,B2
+- | 生理的な、生理学の | | Fear produces {{physiological}} changes such as a faster heartbeat. | 恐怖は、心拍が速くなるといった生理的な変化を引き起こす。
+
+@ pregnancy | noun | 4376 | 予想,B1
+- | 妊娠（期間） | | Smoking during {{pregnancy}} can harm the development of the unborn child. | 妊娠中の喫煙は、胎児の発育に害を与えうる。
+
+@ neuroscience | noun | 7965 | 予想,B2
+- | 神経科学 | | Recent advances in {{neuroscience}} have changed how we think about free will. | 神経科学の最近の進歩は、自由意志についての私たちの考え方を変えた。
+
+@ rewire | verb | 7257 | 予想,B2
+- | （脳など）の回路をつなぎ直す | | Learning a new skill can {{rewire}} the brain even in old age. | 新しい技能を学ぶと、老年になっても脳の回路がつなぎ直されうる。
+
+
+
+@ inhibition | noun | 7294 | 予想,B2
+- | 抑制、ためらい | | Alcohol reduces {{inhibition}}, making people say things they later regret. | アルコールは抑制を弱め、後で後悔するようなことを言わせてしまう。

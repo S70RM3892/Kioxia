@@ -1,0 +1,496 @@
+# 分野別の補充: 哲学・認知・心理（語義・例文は自作）
+
+@ consciously | adverb | 5466 | 予想,B2
+- | 意識的に、自覚して | | Most of our daily decisions are made without our {{consciously}} thinking about them. | 日々の決定の大半は、意識的に考えることなく下されている。
+
+@ unconsciously | adverb | 5327 | 予想,B2
+- | 無意識に、知らず知らずに | | People often {{unconsciously}} copy the gestures of the person they are talking to. | 人は話し相手の身ぶりを無意識にまねることが多い。
+
+@ self-awareness | noun | 7883 | 予想,B2
+- | 自己認識、自覚 | | Some scientists regard {{self-awareness}} as the feature that most clearly separates humans from other animals. | 自己認識こそ人間を他の動物から最もはっきり分ける特徴だと考える科学者もいる。
+
+@ self-conscious | adjective | 7591 | 予想,B2
+- | 人目を気にする、自意識過剰な | | Teenagers often feel {{self-conscious}} about the way they look in front of others. | 十代の若者は人前での自分の見た目を気にしがちだ。
+- | 意識的な、自覚的な | | The novelist made a {{self-conscious}} effort to avoid the style of her famous father. | その小説家は有名な父親の文体を避けようと意識的に努めた。
+
+@ ego | noun | 5802 | 予想,B2
+- | 自我、うぬぼれ | | Admitting a mistake in public can be painful because it threatens our {{ego}}. | 人前で誤りを認めるのがつらいのは、それが自我を脅かすからだ。
+
+@ psyche | noun | 6266 | 予想,B2
+- | 精神、心（の働き） | | War leaves deep marks not only on the body but also on the human {{psyche}}. | 戦争は身体だけでなく人間の精神にも深い傷を残す。
+
+@ sentient | adjective | 7284 | 予想,B2
+- | 感覚（意識）を持つ | | If fish are {{sentient}} beings, we may need to rethink how we catch them. | もし魚が感覚を持つ存在なら、その捕り方を考え直す必要があるかもしれない。
+
+@ sentience | noun | 7978 | 予想,B2
+- | 感覚（意識）を持つこと、感受性 | | The debate over animal {{sentience}} has important consequences for how farms are run. | 動物に感覚があるかをめぐる議論は、農場の運営方法に重大な影響を及ぼす。
+
+@ sense of self | phrase | 7238 | 予想,B2
+- | 自己意識、自分という感覚 | | Memories of childhood play a central role in shaping our {{sense of self}}. | 子どもの頃の記憶は、自分という感覚を形づくるうえで中心的な役割を果たす。
+
+@ state of mind | phrase | 6130 | 予想,B2
+- | 精神状態、心の状態 | | Your {{state of mind}} can affect how you interpret an ambiguous remark. | 心の状態によって、あいまいな発言の解釈は変わりうる。
+
+@ embodied | adjective | 7602 | 予想,B2
+- | 身体を伴った、具現化された | | Some researchers argue that thinking is {{embodied}} and cannot be separated from movement and sensation. | 思考は身体を伴うもので、運動や感覚と切り離せないと主張する研究者もいる。
+
+@ experiential | adjective | 8068 | 予想,B2
+- | 経験に基づく、体験的な | | Children gain much {{experiential}} knowledge simply by playing with objects around them. | 子どもは身の回りの物で遊ぶだけで多くの経験的な知識を得る。
+
+@ metaphysical | adjective | 6978 | 予想,B2
+- | 形而上の、抽象的な | | Questions about the nature of time quickly become {{metaphysical}} rather than scientific. | 時間の本質に関する問いは、すぐに科学的というより形而上の問題になる。
+
+
+@ transcend | verb | 7260 | 予想,B2
+- | ～を超越する、～を超える | | Great works of art seem to {{transcend}} the culture and period in which they were made. | 優れた芸術作品は、生み出された文化や時代を超えるように思われる。
+
+@ introvert | noun | 7912 | 予想,B2
+- | 内向的な人 | | An {{introvert}} may enjoy company but needs time alone to recover energy afterward. | 内向的な人は人付き合いを楽しむこともあるが、その後でひとりで気力を回復する時間を要する。
+
+@ extrovert | noun | 7811 | 予想,B2
+- | 外向的な人 | | An {{extrovert}} tends to feel more energetic after spending time in a lively group. | 外向的な人はにぎやかな集団で過ごした後のほうが元気になる傾向がある。
+
+@ egocentric | adjective | 7568 | 予想,B2
+- | 自己中心的な | | Young children are naturally {{egocentric}} and assume others see the world as they do. | 幼い子どもは本来自己中心的で、他人も自分と同じように世界を見ていると思い込む。
+
+@ anthropomorphism | noun | 8050 | 予想,B2
+- | 擬人化 | | Describing a dog as feeling guilty may be a form of {{anthropomorphism}}. | 犬が罪悪感を抱いていると言うのは、一種の擬人化かもしれない。
+
+@ perceptual | adjective | 7870 | 予想,B2
+- | 知覚の、知覚的な | | Optical illusions reveal the shortcuts our {{perceptual}} system takes to save effort. | 目の錯覚は、知覚の仕組みが労力を省くためにとる近道を明らかにする。
+
+@ imperceptible | adjective | 7909 | 予想,B2
+- | 感知できないほどの、ごくわずかな | | The change in the color was so slow that it was almost {{imperceptible}}. | 色の変化はあまりにゆっくりで、ほとんど感知できなかった。
+
+@ illusory | adjective | 7959 | 予想,B2
+- | 錯覚の、見せかけの | | The sense of control that gamblers feel is largely {{illusory}}. | ギャンブラーが感じる支配感は、大部分が錯覚にすぎない。
+
+@ subliminal | adjective | 7077 | 予想,B2
+- | 意識下の、潜在意識に働きかける | | Claims about the power of {{subliminal}} advertising have often been exaggerated. | 意識下に働きかける広告の力についての主張は、しばしば誇張されてきた。
+
+@ salient | adjective | 7547 | 予想,B2
+- | 目立つ、顕著な | | We tend to remember the most {{salient}} details of an event and forget the rest. | 私たちは出来事の最も目立つ細部を覚え、残りは忘れがちだ。
+
+
+@ misjudge | verb | 7537 | 予想,B2
+- | ～を見誤る、～の判断を誤る | | Drivers often {{misjudge}} the speed of approaching cars at night. | 運転者は夜間、近づいてくる車の速度を見誤ることが多い。
+
+@ blind spot | phrase | 6624 | 予想,B2
+- | 盲点、死角 | | Everyone has a {{blind spot}} when it comes to judging their own abilities. | 自分の能力を評価することになると、誰にでも盲点がある。
+
+@ vigilant | adjective | 7044 | 予想,B2
+- | 用心深い、油断のない | | Animals that live in open fields must stay {{vigilant}} against predators at all times. | 開けた草原に住む動物は、常に捕食者を警戒していなければならない。
+
+@ effortless | adjective | 7316 | 予想,B2
+- | 楽々とした、努力を要しない | | Reading in our native language feels {{effortless}}, yet it involves complex processing. | 母語で読むのは楽々としているように感じるが、実は複雑な処理を伴う。
+
+@ retrieval | noun | 6826 | 予想,B2
+- | （記憶などの）想起、取り出し | | Testing yourself strengthens memory because it forces the {{retrieval}} of information. | 自分を試すと記憶が強まるのは、情報の想起を強いるからだ。
+
+@ retention | noun | 7516 | 予想,B2
+- | 保持、記憶の保持 | | Short breaks between study sessions can improve the {{retention}} of new vocabulary. | 学習の合間の短い休憩は、新しい語彙の保持を高めることがある。
+
+@ encode | verb | 7809 | 予想,B2
+- | ～を符号化する、（記憶として）～を取り込む | | Information that is linked to strong emotions is {{encoded}} more deeply in memory. | 強い感情と結びついた情報は、記憶にいっそう深く取り込まれる。
+
+@ consolidate | verb | 7266 | 予想,B2
+- | ～を強固にする、～を定着させる | | Sleep appears to {{consolidate}} what we learned during the day. | 睡眠は日中に学んだことを定着させるようだ。
+
+@ reconstruct | verb | 6815 | 予想,B2
+- | ～を再構成する、～を復元する | | Rather than replaying the past, we {{reconstruct}} it each time we remember. | 私たちは過去を再生するのではなく、思い出すたびに再構成している。
+
+@ forgetful | adjective | 4871 | 予想,B1
+- | 忘れっぽい | | My grandfather became more {{forgetful}} in his eighties but kept his sense of humor. | 祖父は八十代になって忘れっぽくなったが、ユーモアのセンスは失わなかった。
+
+@ eyewitness | noun | 6079 | 予想,B2
+- | 目撃者 | | Studies show that {{eyewitness}} accounts can be distorted by leading questions. | 研究によれば、目撃者の証言は誘導的な質問によってゆがめられることがある。
+
+@ evoke | verb | 7471 | 予想,B2
+- | ～を呼び起こす、～を喚起する | | The smell of fresh bread can {{evoke}} vivid memories of childhood. | 焼きたてのパンの香りは、子どもの頃の鮮やかな記憶を呼び起こすことがある。
+
+@ by rote | phrase | 8045 | 予想,B2
+- | 機械的に、丸暗記で | | Students who learn formulas {{by rote}} often cannot apply them to new problems. | 公式を丸暗記した生徒は、新しい問題にそれを応用できないことが多い。
+
+@ induction | noun | 7054 | 予想,B2
+- | 帰納（法） | | Science relies on {{induction}}, drawing general laws from many particular observations. | 科学は帰納法、すなわち多くの個別の観察から一般法則を導くことに依拠している。
+
+@ deductive | adjective | 7393 | 予想,B2
+- | 演繹的な | | In {{deductive}} reasoning, a true conclusion follows necessarily from true premises. | 演繹的推論では、真の前提から真の結論が必然的に導かれる。
+
+@ presuppose | verb | 7822 | 予想,B2
+- | ～を前提とする | | The question of who is to blame {{presupposes}} that someone made a free choice. | 誰が悪いのかという問いは、誰かが自由な選択をしたことを前提としている。
+
+@ presumption | noun | 7036 | 予想,B2
+- | 推定、思い込み | | The law operates on the {{presumption}} that a person is innocent until proven guilty. | 法は、有罪と証明されるまで人は無罪だという推定に基づいて運用される。
+
+@ rationality | noun | 7651 | 予想,B2
+- | 合理性、理性 | | Economists once assumed perfect {{rationality}} in consumers, but real people behave differently. | 経済学者はかつて消費者に完全な合理性を想定していたが、現実の人間は違う振る舞いをする。
+
+@ irrationality | noun | 8016 | 予想,B2
+- | 不合理、非合理性 | | The {{irrationality}} of our fears becomes clear when we compare the actual risks. | 実際の危険を比べると、私たちの恐怖の不合理さが明らかになる。
+
+@ rationale | noun | 7384 | 予想,B2
+- | 根拠、理論的根拠 | | The teacher explained the {{rationale}} behind the new rule so that students would accept it. | 生徒に受け入れてもらうため、先生は新しい規則の根拠を説明した。
+
+@ reasoned | adjective | 7201 | 予想,B2
+- | 筋の通った、よく考えられた | | She offered a calm and {{reasoned}} reply to her angry critics. | 彼女は怒った批判者たちに、冷静で筋の通った返答をした。
+
+@ fallacious | adjective | 8007 | 予想,B2
+- | 誤った、誤謬を含む | | It is {{fallacious}} to conclude that a policy works just because things improved after it. | 実施後に状況がよくなったというだけで政策が有効だと結論するのは誤りだ。
+
+@ flawed | adjective | 6757 | 予想,B2
+- | 欠陥のある、不備のある | | The study was {{flawed}} because all the participants came from a single university. | 参加者全員が一つの大学から集められていたので、その研究には不備があった。
+
+@ counterexample | noun | 8057 | 予想,B2
+- | 反例 | | A single {{counterexample}} is enough to show that a universal claim is false. | 普遍的な主張が誤りだと示すには、反例が一つあれば十分だ。
+
+@ inconsistency | noun | 7533 | 予想,B2
+- | 矛盾、一貫性のなさ | | Voters quickly noticed the {{inconsistency}} between the politician's words and actions. | 有権者はその政治家の言葉と行動の矛盾にすぐ気づいた。
+
+@ implausible | adjective | 7859 | 予想,B2
+- | 信じがたい、ありそうもない | | His excuse sounded so {{implausible}} that nobody in the room believed him. | 彼の言い訳はあまりに信じがたく、部屋の誰も信じなかった。
+
+@ dogma | noun | 7526 | 予想,B2
+- | 教義、独断的な考え | | Science advances when researchers are willing to question accepted {{dogma}}. | 研究者が受け入れられた定説を疑う気になるとき、科学は進歩する。
+
+@ dogmatic | adjective | 7636 | 予想,B2
+- | 独断的な、教条的な | | A {{dogmatic}} thinker refuses to consider any evidence against his beliefs. | 独断的な思考の持ち主は、自分の信念に反する証拠を一切考慮しようとしない。
+
+
+@ axiom | noun | 7732 | 予想,B2
+- | 公理、自明の理 | | It is an {{axiom}} of economics that people respond to incentives. | 人は誘因に反応するというのは経済学の公理である。
+
+@ posit | verb | 7787 | 予想,B2
+- | ～を仮定する、～を前提として置く | | Some philosophers {{posit}} a soul that exists independently of the body. | 身体とは独立して存在する魂を仮定する哲学者もいる。
+
+@ construe | verb | 7467 | 予想,B2
+- | ～を解釈する | construe A as B | His silence was {{construed}} as agreement, though he actually disagreed. | 彼の沈黙は同意と解釈されたが、実際には反対だった。
+
+@ causation | noun | 7668 | 予想,B2
+- | 因果関係 | | Two things happening together does not prove {{causation}}. | 二つのことが同時に起こっても、因果関係があるとは証明されない。
+
+@ causal | adjective | 7630 | 予想,B2
+- | 因果的な、原因となる | | Researchers have not yet found a {{causal}} link between the game and violent behavior. | 研究者たちは、そのゲームと暴力的行動の因果関係をまだ見つけていない。
+
+@ correlate | verb | 7373 | 予想,B2
+- | 相関する、関連する | correlate with A | Income tends to {{correlate}} with education, but the reasons are complex. | 収入は学歴と相関する傾向があるが、その理由は複雑だ。
+
+
+@ empirical | adjective | 7267 | 予想,B2
+- | 経験的な、実証的な | | Philosophical claims about the mind are now being tested by {{empirical}} research. | 心に関する哲学的主張が、いまや実証的な研究によって検証されつつある。
+
+@ falsify | verb | 7572 | 予想,B2
+- | ～の誤りを立証する、～を反証する | | A good scientific theory must make predictions that could, in principle, {{falsify}} it. | よい科学理論は、原理的にはそれを反証しうる予測を立てなければならない。
+- | ～を偽造する、～を改ざんする | | The researcher was dismissed after he was found to have {{falsified}} his data. | その研究者はデータを改ざんしていたことが判明して解雇された。
+
+@ corroborate | verb | 6830 | 予想,B2
+- | ～を裏づける | | Later experiments {{corroborated}} the surprising results of the first study. | その後の実験が、最初の研究の驚くべき結果を裏づけた。
+
+@ substantiate | verb | 7360 | 予想,B2
+- | ～を立証する、～の根拠を示す | | The company could not {{substantiate}} its claim that the product improves memory. | その会社は製品が記憶力を高めるという主張を立証できなかった。
+
+@ baseless | adjective | 7417 | 予想,B2
+- | 根拠のない | | The rumor turned out to be completely {{baseless}}, but it had already spread widely. | そのうわさはまったく根拠がないとわかったが、すでに広く広まっていた。
+
+@ well-founded | adjective | 7798 | 予想,B2
+- | 根拠のしっかりした、正当な | | Her doubts about the plan proved to be {{well-founded}} when it failed. | 計画が失敗したとき、それに対する彼女の疑念はもっともだったとわかった。
+
+@ oversimplify | verb | 7923 | 予想,B2
+- | ～を単純化しすぎる | | It would {{oversimplify}} the issue to call it a conflict between good and evil. | それを善と悪の対立と呼ぶのは、問題を単純化しすぎることになるだろう。
+
+@ nuance | noun | 7320 | 予想,B2
+- | 微妙な差異、ニュアンス | | Translation software often misses the {{nuance}} of a joke or an ironic remark. | 翻訳ソフトは冗談や皮肉な発言の微妙なニュアンスを取りこぼすことが多い。
+
+@ nuanced | adjective | 7753 | 予想,B2
+- | 微妙な差異を踏まえた、きめ細かい | | The historian offers a more {{nuanced}} view of the war than earlier writers did. | その歴史家は、以前の著述家よりもきめ細かな戦争観を示している。
+
+@ stereotypical | adjective | 7653 | 予想,B2
+- | 型にはまった、紋切り型の | | The film was criticized for its {{stereotypical}} portrayal of scientists as cold and odd. | その映画は科学者を冷たく変わり者として描く紋切り型の描写で批判された。
+
+@ sweeping | adjective | 6166 | 予想,B2
+- | 大ざっぱな、全面的な | | It is unfair to make {{sweeping}} statements about a nation based on one visit. | 一度訪れただけで国全体について大ざっぱな発言をするのは不公平だ。
+
+@ pigeonhole | verb | 7872 | 予想,B2
+- | ～を型にはめる、～を（単純に）分類する | | Students resist being {{pigeonholed}} as either science people or arts people. | 学生たちは理系か文系かのどちらかに型にはめられることを嫌う。
+
+@ cherry-pick | verb | 7263 | 予想,B2
+- | ～を都合よく選び出す | | Both sides {{cherry-picked}} statistics that supported their own position. | 双方とも自分の立場を支持する統計だけを都合よく選び出した。
+
+@ outlier | noun | 8088 | 予想,B2
+- | 外れ値、例外的な存在 | | One extreme {{outlier}} can make an average misleading. | 極端な外れ値が一つあるだけで、平均が誤解を招くものになることがある。
+
+@ jump to conclusions | phrase | 7699 | 予想,B2
+- | 早まった結論を出す、早合点する | | We tend to {{jump to conclusions}} about strangers on the basis of a single remark. | 私たちはたった一言をもとに見知らぬ人について早合点しがちだ。
+
+@ at face value | phrase | 7064 | 予想,B2
+- | 額面どおりに、文字どおりに | take A at face value | Readers should not take advertising claims {{at face value}}. | 読者は広告の主張を額面どおりに受け取るべきではない。
+
+@ by definition | phrase | 7657 | 予想,B2
+- | 定義上、当然 | | A mystery that has been fully explained is, {{by definition}}, no longer a mystery. | 完全に説明された謎は、定義上もはや謎ではない。
+
+@ to some extent | phrase | 4987 | 予想,B1
+- | ある程度 | | Our personalities are shaped {{to some extent}} by the language we speak. | 私たちの性格は、話す言語によってある程度形づくられる。
+
+@ rule of thumb | phrase | 7336 | 予想,B2
+- | 経験則、大まかな目安 | | A useful {{rule of thumb}} is to wait a day before making any large purchase. | 役に立つ経験則は、大きな買い物の前には一日待つことだ。
+
+@ gut feeling | phrase | 7438 | 予想,B2
+- | 直感、勘 | | Experienced nurses sometimes act on a {{gut feeling}} that a patient is in danger. | 経験豊かな看護師は、患者が危ないという勘に従って行動することがある。
+
+@ wishful thinking | phrase | 7988 | 予想,B2
+- | 希望的観測 | | Expecting the problem to disappear on its own is mere {{wishful thinking}}. | 問題がひとりでに消えると期待するのは、単なる希望的観測だ。
+
+@ beg the question | phrase | 6546 | 予想,B2
+- | 論点を先取りする（結論を前提に含める） | | Saying the book is true because the book says so would {{beg the question}}. | 本にそう書いてあるからその本は正しいと言うのは、論点の先取りになる。
+- | （当然）疑問を生む | beg the question of wh-節 | The success of the project {{begs the question}} of why nobody tried it earlier. | その計画の成功は、なぜ誰ももっと早く試さなかったのかという疑問を生む。
+
+@ read into | phrase | 5777 | 予想,B2
+- | ～から（実際以上の意味を）読み取る、深読みする | read too much into A | Don't {{read into}} a short reply too much; he may simply have been busy. | 短い返信を深読みしすぎないで。彼は単に忙しかったのかもしれない。
+
+@ stand to reason | phrase | 5853 | 予想,B2
+- | 理にかなう、当然である | It stands to reason that ～ | It {{stands to reason}} that tired students learn less efficiently. | 疲れた生徒の学習効率が落ちるのは当然だ。
+
+@ on reflection | phrase | 7698 | 予想,B2
+- | よく考えてみると | | {{On reflection}}, I realized that my first impression of her had been unfair. | よく考えてみると、彼女に対する私の第一印象は不公平だったと気づいた。
+
+@ tease apart | phrase | 7660 | 予想,B2
+- | ～を区別する、～を解きほぐす | | It is difficult to {{tease apart}} the effects of genes and environment on intelligence. | 知能に対する遺伝と環境の影響を切り分けるのは難しい。
+
+@ disentangle | verb | 7902 | 予想,B2
+- | ～を解きほぐす、～を切り離す | | Historians try to {{disentangle}} fact from legend in stories about ancient kings. | 歴史家は古代の王の物語から事実と伝説を切り分けようとする。
+
+@ mull over | phrase | 8039 | 予想,B2
+- | ～をじっくり考える | | She spent the whole weekend {{mulling over}} the job offer. | 彼女はその仕事の申し出について週末中じっくり考えた。
+
+@ dichotomy | noun | 7769 | 予想,B2
+- | 二分法、二項対立 | | The old {{dichotomy}} between reason and emotion no longer fits what we know about the brain. | 理性と感情という古い二項対立は、脳について分かっていることにもはや合わない。
+
+@ vice versa | phrase | 7937 | 予想,B2
+- | 逆もまた同様 | | Our mood affects our posture, and {{vice versa}}. | 気分は姿勢に影響し、その逆もまた同様である。
+
+
+@ demonstrably | adverb | 7951 | 予想,B2
+- | 明らかに、証明できるほど | | The claim is {{demonstrably}} false, yet many people continue to believe it. | その主張は明らかに誤りなのに、多くの人が信じ続けている。
+
+@ unequivocally | adverb | 7459 | 予想,B2
+- | 明確に、きっぱりと | | The committee {{unequivocally}} rejected the idea that the results had been faked. | 委員会は結果が捏造されたという考えをきっぱりと退けた。
+
+@ fallible | adjective | 7571 | 予想,B2
+- | 誤りを犯しやすい | | Human memory is {{fallible}}, so courts should not rely on it alone. | 人間の記憶は誤りやすいので、法廷はそれだけに頼るべきではない。
+
+@ self-evident | adjective | 7945 | 予想,B2
+- | 自明の | | What seems {{self-evident}} in one culture may be strange in another. | ある文化で自明に思えることが、別の文化では奇妙かもしれない。
+
+@ preconception | noun | 8025 | 予想,B2
+- | 先入観 | | Travel can challenge our {{preconceptions}} about people from other countries. | 旅は他国の人々についての先入観を揺さぶることがある。
+
+@ preconceived | adjective | 7451 | 予想,B2
+- | 先入観に基づく、あらかじめ抱いた | | Try to listen to the speaker without any {{preconceived}} ideas. | 先入観を持たずに話し手の話を聞くようにしなさい。
+
+@ abstraction | noun | 7462 | 予想,B2
+- | 抽象（化）、抽象概念 | | Mathematics depends on the human capacity for {{abstraction}}. | 数学は人間の抽象化の能力に依拠している。
+
+@ conceptual | adjective | 7560 | 予想,B2
+- | 概念上の、概念的な | | The theory provides a {{conceptual}} framework for understanding how children learn words. | その理論は、子どもがどのように単語を覚えるかを理解する概念的な枠組みを与える。
+
+@ analogous | adjective | 7840 | 予想,B2
+- | 類似した、似ている | be analogous to A | The brain is sometimes said to be {{analogous}} to a computer, but the comparison has limits. | 脳はコンピューターに似ていると言われることがあるが、その比較には限界がある。
+
+@ metaphorical | adjective | 7509 | 予想,B2
+- | 比喩的な | | When we say time is running out, we use {{metaphorical}} language without noticing it. | 「時間がなくなりつつある」と言うとき、私たちは気づかずに比喩的な言葉を使っている。
+
+@ figuratively | adverb | 7022 | 予想,B2
+- | 比喩的に | | He was speaking {{figuratively}} when he said his heart was broken. | 心が壊れたと言ったとき、彼は比喩的に話していたのだ。
+
+@ denote | verb | 7848 | 予想,B2
+- | ～を示す、～を意味する | | In some languages, a single word {{denotes}} both blue and green. | 一つの語が青と緑の両方を示す言語もある。
+
+@ utterance | noun | 7621 | 予想,B2
+- | 発話、発言 | | The same {{utterance}} can be polite or rude depending on the situation. | 同じ発言でも、状況によって丁寧にも失礼にもなりうる。
+
+@ nonverbal | adjective | 7752 | 予想,B2
+- | 言葉によらない | | Much of what we communicate is {{nonverbal}}, conveyed by tone and expression. | 私たちが伝えることの多くは言葉によらず、口調や表情で伝えられる。
+
+
+
+@ overconfidence | noun | 7820 | 予想,B2
+- | 過信、自信過剰 | | {{Overconfidence}} leads many investors to underestimate the risks they are taking. | 自信過剰のせいで、多くの投資家は自分がとっている危険を過小評価する。
+
+@ attribution | noun | 7841 | 予想,B2
+- | （原因などを）～に帰すること、帰属 | attribution of A to B | The {{attribution}} of failure to bad luck protects our self-respect. | 失敗を運の悪さのせいにすることは、自尊心を守る。
+
+
+
+@ deference | noun | 7374 | 予想,B2
+- | 敬意、服従 | out of deference to A | Many people agree with experts out of {{deference}} rather than understanding. | 多くの人は理解からというより敬意から専門家に同意する。
+
+@ defer | verb | 7150 | 予想,B2
+- | （意見などに）従う、譲る | defer to A | On medical questions, most of us simply {{defer}} to our doctors. | 医学の問題では、私たちのほとんどがただ医師に従う。
+- | ～を延期する | | The decision was {{deferred}} until more information became available. | その決定は、さらに情報が得られるまで延期された。
+
+@ deviance | noun | 7901 | 予想,B2
+- | 逸脱（行為） | | What counts as {{deviance}} in one society may be normal in another. | ある社会で逸脱とみなされることが、別の社会では普通かもしれない。
+
+@ groupthink | noun | 8072 | 予想,B2
+- | 集団浅慮、集団思考 | | The disaster was partly caused by {{groupthink}}, as no one dared to raise doubts. | 誰もあえて疑問を口にしなかったため、その惨事は一部集団浅慮によって引き起こされた。
+
+
+
+
+@ deceit | noun | 6478 | 予想,B2
+- | 欺き、ごまかし | | Some animals use {{deceit}} to steal food from members of their own group. | 仲間から食べ物を盗むために欺きを用いる動物もいる。
+
+@ self-deception | noun | 7797 | 予想,B2
+- | 自己欺瞞 | | Believing we are better drivers than average is a common kind of {{self-deception}}. | 自分は平均より運転がうまいと信じるのは、よくある自己欺瞞である。
+
+@ delude | verb | 7290 | 予想,B2
+- | ～を欺く、～を惑わす | delude oneself into thinking ～ | We often {{delude}} ourselves into thinking we can do several tasks at once. | 私たちはしばしば、いくつもの作業を同時にこなせると思い込んでしまう。
+
+@ predisposition | noun | 7582 | 予想,B2
+- | 傾向、素因 | a predisposition to A | Some people have a genetic {{predisposition}} to anxiety. | 不安になりやすい遺伝的な素因を持つ人もいる。
+
+@ mindset | noun | 7402 | 予想,B2
+- | 考え方、思考様式 | | Students with a growth {{mindset}} see mistakes as chances to learn. | 成長志向の考え方を持つ生徒は、失敗を学ぶ機会とみなす。
+
+@ internalize | verb | 7862 | 予想,B2
+- | ～を内面化する、～を自分のものにする | | Children {{internalize}} the values of their parents long before they can explain them. | 子どもは説明できるようになるずっと前に、親の価値観を内面化する。
+
+@ disinterested | adjective | 7395 | 予想,B2
+- | 公平な、私心のない | | A judge must be a {{disinterested}} party with nothing to gain from the verdict. | 裁判官は判決から何も得るところのない公平な立場でなければならない。
+
+@ preoccupied | adjective | 6445 | 予想,B2
+- | 頭がいっぱいの、気を取られた | be preoccupied with A | He was so {{preoccupied}} with his own worries that he did not notice her sadness. | 彼は自分の悩みで頭がいっぱいで、彼女の悲しみに気づかなかった。
+
+@ arousal | noun | 7367 | 予想,B2
+- | 覚醒、（感情の）高ぶり | | A moderate level of {{arousal}} helps us perform well on difficult tasks. | 適度な覚醒状態は、難しい課題でよい成果を出す助けになる。
+
+@ averse | adjective | 7466 | 予想,B2
+- | 嫌って、反対して | be averse to A | Most people are {{averse}} to losses and will take risks to avoid them. | ほとんどの人は損失を嫌い、それを避けるために危険を冒す。
+
+@ disgust | noun | 6258 | 予想,B2
+- | 嫌悪、むかつき | | {{Disgust}} may have evolved to protect us from eating spoiled food. | 嫌悪感は、腐った食物を食べないよう身を守るために進化したのかもしれない。
+
+
+
+@ detached | adjective | 6603 | 予想,B2
+- | 超然とした、私情を交えない | | Doctors must stay somewhat {{detached}} in order to make clear decisions. | 医師は明確な判断を下すため、ある程度私情を交えずにいなければならない。
+
+@ contentment | noun | 7312 | 予想,B2
+- | 満足、充足感 | | Lasting {{contentment}} seems to come from relationships rather than wealth. | 長続きする満足感は、富よりも人間関係から生まれるようだ。
+
+@ craving | noun | 6409 | 予想,B2
+- | 渇望、強い欲求 | a craving for A | Lack of sleep increases our {{craving}} for sweet food. | 睡眠不足は甘い物への欲求を強める。
+
+@ pessimism | noun | 7482 | 予想,B2
+- | 悲観、悲観主義 | | A little {{pessimism}} can help us prepare for things that might go wrong. | 少しの悲観は、うまくいかないかもしれない事態に備える助けになる。
+
+@ ruminate | verb | 7828 | 予想,B2
+- | 思い悩む、あれこれ考え込む | ruminate on A | People who {{ruminate}} on their failures are more likely to become depressed. | 自分の失敗についてくよくよ考え込む人は、気分が落ち込みやすい。
+
+@ resilience | noun | 7758 | 予想,B2
+- | 回復力、立ち直る力 | | Facing small difficulties in childhood may build {{resilience}} for later life. | 子ども時代に小さな困難に向き合うことが、後の人生のための回復力を育むかもしれない。
+
+@ self-esteem | noun | 7936 | 予想,B2
+- | 自尊心 | | Praise for effort rather than talent may support healthier {{self-esteem}}. | 才能よりも努力をほめるほうが、より健全な自尊心を支えるかもしれない。
+
+@ free will | phrase | 5885 | 予想,B2
+- | 自由意志 | | If every action has a physical cause, is there any room left for {{free will}}? | あらゆる行動に物理的な原因があるなら、自由意志の入り込む余地は残っているのだろうか。
+
+@ determinism | noun | 7998 | 予想,B2
+- | 決定論 | | According to {{determinism}}, everything we do is fixed by earlier causes. | 決定論によれば、私たちのすることはすべてそれ以前の原因によって決まっている。
+
+@ predetermined | adjective | 7431 | 予想,B2
+- | あらかじめ決められた | | Our lives are not entirely {{predetermined}} by the genes we inherit. | 私たちの人生は、受け継いだ遺伝子によって完全に決められているわけではない。
+
+@ volition | noun | 7492 | 予想,B2
+- | 意志、自らの意思 | of one's own volition | She left the company of her own {{volition}}; nobody forced her. | 彼女は自らの意思で会社を辞めたのであって、誰も強制しなかった。
+
+
+
+@ spontaneously | adverb | 5504 | 予想,B2
+- | 自然に、自発的に | | Young children {{spontaneously}} help adults who drop something. | 幼い子どもは、物を落とした大人を自発的に助ける。
+
+@ unwittingly | adverb | 7331 | 予想,B2
+- | 知らず知らずのうちに、気づかずに | | Parents may {{unwittingly}} pass their own fears on to their children. | 親は気づかないうちに自分の恐怖心を子どもに伝えてしまうことがある。
+
+@ unintentional | adjective | 7330 | 予想,B2
+- | 意図的でない、故意でない | | Even an {{unintentional}} insult can damage a friendship. | 意図的でない侮辱でさえ、友情を損なうことがある。
+
+@ arbitrarily | adverb | 7416 | 予想,B2
+- | 恣意的に、任意に | | The connection between a word and its meaning is largely set {{arbitrarily}}. | 語とその意味の結びつきは、大部分が恣意的に定められている。
+
+@ contingent | adjective | 6841 | 予想,B2
+- | ～次第の、～を条件とする | be contingent on A | The offer is {{contingent}} on your passing the final examination. | その申し出は、最終試験に合格することが条件だ。
+- | 偶然の、偶発的な | | Many features of our culture are {{contingent}} results of history rather than necessary ones. | 私たちの文化の特徴の多くは、必然ではなく歴史の偶然の産物である。
+
+
+
+
+@ culpable | adjective | 7635 | 予想,B2
+- | 責めを負うべき、とがめられるべき | | Is a person {{culpable}} for harm they could not have foreseen? | 予見しえなかった害について、人は責めを負うべきだろうか。
+
+@ blameworthy | adjective | 8054 | 予想,B2
+- | 非難に値する | | We do not consider a small child {{blameworthy}} in the same way as an adult. | 私たちは幼い子どもを大人と同じようには非難に値するとみなさない。
+
+@ permissible | adjective | 7279 | 予想,B2
+- | 許される、容認できる | | Is it morally {{permissible}} to lie in order to protect someone's feelings? | 誰かの気持ちを守るためにうそをつくのは、道徳的に許されるだろうか。
+
+@ normative | adjective | 7920 | 予想,B2
+- | 規範的な | | Ethics asks {{normative}} questions about how we ought to live, not how we actually do. | 倫理学は私たちが実際にどう生きているかではなく、どう生きるべきかという規範的な問いを立てる。
+
+@ relativism | noun | 7974 | 予想,B2
+- | 相対主義 | | Moral {{relativism}} holds that right and wrong depend on culture. | 道徳的相対主義は、善悪は文化次第だと考える。
+
+@ altruism | noun | 7595 | 予想,B2
+- | 利他主義、利他的行動 | | Biologists have long tried to explain the {{altruism}} seen among social insects. | 生物学者は社会性昆虫に見られる利他的行動を長年説明しようとしてきた。
+
+@ altruistic | adjective | 7391 | 予想,B2
+- | 利他的な | | Donating blood to strangers is a clear example of {{altruistic}} behavior. | 見知らぬ人のために献血するのは、利他的な行動の明らかな例だ。
+
+@ self-interest | noun | 7236 | 予想,B2
+- | 私利、自己の利益 | | Even acts that look generous may be driven partly by {{self-interest}}. | 気前よく見える行為でさえ、一部は私利に動かされているのかもしれない。
+
+@ reciprocity | noun | 7685 | 予想,B2
+- | 相互性、互恵（関係） | | Friendship is built on {{reciprocity}}: each side gives as well as receives. | 友情は互恵関係の上に成り立つ。どちらの側も受け取るだけでなく与える。
+
+@ reciprocal | adjective | 7281 | 予想,B2
+- | 相互の、互恵的な | | Trust between nations depends on {{reciprocal}} respect and honesty. | 国家間の信頼は、相互の敬意と誠実さにかかっている。
+
+@ intrinsic | adjective | 7645 | 予想,B2
+- | 本質的な、内在的な | | Do animals have {{intrinsic}} value, or only value to human beings? | 動物には本質的な価値があるのか、それとも人間にとっての価値しかないのか。
+
+@ intrinsically | adverb | 7863 | 予想,B2
+- | 本質的に、本来 | | Some activities, such as play, are {{intrinsically}} rewarding. | 遊びのように、それ自体が本来報いとなる活動もある。
+
+@ extrinsic | adjective | 8069 | 予想,B2
+- | 外的な、外から与えられる | | Offering money as an {{extrinsic}} reward can weaken children's natural interest in learning. | 外からの報酬としてお金を与えると、子どもの学ぶことへの自然な興味が弱まることがある。
+
+@ instrumental | adjective | 6615 | 予想,B2
+- | 役立つ、重要な役割を果たす | be instrumental in doing | Her research was {{instrumental}} in changing how we think about memory. | 彼女の研究は、記憶についての私たちの考え方を変えるのに重要な役割を果たした。
+- | 手段としての | | Money has {{instrumental}} value, since we want it for what it can buy. | お金には手段としての価値がある。私たちはそれで買えるもののためにお金を欲しがるのだから。
+
+
+@ self-control | noun | 7235 | 予想,B2
+- | 自制（心） | | Children who showed {{self-control}} at age four often did better at school later. | 四歳で自制心を示した子どもは、のちに学業成績がよいことが多かった。
+
+@ procrastinate | verb | 7542 | 予想,B2
+- | （すべきことを）先延ばしにする | | Many students {{procrastinate}} not because they are lazy but because they fear failure. | 多くの学生が先延ばしにするのは、怠惰だからではなく失敗を恐れるからだ。
+
+
+@ categorical | adjective | 7995 | 予想,B2
+- | 断定的な、無条件の | | The minister issued a {{categorical}} denial of the report. | 大臣はその報道を断固として否定した。
+
+@ benefit of the doubt | phrase | 7232 | 予想,B2
+- | （疑わしい点を）善意に解釈すること | give A the benefit of the doubt | When a friend is late, it is kind to give him the {{benefit of the doubt}}. | 友人が遅れてきたときは、善意に解釈してあげるのが思いやりだ。
+
+@ leap of faith | phrase | 7592 | 予想,B2
+- | （確証がないまま）信じてみること | | Trusting a stranger always requires a small {{leap of faith}}. | 見知らぬ人を信頼するには、いつもちょっとした思い切りが必要だ。
+
+@ second nature | phrase | 6633 | 予想,B2
+- | 第二の天性、すっかり身についた習慣 | | After years of practice, typing becomes {{second nature}} and needs no thought. | 何年も練習すると、タイピングはすっかり身について考える必要がなくなる。
+
+@ deter | verb | 7343 | 予想,B2
+- | ～を思いとどまらせる | deter A from doing | It is unclear whether harsh punishment really {{deters}} people from committing crimes. | 厳しい罰が本当に人々に犯罪を思いとどまらせるのかは、はっきりしない。
+
+@ perplexed | adjective | 7429 | 予想,B2
+- | 当惑した、困惑した | | Scientists were {{perplexed}} by results that contradicted every existing theory. | 科学者たちは、既存のすべての理論と矛盾する結果に困惑した。

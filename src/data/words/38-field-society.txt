@@ -1,0 +1,570 @@
+# 分野別の補充: 社会・メディア・経済（語義・例文は自作）
+
+@ scarcity | noun | 7720 | 予想,B2
+- | 不足、欠乏、希少性 | | In an age of endless information, the real {{scarcity}} is our attention. | 情報が尽きない時代には、本当に足りないのは私たちの注意力である。
+
+@ curate | verb | 7805 | 予想,B2
+- | ～を選んで並べる、（展示などを）企画する | | Many apps now {{curate}} the news for us, deciding which stories we see first. | 今では多くのアプリが私たちのためにニュースを選び、どの記事を先に見るかを決めている。
+
+@ algorithm | noun | 7188 | 予想,B2
+- | 計算手順、アルゴリズム | | The {{algorithm}} learns from our clicks and shows us more of what we already like. | その計算手順は私たちのクリックから学び、すでに好きなものをさらに見せてくる。
+
+@ misinformation | noun | 7511 | 予想,B2
+- | 誤った情報、誤報 | | During the crisis, {{misinformation}} spread faster than any official correction could follow. | 危機の間、誤った情報はどんな公式の訂正も追いつけないほど速く広まった。
+
+@ disinformation | noun | 7567 | 予想,B2
+- | 偽情報（意図的に流すもの） | | Unlike honest mistakes, {{disinformation}} is designed to deceive and divide the public. | 正直な間違いと違い、偽情報は人々をだまし分断するように作られている。
+
+@ echo chamber | phrase | 7590 | 予想,B2
+- | 反響室（同じ意見ばかりが響き合う閉じた環境） | | Online, it is easy to live in an {{echo chamber}} where no one ever disagrees with you. | ネット上では、誰も自分に反対しない閉じた空間で暮らすのはたやすい。
+
+@ gatekeeper | noun | 7083 | 予想,B2
+- | 門番、（情報などの）選別者 | | Newspaper editors once acted as {{gatekeepers}}, deciding what counted as news. | かつて新聞の編集者は門番の役割を果たし、何がニュースに当たるかを決めていた。
+
+@ sensationalism | noun | 7759 | 予想,B2
+- | 扇情主義、興味本位の報道 | | Critics blame {{sensationalism}} for making the public more fearful than the facts justify. | 批評家たちは、扇情的な報道のせいで人々が事実以上に恐れていると非難する。
+
+@ feed | verb | 3922 | 予想,B1
+- | ～に食べ物を与える、～を養う | feed A on B / feed on A | It is not easy for a single income to {{feed}} a family of five. | 一人の収入で 5 人家族を養うのは容易ではない。
+- | （情報・燃料など）を供給する、～を助長する | feed A into B / feed into A | Constant bad news can {{feed}} a sense that the world is getting worse. | 絶え間ない悪いニュースは、世界が悪くなっているという感覚を助長しうる。
+- noun | （SNS などの）表示欄、投稿の流れ | | She checks her {{feed}} dozens of times a day without really reading anything. | 彼女は実際には何も読まずに、一日に何十回も投稿の流れを確認する。
+
+@ binge | noun | 6919 | 予想,B2
+- | （飲食・視聴などの）やりすぎ、一気に～すること | go on a binge | After a weekend viewing {{binge}}, he felt tired rather than relaxed. | 週末にまとめて番組を見続けたあと、彼はくつろぐどころか疲れを感じた。
+
+@ connectivity | noun | 7766 | 予想,B2
+- | 接続性、つながり | | Constant {{connectivity}} means that work can follow us home at any hour. | 常につながっていることは、仕事がいつでも家まで追いかけてくることを意味する。
+
+@ fleeting | adjective | 5034 | 予想,B2
+- | つかの間の、はかない | | Most online trends enjoy only a {{fleeting}} moment of fame before vanishing. | ネット上の流行のほとんどは、消える前にほんのつかの間の人気を得るだけだ。
+
+@ multitasking | noun | 7649 | 予想,B2
+- | 複数のことを同時にこなすこと | | Research suggests that {{multitasking}} often lowers the quality of each task. | 研究によれば、複数のことを同時にこなすと個々の作業の質が下がることが多い。
+
+@ inundate | verb | 8079 | 予想,B2
+- | ～を（大量のもので）圧倒する、氾濫させる | be inundated with A | We are {{inundated}} with messages that demand an immediate reply. | 私たちはすぐの返事を求めるメッセージに押し寄せられている。
+
+@ deluge | noun | 7341 | 予想,B2
+- | 殺到、洪水 | a deluge of A | The company received a {{deluge}} of complaints after the price increase. | 値上げの後、その会社には苦情が殺到した。
+
+@ sift | verb | 7040 | 予想,B2
+- | ～をふるいにかける、より分ける | sift through A | Readers must {{sift}} through countless claims to find what is actually true. | 読者は何が本当に正しいかを見つけるために、無数の主張をより分けなければならない。
+
+@ discern | verb | 7420 | 予想,B2
+- | ～を見分ける、識別する | discern A from B | It is increasingly hard to {{discern}} genuine reports from clever fakes. | 本物の報道を巧妙な偽物と見分けることはますます難しくなっている。
+
+@ discerning | adjective | 7153 | 予想,B2
+- | 目の肥えた、識別力のある | | A {{discerning}} reader asks who wrote an article and why. | 目の肥えた読者は、誰がなぜその記事を書いたのかを問う。
+
+@ credulous | adjective | 7997 | 予想,B2
+- | だまされやすい、信じ込みやすい | | Advertisers have long relied on {{credulous}} consumers who accept bold promises. | 広告主は大げさな約束を受け入れる、信じ込みやすい消費者に長く頼ってきた。
+
+@ scrutinize | verb | 7620 | 予想,B2
+- | ～を詳しく調べる、吟味する | | Journalists are expected to {{scrutinize}} the claims made by those in power. | 記者には権力を持つ人々の主張を詳しく吟味することが期待されている。
+
+@ hoax | noun | 6336 | 予想,B2
+- | でっち上げ、悪ふざけのうそ | | The photo turned out to be a {{hoax}}, but by then millions had shared it. | その写真はでっち上げだと判明したが、その時までに何百万人もが共有していた。
+
+@ anonymity | noun | 6934 | 予想,B2
+- | 匿名性、無名であること | | The {{anonymity}} of the internet can encourage people to say cruel things. | ネットの匿名性は、人々にひどいことを言わせる助けになりうる。
+
+@ encryption | noun | 6568 | 予想,B2
+- | 暗号化 | | Strong {{encryption}} protects private messages from being read by strangers. | 強力な暗号化は、個人的なメッセージが他人に読まれるのを防ぐ。
+
+@ whistleblower | noun | 8114 | 予想,B2
+- | 内部告発者 | | A {{whistleblower}} revealed that the firm had been selling customers' data. | ある内部告発者が、その企業が顧客のデータを売っていたことを明らかにした。
+
+@ readership | noun | 7616 | 予想,B2
+- | 読者層、読者数 | | As its {{readership}} moved online, the paper struggled to earn enough from ads. | 読者層がネットに移るにつれ、その新聞は広告で十分な収入を得るのに苦労した。
+
+@ subscription | noun | 4787 | 予想,B1
+- | 定期購読、（定額の）利用契約 | | Many news sites now depend on {{subscriptions}} rather than advertising. | 多くのニュースサイトは、今では広告よりも定期購読に頼っている。
+
+@ pundit | noun | 8029 | 予想,B2
+- | （メディアに出る）評論家、識者 | | Television {{pundits}} confidently predicted a result that never came. | テレビの評論家たちは、結局起こらなかった結果を自信たっぷりに予測した。
+
+@ commentator | noun | 6271 | 予想,B2
+- | 解説者、評論家 | | Some {{commentators}} argue that social media has weakened local communities. | ソーシャルメディアが地域社会を弱めたと主張する評論家もいる。
+
+@ anecdotal | adjective | 7365 | 予想,B2
+- | 体験談に基づく、裏づけの乏しい | | The evidence for his claim is merely {{anecdotal}}, drawn from a few friends' stories. | 彼の主張の根拠は、数人の友人の話から得た体験談にすぎない。
+
+@ framing | noun | 6639 | 予想,B2
+- | （問題の）示し方、枠組みづけ | | The {{framing}} of a question can strongly influence how people answer it. | 質問の示し方は、人々の答え方に強く影響しうる。
+
+@ omnipresent | adjective | 7785 | 予想,B2
+- | どこにでもある、遍在する | | Screens have become {{omnipresent}}, from kitchens to train carriages. | 画面は台所から電車の車両まで、どこにでもあるものになった。
+
+@ incessant | adjective | 7272 | 予想,B2
+- | 絶え間ない、ひっきりなしの | | The {{incessant}} buzzing of his phone made it impossible to concentrate. | 携帯電話がひっきりなしに震えるので、彼は集中できなかった。
+
+@ proliferation | noun | 7584 | 予想,B2
+- | 急増、拡散 | | The {{proliferation}} of cheap cameras has changed how we record daily life. | 安価なカメラの急増は、私たちが日常を記録するやり方を変えた。
+
+@ fragmentation | noun | 7743 | 予想,B2
+- | 分裂、断片化 | | The {{fragmentation}} of the media means that citizens no longer share the same facts. | メディアの断片化によって、市民はもはや同じ事実を共有していない。
+
+@ personalize | verb | 7481 | 予想,B2
+- | ～を個人向けにする、個人に合わせる | | Online stores {{personalize}} their pages based on what each visitor has bought before. | ネット店舗は、各訪問者が以前に買ったものに基づいてページを個人向けにする。
+
+@ customize | verb | 7847 | 予想,B2
+- | ～を（好みに合わせて）作り変える、注文に応じて作る | | Users can {{customize}} the app so that it shows only the topics they care about. | 利用者はアプリを作り変え、関心のある話題だけを表示させることができる。
+
+@ monetize | verb | 7964 | 予想,B2
+- | ～を収益化する、金に換える | | Free services often {{monetize}} our attention by selling it to advertisers. | 無料のサービスは、私たちの注意を広告主に売ることで収益化していることが多い。
+
+@ deliberation | noun | 7340 | 予想,B2
+- | 熟慮、審議 | | Democracy requires careful {{deliberation}}, not just quick reactions to headlines. | 民主主義は見出しへの素早い反応だけでなく、慎重な熟議を必要とする。
+
+@ pluralism | noun | 8021 | 予想,B2
+- | 多元主義、多様な価値の共存 | | A healthy society depends on {{pluralism}}, in which different views can coexist. | 健全な社会は、異なる見解が共存できる多元主義にかかっている。
+
+@ rhetoric | noun | 7327 | 予想,B2
+- | 美辞麗句、（人を動かす）話術 | | Behind the politician's fine {{rhetoric}}, there was very little concrete policy. | その政治家の立派な言葉の裏には、具体的な政策はほとんどなかった。
+
+@ demagogue | noun | 7900 | 予想,B2
+- | 扇動政治家、民衆扇動家 | | A {{demagogue}} wins support by stirring up fear and blaming outsiders. | 扇動政治家は恐怖をあおり、よそ者を責めることで支持を得る。
+
+@ populism | noun | 8097 | 予想,B2
+- | 大衆迎合主義、ポピュリズム | | The rise of {{populism}} reflects deep distrust of traditional elites. | 大衆迎合主義の台頭は、旧来のエリートへの深い不信を反映している。
+
+@ electorate | noun | 7675 | 予想,B2
+- | （全体としての）有権者 | | Politicians must explain complex issues clearly to the {{electorate}}. | 政治家は複雑な問題を有権者にわかりやすく説明しなければならない。
+
+@ constituency | noun | 8787 | 予想,C1
+- | 選挙区、支持層 | | The member of parliament returned to her {{constituency}} every weekend. | その議員は毎週末、自分の選挙区に戻った。
+
+@ suffrage | noun | 7831 | 予想,B2
+- | 選挙権、参政権 | | Universal {{suffrage}} was achieved only after decades of struggle. | 普通選挙権は、何十年にもわたる闘いの末にようやく実現した。
+
+@ referendum | noun | 7824 | 予想,B2
+- | 国民投票、住民投票 | hold a referendum on A | The government decided to hold a {{referendum}} on the new constitution. | 政府は新憲法をめぐる国民投票を行うことにした。
+
+@ turnout | noun | 6565 | 予想,B2
+- | 投票率、人出 | | Low {{turnout}} among young people worries many democratic societies. | 若者の低い投票率は、多くの民主社会を悩ませている。
+
+@ apathy | noun | 7241 | 予想,B2
+- | 無関心、無気力 | | Political {{apathy}} grows when people feel their votes change nothing. | 自分の票が何も変えないと感じると、政治への無関心が広がる。
+
+@ grassroots | adjective | 7474 | 予想,B2
+- | 草の根の、一般市民による | | The campaign began as a small {{grassroots}} movement in a single town. | その運動は、一つの町の小さな草の根の活動として始まった。
+
+@ activism | noun | 7664 | 予想,B2
+- | （社会・政治の）活動、行動主義 | | Online {{activism}} is easy, but changing laws takes sustained effort. | ネット上の運動は簡単だが、法律を変えるには持続的な努力がいる。
+
+@ transparency | noun | 7833 | 予想,B2
+- | 透明性、（情報の）公開性 | | Citizens demand greater {{transparency}} in how public money is spent. | 市民は公金の使い道について、より高い透明性を求めている。
+
+@ accountability | noun | 7240 | 予想,B2
+- | 説明責任、責任 | | A free press helps ensure the {{accountability}} of those who hold power. | 自由な報道は、権力を持つ人々の説明責任を確保する助けとなる。
+
+@ governance | noun | 7812 | 予想,B2
+- | 統治、管理（のあり方） | | Good {{governance}} requires rules that apply equally to everyone. | よい統治には、すべての人に等しく適用される規則が必要だ。
+
+@ policymaker | noun | 8094 | 予想,B2
+- | 政策立案者 | | {{Policymakers}} often struggle to keep up with rapid technological change. | 政策立案者は急速な技術の変化についていくのにしばしば苦労する。
+
+@ regulatory | adjective | 7515 | 予想,B2
+- | 規制の、規制する | | New {{regulatory}} bodies were created to oversee the use of personal data. | 個人データの利用を監督するため、新たな規制機関が設けられた。
+
+@ red tape | phrase | 6366 | 予想,B2
+- | お役所仕事、煩雑な手続き | | Small businesses complain that {{red tape}} wastes time they could spend on customers. | 小さな企業は、煩雑な手続きが客に使えるはずの時間を奪うと不満を言う。
+
+@ authoritarian | adjective | 7892 | 予想,B2
+- | 権威主義的な、独裁的な | | {{Authoritarian}} governments often control what citizens can read online. | 権威主義的な政府は、市民がネットで何を読めるかを統制することが多い。
+
+@ hegemony | noun | 8802 | 予想,C1
+- | 覇権、主導権 | | Some see globalization as a form of cultural {{hegemony}} by wealthy nations. | グローバル化を、豊かな国々による文化的覇権の一形態とみなす人もいる。
+
+@ censor | verb | 6974 | 予想,B2
+- | ～を検閲する、（表現など）を削除する | | The regime {{censored}} any article that criticized its leaders. | その政権は指導者を批判するどんな記事も検閲した。
+
+@ crackdown | noun | 7634 | 予想,B2
+- | 厳重な取り締まり、弾圧 | a crackdown on A | The government announced a {{crackdown}} on online fraud. | 政府はネット詐欺の厳重な取り締まりを発表した。
+
+@ uprising | noun | 6801 | 予想,B2
+- | 反乱、蜂起 | | The {{uprising}} was organized largely through messages on mobile phones. | その蜂起は、主に携帯電話のメッセージを通じて組織された。
+
+@ emancipation | noun | 8785 | 予想,C1
+- | 解放 | | For many women, paid work was an important step toward {{emancipation}}. | 多くの女性にとって、有給の仕事は解放に向けた重要な一歩だった。
+
+@ empowerment | noun | 7808 | 予想,B2
+- | 力を与えること、権限の付与 | | Education is often seen as the key to the {{empowerment}} of the poor. | 教育は貧しい人々が力をつけるための鍵とみなされることが多い。
+
+@ disenfranchise | verb | 8815 | 予想,C1
+- | ～から選挙権を奪う、～を（社会の中で）無力にする | | The new rules effectively {{disenfranchised}} thousands of rural voters. | 新しい規則は、事実上何千人もの農村の有権者から選挙権を奪った。
+
+@ divisive | adjective | 7736 | 予想,B2
+- | 不和を生む、意見を分断する | | Immigration remains one of the most {{divisive}} issues in the country. | 移民は依然としてその国で最も意見を分断する問題の一つである。
+
+@ incivility | noun | 8826 | 予想,C1
+- | 無礼、礼節を欠くこと | | The growing {{incivility}} of online debate discourages many from taking part. | ネット上の議論で礼節が失われつつあることで、多くの人が参加をためらう。
+
+@ stakeholder | noun | 8105 | 予想,B2
+- | 利害関係者 | | All {{stakeholders}}, including local residents, should be consulted before construction. | 建設の前には、地元住民を含むすべての利害関係者の意見を聞くべきだ。
+
+@ status quo | phrase | 7885 | 予想,B2
+- | 現状 | maintain the status quo | Those who benefit from the {{status quo}} rarely welcome reform. | 現状から利益を得ている人々が改革を歓迎することはめったにない。
+
+@ vested interest | phrase | 8805 | 予想,C1
+- | 既得権益、利害関係 | have a vested interest in A | Tobacco firms had a {{vested interest}} in denying the health risks of smoking. | たばこ会社には喫煙の健康リスクを否定することに既得の利害があった。
+
+@ free speech | phrase | 6747 | 予想,B2
+- | 言論の自由 | | Protecting {{free speech}} means tolerating opinions we find offensive. | 言論の自由を守ることは、不快に思う意見も容認することを意味する。
+
+@ public sphere | phrase | 8800 | 予想,C1
+- | 公共圏（市民が公の問題を論じる場） | | Coffee houses once served as a {{public sphere}} where citizens debated politics. | かつてコーヒーハウスは、市民が政治を論じる公共の場の役割を果たした。
+
+@ nationalism | noun | 7578 | 予想,B2
+- | 国家主義、民族主義 | | Economic hardship can fuel a narrow {{nationalism}} that rejects outsiders. | 経済的な苦境は、よそ者を拒む偏狭な国家主義をあおりうる。
+
+@ xenophobia | noun | 8812 | 予想,C1
+- | 外国人嫌い、排外感情 | | Politicians who exploit {{xenophobia}} make it harder for immigrants to belong. | 外国人嫌いを利用する政治家は、移民が社会になじむのを難しくする。
+
+@ tribalism | noun | 8831 | 予想,C1
+- | 部族主義、仲間内だけで固まる傾向 | | Political {{tribalism}} leads people to judge ideas by who supports them. | 政治的な部族主義により、人々は誰が支持しているかで考えを判断するようになる。
+
+@ multicultural | adjective | 7918 | 予想,B2
+- | 多文化の | | London is a {{multicultural}} city where hundreds of languages are spoken. | ロンドンは何百もの言語が話される多文化都市である。
+
+@ indignation | noun | 7251 | 予想,B2
+- | 憤り、義憤 | | The report provoked public {{indignation}} over the waste of tax money. | その報告書は、税金の無駄遣いに対する世間の憤りを招いた。
+
+@ affluent | adjective | 7463 | 予想,B2
+- | 裕福な、豊かな | | Children from {{affluent}} families are more likely to attend top universities. | 裕福な家庭の子どもは、一流大学に通う可能性が高い。
+
+@ affluence | noun | 7729 | 予想,B2
+- | 豊かさ、裕福 | | Growing {{affluence}} has not made people in rich countries much happier. | 豊かさが増しても、豊かな国の人々はあまり幸福になっていない。
+
+@ stratification | noun | 8817 | 予想,C1
+- | 階層化、成層 | social stratification | Unequal access to education deepens social {{stratification}}. | 教育を受ける機会の不平等は、社会の階層化を深める。
+
+@ meritocracy | noun | 8816 | 予想,C1
+- | 能力主義（の社会） | | In a true {{meritocracy}}, success would depend on talent and effort, not birth. | 真の能力主義社会では、成功は生まれではなく才能と努力で決まるだろう。
+
+@ redistribution | noun | 7652 | 予想,B2
+- | 再分配 | | Taxes on the rich are one means of {{redistribution}} of wealth. | 富裕層への課税は、富の再分配の一つの手段である。
+
+@ disadvantaged | adjective | 7419 | 予想,B2
+- | 恵まれない、不利な立場にある | | The program offers free tutoring to students from {{disadvantaged}} backgrounds. | その計画は、恵まれない境遇の生徒に無料の個別指導を提供している。
+
+@ impoverished | adjective | 7165 | 予想,B2
+- | 貧しくなった、貧困に陥った | | The factory's closure left the whole town {{impoverished}}. | 工場の閉鎖で町全体が貧しくなった。
+
+@ destitute | adjective | 8633 | 予想,C1
+- | 極貧の、困窮した | | The war left thousands of families {{destitute}} and without homes. | 戦争によって何千もの家族が困窮し、家を失った。
+
+@ egalitarian | adjective | 8801 | 予想,C1
+- | 平等主義の | | Some hunter-gatherer societies were remarkably {{egalitarian}}. | 狩猟採集社会の中には、驚くほど平等主義的なものもあった。
+
+@ elitism | noun | 8813 | 予想,C1
+- | エリート主義 | | Critics accuse the university of {{elitism}} because few poor students are admitted. | 貧しい学生がほとんど入学できないため、批判者はその大学をエリート主義だと非難する。
+
+@ entitlement | noun | 8795 | 予想,C1
+- | （受け取る）権利、特権意識 | a sense of entitlement | Pensions and health care are {{entitlements}} that many citizens rely on. | 年金や医療は、多くの市民が頼りにしている受給の権利である。
+
+@ the haves and have-nots | phrase | 8108 | 予想,B2
+- | 持てる者と持たざる者 | | The gap between {{the haves and have-nots}} has widened in recent decades. | ここ数十年で、持てる者と持たざる者の格差は広がった。
+
+@ better off | phrase | 5551 | 予想,B2
+- | 暮らし向きがよい、（～した方が）ましである | be better off / be worse off | Most families are {{better off}} today than their grandparents were. | たいていの家族は、祖父母の世代より今の方が暮らし向きがよい。
+
+@ middle class | phrase | 6222 | 予想,B2
+- | 中産階級 | | The growth of the {{middle class}} changed what people expected from government. | 中産階級の拡大は、人々が政府に期待するものを変えた。
+
+@ standard of living | phrase | 7132 | 予想,B2
+- | 生活水準 | | Economic growth raised the {{standard of living}} for millions of people. | 経済成長は何百万もの人々の生活水準を引き上げた。
+
+@ cost of living | phrase | 6495 | 予想,B2
+- | 生活費 | | The {{cost of living}} in big cities pushes young families to the suburbs. | 大都市の生活費の高さが、若い家族を郊外へと追いやる。
+
+@ brain drain | phrase | 7494 | 予想,B2
+- | 頭脳流出 | | Poor countries suffer a {{brain drain}} when their doctors move abroad. | 医師が国外に移ると、貧しい国は頭脳流出に苦しむ。
+
+@ digital divide | phrase | 7662 | 予想,B2
+- | 情報格差 | | The {{digital divide}} leaves elderly people without access to many services. | 情報格差のために、高齢者は多くのサービスを利用できない。
+
+@ alienation | noun | 7288 | 予想,B2
+- | 疎外（感）、孤立感 | | Repetitive factory work produced a deep sense of {{alienation}}. | 単調な工場労働は、深い疎外感を生んだ。
+
+@ cohesion | noun | 7803 | 予想,B2
+- | 結束、まとまり | social cohesion | Shared public spaces help maintain social {{cohesion}} in diverse cities. | 共有される公共の場は、多様な都市で社会の結束を保つ助けとなる。
+
+@ philanthropy | noun | 8803 | 予想,C1
+- | 慈善活動、博愛 | | Private {{philanthropy}} cannot replace public services for the poor. | 民間の慈善活動は、貧しい人々のための公共サービスの代わりにはならない。
+
+@ consumerism | noun | 7670 | 予想,B2
+- | 消費主義、大量消費（文化） | | {{Consumerism}} encourages us to find happiness in buying new things. | 消費主義は、新しいものを買うことに幸福を見いだすよう促す。
+
+@ materialism | noun | 7351 | 予想,B2
+- | 物質主義 | | Some argue that {{materialism}} leaves people feeling empty despite their wealth. | 物質主義は、裕福であっても人々にむなしさを残すと主張する者もいる。
+
+@ materialistic | adjective | 7276 | 予想,B2
+- | 物質主義的な | | Children raised with constant advertising may become more {{materialistic}}. | 絶えず広告にさらされて育った子どもは、より物質主義的になるかもしれない。
+
+@ acquisitive | adjective | 8806 | 予想,C1
+- | 欲の深い、物を手に入れたがる | | Modern society rewards {{acquisitive}} habits and calls them ambition. | 現代社会は物欲の強い習慣に報い、それを向上心と呼ぶ。
+
+@ planned obsolescence | phrase | 8818 | 予想,C1
+- | 計画的陳腐化（製品の寿命をわざと短くすること） | | {{Planned obsolescence}} forces consumers to replace devices every few years. | 計画的陳腐化によって、消費者は数年ごとに機器を買い替えざるを得ない。
+
+@ externality | noun | 8823 | 予想,C1
+- | 外部性（取引の当事者以外に及ぶ影響） | | Pollution is a classic {{externality}}: the factory profits while neighbors pay the cost. | 汚染は典型的な外部性で、工場が利益を得る一方、近隣住民が代償を払う。
+
+@ trade-off | noun | 6789 | 予想,B2
+- | 交換条件、（一方を得れば他方を失う）兼ね合い | a trade-off between A and B | There is a {{trade-off}} between convenience and privacy in using free apps. | 無料アプリの利用には、便利さとプライバシーの兼ね合いがある。
+
+@ commodify | verb | 8821 | 予想,C1
+- | ～を商品化する | | Critics fear that social media {{commodifies}} friendship itself. | 批判者は、ソーシャルメディアが友情そのものを商品にしてしまうことを恐れる。
+
+@ subsidy | noun | 7830 | 予想,B2
+- | 補助金、助成金 | | Government {{subsidies}} made solar panels affordable for ordinary households. | 政府の補助金によって、太陽光パネルは一般家庭にも手の届くものになった。
+
+@ taxation | noun | 7488 | 予想,B2
+- | 課税、税制 | | Fair {{taxation}} is essential to paying for schools and hospitals. | 公正な課税は、学校や病院の費用をまかなうのに不可欠である。
+
+@ levy | verb | 8311 | 予想,C1
+- | （税など）を課す、徴収する | levy A on B | The city plans to {{levy}} a fee on cars entering the center. | 市は中心部に入る車に料金を課すことを計画している。
+
+@ monopoly | noun | 6260 | 予想,B2
+- | 独占、独占企業 | have a monopoly on A | A few tech firms hold a near {{monopoly}} on online advertising. | 一握りのIT企業がネット広告をほぼ独占している。
+
+@ multinational | adjective | 7122 | 予想,B2
+- | 多国籍の | | {{Multinational}} companies can move factories to wherever labor is cheapest. | 多国籍企業は、労働力が最も安いところへ工場を移すことができる。
+
+@ tariff | noun | 7762 | 予想,B2
+- | 関税 | impose a tariff on A | The government imposed a {{tariff}} on imported steel to protect local jobs. | 政府は国内の雇用を守るため、輸入鉄鋼に関税を課した。
+
+@ protectionism | noun | 8829 | 予想,C1
+- | 保護貿易主義 | | Economists warn that {{protectionism}} raises prices for ordinary consumers. | 経済学者は、保護貿易主義が一般の消費者にとって価格を押し上げると警告する。
+
+@ deregulation | noun | 8807 | 予想,C1
+- | 規制緩和 | | {{Deregulation}} of the airline industry made flying far cheaper. | 航空業界の規制緩和で、飛行機での移動はずっと安くなった。
+
+@ stagnation | noun | 7829 | 予想,B2
+- | 停滞、不振 | | Years of wage {{stagnation}} have left many workers feeling left behind. | 何年も賃金が停滞したことで、多くの労働者が取り残されたと感じている。
+
+@ downturn | noun | 7852 | 予想,B2
+- | （景気の）下降、悪化 | | During an economic {{downturn}}, young workers are often the first to lose jobs. | 景気の下降期には、若い労働者が最初に職を失うことが多い。
+
+@ plummet | verb | 7323 | 予想,B2
+- | 急落する、真っ逆さまに落ちる | | Sales {{plummeted}} after the scandal became public. | 不祥事が公になった後、売り上げは急落した。
+
+@ creditor | noun | 8798 | 予想,C1
+- | 債権者、貸し手 | | The country could not repay its foreign {{creditors}} on time. | その国は外国の債権者に期日どおりに返済できなかった。
+
+@ thrift | noun | 7305 | 予想,B2
+- | 倹約 | | Earlier generations valued {{thrift}} and repaired things instead of replacing them. | 以前の世代は倹約を重んじ、物を買い替えるより修理した。
+
+@ incentivize | verb | 8077 | 予想,B2
+- | ～に動機を与える、～を奨励する | incentivize A to do | Tax breaks {{incentivize}} companies to invest in clean energy. | 税の優遇は、企業が環境にやさしいエネルギーに投資する動機となる。
+
+@ disincentive | noun | 8822 | 予想,C1
+- | 意欲をそぐもの、抑止要因 | a disincentive to A | High taxes on overtime can act as a {{disincentive}} to work longer hours. | 残業への高い税は、長時間働く意欲をそぐ要因になりうる。
+
+@ jump on the bandwagon | phrase | 8038 | 予想,B2
+- | 時流に乗る、優勢な側につく | | Many firms {{jumped on the bandwagon}} and added "green" to their product names. | 多くの企業が時流に乗り、製品名に「環境にやさしい」という言葉を加えた。
+
+@ fad | noun | 7020 | 予想,B2
+- | 一時的な流行 | | What looked like a passing {{fad}} became a permanent part of daily life. | 一時的な流行に見えたものが、日常生活の恒久的な一部となった。
+
+@ covet | verb | 8520 | 予想,C1
+- | ～を（強く）欲しがる、うらやむ | | Advertising teaches us to {{covet}} what our neighbors have. | 広告は、隣人が持っているものを欲しがるよう私たちに教え込む。
+
+@ conformity | noun | 7372 | 予想,B2
+- | 同調、（規範への）順応 | conformity to A | Strong pressure for {{conformity}} can discourage people from voicing doubts. | 同調への強い圧力は、人々が疑問を口にするのをためらわせうる。
+
+@ peer pressure | phrase | 7939 | 予想,B2
+- | 仲間からの同調圧力 | | Teenagers often buy expensive brands because of {{peer pressure}}. | 十代の若者は仲間からの圧力で高価なブランド品を買うことが多い。
+
+@ individualism | noun | 7534 | 予想,B2
+- | 個人主義 | | American culture is often said to value {{individualism}} above group harmony. | アメリカ文化は集団の和より個人主義を重んじるとよく言われる。
+
+@ collectivism | noun | 8820 | 予想,C1
+- | 集団主義 | | Researchers have compared {{collectivism}} in East Asia with Western individualism. | 研究者たちは東アジアの集団主義を西洋の個人主義と比較してきた。
+
+@ mass production | phrase | 7306 | 予想,B2
+- | 大量生産 | | {{Mass production}} made cars affordable for ordinary workers. | 大量生産によって、普通の労働者でも車を買えるようになった。
+
+@ artisan | noun | 7801 | 予想,B2
+- | 職人 | | Local {{artisans}} struggle to compete with cheap factory-made goods. | 地元の職人は、安い工場製品と競争するのに苦労している。
+
+@ benchmark | noun | 7893 | 予想,B2
+- | 基準、指標 | | Test scores have become the main {{benchmark}} for judging schools. | 試験の点数が、学校を評価する主な基準になっている。
+
+@ aggregate | adjective | 8796 | 予想,C1
+- | 総計の、全体としての | in the aggregate | {{Aggregate}} demand fell sharply as households cut their spending. | 家計が支出を減らしたため、総需要は急激に落ち込んだ。
+
+@ allocation | noun | 7625 | 予想,B2
+- | 配分、割り当て | | Markets are one way to decide the {{allocation}} of scarce resources. | 市場は、乏しい資源の配分を決める一つの方法である。
+
+@ interdependence | noun | 8827 | 予想,C1
+- | 相互依存 | | Global trade has created deep {{interdependence}} among national economies. | 世界貿易は、各国経済の間に深い相互依存を生み出した。
+
+@ interconnected | adjective | 7223 | 予想,B2
+- | 相互につながった | | In an {{interconnected}} world, a crisis in one country quickly spreads to others. | 相互につながった世界では、一国の危機がたちまち他国に広がる。
+
+@ globalization | noun | 7502 | 予想,B2
+- | 国際化、グローバル化 | | {{Globalization}} has lifted millions out of poverty but also destroyed some local industries. | グローバル化は何百万人もを貧困から救ったが、地域の産業を壊しもした。
+
+@ transnational | adjective | 8804 | 予想,C1
+- | 国境を越えた | | Climate change is a {{transnational}} problem that no single country can solve. | 気候変動は、一国では解決できない国境を越えた問題である。
+
+@ homogenize | verb | 8825 | 予想,C1
+- | ～を均質化する、画一化する | | Some fear that global brands will {{homogenize}} the world's cities. | 世界的ブランドが世界の都市を画一化してしまうと恐れる人もいる。
+
+@ homogeneity | noun | 8824 | 予想,C1
+- | 同質性、均質性 | | The {{homogeneity}} of the group made it hard to see problems from new angles. | その集団は同質性が高く、問題を新しい角度から見るのが難しかった。
+
+@ cosmopolitan | adjective | 6793 | 予想,B2
+- | 国際的な、世界主義的な | | The port city had a {{cosmopolitan}} atmosphere, with traders from many lands. | その港町には、多くの国の商人がいる国際的な雰囲気があった。
+
+@ parochial | adjective | 8792 | 予想,C1
+- | 視野の狭い、偏狭な | | {{Parochial}} attitudes make it hard to cooperate on global problems. | 視野の狭い態度は、地球規模の問題で協力することを難しくする。
+
+@ insular | adjective | 8810 | 予想,C1
+- | 閉鎖的な、島国根性の | | The community had become {{insular}}, suspicious of anyone from outside. | その共同体は閉鎖的になり、外部の者を誰でも疑うようになっていた。
+
+@ uniformity | noun | 7881 | 予想,B2
+- | 画一性、一様さ | | Chain stores bring a dull {{uniformity}} to shopping streets everywhere. | チェーン店は、どこの商店街にも退屈な画一性をもたらす。
+
+@ modernity | noun | 8811 | 予想,C1
+- | 近代（性）、現代性 | | The novel explores the conflict between tradition and {{modernity}}. | その小説は伝統と近代の対立を探っている。
+
+@ workforce | noun | 7437 | 予想,B2
+- | 労働力、全従業員 | | Women now make up nearly half of the {{workforce}} in many countries. | 多くの国で、今や女性が労働人口のほぼ半分を占めている。
+
+@ automation | noun | 7666 | 予想,B2
+- | 自動化 | | {{Automation}} may eliminate many routine jobs within a generation. | 自動化は、一世代のうちに多くの定型的な仕事をなくすかもしれない。
+
+@ precarious | adjective | 7355 | 予想,B2
+- | 不安定な、危うい | | Many young people work in {{precarious}} jobs with no guarantee of next month's income. | 多くの若者は、来月の収入の保証もない不安定な仕事に就いている。
+
+@ gig economy | phrase | 7658 | 予想,B2
+- | 単発の仕事を請け負う働き方（の経済） | | Workers in the {{gig economy}} often lack sick pay and pensions. | 単発の仕事で働く人々には、病気休業手当や年金がないことが多い。
+
+@ freelance | adjective | 6415 | 予想,B2
+- | フリーランスの、自由契約の | | As a {{freelance}} writer, she enjoys freedom but worries about irregular income. | フリーの書き手として、彼女は自由を楽しむ一方で不規則な収入を心配している。
+
+@ burnout | noun | 7558 | 予想,B2
+- | 燃え尽き（症候群）、極度の疲労 | | Long hours and constant emails are major causes of {{burnout}}. | 長時間労働と絶え間ないメールは、燃え尽きの大きな原因である。
+
+@ layoff | noun | 7611 | 予想,B2
+- | 一時解雇、人員削減 | | The company announced {{layoffs}} after profits fell for three years. | 3 年続けて利益が落ちた後、その会社は人員削減を発表した。
+
+@ menial | adjective | 8761 | 予想,C1
+- | 単純で退屈な、下働きの | | Immigrants are often forced to take {{menial}} jobs despite their qualifications. | 移民は資格があるにもかかわらず、単純な下働きの仕事に就かざるを得ないことが多い。
+
+@ urbanization | noun | 8037 | 予想,B2
+- | 都市化 | | Rapid {{urbanization}} has put great pressure on housing and transport. | 急速な都市化は、住宅と交通に大きな負担をかけている。
+
+@ suburban | adjective | 6369 | 予想,B2
+- | 郊外の | | {{Suburban}} life depends heavily on owning a car. | 郊外の生活は、車を持つことに大きく依存している。
+
+@ congestion | noun | 7244 | 予想,B2
+- | 混雑、渋滞 | | The city introduced a fee to reduce traffic {{congestion}} downtown. | 市は中心街の交通渋滞を減らすため料金を導入した。
+
+@ commuter | noun | 7149 | 予想,B2
+- | 通勤者 | | Every morning, crowds of {{commuters}} pour out of the station. | 毎朝、通勤者の群れが駅からあふれ出てくる。
+
+@ gentrification | noun | 8809 | 予想,C1
+- | 高級化（再開発で裕福な層が流入し、元の住民が追い出されること） | | {{Gentrification}} brought new cafés but forced long-time residents to move out. | 地域の高級化は新しいカフェをもたらしたが、長年の住民を追い出した。
+
+@ metropolis | noun | 6867 | 予想,B2
+- | 大都市、首都 | | The small fishing village has grown into a busy {{metropolis}}. | その小さな漁村はにぎやかな大都市へと成長した。
+
+@ livable | adjective | 7507 | 予想,B2
+- | 住みやすい | | Parks and safe streets make a city more {{livable}} for families. | 公園と安全な通りは、都市を家族にとってより住みやすくする。
+
+@ migrant | noun | 7536 | 予想,B2
+- | 移住者、出稼ぎ労働者 | | {{Migrants}} from the countryside supplied the labor for the new factories. | 地方からの移住者が新しい工場の労働力を供給した。
+
+@ influx | noun | 8793 | 予想,C1
+- | 流入、殺到 | an influx of A | The town struggled to cope with a sudden {{influx}} of tourists. | その町は観光客の急な流入に対応するのに苦労した。
+
+@ exodus | noun | 8598 | 予想,C1
+- | （大勢の）脱出、流出 | | The closure of the mine caused an {{exodus}} of young people from the region. | 鉱山の閉鎖により、その地域から若者が大量に流出した。
+
+@ depopulation | noun | 8814 | 予想,C1
+- | 人口減少、過疎化 | | Rural {{depopulation}} threatens schools, clinics, and local traditions. | 農村の過疎化は、学校や診療所、地域の伝統を脅かしている。
+
+@ coerce | verb | 8788 | 予想,C1
+- | ～に強制する、無理に～させる | coerce A into doing | No one should be {{coerced}} into sharing their personal information. | 誰も個人情報の提供を強制されるべきではない。
+
+@ coercion | noun | 8786 | 予想,C1
+- | 強制、威圧 | | Persuasion works through reasons, while {{coercion}} works through threats. | 説得は理由によって働き、強制は脅しによって働く。
+
+@ autonomous | adjective | 7597 | 予想,B2
+- | 自律的な、自治の | | Privacy is necessary if we are to remain {{autonomous}} individuals. | 自律した個人であり続けるためには、プライバシーが必要だ。
+
+@ paternalism | noun | 8828 | 予想,C1
+- | 温情主義、（本人のためと称する）干渉 | | Some see bans on sugary drinks as unwelcome {{paternalism}} by the state. | 甘い飲み物の禁止を、国家による余計な干渉とみなす人もいる。
+
+@ seductive | adjective | 7039 | 予想,B2
+- | 魅惑的な、心を引きつける | | The idea that technology can solve every problem is {{seductive}} but dangerous. | 技術があらゆる問題を解決できるという考えは魅力的だが危険である。
+
+@ allure | noun | 8692 | 予想,C1
+- | 魅力、誘惑 | | The {{allure}} of easy money draws many people into risky investments. | 楽に儲かるという誘惑が、多くの人を危険な投資へと引き込む。
+
+@ arguably | adverb | 7366 | 予想,B2
+- | 議論の余地はあるが、おそらく（～と言える） | | The smartphone is {{arguably}} the most influential invention of this century. | スマートフォンは、おそらく今世紀で最も影響力のある発明だと言えるだろう。
+
+@ allegedly | adverb | 6387 | 予想,B2
+- | （真偽はともかく）伝えられるところでは | | The company {{allegedly}} collected users' locations without their consent. | 伝えられるところでは、その会社は利用者の同意なしに位置情報を集めていた。
+
+@ inherently | adverb | 5553 | 予想,B2
+- | 本質的に、本来 | | Technology is not {{inherently}} good or bad; it depends on how we use it. | 技術は本質的に良いものでも悪いものでもなく、使い方しだいである。
+
+@ paradoxically | adverb | 7968 | 予想,B2
+- | 逆説的に（は）、矛盾するようだが | | {{Paradoxically}}, having more choices can make shoppers less satisfied. | 逆説的だが、選択肢が多いほど買い物客の満足度は下がりうる。
+
+@ erode | verb | 7770 | 予想,B2
+- | ～を（徐々に）むしばむ、浸食する | | Repeated scandals have {{eroded}} public trust in the media. | 度重なる不祥事が、メディアに対する人々の信頼をむしばんできた。
+
+@ perpetuate | verb | 8789 | 予想,C1
+- | ～を永続させる、存続させる | | Unequal schooling can {{perpetuate}} poverty from one generation to the next. | 不平等な教育は、貧困を世代から世代へと永続させうる。
+
+@ entrenched | adjective | 8797 | 予想,C1
+- | 根強い、確立した | | {{Entrenched}} habits of thought are hard to change, even with good evidence. | 根強い思考の習慣は、十分な証拠があっても変えにくい。
+
+@ curtail | verb | 8799 | 予想,C1
+- | ～を削減する、制限する | | The new law may {{curtail}} the freedom of journalists to protect their sources. | 新しい法律は、情報源を守る記者の自由を制限するかもしれない。
+
+@ convergence | noun | 8794 | 予想,C1
+- | 収束、（一点への）集中、一致 | | We are seeing a {{convergence}} of tastes as people watch the same global shows. | 人々が世界中で同じ番組を見るにつれ、好みが一つにまとまりつつある。
+
+@ divergence | noun | 8808 | 予想,C1
+- | 相違、分岐 | | There is a growing {{divergence}} between the incomes of rich and poor regions. | 豊かな地域と貧しい地域の所得の開きは広がりつつある。
+
+@ in the name of | phrase | 5575 | 予想,B2
+- | ～の名のもとに、～を口実にして | | Much personal data is collected {{in the name of}} security. | 多くの個人データが安全の名のもとに集められている。
+
+@ cater to | phrase | 7946 | 予想,B2
+- | （要求・好み）に応じる、～の要求を満たす | | The new shops {{cater to}} wealthy tourists rather than local residents. | 新しい店は地元住民よりも裕福な観光客の好みに応えている。
+
+@ tap into | phrase | 7216 | 予想,B2
+- | ～を利用する、（感情・資源など）に働きかける | | Clever advertisements {{tap into}} our deepest fears and desires. | 巧みな広告は、私たちの奥深い恐れや欲望に訴えかける。
+
+@ buy into | phrase | 5855 | 予想,B2
+- | （考えなど）を信じ込む、受け入れる | | Not everyone {{buys into}} the idea that economic growth brings happiness. | 経済成長が幸福をもたらすという考えを、誰もが信じているわけではない。
+
+@ opt for | phrase | 8040 | 予想,B2
+- | ～を選ぶ | opt to do | More young people {{opt for}} renting rather than buying a home. | 家を買うより借りる方を選ぶ若者が増えている。
+
+@ keep pace with | phrase | 7440 | 予想,B2
+- | ～に遅れずについていく | | Wages have failed to {{keep pace with}} rising prices. | 賃金は物価の上昇に追いついていない。
+
+@ lag behind | phrase | 7942 | 予想,B2
+- | ～に後れを取る | | The law often {{lags behind}} the rapid development of technology. | 法律は技術の急速な発展に後れを取ることが多い。
+
+@ pay lip service to | phrase | 8790 | 予想,C1
+- | ～に口先だけ賛成する | | Many firms {{pay lip service to}} diversity but change very little. | 多くの企業は多様性に口先だけ賛同するが、ほとんど何も変えない。
+
+@ on the rise | phrase | 6933 | 予想,B2
+- | 増加して、上昇中で | | Loneliness is {{on the rise}}, especially among young adults in cities. | 特に都市の若い成人の間で、孤独が増えている。
+
+@ word of mouth | phrase | 6147 | 予想,B2
+- | 口コミ | by word of mouth | The small restaurant became popular through {{word of mouth}} alone. | その小さな料理店は口コミだけで人気になった。
+
+@ zero-sum | adjective | 8791 | 予想,C1
+- | ゼロサムの（一方の得が他方の損になる） | | Trade is not a {{zero-sum}} game; both sides can benefit. | 貿易は一方の得が他方の損になる勝負ではなく、双方が得をしうる。
