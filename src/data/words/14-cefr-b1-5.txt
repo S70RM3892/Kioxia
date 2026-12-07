@@ -1,1078 +1,1078 @@
 # CEFR-J B1 語彙（その 5）: shiver ～ yell
 
-@ shiver | verb | 4600 | B1
+@ shiver | verb | 4324 | B1
 -  | （寒さ・恐怖で）震える | shiver with cold（寒さで震える） | Standing at the bus stop without a coat, the boy began to {{shiver}} with cold. | コートも着ずにバス停に立っていたので、少年は寒さで震え始めた。
 
-@ shocked | adjective | 4601 | B1
+@ shocked | adjective | 3478 | B1
 -  | ぎょっとした、衝撃を受けた | be shocked at/by A / be shocked to do | Many viewers were {{shocked}} to learn how much plastic ends up in the ocean. | どれほど多くのプラスチックが最終的に海に流れ着くかを知って、多くの視聴者が衝撃を受けた。
 
-@ shocking | adjective | 4602 | B1
+@ shocking | adjective | 3812 | B1
 -  | 衝撃的な、ひどい | | Reports of the {{shocking}} conditions in the factory led to a public outcry. | その工場のひどい労働環境が報じられると、世間から激しい抗議の声が上がった。
 
-@ shortly | adverb | 4603 | B1
+@ shortly | adverb | 3559 | B1
 -  | まもなく、すぐに | shortly after/before A（A の直後／直前に） | The famous writer died {{shortly}} after finishing his final novel. | その有名な作家は最後の小説を書き上げて間もなく亡くなった。
 
-@ sickness | noun | 4604 | B1
+@ sickness | noun | 3689 | B1
 -  | 病気、吐き気 | motion sickness（乗り物酔い） | Constant {{sickness}} kept him away from school for most of the winter. | 病気がちだったため、彼は冬の大半を学校に行けずに過ごした。
 
-@ sidewalk | noun | 4605 | B1
+@ sidewalk | noun | 3872 | B1
 -  | （舗装された）歩道 | | Bicycles are not allowed on the {{sidewalk}} in this part of the city. | 市内のこの地区では、歩道を自転車で走ることは禁止されている。
 
-@ sigh | noun | 4606 | B1
+@ sigh | noun | 4042 | B1
 -  | ため息 | with a sigh / breathe a sigh of relief（ほっと胸をなで下ろす） | When the exam results were announced, the whole class breathed a {{sigh}} of relief. | 試験の結果が発表されると、クラス全員がほっと胸をなで下ろした。
 
-@ signal | noun | 4607 | B1
+@ signal | noun | 3107 | B1
 -  | 合図、信号 | | At the referee's {{signal}}, the runners sprang forward from the starting line. | 審判の合図で、走者たちはスタートラインから飛び出した。
 -  | 兆し、表れ | a signal that ... | Falling prices can be a {{signal}} that the economy is slowing down. | 物価の下落は景気が減速している兆しであることがある。
 
-@ signature | noun | 4608 | B1
+@ signature | noun | 3459 | B1
 -  | 署名 | | The contract is not valid without the {{signature}} of both parties. | 両者の署名がなければ、その契約は有効ではない。
 
-@ significance | noun | 4609 | B1
+@ significance | noun | 4033 | B1
 -  | 重要性、意義 | of great significance（非常に重要な） | Few people at the time understood the {{significance}} of his discovery. | 当時、彼の発見の重要性を理解していた人はほとんどいなかった。
 
-@ signpost | noun | 4610 | B1
+@ signpost | noun | 4559 | B1
 -  | 道標、道しるべ | | Without a single {{signpost}} on the mountain path, we soon lost our way. | 山道には道標がひとつもなかったので、私たちはすぐに道に迷った。
 
-@ silent | adjective | 4611 | B1
+@ silent | adjective | 3207 | B1
 -  | 静かな、無言の | remain silent（黙ったままでいる） | When the teacher asked who had broken the window, everyone remained {{silent}}. | 誰が窓を割ったのかと先生が尋ねても、皆黙ったままだった。
 -  | 黙字の、発音されない | | In the word "knife," the letter k is {{silent}}. | knife という単語では、k の文字は発音しない。
 
-@ similarity | noun | 4612 | B1
+@ similarity | noun | 4473 | B1
 -  | 類似点、似ていること | similarity between A and B | Linguists have noted a striking {{similarity}} between the two languages. | 言語学者たちはその 2 つの言語に著しい類似点があることを指摘してきた。
 
-@ similarly | adverb | 4613 | B1
+@ similarly | adverb | 4483 | B1
 -  | 同様に |  | Japan's population is aging rapidly; {{similarly}}, many European countries face a shortage of young workers. | 日本では急速に高齢化が進んでおり、同様に、多くのヨーロッパ諸国も若い働き手の不足に直面している。
 
-@ simplify | verb | 4614 | B1
+@ simplify | verb | 4436 | B1
 -  | ～を簡単にする、単純化する | | The new software greatly {{simplifies}} the process of filing tax returns. | その新しいソフトのおかげで、確定申告の手続きがずっと簡単になる。
 
-@ simultaneously | adverb | 4615 | B1
+@ simultaneously | adverb | 4184 | B1
 -  | 同時に | | It is difficult to listen to a lecture and take notes {{simultaneously}}. | 講義を聞きながら同時にノートを取るのは難しい。
 
-@ skeleton | noun | 4616 | B1
+@ skeleton | noun | 3896 | B1
 -  | 骨格、骸骨 | | Scientists were able to rebuild the dinosaur's {{skeleton}} from hundreds of bones. | 科学者たちは何百もの骨からその恐竜の骨格を復元することができた。
 
-@ skyscraper | noun | 4617 | B1
+@ skyscraper | noun | 4458 | B1
 -  | 超高層ビル | | Within a few decades, the small fishing village had become a city of {{skyscrapers}}. | 数十年のうちに、その小さな漁村は超高層ビルの立ち並ぶ都市になっていた。
 
-@ slavery | noun | 4618 | B1
+@ slavery | noun | 3990 | B1
 -  | 奴隷制度、奴隷の身分 | abolish slavery（奴隷制を廃止する） | Britain abolished {{slavery}} in most of its colonies in 1833. | イギリスは 1833 年に植民地の大半で奴隷制度を廃止した。
 
-@ slight | noun | 4619 | B1
+@ slight | noun | 3553 | B1
 -  | 侮辱、軽視 | | She took his failure to invite her as a personal {{slight}}. | 彼が自分を招待しなかったことを、彼女は自分への侮辱と受け取った。
 - adjective | わずかな、少しの | not in the slightest（少しも～ない） | There has been a {{slight}} increase in the number of tourists this year. | 今年は観光客の数がわずかに増えた。
 
-@ slightly | adverb | 4620 | B1
+@ slightly | adverb | 3504 | B1
 -  | わずかに、少し | | The second version of the essay is {{slightly}} longer than the first. | そのエッセイの第 2 稿は第 1 稿よりも少し長い。
 
-@ slip | verb | 4621 | B1
+@ slip | verb | 3179 | B1
 -  | 滑る、滑って転ぶ | slip on A（A で滑る） | An elderly man {{slipped}} on the icy steps and broke his wrist. | 年配の男性が凍った階段で足を滑らせ、手首を骨折した。
 -  | そっと動く、こっそり入る（出る） | slip out of A | Hoping no one would notice, I {{slipped}} out of the room during the speech. | 誰にも気づかれないよう願いながら、私はスピーチの最中にそっと部屋を抜け出した。
 - noun | ちょっとした誤り、紙片 | a slip of the tongue（言い間違い） | Calling the teacher "Mom" was just a {{slip}} of the tongue. | 先生を「お母さん」と呼んでしまったのは、単なる言い間違いだった。
 
-@ slope | noun | 4622 | B1
+@ slope | noun | 4096 | B1
 -  | 坂、斜面 | | Our house stands on a gentle {{slope}} overlooking the river. | 我が家は川を見下ろすゆるやかな斜面に建っている。
 
-@ slot | noun | 4623 | B1
+@ slot | noun | 3869 | B1
 -  | （硬貨などの）投入口、細長い穴 | | Insert a coin into the {{slot}} and press the button for the drink you want. | 投入口に硬貨を入れて、欲しい飲み物のボタンを押してください。
 -  | （予定表の）枠、時間帯 | | The radio station gave the young band a ten-minute {{slot}} on its morning show. | そのラジオ局は朝の番組でその若いバンドに 10 分の枠を与えた。
 
-@ sneeze | noun | 4624 | B1
+@ sneeze | noun | 4097 | B1
 -  | くしゃみ | | A single {{sneeze}} can spread thousands of tiny droplets into the air. | たった一度のくしゃみで、何千もの小さな飛沫が空気中に広がることがある。
 
-@ socially | adverb | 4625 | B1
+@ socially | adverb | 4102 | B1
 -  | 社会的に、社交上 | socially acceptable（社会的に容認される） | Smoking in public places is no longer considered {{socially}} acceptable. | 公共の場での喫煙は、もはや社会的に容認されるものとは見なされていない。
 
-@ soil | verb | 4626 | B1
+@ soil | verb | 3698 | B1
 -  | ～を汚す | | He refused to {{soil}} his reputation by accepting a bribe. | 彼は賄賂を受け取って自分の評判を汚すことを拒んだ。
 - noun | 土、土壌 | | Rice grows best in wet {{soil}} with plenty of nutrients. | 稲は養分を豊富に含んだ湿った土壌で最もよく育つ。
 
-@ solid | adjective | 4627 | B1
+@ solid | adjective | 3261 | B1
 -  | 固体の、固い | | When water freezes, it changes from a liquid to a {{solid}} state. | 水は凍ると液体から固体の状態に変わる。
 -  | 確かな、しっかりした | solid evidence（確かな証拠） | The police could not charge him without {{solid}} evidence. | 確かな証拠がなければ、警察は彼を起訴できなかった。
 
-@ somehow | adverb | 4628 | B1
+@ somehow | adverb | 3080 | B1
 -  | どうにかして、何とか | | Even with little money, the family {{somehow}} managed to send all four children to college. | お金がほとんどなかったにもかかわらず、その家族は何とか 4 人の子ども全員を大学に行かせた。
 -  | どういうわけか | | {{Somehow}}, the old photograph made me feel lonely. | どういうわけか、その古い写真を見て私は寂しい気持ちになった。
 
-@ sometime | adverb | 4629 | B1
+@ sometime | adverb | 3128 | B1
 -  | （未来・過去の）いつか、ある時 | sometime next week（来週のいつか） | The new library is expected to open {{sometime}} next spring. | 新しい図書館は来年の春のいつかに開館する予定だ。
 
-@ soothe | verb | 4630 | B1
+@ soothe | verb | 4365 | B1
 -  | 〈人・気持ち〉をなだめる、〈痛み〉を和らげる | | A warm bath can help {{soothe}} tired muscles after a long hike. | 長いハイキングの後は、温かい風呂に入ると疲れた筋肉がほぐれる。
 
-@ sophomore | noun | 4631 | B1
+@ sophomore | noun | 4107 | B1
 -  | （米国の高校・大学の）2 年生 | | As a {{sophomore}} in college, he finally decided to major in economics. | 大学 2 年生のとき、彼はようやく経済学を専攻することに決めた。
 
-@ sore | adjective | 4632 | B1
+@ sore | adjective | 3361 | B1
 -  | 痛い、ひりひりする | a sore throat（喉の痛み） | I've had a {{sore}} throat and a slight fever since yesterday. | 昨日から喉が痛くて少し熱がある。
 
-@ sorrow | noun | 4633 | B1
+@ sorrow | noun | 3769 | B1
 -  | 深い悲しみ | | The whole nation shared the {{sorrow}} of the families who had lost loved ones. | 国中が、愛する人を亡くした家族の深い悲しみを分かち合った。
 
-@ sort | noun | 4634 | B1
+@ sort | noun | 3003 | B1
 -  | 種類 | a sort of A / all sorts of A（あらゆる種類の A） | Libraries today offer all {{sorts}} of services besides lending books. | 今日の図書館は本の貸し出し以外にもあらゆる種類のサービスを提供している。
 - verb | ～を分類する、整理する | sort A into B / sort out A（A を解決する） | Volunteers {{sorted}} the donated clothes into boxes by size. | ボランティアたちは寄付された衣類をサイズ別に箱に分けた。
 
-@ soul | noun | 4635 | B1
+@ soul | noun | 3030 | B1
 -  | 魂、精神 | | Many religions teach that the {{soul}} lives on after the body dies. | 多くの宗教は、肉体が死んだ後も魂は生き続けると教えている。
 -  | （否定文で）人、一人 | not a soul（誰一人～ない） | It was so late that there wasn't a {{soul}} on the streets. | とても遅い時間だったので、通りには人っ子一人いなかった。
 
-@ sour | adjective | 4636 | B1
+@ sour | adjective | 3835 | B1
 -  | すっぱい | | Unripe oranges taste {{sour}} and are hard to eat. | 熟していないオレンジはすっぱくて食べにくい。
 -  | 〈関係・気分が〉険悪な、不機嫌な | go sour（〈関係などが〉悪くなる） | Relations between the two countries turned {{sour}} after the border dispute. | 国境紛争の後、両国の関係は険悪になった。
 
-@ southeast | noun | 4637 | B1
+@ southeast | noun | 4054 | B1
 -  | 南東、南東部 | | Heavy rain is expected across the {{southeast}} of the country this weekend. | 今週末は国の南東部全域で大雨が予想されている。
 - adjective | 南東にある、東南（アジアなど）の | | Many cities in {{Southeast}} Asia have grown rapidly since the 1990s. | 東南アジアの多くの都市は 1990 年代以降急速に発展してきた。
 
-@ southern | adjective | 4638 | B1
+@ southern | adjective | 3489 | B1
 -  | 南の、南部の | | Oranges and lemons are grown mainly in the {{southern}} part of the island. | オレンジやレモンは主に島の南部で栽培されている。
 
-@ southwest | noun | 4639 | B1
+@ southwest | noun | 4040 | B1
 -  | 南西、南西部 | | A strong wind was blowing from the {{southwest}} all afternoon. | 午後の間ずっと南西から強い風が吹いていた。
 - adjective | 南西にある、南西向きの | | The {{southwest}} coast of the country is known for its mild winters. | その国の南西沿岸は冬が温暖なことで知られている。
 
-@ sparkle | noun | 4640 | B1
+@ sparkle | noun | 4294 | B1
 -  | きらめき、輝き | | There was a {{sparkle}} in the old man's eyes as he talked about his youth. | 若い頃の話をするとき、老人の目は輝いていた。
 
-@ specialist | noun | 4641 | B1
+@ specialist | noun | 3891 | B1
 -  | 専門家、専門医 | a specialist in A | Her doctor sent her to a {{specialist}} in heart disease. | かかりつけ医は彼女を心臓病の専門医に紹介した。
 
-@ specialize | verb | 4642 | B1
+@ specialize | verb | 4359 | B1
 -  | 専門にする、専攻する | specialize in A | This law firm {{specializes}} in disputes between companies and their employees. | この法律事務所は企業と従業員の間の紛争を専門としている。
 
-@ specially | adverb | 4643 | B1
+@ specially | adverb | 4048 | B1
 -  | 特別に、わざわざ | | The chef prepared a dish {{specially}} for guests who cannot eat wheat. | シェフは小麦を食べられない客のために特別に料理を用意した。
 
-@ spectacular | adjective | 4644 | B1
+@ spectacular | adjective | 3847 | B1
 -  | 壮観な、目を見張るような | | From the top of the tower, visitors can enjoy a {{spectacular}} view of the bay. | 塔の頂上からは、湾の壮大な眺めを楽しむことができる。
 
-@ spectator | noun | 4645 | B1
+@ spectator | noun | 4437 | B1
 -  | （スポーツなどの）観客、見物人 | | More than fifty thousand {{spectators}} filled the stadium for the final match. | 決勝戦には 5 万人を超える観客がスタジアムを埋め尽くした。
 
-@ spelling | noun | 4646 | B1
+@ spelling | noun | 3904 | B1
 -  | 綴り、スペリング | | English {{spelling}} is notoriously difficult because it often does not match pronunciation. | 英語の綴りは発音と一致しないことが多いので、難しいことで有名だ。
 
-@ sphere | noun | 4647 | B1
+@ sphere | noun | 4161 | B1
 -  | 球、球体 | | Ancient Greek thinkers already believed that the earth was a {{sphere}}. | 古代ギリシャの思想家たちはすでに、地球が球体であると考えていた。
 -  | （活動・影響の）領域、範囲 | sphere of influence（勢力圏） | Women were long excluded from the political {{sphere}} in many countries. | 多くの国で、女性は長いあいだ政治の領域から締め出されていた。
 
-@ spiral | adjective | 4648 | B1
+@ spiral | adjective | 4277 | B1
 -  | らせん状の | | A narrow {{spiral}} staircase leads to the top of the lighthouse. | 狭いらせん階段が灯台の頂上まで続いている。
 - noun | らせん、（悪化の）連鎖 | a downward spiral（悪循環、悪化の一途） | Losing his job sent him into a downward {{spiral}} of debt and depression. | 失業したことで、彼は借金と抑うつの悪循環に陥った。
 
-@ spirit | noun | 4649 | B1
+@ spirit | noun | 3070 | B1
 -  | 精神、心 | | Although his body was weak, his {{spirit}} remained strong until the end. | 体は弱っていたが、彼の精神は最後まで強かった。
 -  | 気分、（集団の）気風 | in high spirits（上機嫌で） / team spirit | The children were in high {{spirits}} on the last day of school. | 終業日、子どもたちは上機嫌だった。
 -  | 霊、幽霊 | | Some villagers believed that the {{spirits}} of their ancestors lived in the forest. | 先祖の霊が森に住んでいると信じている村人もいた。
 
-@ spiritual | adjective | 4650 | B1
+@ spiritual | adjective | 3631 | B1
 -  | 精神的な、霊的な | | For many people, music meets a {{spiritual}} need that money cannot satisfy. | 多くの人にとって、音楽はお金では満たせない精神的な欲求を満たしてくれる。
 
-@ spoil | verb | 4651 | B1
+@ spoil | verb | 3487 | B1
 -  | ～を台無しにする | | A sudden storm {{spoiled}} our plans for a picnic by the lake. | 突然の嵐で、湖畔でピクニックをする計画が台無しになった。
 -  | 〈子ども〉を甘やかす | | Grandparents are often accused of {{spoiling}} their grandchildren with sweets and toys. | 祖父母はお菓子やおもちゃで孫を甘やかすとよく非難される。
 -  | 〈食べ物が〉腐る、傷む | | Milk will {{spoil}} quickly if you leave it out of the fridge in summer. | 夏に牛乳を冷蔵庫の外に出しておくとすぐに傷んでしまう。
 
-@ sponsor | noun | 4652 | B1
+@ sponsor | noun | 3881 | B1
 -  | 後援者、スポンサー | | The festival could not take place this year because it lost its main {{sponsor}}. | 主要な後援者を失ったため、その祭りは今年開催できなかった。
 - verb | ～を後援する、～に資金を出す | | Several local businesses {{sponsored}} the charity run held in the park last Sunday. | 先週の日曜日に公園で開かれたチャリティー・マラソンには、地元のいくつかの企業が資金を提供した。
 
-@ sportsmanship | noun | 4653 | B1
+@ sportsmanship | noun | 4508 | B1
 -  | スポーツマン精神、正々堂々とした態度 | | The player showed great {{sportsmanship}} by helping his injured opponent off the field. | その選手はけがをした相手をフィールドの外へ連れ出し、立派なスポーツマン精神を示した。
 
-@ stall | noun | 4654 | B1
+@ stall | noun | 3624 | B1
 -  | 屋台、売店 | | An old woman runs a small {{stall}} selling fresh fruit outside the station. | 駅前で年配の女性が新鮮な果物を売る小さな屋台を営んでいる。
 - verb | 行き詰まる、〈エンジンが〉止まる | | Peace talks between the two sides have {{stalled}} over the question of borders. | 両者の和平交渉は国境問題をめぐって行き詰まっている。
 
-@ standard | noun | 4655 | B1
+@ standard | noun | 3284 | B1
 -  | 基準、水準 | standard of living（生活水準） / meet the standard | The {{standard}} of living in the country has risen sharply over the past thirty years. | その国の生活水準は過去 30 年で大きく向上した。
 - adjective | 標準的な、普通の | standard practice（通例） | It is {{standard}} practice for hospitals to check a patient's identity before surgery. | 手術の前に病院が患者の身元を確認するのは通例となっている。
 
-@ stare | verb | 4656 | B1
+@ stare | verb | 3564 | B1
 -  | じっと見つめる | stare at A | The child {{stared}} at the stranger without saying a word. | その子は一言も言わずに見知らぬ人をじっと見つめた。
 
-@ status | noun | 4657 | B1
+@ status | noun | 3371 | B1
 -  | 地位、身分 | social status（社会的地位） | In that society, owning land was a sign of high social {{status}}. | その社会では、土地を所有することは高い社会的地位の証だった。
 -  | 状態、状況 | | Please check the {{status}} of your order on our website. | ご注文の状況は当社ウェブサイトでご確認ください。
 
-@ steadily | adverb | 4658 | B1
+@ steadily | adverb | 4386 | B1
 -  | 着実に、絶えず | | The number of foreign visitors to Japan has increased {{steadily}} over the last decade. | ここ 10 年で日本を訪れる外国人の数は着実に増えている。
 
-@ steam | noun | 4659 | B1
+@ steam | noun | 3408 | B1
 -  | 蒸気、湯気 | let off steam（うっぷんを晴らす） | The invention of the {{steam}} engine transformed the way goods were produced. | 蒸気機関の発明は、ものの生産のしかたを一変させた。
 
-@ steel | noun | 4660 | B1
+@ steel | noun | 3283 | B1
 -  | 鋼鉄、はがね | | Modern bridges are usually built from {{steel}} and concrete. | 現代の橋はたいてい鋼鉄とコンクリートでできている。
 
-@ steep | adjective | 4661 | B1
+@ steep | adjective | 4162 | B1
 -  | 急な、険しい | | The path up to the temple is so {{steep}} that many visitors stop to rest. | 寺へ続く道はとても急なので、多くの参拝客が途中で休憩する。
 -  | 〈増減が〉急激な、〈値段が〉法外な | | There has been a {{steep}} decline in the birth rate since the 1970s. | 1970 年代以降、出生率は急激に低下している。
 
-@ stem | verb | 4662 | B1
+@ stem | verb | 4197 | B1
 -  | 生じる、由来する | stem from A（A に起因する） | Many of his problems {{stem}} from a lack of confidence. | 彼の問題の多くは自信のなさから生じている。
 - noun | （草花の）茎 | | Cut the {{stems}} of the flowers before putting them in water. | 花を水に生ける前に茎を切りなさい。
 
-@ sticky | adjective | 4663 | B1
+@ sticky | adjective | 3840 | B1
 -  | ねばねばする、べとべとした | | Small children often have {{sticky}} fingers after eating candy. | 小さな子どもはキャンディーを食べた後、指がべとべとになっていることが多い。
 -  | 〈状況が〉厄介な、〈天気が〉蒸し暑い | a sticky situation（厄介な状況） | The minister found himself in a {{sticky}} situation when the documents were leaked. | 書類が流出したとき、大臣は厄介な立場に立たされた。
 
-@ stir | verb | 4664 | B1
+@ stir | verb | 3826 | B1
 -  | ～をかき混ぜる | | {{Stir}} the soup gently so that it does not burn. | 焦げつかないようにスープをそっとかき混ぜなさい。
 -  | 〈感情・関心など〉を呼び起こす | stir up A（A をかき立てる） | The documentary {{stirred}} public interest in the history of the region. | そのドキュメンタリーは、その地域の歴史に対する世間の関心を呼び起こした。
 
-@ storage | noun | 4665 | B1
+@ storage | noun | 3633 | B1
 -  | 貯蔵、保管 | in storage（保管されて） | Most of the museum's collection is kept in {{storage}} and rarely shown. | その博物館の収蔵品の大半は倉庫に保管されており、めったに展示されない。
 
-@ stormy | adjective | 4666 | B1
+@ stormy | adjective | 4341 | B1
 -  | 嵐の、荒れ模様の | | The ferry was cancelled because of {{stormy}} weather. | 荒天のためフェリーは欠航した。
 -  | 激しい、波乱に満ちた | | The couple had a {{stormy}} relationship and argued almost every day. | その夫婦は波乱に満ちた関係で、ほとんど毎日口論していた。
 
-@ storyteller | noun | 4667 | B1
+@ storyteller | noun | 4510 | B1
 -  | 語り手、話し上手な人 | | My grandfather was a wonderful {{storyteller}} who could keep us listening for hours. | 祖父は話し上手で、私たちを何時間も話に引き込んでくれた。
 
-@ strain | noun | 4668 | B1
+@ strain | noun | 3752 | B1
 -  | 負担、緊張 | put a strain on A（A に負担をかける） | Caring for her sick mother put a great {{strain}} on her own health. | 病気の母親の介護は彼女自身の健康に大きな負担をかけた。
 - verb | 〈筋肉など〉を痛める、～を酷使する | strain one's eyes（目を凝らす） | He {{strained}} his back while lifting a heavy box. | 彼は重い箱を持ち上げようとして腰を痛めた。
 
-@ strangely | adverb | 4669 | B1
+@ strangely | adverb | 3953 | B1
 -  | 奇妙に、（文全体を修飾して）不思議なことに | strangely enough（奇妙なことに） | {{Strangely}} enough, nobody in the village had heard the explosion. | 不思議なことに、村の誰もその爆発音を聞いていなかった。
 
-@ strategic | adjective | 4670 | B1
+@ strategic | adjective | 4138 | B1
 -  | 戦略的な、戦略上重要な | | The port has long been of great {{strategic}} importance to the navy. | その港は長いあいだ海軍にとって戦略上非常に重要だった。
 
-@ straw | noun | 4671 | B1
+@ straw | noun | 3809 | B1
 -  | わら、麦わら | | Farmers used to cover the roofs of their houses with {{straw}}. | 農民たちはかつて家の屋根をわらでふいていた。
 -  | ストロー | | More and more cafés have stopped giving out plastic {{straws}}. | プラスチック製のストローを配らなくなったカフェが増えている。
 
-@ stream | noun | 4672 | B1
+@ stream | noun | 3683 | B1
 -  | 小川 | | Children were catching small fish in the {{stream}} behind the school. | 子どもたちは学校の裏の小川で小魚を捕っていた。
 -  | （人・物の）流れ、連続 | a stream of A（次々と続く A） | A steady {{stream}} of customers came into the shop all afternoon. | 午後の間ずっと、客がひっきりなしに店に入ってきた。
 - verb | 流れ出る、〈映像など〉をストリーミング配信する | | Tears {{streamed}} down her face as she read the letter. | 手紙を読みながら、彼女の顔を涙が流れ落ちた。
 
-@ strengthen | verb | 4673 | B1
+@ strengthen | verb | 4306 | B1
 -  | ～を強化する、強くする | | The two countries agreed to {{strengthen}} economic ties with each other. | 両国は互いの経済的な結びつきを強化することで合意した。
 
-@ stress | noun | 4674 | B1
+@ stress | noun | 3345 | B1
 -  | ストレス、精神的緊張 | under stress（ストレスを受けて） | Working long hours under constant {{stress}} can damage your health. | 絶えずストレスにさらされながら長時間働くと、健康を損なうことがある。
 -  | 強調、重点、強勢 | put/lay stress on A（A を強調する） | Our school puts great {{stress}} on communication skills. | 私たちの学校はコミュニケーション能力をとても重視している。
 - verb | ～を強調する | | The doctor {{stressed}} the importance of getting enough sleep. | 医師は十分な睡眠をとることの大切さを強調した。
 
-@ stressed | adjective | 4675 | B1
+@ stressed | adjective | 3860 | B1
 -  | ストレスを感じた、いらいらした | stressed out（ひどくストレスがたまって） | Many students feel {{stressed}} in the weeks before the entrance exams. | 入試前の数週間は、多くの受験生がストレスを感じる。
 
-@ stressful | adjective | 4676 | B1
+@ stressful | adjective | 4153 | B1
 -  | ストレスの多い | | Moving to a new country can be one of the most {{stressful}} experiences in life. | 新しい国への移住は、人生で最もストレスの多い経験のひとつになりうる。
 
-@ stretch | verb | 4677 | B1
+@ stretch | verb | 3373 | B1
 -  | ～を伸ばす、ストレッチをする | | It is a good idea to {{stretch}} for a few minutes before going for a run. | 走りに行く前に数分ストレッチをしておくとよい。
 -  | 〈土地などが〉広がる、続く | stretch from A to B | The forest {{stretches}} for hundreds of kilometers along the coast. | その森は海岸沿いに何百キロにもわたって広がっている。
 - noun | （土地の）広がり、（時間の）一続き | at a stretch（ぶっ通しで） | She worked for twelve hours at a {{stretch}} without taking a break. | 彼女は休憩も取らずに 12 時間ぶっ通しで働いた。
 
-@ stricken | adjective | 4678 | B1
+@ stricken | adjective | 4338 | B1
 -  | （病気・災害などに）襲われた、打ちひしがれた | A-stricken（例: poverty-stricken 貧困にあえぐ） | Aid workers rushed food and water to the earthquake-{{stricken}} region. | 援助隊員たちは地震に見舞われた地域へ食料と水を急送した。
 
-@ strip | noun | 4679 | B1
+@ strip | noun | 3343 | B1
 -  | 細長い一片、細長い土地 | a strip of A | She wrote the address on a {{strip}} of paper and handed it to me. | 彼女は細長い紙切れに住所を書いて私に手渡した。
 - verb | ～をはぎ取る、～から奪う | strip A of B（A から B を剥奪する） | The athlete was {{stripped}} of his gold medal after failing a drug test. | その選手は薬物検査で陽性となり、金メダルを剥奪された。
 
-@ struggle | noun | 4680 | B1
+@ struggle | noun | 3412 | B1
 -  | 闘い、奮闘 | a struggle for A（A を求める闘い） | The film tells the story of one woman's {{struggle}} for equal rights. | その映画は、平等な権利を求めたある女性の闘いを描いている。
 - verb | 苦労する、もがく | struggle to do（～しようと苦労する） | Many small farms are {{struggling}} to survive in a global market. | 多くの小規模農家が世界市場の中で生き残ろうと苦闘している。
 
-@ stubborn | adjective | 4681 | B1
+@ stubborn | adjective | 3523 | B1
 -  | 頑固な、強情な | | My father is too {{stubborn}} to admit that he is wrong. | 父はとても頑固で、自分が間違っていると認めようとしない。
 
-@ stuck | adjective | 4682 | B1
+@ stuck | adjective | 3044 | B1
 -  | 動けない、はまって抜けない | get stuck in A（A で立ち往生する） | We got {{stuck}} in traffic and missed the beginning of the concert. | 渋滞に巻き込まれて、コンサートの始まりに間に合わなかった。
 -  | 行き詰まった、困った | be stuck on A | If you get {{stuck}} on a question, move on and come back to it later. | 問題に行き詰まったら、先に進んで後で戻ってきなさい。
 
-@ stuffed | adjective | 4683 | B1
+@ stuffed | adjective | 3647 | B1
 -  | 詰め物をした、（動物が）剥製の | a stuffed animal（ぬいぐるみ） | The museum displays {{stuffed}} birds from all over the world. | その博物館には世界中の鳥の剥製が展示されている。
 -  | 満腹の | | I can't eat dessert; I'm completely {{stuffed}} after that big lunch. | あの豪華な昼食の後でもうお腹いっぱいなので、デザートは食べられない。
 
-@ stumble | verb | 4684 | B1
+@ stumble | verb | 4239 | B1
 -  | つまずく、よろめく | stumble over A | She {{stumbled}} over a tree root and dropped her camera. | 彼女は木の根につまずいてカメラを落とした。
 -  | 偶然見つける、出くわす | stumble on/across A | While cleaning the attic, I {{stumbled}} across my grandmother's old diary. | 屋根裏を掃除していて、祖母の古い日記を偶然見つけた。
 
-@ stun | verb | 4685 | B1
+@ stun | verb | 4260 | B1
 -  | ～を（ひどく）驚かせる、唖然とさせる | be stunned by A | The news of the president's sudden resignation {{stunned}} the entire nation. | 大統領の突然の辞任の知らせは国中を唖然とさせた。
 
-@ stunning | adjective | 4686 | B1
+@ stunning | adjective | 3984 | B1
 -  | 驚くほど美しい、見事な | | From our hotel window we had a {{stunning}} view of Mount Fuji. | ホテルの窓からは富士山の見事な眺めが見えた。
 
-@ subconscious | adjective | 4687 | B1
+@ subconscious | adjective | 4130 | B1
 -  | 潜在意識の、意識下の | | Advertisements often work on a {{subconscious}} level, shaping what we want without our noticing. | 広告は意識下で働きかけることが多く、私たちの気づかないうちに欲しいものを形づくる。
 
-@ submarine | noun | 4688 | B1
+@ submarine | noun | 3750 | B1
 -  | 潜水艦 | | During the war, enemy {{submarines}} sank many ships carrying food and fuel. | 戦時中、敵の潜水艦が食料や燃料を運ぶ多くの船を沈めた。
 
-@ substantial | adjective | 4689 | B1
+@ substantial | adjective | 4023 | B1
 -  | 〈量・程度が〉かなりの、相当な | | The new policy led to a {{substantial}} reduction in carbon emissions. | 新しい政策によって二酸化炭素の排出量はかなり削減された。
 
-@ suffer | verb | 4690 | B1
+@ suffer | verb | 3213 | B1
 -  | 苦しむ、患う | suffer from A（A に苦しむ、A を患う） | Millions of people around the world {{suffer}} from a lack of clean water. | 世界中で何百万もの人々が清潔な水の不足に苦しんでいる。
 -  | 〈損害・苦痛など〉を受ける、被る | | The company {{suffered}} heavy losses during the economic crisis. | その会社は経済危機の間に大きな損失を被った。
 
-@ suffix | noun | 4691 | B1
+@ suffix | noun | 4607 | B1
 -  | 接尾辞 | | Adding the {{suffix}} "-ness" to "kind" turns the adjective into a noun. | kind に接尾辞 -ness をつけると、形容詞が名詞に変わる。
 
-@ suicide | noun | 4692 | B1
+@ suicide | noun | 3124 | B1
 -  | 自殺 | commit suicide（自殺する） | Experts say that {{suicide}} among young people is often linked to isolation. | 専門家によれば、若者の自殺は孤立と結びついていることが多い。
 
-@ summarize | verb | 4693 | B1
+@ summarize | verb | 4544 | B1
 -  | ～を要約する | | In your answer, {{summarize}} the author's main argument in about eighty words. | 解答では、筆者の主な主張を 80 語程度で要約しなさい。
 
-@ summit | noun | 4694 | B1
+@ summit | noun | 4050 | B1
 -  | 頂上、山頂 | | After climbing for six hours, we finally reached the {{summit}} of the mountain. | 6 時間登って、ようやく山頂にたどり着いた。
 -  | 首脳会談 | | World leaders met at a {{summit}} in Paris to discuss climate change. | 世界の首脳たちはパリでの首脳会談で気候変動について話し合った。
 
-@ sunbathe | verb | 4695 | B1
+@ sunbathe | verb | 4580 | B1
 -  | 日光浴をする | | Doctors warn that {{sunbathing}} for hours without protection can cause skin cancer. | 何の対策もせずに何時間も日光浴をすると皮膚がんの原因になりうると医師は警告している。
 
-@ superior | adjective | 4696 | B1
+@ superior | adjective | 3429 | B1
 -  | より優れた、上等な | be superior to A（A より優れている） | Some people believe that handmade goods are {{superior}} to factory-made ones. | 手作りの品は工場製の品より優れていると考える人もいる。
 - noun | 上司、目上の人 | | He was criticized for not reporting the accident to his {{superiors}}. | 彼はその事故を上司に報告しなかったことで非難された。
 
-@ superstition | noun | 4697 | B1
+@ superstition | noun | 4227 | B1
 -  | 迷信 | | According to an old {{superstition}}, breaking a mirror brings seven years of bad luck. | 古い迷信によれば、鏡を割ると 7 年間不運が続くという。
 
-@ supply | noun | 4698 | B1
+@ supply | noun | 3276 | B1
 -  | 供給 | supply and demand（需要と供給） | Prices rise when demand grows faster than {{supply}}. | 需要が供給よりも速く増えると価格は上がる。
 -  | （複数形で）必需品、物資 | | Helicopters dropped medical {{supplies}} to the villages cut off by the flood. | 洪水で孤立した村々にヘリコプターから医療物資が投下された。
 - verb | ～を供給する | supply A with B / supply B to A | This dam {{supplies}} the whole city with electricity. | このダムが市全体に電力を供給している。
 
-@ supporter | noun | 4699 | B1
+@ supporter | noun | 4470 | B1
 -  | 支持者、（チームの）ファン | | {{Supporters}} of the plan argue that it will create thousands of new jobs. | その計画の支持者たちは、それが何千もの新しい雇用を生むと主張している。
 
-@ supportive | adjective | 4700 | B1
+@ supportive | adjective | 3938 | B1
 -  | 協力的な、支えになる | be supportive of A | My parents have always been {{supportive}} of my decision to study abroad. | 両親は私が留学するという決断をずっと応援してくれている。
 
-@ suppose | verb | 4701 | B1
+@ suppose | verb | 3009 | B1
 -  | ～だと思う、推測する | I suppose (that) ... | I {{suppose}} the train has been delayed by the snow. | 列車は雪で遅れているのだろう。
 -  | （be supposed to do で）～することになっている | be supposed to do | Students are {{supposed}} to hand in their reports by Friday. | 学生は金曜日までにレポートを提出することになっている。
 -  | （命令形・接続詞的に）もし～としたら | suppose (that) ... | {{Suppose}} you won a million yen; what would you do with the money? | もし 100 万円当たったとしたら、そのお金で何をしますか。
 
-@ supposedly | adverb | 4702 | B1
+@ supposedly | adverb | 3893 | B1
 -  | （本当かどうかは別として）～とされている、～らしい | | The castle is {{supposedly}} haunted by the ghost of a young princess. | その城には若い王女の幽霊が出るということになっている。
 
-@ surely | adverb | 4703 | B1
+@ surely | adverb | 3153 | B1
 -  | （驚き・確信を込めて）まさか、きっと | | {{Surely}} you don't believe everything you read on the Internet? | まさかネットで読むことを全部信じているわけじゃないでしょう。
 -  | 確実に、着実に | slowly but surely（ゆっくりだが着実に） | Slowly but {{surely}}, the patient began to recover his strength. | ゆっくりとだが着実に、その患者は体力を取り戻し始めた。
 
-@ surface | noun | 4704 | B1
+@ surface | noun | 3288 | B1
 -  | 表面、水面 | | About seventy percent of the earth's {{surface}} is covered by water. | 地球の表面の約 70 パーセントは水に覆われている。
 -  | 外見、うわべ | on the surface（表面上は） | On the {{surface}}, the couple seemed happy, but they rarely spoke to each other. | 表面上その夫婦は幸せそうに見えたが、互いにほとんど口をきかなかった。
 - verb | 浮上する、表面化する | | Old tensions between the two groups {{surfaced}} again during the election. | 選挙の間に、2 つの集団の間の昔からの緊張が再び表面化した。
 
-@ surgeon | noun | 4705 | B1
+@ surgeon | noun | 3323 | B1
 -  | 外科医 | | It took the {{surgeon}} five hours to remove the tumor. | その外科医が腫瘍を摘出するのに 5 時間かかった。
 
-@ surgery | noun | 4706 | B1
+@ surgery | noun | 3135 | B1
 -  | 手術、外科 | have/undergo surgery（手術を受ける） | My grandfather had heart {{surgery}} last year and is now doing well. | 祖父は昨年心臓の手術を受け、今は元気にしている。
 
-@ surprisingly | adverb | 4707 | B1
+@ surprisingly | adverb | 4067 | B1
 -  | 驚くほど、（文全体を修飾して）意外にも | not surprisingly（当然のことながら） | {{Surprisingly}}, the cheapest restaurant in town also had the best food. | 意外にも、町で一番安いレストランが一番おいしい料理を出していた。
 
-@ surround | verb | 4708 | B1
+@ surround | verb | 4079 | B1
 -  | ～を囲む、取り巻く | be surrounded by A | The old temple is {{surrounded}} by tall cedar trees. | その古い寺は背の高い杉の木々に囲まれている。
 
-@ surrounding | adjective | 4709 | B1
+@ surrounding | adjective | 4006 | B1
 -  | 周囲の、近隣の | | Smoke from the fire could be seen from all the {{surrounding}} villages. | その火事の煙は周辺のすべての村から見えた。
 - noun | （複数形で）環境、周囲の状況 | | Children usually adapt to new {{surroundings}} more quickly than adults. | 子どもはたいてい大人よりも早く新しい環境に適応する。
 
-@ survival | noun | 4710 | B1
+@ survival | noun | 3557 | B1
 -  | 生存、生き残ること | | Clean water is essential for the {{survival}} of every living thing. | 清潔な水はあらゆる生物の生存に不可欠だ。
 
-@ survivor | noun | 4711 | B1
+@ survivor | noun | 3966 | B1
 -  | 生存者 | | Rescue teams searched the ruins for {{survivors}} through the night. | 救助隊は夜通し、がれきの中で生存者を捜した。
 
-@ suspect | noun | 4712 | B1
+@ suspect | noun | 3086 | B1
 -  | 容疑者 | | The police arrested a {{suspect}} in connection with the robbery. | 警察はその強盗事件に関連して容疑者を逮捕した。
 - verb | ～ではないかと思う、～を疑う | suspect that ... / suspect A of B（A に B の嫌疑をかける） | Scientists {{suspect}} that the disease is spread by mosquitoes. | 科学者たちはその病気が蚊によって広がっているのではないかと考えている。
 
-@ suspicion | noun | 4713 | B1
+@ suspicion | noun | 3732 | B1
 -  | 疑い、嫌疑 | under suspicion（疑われて） | He was arrested on {{suspicion}} of stealing money from his employer. | 彼は雇い主の金を盗んだ疑いで逮捕された。
 
-@ swarm | noun | 4714 | B1
+@ swarm | noun | 4360 | B1
 -  | （昆虫などの）群れ、大群 | a swarm of A | A {{swarm}} of locusts can destroy an entire crop in a single day. | イナゴの大群はたった 1 日で作物を全滅させることがある。
 
-@ swear | verb | 4715 | B1
+@ swear | verb | 3019 | B1
 -  | 誓う、断言する | swear to do / swear that ... | The witness {{swore}} that she had seen the man leave the building at midnight. | その証人は、真夜中にその男が建物を出ていくのを見たと断言した。
 -  | 悪態をつく、ののしる | swear at A | He lost his temper and {{swore}} at the referee. | 彼はかっとなって審判に悪態をついた。
 
-@ swell | verb | 4716 | B1
+@ swell | verb | 3242 | B1
 -  | 腫れる、ふくらむ | swell up | My ankle began to {{swell}} after I twisted it during the game. | 試合中にひねった後、足首が腫れ始めた。
 -  | 〈数・量が〉増える | | The population of the city {{swelled}} as workers arrived from the countryside. | 地方から労働者が流れ込むにつれ、市の人口は膨れ上がった。
 
-@ switch | noun | 4717 | B1
+@ switch | noun | 3152 | B1
 -  | スイッチ | | She flicked the {{switch}}, but the lights in the hall did not come on. | 彼女はスイッチを押したが、廊下の明かりはつかなかった。
 -  | 転換、切り替え | a switch from A to B | The government announced a gradual {{switch}} from coal to renewable energy. | 政府は石炭から再生可能エネルギーへの段階的な転換を発表した。
 - verb | 切り替える、変える | switch to A / switch A off（A のスイッチを切る） | After two years of studying law, he {{switched}} to medicine. | 2 年間法律を学んだ後、彼は医学に転向した。
 
-@ swollen | adjective | 4718 | B1
+@ swollen | adjective | 4059 | B1
 -  | 腫れた、〈川が〉増水した | | Her eyes were red and {{swollen}} from crying all night. | 一晩中泣いていたので、彼女の目は赤く腫れていた。
 
-@ sword | noun | 4719 | B1
+@ sword | noun | 3176 | B1
 -  | 剣、刀 | a double-edged sword（もろ刃の剣） | Social media is a double-edged {{sword}}: it connects people but also spreads rumors. | ソーシャルメディアはもろ刃の剣で、人々をつなぐ一方でうわさも広めてしまう。
 
-@ sympathy | noun | 4720 | B1
+@ sympathy | noun | 3664 | B1
 -  | 同情、思いやり | have/feel sympathy for A | I have a lot of {{sympathy}} for people who lost their homes in the flood. | 洪水で家を失った人々には深く同情する。
 -  | 共感、賛同 | in sympathy with A（A に賛同して） | Workers at other factories went on strike in {{sympathy}} with the miners. | 他の工場の労働者たちも、炭鉱労働者に同調してストライキに入った。
 
-@ syndrome | noun | 4721 | B1
+@ syndrome | noun | 3807 | B1
 -  | 症候群 | | People with this rare {{syndrome}} often have difficulty recognizing faces. | このまれな症候群をもつ人は、人の顔を見分けるのが難しいことが多い。
 
-@ systematic | adjective | 4722 | B1
+@ systematic | adjective | 4500 | B1
 -  | 体系的な、組織的な | | A {{systematic}} approach to vocabulary learning is more effective than memorizing random words. | 語彙学習は、手当たり次第に単語を覚えるより体系的に取り組むほうが効果的だ。
 
-@ tablet | noun | 4723 | B1
+@ tablet | noun | 4331 | B1
 -  | 錠剤 | | Take two {{tablets}} after each meal with a glass of water. | 毎食後に 2 錠ずつ、コップ 1 杯の水で服用してください。
 -  | タブレット端末 | | Students in the class read their textbooks on a {{tablet}} instead of on paper. | そのクラスの生徒は紙ではなくタブレットで教科書を読む。
 
-@ takeoff | noun | 4724 | B1
+@ takeoff | noun | 4163 | B1
 -  | 離陸 | | Passengers must keep their seat belts fastened during {{takeoff}} and landing. | 乗客は離陸と着陸の間はシートベルトを締めておかなければならない。
 
-@ tale | noun | 4725 | B1
+@ tale | noun | 3469 | B1
 -  | 物語、話 | a fairy tale（おとぎ話） | The old sailor told us {{tales}} of storms and shipwrecks in distant seas. | その老水夫は遠い海での嵐や難破の話を聞かせてくれた。
 
-@ talented | adjective | 4726 | B1
+@ talented | adjective | 3496 | B1
 -  | 才能のある | | The orchestra is made up of {{talented}} young musicians from across the country. | そのオーケストラは全国から集まった才能ある若い音楽家で構成されている。
 
-@ talkative | adjective | 4727 | B1
+@ talkative | adjective | 4438 | B1
 -  | おしゃべりな、話好きな | | Usually quiet in class, he becomes quite {{talkative}} when the subject is baseball. | 普段は授業中おとなしい彼も、話題が野球になるとかなりおしゃべりになる。
 
-@ tank | noun | 4728 | B1
+@ tank | noun | 3184 | B1
 -  | （液体・ガスの）タンク、水槽 | | We need to fill the {{tank}} with gas before driving across the desert. | 砂漠を車で横断する前にタンクをガソリンで満たしておく必要がある。
 -  | 戦車 | | {{Tanks}} rolled into the capital on the first day of the invasion. | 侵攻初日、戦車が首都に進入した。
 
-@ taste | noun | 4729 | B1
+@ taste | noun | 3068 | B1
 -  | 味、味覚 | | Many people dislike the bitter {{taste}} of coffee at first. | 多くの人は最初、コーヒーの苦い味を嫌う。
 -  | 好み、趣味（のよさ） | have good taste in A（A の趣味がよい） / a taste for A | She has excellent {{taste}} in clothes and always looks elegant. | 彼女は服の趣味がとてもよく、いつも上品に見える。
 - verb | ～の味がする、～を味わう | taste + 形容詞 / taste of A | The soup {{tastes}} a little too salty for me. | そのスープは私には少ししょっぱすぎる。
 
-@ tasteless | adjective | 4730 | B1
+@ tasteless | adjective | 4446 | B1
 -  | 味のない、まずい | | Without salt, the boiled vegetables were completely {{tasteless}}. | 塩がないと、ゆでた野菜はまったく味がしなかった。
 -  | 悪趣味な、品のない | | Many readers complained about the {{tasteless}} joke in the magazine. | 多くの読者が雑誌に載った悪趣味な冗談に苦情を寄せた。
 
-@ tax | noun | 4731 | B1
+@ tax | noun | 3374 | B1
 -  | 税、税金 | tax on A（A に課される税） | The government plans to raise the {{tax}} on tobacco next year. | 政府は来年たばこ税を引き上げる予定だ。
 
-@ teaching | noun | 4732 | B1
+@ teaching | noun | 3257 | B1
 -  | 教えること、教職 | | After ten years of {{teaching}}, she still enjoys working with young people. | 10 年間教えてきた今も、彼女は若い人たちと関わるのを楽しんでいる。
 -  | （複数形で）教え、教義 | | The {{teachings}} of Confucius have influenced East Asian society for centuries. | 孔子の教えは何世紀にもわたって東アジアの社会に影響を与えてきた。
 
-@ tease | noun | 4733 | B1
+@ tease | noun | 3845 | B1
 -  | からかう人、からかい | | Don't take him seriously; he's a terrible {{tease}}. | 彼の言うことを真に受けないで。ひどいからかい屋なんだから。
 - verb | ～をからかう、いじめる | tease A about B | The other boys {{teased}} him about his old-fashioned glasses. | 他の男の子たちは彼の古くさい眼鏡のことで彼をからかった。
 
-@ technological | adjective | 4734 | B1
+@ technological | adjective | 4459 | B1
 -  | 科学技術の、技術的な | technological advances（技術の進歩） | Rapid {{technological}} change has transformed the way we communicate. | 急速な技術の変化が私たちのコミュニケーションの仕方を一変させた。
 
-@ telecommunications | noun | 4735 | B1
+@ telecommunications | noun | 4516 | B1
 -  | 電気通信 | | The {{telecommunications}} industry has grown rapidly since the spread of mobile phones. | 携帯電話の普及以来、電気通信産業は急速に成長してきた。
 
-@ telegram | noun | 4736 | B1
+@ telegram | noun | 3605 | B1
 -  | 電報 | | Before telephones were common, important news was often sent by {{telegram}}. | 電話が普及する前は、重要な知らせはしばしば電報で送られた。
 
-@ teller | noun | 4737 | B1
+@ teller | noun | 4140 | B1
 -  | （銀行の）窓口係 | | The bank {{teller}} counted the money twice before handing it to me. | 銀行の窓口係はお金を 2 回数えてから私に手渡した。
 -  | 語り手 | a storyteller / a fortune-teller（占い師） | The fortune-{{teller}} claimed she could see my future in the cards. | その占い師はカードで私の未来が見えると言った。
 
-@ temper | noun | 4738 | B1
+@ temper | noun | 3495 | B1
 -  | 気性、短気 | have a temper（かんしゃく持ちである） | My uncle has a terrible {{temper}} and shouts at the smallest mistake. | おじはひどく短気で、ちょっとした間違いにも怒鳴る。
 -  | 平静、落ち着き | lose one's temper（かっとなる） / keep one's temper | Try not to lose your {{temper}} when someone disagrees with you. | 誰かが反対しても、かっとならないようにしなさい。
 
-@ tempt | verb | 4739 | B1
+@ tempt | verb | 4147 | B1
 -  | ～を誘惑する、～する気にさせる | be tempted to do（～したい気になる） | I was {{tempted}} to skip practice, but I went anyway. | 練習をさぼりたい気にもなったが、結局行った。
 
-@ tense | adjective | 4740 | B1
+@ tense | adjective | 3550 | B1
 -  | 緊張した、張りつめた | | The atmosphere in the room was {{tense}} as everyone waited for the verdict. | 全員が評決を待っていて、部屋の空気は張りつめていた。
 - noun | （文法の）時制 | | In English, the past {{tense}} of most verbs ends in "-ed." | 英語では、たいていの動詞の過去時制は -ed で終わる。
 
-@ tension | noun | 4741 | B1
+@ tension | noun | 3652 | B1
 -  | （国・集団間の）緊迫した関係、対立 | tension between A and B | {{Tension}} between the two countries rose after the missile test. | ミサイル実験の後、両国間の緊張が高まった。
 -  | （精神的な）緊張、不安 | | Light exercise can relieve the {{tension}} that builds up during a long day at work. | 軽い運動は長い仕事の一日にたまった緊張をほぐしてくれる。
 
-@ terminal | noun | 4742 | B1
+@ terminal | noun | 3705 | B1
 -  | 終点、ターミナル | | The bus leaves from the main {{terminal}} every fifteen minutes. | バスは中央ターミナルから 15 分おきに出る。
 - adjective | 〈病気が〉末期の、不治の | terminal illness（末期の病気） | Doctors told him that his cancer was {{terminal}} and could not be cured. | 医師たちは彼に、がんは末期で治すことはできないと告げた。
 
-@ terribly | adverb | 4743 | B1
+@ terribly | adverb | 3202 | B1
 -  | とても、ひどく | | I'm {{terribly}} sorry to have kept you waiting so long. | 長い間お待たせしてしまい、本当に申し訳ありません。
 -  | ひどく下手に、ひどい状態で | | The team played {{terribly}} and lost the game by ten points. | そのチームはひどい試合をして、10 点差で負けた。
 
-@ terrific | adjective | 4744 | B1
+@ terrific | adjective | 3094 | B1
 -  | すばらしい、すごい | | We had a {{terrific}} time at the festival and stayed until midnight. | 私たちは祭りでとても楽しい時を過ごし、真夜中までいた。
 -  | 〈速度・程度が〉猛烈な | | The car was traveling at a {{terrific}} speed when it hit the wall. | その車はものすごいスピードで走っていて壁に衝突した。
 
-@ terrified | adjective | 4745 | B1
+@ terrified | adjective | 3587 | B1
 -  | ひどくおびえた | be terrified of A | As a child, I was {{terrified}} of the dark and slept with the light on. | 子どもの頃、私は暗闇がひどく怖くて明かりをつけたまま寝ていた。
 
-@ terror | noun | 4746 | B1
+@ terror | noun | 3620 | B1
 -  | 恐怖 | in terror（恐怖のあまり） | The villagers fled in {{terror}} as the lava flowed down the mountain. | 溶岩が山を流れ下ると、村人たちは恐怖のあまり逃げ出した。
 -  | テロ（行為） | | The government introduced new laws to fight {{terror}} after the attacks. | 一連の攻撃の後、政府はテロと戦うための新しい法律を導入した。
 
-@ terrorism | noun | 4747 | B1
+@ terrorism | noun | 3985 | B1
 -  | テロリズム、テロ行為 | | Many countries now share intelligence with each other in order to prevent {{terrorism}}. | 今では多くの国がテロを防ぐために互いに情報を共有している。
 
-@ thankful | adjective | 4748 | B1
+@ thankful | adjective | 3878 | B1
 -  | 感謝している、ありがたく思う | be thankful for A / be thankful that ... | We should be {{thankful}} that no one was seriously hurt in the accident. | その事故で誰も大けがをしなかったことをありがたく思うべきだ。
 
-@ theft | noun | 4749 | B1
+@ theft | noun | 3773 | B1
 -  | 盗み、窃盗 | | Bicycle {{theft}} has become a serious problem near the station. | 駅周辺では自転車の盗難が深刻な問題になっている。
 
-@ thirst | verb | 4750 | B1
+@ thirst | verb | 4009 | B1
 -  | 渇望する | thirst for/after A（A を渇望する） | Young people in the country {{thirst}} for freedom and opportunity. | その国の若者たちは自由と機会を渇望している。
 - noun | のどの渇き | quench one's thirst（渇きをいやす） | After the long march, the soldiers were dying of {{thirst}}. | 長い行軍の後、兵士たちはのどが渇いて死にそうだった。
 
-@ thorough | adjective | 4751 | B1
+@ thorough | adjective | 3935 | B1
 -  | 徹底的な、綿密な | | The police carried out a {{thorough}} search of the house but found nothing. | 警察は家を徹底的に捜索したが何も見つからなかった。
 
-@ threatening | adjective | 4752 | B1
+@ threatening | adjective | 3477 | B1
 -  | 脅迫的な、〈天気が〉荒れ模様の | | The singer received a {{threatening}} letter demanding money and contacted the police. | その歌手は金を要求する脅迫状を受け取り、警察に連絡した。
 
-@ throughout | preposition | 4753 | B1
+@ throughout | preposition | 3526 | B1
 -  | ～の至る所に、～じゅう | | The bank has more than two hundred branches {{throughout}} the country. | その銀行は全国に 200 を超える支店を持っている。
 -  | （期間）～の間ずっと | | It rained heavily {{throughout}} the night, and the river overflowed by morning. | 一晩中激しく雨が降り、朝までに川が氾濫した。
 
-@ thumb | noun | 4754 | B1
+@ thumb | noun | 3476 | B1
 -  | 親指 | a rule of thumb（経験則） | As a rule of {{thumb}}, you should save at least a tenth of your income. | 目安として、収入の少なくとも 1 割は貯金すべきだ。
 
-@ thump | verb | 4755 | B1
+@ thump | verb | 4243 | B1
 -  | ドンとたたく、〈心臓が〉どきどきする | | My heart was {{thumping}} as I waited for my name to be called. | 名前が呼ばれるのを待つ間、心臓がどきどきしていた。
 
-@ thunder | noun | 4756 | B1
+@ thunder | noun | 3415 | B1
 -  | 雷、雷鳴 | | We heard a loud clap of {{thunder}}, and then the rain began to pour. | 大きな雷鳴が聞こえ、それから雨が激しく降り出した。
 
-@ thunderous | adjective | 4757 | B1
+@ thunderous | adjective | 4565 | B1
 -  | 雷のような、とどろくような | thunderous applause（割れんばかりの拍手） | The pianist was greeted with {{thunderous}} applause at the end of the concert. | 演奏会の最後に、ピアニストは割れんばかりの拍手に迎えられた。
 
-@ thus | adverb | 4758 | B1
+@ thus | adverb | 3454 | B1
 -  | したがって、それゆえ | | The road was closed by snow; {{thus}}, the delivery could not arrive on time. | 道路が雪で閉鎖されたため、配達は時間どおりに届かなかった。
 
-@ tick | noun | 4759 | B1
+@ tick | noun | 3736 | B1
 -  | 〈時計の〉カチカチいう音、チェックの印 | | Put a {{tick}} next to each statement that you agree with. | 賛成する記述それぞれの横にチェックの印をつけなさい。
 - verb | 〈時計が〉カチカチいう、〈時間が〉刻々と過ぎる | tick away/by | As the minutes {{ticked}} by, the students grew more and more nervous. | 刻々と時間が過ぎるにつれて、生徒たちはますます緊張していった。
 
-@ tide | noun | 4760 | B1
+@ tide | noun | 3726 | B1
 -  | 潮、潮の干満 | high/low tide（満潮／干潮） | At low {{tide}}, you can walk across the sand to the small island. | 干潮のときには、砂の上を歩いてその小島まで渡ることができる。
 -  | （世論などの）流れ、風潮 | turn the tide（形勢を逆転させる） | The new evidence turned the {{tide}} of public opinion against the company. | 新たな証拠によって、世論の流れはその会社に不利な方向へ変わった。
 
-@ tighten | verb | 4761 | B1
+@ tighten | verb | 4108 | B1
 -  | ～をきつく締める、〈規制など〉を強化する | | After the scandal, the government promised to {{tighten}} the rules on political donations. | その不祥事の後、政府は政治献金に関する規則を厳しくすると約束した。
 
-@ tightly | adverb | 4762 | B1
+@ tightly | adverb | 4295 | B1
 -  | しっかりと、きつく | | The mother held her baby {{tightly}} as the crowd pushed toward the exit. | 群衆が出口へ押し寄せる中、母親は赤ちゃんをしっかりと抱きしめた。
 
-@ timely | adjective | 4763 | B1
+@ timely | adjective | 4401 | B1
 -  | 時宜を得た、タイミングのよい | | Thanks to the {{timely}} arrival of the firefighters, no one was hurt. | 消防士たちがちょうどよいときに到着したおかげで、誰もけがをしなかった。
 
-@ tin | noun | 4764 | B1
+@ tin | noun | 3648 | B1
 -  | すず | | Bronze is made by mixing copper with {{tin}}. | 青銅は銅とすずを混ぜて作られる。
 -  | （英）缶、缶詰 | | We opened a {{tin}} of tomatoes to make the sauce. | ソースを作るためにトマトの缶詰を 1 つ開けた。
 
-@ tire | verb | 4765 | B1
+@ tire | verb | 3449 | B1
 -  | ～を疲れさせる、疲れる | | Long meetings {{tire}} me more than a full day of physical work. | 長い会議は、丸一日体を動かす仕事よりも私を疲れさせる。
 -  | 飽きる、うんざりする | tire of A（A に飽きる） | Children quickly {{tire}} of toys that do only one thing. | 子どもはひとつのことしかできないおもちゃにはすぐ飽きてしまう。
 - noun | （米）タイヤ | | We had a flat {{tire}} on the way to the airport. | 空港へ向かう途中でタイヤがパンクした。
 
-@ tiring | adjective | 4766 | B1
+@ tiring | adjective | 4387 | B1
 -  | 疲れさせる、骨の折れる | | Caring for a newborn baby is rewarding but extremely {{tiring}}. | 新生児の世話はやりがいがあるが、ひどく疲れる。
 
-@ tissue | noun | 4767 | B1
+@ tissue | noun | 3529 | B1
 -  | （生物の）組織 | | The drug attacks cancer cells without harming healthy {{tissue}}. | その薬は健康な組織を傷つけずにがん細胞を攻撃する。
 -  | ティッシュペーパー | | She took a {{tissue}} from her bag and wiped her eyes. | 彼女はかばんからティッシュを取り出して目をぬぐった。
 
-@ toss | verb | 4768 | B1
+@ toss | verb | 3448 | B1
 -  | ～を軽く投げる、ぽいと放る | | He {{tossed}} the empty can into the recycling bin. | 彼は空き缶をリサイクル用のごみ箱にぽいと投げ入れた。
 -  | 〈硬貨〉を投げて決める | toss a coin（コインを投げて決める） | The captains {{tossed}} a coin to decide which team would kick off. | どちらのチームがキックオフするかを決めるため、キャプテンたちはコインを投げた。
 
-@ total | adjective | 4769 | B1
+@ total | adjective | 3108 | B1
 -  | 全体の、合計の | | The {{total}} cost of the project turned out to be twice the original estimate. | その事業の総費用は当初の見積もりの 2 倍になった。
 -  | 完全な、まったくの | | The meeting was a {{total}} waste of time; nothing was decided. | その会議はまったくの時間の無駄で、何も決まらなかった。
 - noun | 総数、総計 | in total（合計で） | In {{total}}, more than three hundred people attended the ceremony. | 合計で 300 人を超える人がその式典に出席した。
 
-@ totally | adverb | 4770 | B1
+@ totally | adverb | 3020 | B1
 -  | まったく、完全に | | I {{totally}} forgot about the meeting until my boss called me. | 上司から電話があるまで、会議のことをすっかり忘れていた。
 
-@ tourism | noun | 4771 | B1
+@ tourism | noun | 4484 | B1
 -  | 観光業、観光旅行 | | {{Tourism}} is now the island's most important source of income. | 観光業は今やその島の最も重要な収入源だ。
 
-@ trace | noun | 4772 | B1
+@ trace | noun | 3264 | B1
 -  | 痕跡、形跡 | without (a) trace（跡形もなく） | The ship disappeared without a {{trace}} somewhere in the Pacific. | その船は太平洋のどこかで跡形もなく姿を消した。
 -  | ごくわずかな量 | | Tests found {{traces}} of poison in the victim's blood. | 検査で被害者の血液からごく微量の毒物が検出された。
 - verb | ～の起源をたどる、～を突き止める | trace A back to B（A の起源を B までさかのぼる） | The custom can be {{traced}} back to the eighth century. | その風習の起源は 8 世紀までさかのぼることができる。
 
-@ traditionally | adverb | 4773 | B1
+@ traditionally | adverb | 4431 | B1
 -  | 伝統的に、昔から | | In Japan, the New Year has {{traditionally}} been a time for families to gather. | 日本では昔から、正月は家族が集まる時期とされてきた。
 
-@ tragedy | noun | 4774 | B1
+@ tragedy | noun | 3386 | B1
 -  | 悲劇、惨事 | | It is a {{tragedy}} that so many children die from diseases that can easily be prevented. | 簡単に予防できる病気でこれほど多くの子どもが亡くなっているのは悲劇だ。
 
-@ tragic | adjective | 4775 | B1
+@ tragic | adjective | 3457 | B1
 -  | 悲劇的な、痛ましい | | Her career came to a {{tragic}} end when she was killed in a car accident. | 彼女の経歴は、交通事故で命を落とすという悲劇的な形で幕を閉じた。
 
-@ trail | noun | 4776 | B1
+@ trail | noun | 3269 | B1
 -  | （山・森の）小道 | | We followed a narrow {{trail}} through the forest to the waterfall. | 私たちは森の中の細い小道をたどって滝まで行った。
 -  | 跡、痕跡 | a trail of A / on the trail of A（A を追跡して） | The wounded deer left a {{trail}} of blood in the snow. | 傷ついたシカは雪の上に血の跡を残した。
 - verb | ～に後れを取る、負けている | trail behind A | The ruling party is {{trailing}} far behind in the latest opinion polls. | 最新の世論調査で与党は大きく後れを取っている。
 
-@ transfer | verb | 4777 | B1
+@ transfer | verb | 3243 | B1
 -  | ～を移す、転勤させる、移る | transfer A to B | Last year my father was {{transferred}} to the company's office in Osaka. | 昨年、父は会社の大阪支社に転勤になった。
 -  | 〈お金〉を振り込む、〈データ〉を転送する | | Please {{transfer}} the fee to our bank account by the end of the month. | 月末までに料金を当社の銀行口座に振り込んでください。
 - noun | 移動、移転、乗り換え | | The {{transfer}} of power to the new government took place peacefully. | 新政府への政権移譲は平和的に行われた。
 
-@ transformation | noun | 4778 | B1
+@ transformation | noun | 4238 | B1
 -  | （大きな）変化、変容 | | The {{transformation}} of the old factory into an art museum took five years. | 古い工場を美術館へと生まれ変わらせるのに 5 年かかった。
 
-@ transitional | adjective | 4779 | B1
+@ transitional | adjective | 4534 | B1
 -  | 過渡的な、移行期の | a transitional period（過渡期） | During the {{transitional}} period, both the old and the new systems will be used. | 移行期間中は、新旧両方のシステムが使われる。
 
-@ translate | verb | 4780 | B1
+@ translate | verb | 3923 | B1
 -  | ～を翻訳する | translate A into B | Her novels have been {{translated}} into more than thirty languages. | 彼女の小説は 30 以上の言語に翻訳されている。
 -  | （結果として）～につながる、～に変わる | translate into A | Higher wages do not always {{translate}} into a better quality of life. | 賃金が上がっても、必ずしも生活の質の向上につながるとは限らない。
 
-@ transport | noun | 4781 | B1
+@ transport | noun | 3506 | B1
 -  | （英）輸送、交通機関 | public transport（公共交通機関） | Using public {{transport}} instead of driving can help reduce air pollution. | 車を運転する代わりに公共交通機関を使えば、大気汚染を減らすのに役立つ。
 - verb | ～を輸送する | | Oil is {{transported}} across the ocean in huge tankers. | 石油は巨大なタンカーで海を越えて輸送される。
 
-@ transportation | noun | 4782 | B1
+@ transportation | noun | 3861 | B1
 -  | （米）輸送、交通機関 | | The lack of reliable {{transportation}} makes it hard for rural residents to reach hospitals. | 頼りになる交通手段がないため、農村の住民は病院に行くのが難しい。
 
-@ trash | noun | 4783 | B1
+@ trash | noun | 3214 | B1
 -  | （米）ごみ、くず | take out the trash（ごみを出す） | It's your turn to take out the {{trash}} tonight. | 今夜ごみを出すのはあなたの番だ。
 
-@ treatment | noun | 4784 | B1
+@ treatment | noun | 3265 | B1
 -  | 治療（法） | receive treatment for A | She is receiving {{treatment}} for a serious illness at a hospital in Tokyo. | 彼女は東京の病院で重い病気の治療を受けている。
 -  | 扱い、待遇 | | Prisoners of war have the right to fair and humane {{treatment}}. | 戦争捕虜には公正で人道的な扱いを受ける権利がある。
 
-@ tremble | verb | 4785 | B1
+@ tremble | verb | 4198 | B1
 -  | （恐怖・寒さなどで）震える | tremble with A | Her voice {{trembled}} with anger as she spoke to the reporters. | 記者たちに話す彼女の声は怒りで震えていた。
 
-@ trigger | noun | 4786 | B1
+@ trigger | noun | 3310 | B1
 -  | きっかけ、誘因 | a trigger for A | Stress can be a {{trigger}} for headaches in many people. | 多くの人にとって、ストレスは頭痛のきっかけになりうる。
 - verb | ～を引き起こす、誘発する | | The arrest of the student leader {{triggered}} protests across the country. | 学生指導者の逮捕が全国的な抗議行動を引き起こした。
 
-@ trim | noun | 4787 | B1
+@ trim | noun | 3973 | B1
 -  | （髪などを）切りそろえること、手入れ | | My hair is getting long, so I need a {{trim}} before the ceremony. | 髪が伸びてきたので、式の前に少し切りそろえてもらう必要がある。
 - verb | ～を刈り込む、〈予算など〉を削減する | | The company plans to {{trim}} its workforce by five percent next year. | その会社は来年、従業員を 5 パーセント削減する計画だ。
 
-@ triumph | noun | 4788 | B1
+@ triumph | noun | 3939 | B1
 -  | 大勝利、大成功 | a triumph over A | The election result was seen as a {{triumph}} for the young candidate. | その選挙結果は若い候補者の大勝利と見なされた。
 -  | 勝利の喜び、達成感 | in triumph（意気揚々と） | The team returned home in {{triumph}} after winning the championship. | 優勝したチームは意気揚々と帰国した。
 
-@ trustworthy | adjective | 4789 | B1
+@ trustworthy | adjective | 4269 | B1
 -  | 信頼できる | | It is important to get your information from {{trustworthy}} sources. | 信頼できる情報源から情報を得ることが大切だ。
 
-@ tumble | verb | 4790 | B1
+@ tumble | verb | 4318 | B1
 -  | 転がり落ちる、転ぶ | tumble down A | The little boy lost his balance and {{tumbled}} down the stairs. | 小さな男の子はバランスを崩して階段を転がり落ちた。
 -  | 〈価格などが〉急落する | | Share prices {{tumbled}} after the company reported huge losses. | その会社が巨額の損失を発表した後、株価が急落した。
 
-@ turbulence | noun | 4791 | B1
+@ turbulence | noun | 4244 | B1
 -  | 乱気流 | | The plane shook violently as it flew through an area of {{turbulence}}. | 乱気流の区域を通過する際、飛行機は激しく揺れた。
 -  | （社会などの）混乱、動乱 | | The country went through a period of political {{turbulence}} after the war. | その国は戦後、政治的混乱の時期を経験した。
 
-@ turning | noun | 4792 | B1
+@ turning | noun | 3096 | B1
 -  | 曲がり角 | | Take the second {{turning}} on the left after the post office. | 郵便局を過ぎたら 2 つ目の角を左に曲がってください。
 -  | （turning point で）転機、転換点 | a turning point in A | Meeting that teacher was a {{turning}} point in my life. | その先生との出会いが私の人生の転機となった。
 
-@ twist | verb | 4793 | B1
+@ twist | verb | 3442 | B1
 -  | ～をねじる、ひねる | twist one's ankle（足首をくじく） | He {{twisted}} his ankle while running down the hill. | 彼は坂を駆け下りていて足首をくじいた。
 -  | 〈事実・言葉〉をゆがめる、曲解する | | The politician accused reporters of {{twisting}} his words. | その政治家は、記者たちが自分の発言を曲解したと非難した。
 - noun | （話の）意外な展開 | a twist of fate（運命のいたずら） | The novel has a surprising {{twist}} at the end that few readers expect. | その小説には、ほとんどの読者が予想しない意外な結末が待っている。
 
-@ typical | adjective | 4794 | B1
+@ typical | adjective | 3444 | B1
 -  | 典型的な | be typical of A（A に特有の、A らしい） | This kind of house is {{typical}} of the farming villages in the region. | この種の家はその地方の農村に典型的なものだ。
 
-@ typically | adverb | 4795 | B1
+@ typically | adverb | 4123 | B1
 -  | 一般的に、典型的に | | Students {{typically}} spend about two hours a day on homework. | 学生は一般的に 1 日に約 2 時間を宿題に費やしている。
 
-@ unable | adjective | 4796 | B1
+@ unable | adjective | 3549 | B1
 -  | ～することができない | be unable to do | Because of the heavy snow, many students were {{unable}} to get to school. | 大雪のため、多くの生徒が学校に来られなかった。
 
-@ unafraid | adjective | 4797 | B1
+@ unafraid | adjective | 4517 | B1
 -  | 恐れない | be unafraid of A / be unafraid to do | She was {{unafraid}} to speak out against injustice, even at great personal risk. | 自分の身に大きな危険が及ぶとしても、彼女は臆することなく不正に反対の声を上げた。
 
-@ unbelievable | adjective | 4798 | B1
+@ unbelievable | adjective | 3144 | B1
 -  | 信じられない（ほどの） | | It seems {{unbelievable}} now that people once traveled across the ocean by sailing ship. | かつて人々が帆船で大洋を渡っていたとは、今では信じがたいことに思える。
 
-@ uncertainty | noun | 4799 | B1
+@ uncertainty | noun | 4355 | B1
 -  | 不確かさ、不安 | | Many companies delayed investment because of {{uncertainty}} about the economy. | 経済の先行きが不透明だったため、多くの企業が投資を先送りした。
 
-@ unclear | adjective | 4800 | B1
+@ unclear | adjective | 4339 | B1
 -  | 不明確な、はっきりしない | it is unclear whether/why ... | It is still {{unclear}} why the bridge suddenly collapsed. | なぜその橋が突然崩落したのかはまだはっきりしていない。
 
-@ uncontrollable | adjective | 4801 | B1
+@ uncontrollable | adjective | 4394 | B1
 -  | 抑えられない、手に負えない | | The children burst into {{uncontrollable}} laughter when the teacher fell off his chair. | 先生がいすから転げ落ちると、子どもたちはこらえきれずに笑い出した。
 
-@ uncover | verb | 4802 | B1
+@ uncover | verb | 4251 | B1
 -  | 〈秘密など〉を暴く、明らかにする、〈埋もれた物〉を掘り出す | | A journalist {{uncovered}} evidence that the mayor had accepted bribes. | ある記者が、市長が賄賂を受け取っていた証拠を暴いた。
 
-@ underage | adjective | 4803 | B1
+@ underage | adjective | 4210 | B1
 -  | 未成年の | underage drinking（未成年の飲酒） | Shops can be fined heavily for selling alcohol to {{underage}} customers. | 未成年の客に酒を売った店は高額の罰金を科されることがある。
 
-@ underneath | preposition | 4804 | B1
+@ underneath | preposition | 3328 | B1
 -  | ～の下に、～の真下に | | The cat was hiding {{underneath}} the bed during the thunderstorm. | 雷雨の間、猫はベッドの下に隠れていた。
 - adverb | 内心は、（表面とは違って）根は | | He seems tough, but {{underneath}} he is a very gentle person. | 彼はいかつく見えるが、根はとても優しい人だ。
 
-@ undo | verb | 4805 | B1
+@ undo | verb | 3963 | B1
 -  | 〈ボタン・結び目など〉をはずす、ほどく | | It took me several minutes to {{undo}} the knot in my shoelace. | 靴ひもの結び目をほどくのに数分かかった。
 -  | ～を元に戻す、〈結果など〉を取り消す | | One careless remark can {{undo}} years of trust between friends. | 不用意な一言が、友人同士の長年の信頼を台無しにすることがある。
 
-@ undress | verb | 4806 | B1
+@ undress | verb | 4168 | B1
 -  | 服を脱ぐ、～の服を脱がせる | | The doctor asked the patient to {{undress}} for the examination. | 医師は診察のために患者に服を脱ぐよう頼んだ。
 
-@ unemployed | adjective | 4807 | B1
+@ unemployed | adjective | 4017 | B1
 -  | 失業した、職のない | the unemployed（失業者） | He has been {{unemployed}} since the factory closed two years ago. | 2 年前に工場が閉鎖されて以来、彼は職がない。
 
-@ unemployment | noun | 4808 | B1
+@ unemployment | noun | 4070 | B1
 -  | 失業、失業率 | | {{Unemployment}} among young people remains high in many parts of Europe. | ヨーロッパの多くの地域で若者の失業率は依然として高い。
 
-@ unexpected | adjective | 4809 | B1
+@ unexpected | adjective | 3640 | B1
 -  | 予期しない、思いがけない | | The experiment produced some {{unexpected}} results that puzzled the researchers. | その実験は研究者たちを当惑させるような予想外の結果をもたらした。
 
-@ unexpectedly | adverb | 4810 | B1
+@ unexpectedly | adverb | 4280 | B1
 -  | 思いがけなく、突然 | | My uncle arrived {{unexpectedly}} one evening without calling first. | ある晩、おじが前もって電話もせず突然やって来た。
 
-@ unfairly | adverb | 4811 | B1
+@ unfairly | adverb | 4479 | B1
 -  | 不当に、不公平に | | Many workers felt they had been {{unfairly}} dismissed. | 多くの労働者が不当に解雇されたと感じていた。
 
-@ unfit | adjective | 4812 | B1
+@ unfit | adjective | 4319 | B1
 -  | 不適当な、ふさわしくない | be unfit for A / be unfit to do | After the flood, the water was {{unfit}} for drinking for several weeks. | 洪水の後、数週間は水が飲用に適さなかった。
 -  | 体がなまった、運動不足の | | Spending all day at a desk has left many office workers {{unfit}}. | 一日中机に向かっているせいで、運動不足の会社員が多い。
 
-@ unfold | verb | 4813 | B1
+@ unfold | verb | 4356 | B1
 -  | 〈折りたたんだ物〉を広げる | | She carefully {{unfolded}} the letter and began to read it aloud. | 彼女は手紙を丁寧に広げ、声に出して読み始めた。
 -  | 〈出来事・話が〉展開する、明らかになる | | The world watched in shock as the disaster {{unfolded}} on live television. | その災害の様子が生中継で刻々と伝えられるのを、世界は衝撃を受けて見守った。
 
-@ unfortunate | adjective | 4814 | B1
+@ unfortunate | adjective | 3475 | B1
 -  | 不運な、残念な、不適切な | it is unfortunate that ... | It is {{unfortunate}} that the meeting was cancelled at such short notice. | 会議がそれほど直前になって中止されたのは残念だ。
 
-@ unfriendly | adjective | 4815 | B1
+@ unfriendly | adjective | 4412 | B1
 -  | 不親切な、よそよそしい | | The villagers seemed {{unfriendly}} at first, but they were just shy. | 村人たちは最初よそよそしく見えたが、ただ人見知りなだけだった。
 
-@ unheard | adjective | 4816 | B1
+@ unheard | adjective | 4332 | B1
 -  | （unheard of で）前例のない、聞いたことのない | be unheard of | Fifty years ago, it was almost {{unheard}} of for women to become pilots. | 50 年前には、女性がパイロットになるなどということはほとんど前例がなかった。
 -  | 聞いてもらえない、顧みられない | go unheard | Their complaints about the noise went {{unheard}} for years. | 騒音に関する彼らの苦情は何年も聞き入れられなかった。
 
-@ unify | verb | 4817 | B1
+@ unify | verb | 4566 | B1
 -  | ～を統一する、一つにまとめる | | The emperor {{unified}} the country after centuries of civil war. | 皇帝は何世紀にもわたる内戦の後、国を統一した。
 
-@ uninterested | adjective | 4818 | B1
+@ uninterested | adjective | 4597 | B1
 -  | 無関心な、興味のない | be uninterested in A | Many young people seem {{uninterested}} in politics and do not vote. | 多くの若者は政治に無関心で投票に行かないようだ。
 
-@ uninteresting | adjective | 4819 | B1
+@ uninteresting | adjective | 4560 | B1
 -  | 面白くない、つまらない | | The lecture was so {{uninteresting}} that half the audience fell asleep. | その講演はあまりにつまらなかったので、聴衆の半分が眠ってしまった。
 
-@ union | noun | 4820 | B1
+@ union | noun | 3219 | B1
 -  | 労働組合 | a labor/trade union | The {{union}} demanded higher wages and shorter working hours for its members. | 労働組合は組合員のための賃上げと労働時間の短縮を要求した。
 -  | 連合、結合 | | The European {{Union}} was formed to promote economic cooperation among its members. | 欧州連合は加盟国間の経済協力を推進するために結成された。
 
-@ unique | adjective | 4821 | B1
+@ unique | adjective | 3404 | B1
 -  | 唯一の、独特の | be unique to A（A だけに見られる） | These birds are {{unique}} to the island and are found nowhere else. | これらの鳥はその島固有のもので、ほかのどこにも見られない。
 
-@ unite | verb | 4822 | B1
+@ unite | verb | 4085 | B1
 -  | 団結する、～を一つにする | unite against A | People of all ages {{united}} to protect the forest from development. | あらゆる年代の人々が団結して、森を開発から守ろうとした。
 
-@ universe | noun | 4823 | B1
+@ universe | noun | 3189 | B1
 -  | 宇宙、全世界 | | Scientists estimate that the {{universe}} is about 13.8 billion years old. | 科学者たちは宇宙の年齢をおよそ 138 億年と推定している。
 
-@ unless | conjunction | 4824 | B1
+@ unless | conjunction | 3011 | B1
 -  | ～しない限り、～でなければ | | You will not pass the exam {{unless}} you study harder. | もっと勉強しない限り、試験には受からないだろう。
 
-@ unlikely | adjective | 4825 | B1
+@ unlikely | adjective | 3901 | B1
 -  | ありそうもない、～しそうにない | be unlikely to do / it is unlikely that ... | It is {{unlikely}} that prices will fall in the near future. | 近いうちに物価が下がることはまずないだろう。
 -  | 意外な、思いもよらない | an unlikely friendship | The two rivals formed an {{unlikely}} partnership to save the company. | 2 人のライバルは会社を救うために意外な協力関係を結んだ。
 
-@ unlucky | adjective | 4826 | B1
+@ unlucky | adjective | 3982 | B1
 -  | 運の悪い、不吉な | | In many Western countries, thirteen is considered an {{unlucky}} number. | 欧米の多くの国では、13 は不吉な数とされている。
 
-@ unpack | verb | 4827 | B1
+@ unpack | verb | 4060 | B1
 -  | 〈荷物〉を解く、取り出す | | We were so tired after the trip that we didn't {{unpack}} until the next day. | 旅行の後とても疲れていたので、翌日まで荷ほどきしなかった。
 
-@ unpredictable | adjective | 4828 | B1
+@ unpredictable | adjective | 4041 | B1
 -  | 予測できない | | Mountain weather is {{unpredictable}}, so always bring warm clothes. | 山の天気は予測できないので、必ず暖かい服を持っていきなさい。
 
-@ unrelated | adjective | 4829 | B1
+@ unrelated | adjective | 4406 | B1
 -  | 無関係の、関連のない | be unrelated to A | The police believe the two fires are {{unrelated}} to each other. | 警察は 2 件の火事が互いに無関係だと考えている。
 
-@ untidy | adjective | 4830 | B1
+@ untidy | adjective | 4540 | B1
 -  | 散らかった、だらしない | | His room was so {{untidy}} that he could not find his passport. | 彼の部屋はひどく散らかっていて、パスポートが見つからなかった。
 
-@ unusually | adverb | 4831 | B1
+@ unusually | adverb | 4264 | B1
 -  | 異常に、いつになく | | It was {{unusually}} warm for December, and many people went out without coats. | 12 月にしてはいつになく暖かく、多くの人がコートなしで出かけた。
 
-@ unwanted | adjective | 4832 | B1
+@ unwanted | adjective | 4351 | B1
 -  | 不要な、望まれない | | You can donate {{unwanted}} clothes to the charity shop near the station. | 不要な服は駅の近くのチャリティーショップに寄付できる。
 
-@ unwell | adjective | 4833 | B1
+@ unwell | adjective | 4526 | B1
 -  | 気分が悪い、体調が悪い | | He felt {{unwell}} during the meeting and went home early. | 彼は会議中に気分が悪くなり、早めに帰宅した。
 
-@ up-to-date | adjective | 4834 | B1
+@ up-to-date | adjective | 3933 | B1
 -  | 最新の、最新情報を備えた | keep A up-to-date | The website provides {{up-to-date}} information on train delays. | そのウェブサイトでは列車の遅れに関する最新情報を提供している。
 
-@ uplifted | adjective | 4835 | B1
+@ uplifted | adjective | 4588 | B1
 -  | 高揚した、元気づけられた | | After hearing her inspiring speech, the audience left feeling {{uplifted}}. | 彼女の感動的な演説を聞いて、聴衆は気持ちが高揚して会場を後にした。
 
-@ upper | adjective | 4836 | B1
+@ upper | adjective | 3467 | B1
 -  | 上の、上部の、上位の | the upper class（上流階級） | Only the {{upper}} floors of the building escaped damage from the flood. | その建物の上の階だけが洪水の被害を免れた。
 
-@ upward | adjective | 4837 | B1
+@ upward | adjective | 4291 | B1
 -  | 上向きの、上昇する | an upward trend（上昇傾向） | Housing prices in the capital have shown a steady {{upward}} trend. | 首都の住宅価格は着実な上昇傾向を示している。
 
-@ urge | noun | 4838 | B1
+@ urge | noun | 3780 | B1
 -  | （強い）衝動、欲求 | have an urge to do（～したい衝動に駆られる） | I had a sudden {{urge}} to quit my job and travel around the world. | 突然、仕事を辞めて世界中を旅したいという衝動に駆られた。
 - verb | ～に強く勧める、促す | urge A to do | Doctors {{urge}} people to wash their hands frequently during flu season. | 医師たちはインフルエンザの流行期には頻繁に手を洗うよう人々に強く呼びかけている。
 
-@ urgent | adjective | 4839 | B1
+@ urgent | adjective | 3367 | B1
 -  | 緊急の、差し迫った | | There is an {{urgent}} need for more doctors in rural areas. | 農村部ではもっと多くの医師が緊急に必要とされている。
 
-@ usage | noun | 4840 | B1
+@ usage | noun | 4518 | B1
 -  | （言葉の）語法、用法 | | Dictionaries record how the {{usage}} of words changes over time. | 辞書は言葉の用法が時代とともにどう変わるかを記録している。
 -  | 使用（量） | | Water {{usage}} rises sharply during the hot summer months. | 暑い夏の数か月は水の使用量が急増する。
 
-@ used to | other | 4841 | B1
+@ used to | other | 3492 | B1
 -  | （以前は）よく～した、かつて～だった | used to do | There {{used to}} be a small bookstore on this corner, but it closed years ago. | 以前この角に小さな本屋があったが、何年も前に閉店した。
 - adjective | （be used to で）～に慣れている | be used to A / be used to doing | After living in Hokkaido for years, she is {{used to}} cold winters. | 何年も北海道に住んでいるので、彼女は寒い冬に慣れている。
 
-@ useless | adjective | 4842 | B1
+@ useless | adjective | 3255 | B1
 -  | 役に立たない、無駄な | it is useless to do | Without fresh batteries, the old flashlight was completely {{useless}} during the blackout. | 新しい電池がなかったので、停電の間その古い懐中電灯はまったく役に立たなかった。
 
-@ vacancy | noun | 4843 | B1
+@ vacancy | noun | 4447 | B1
 -  | （職の）欠員、空き | | The company has a {{vacancy}} for an experienced accountant. | その会社では経験豊富な会計士を 1 名募集している。
 -  | （ホテルなどの）空室 | | We drove for hours looking for a hotel with a {{vacancy}}. | 私たちは空室のあるホテルを探して何時間も車を走らせた。
 
-@ vain | adjective | 4844 | B1
+@ vain | adjective | 3789 | B1
 -  | 無駄な、むなしい | in vain（無駄に、むなしく） | Firefighters tried in {{vain}} to save the old wooden temple. | 消防士たちはその古い木造の寺を救おうとしたが、かなわなかった。
 -  | うぬぼれの強い、虚栄心の強い | | He is so {{vain}} that he checks his reflection in every shop window. | 彼はとてもうぬぼれが強く、店のショーウインドーのたびに自分の姿を確かめる。
 
-@ valuable | adjective | 4845 | B1
+@ valuable | adjective | 3346 | B1
 -  | 貴重な、価値の高い | | Working part-time gave me {{valuable}} experience in dealing with customers. | アルバイトをしたことで、客の応対について貴重な経験を積むことができた。
 - noun | （複数形で）貴重品 | | Guests are advised to keep their {{valuables}} in the hotel safe. | 宿泊客は貴重品をホテルの金庫に預けるよう勧められている。
 
-@ variety | noun | 4846 | B1
+@ variety | noun | 3839 | B1
 -  | 多様性、変化 | | A healthy diet should include plenty of {{variety}}, not the same meals every day. | 健康的な食事には、毎日同じ献立ではなく十分な変化が必要だ。
 -  | （a variety of で）さまざまな～ | a variety of A | The museum offers a {{variety}} of programs for children during the holidays. | その博物館は休暇中に子ども向けのさまざまなプログラムを提供している。
 -  | 品種、種類 | | Farmers in the area grow several {{varieties}} of rice. | その地域の農家は何種類かの品種の米を栽培している。
 
-@ various | adjective | 4847 | B1
+@ various | adjective | 3627 | B1
 -  | さまざまな、いろいろな | | People leave their home countries for {{various}} reasons, such as war or poverty. | 人々は戦争や貧困などさまざまな理由で祖国を離れる。
 
-@ vary | verb | 4848 | B1
+@ vary | verb | 4432 | B1
 -  | 異なる、変わる | vary from A to B / vary in A | Customs {{vary}} greatly from one region to another. | 風習は地域によって大きく異なる。
 
-@ vegetarian | noun | 4849 | B1
+@ vegetarian | noun | 3997 | B1
 -  | 菜食主義者 | | As a strict {{vegetarian}}, she does not eat meat or fish. | 厳格な菜食主義者なので、彼女は肉も魚も食べない。
 
-@ vehicle | noun | 4850 | B1
+@ vehicle | noun | 3211 | B1
 -  | 乗り物、車両 | | Electric {{vehicles}} produce no exhaust gas while they are being driven. | 電気自動車は走行中に排気ガスを出さない。
 -  | （伝達・表現の）手段、媒体 | a vehicle for A | For the poet, language was a {{vehicle}} for expressing political protest. | その詩人にとって、言葉は政治的抗議を表現するための手段だった。
 
-@ vein | noun | 4851 | B1
+@ vein | noun | 4021 | B1
 -  | 静脈、血管 | | The nurse found a {{vein}} in my arm and took a blood sample. | 看護師は私の腕の静脈を探して採血した。
 -  | 調子、趣 | in the same vein（同じ調子で） | The second half of the speech continued in the same humorous {{vein}}. | 演説の後半も同じようにユーモアのある調子で続いた。
 
-@ vet | noun | 4852 | B1
+@ vet | noun | 3838 | B1
 -  | 獣医 | | We took our dog to the {{vet}} because he had stopped eating. | 犬がえさを食べなくなったので、獣医に連れていった。
 
-@ via | preposition | 4853 | B1
+@ via | preposition | 4029 | B1
 -  | ～経由で | | We flew from Tokyo to London {{via}} Dubai. | 私たちは東京からドバイ経由でロンドンへ飛んだ。
 -  | ～を通じて、～によって | | Students can submit their essays {{via}} the school's website. | 学生は学校のウェブサイトを通じてエッセイを提出できる。
 
-@ vice | adjective | 4854 | B1
+@ vice | adjective | 3280 | B1
 -  | 副～、次～ | vice president / vice chairman | The {{vice}} principal handles most of the school's daily problems. | 学校の日々の問題の大半は教頭が対処している。
 - noun | 悪徳、悪習 | | Greed was seen as a {{vice}} in almost every ancient culture. | ほとんどすべての古代文化で、強欲は悪徳と見なされていた。
 
-@ vice president | noun | 4855 | B1
+@ vice president | noun | 4490 | B1
 -  | 副大統領、副社長 | | If the president dies in office, the {{vice president}} takes over. | 大統領が在職中に死亡した場合、副大統領が職務を引き継ぐ。
 
-@ victim | noun | 4856 | B1
+@ victim | noun | 3076 | B1
 -  | 犠牲者、被害者 | fall victim to A（A の犠牲になる） | Money was collected to help the {{victims}} of the earthquake. | 地震の被災者を助けるために募金が集められた。
 
-@ victory | noun | 4857 | B1
+@ victory | noun | 3226 | B1
 -  | 勝利 | victory over A | The team celebrated its first {{victory}} over its old rival in twenty years. | そのチームは長年のライバルに対する 20 年ぶりの勝利を祝った。
 
-@ viewpoint | noun | 4858 | B1
+@ viewpoint | noun | 4419 | B1
 -  | 観点、見地 | from the viewpoint of A | From an economic {{viewpoint}}, the new airport makes a lot of sense. | 経済的な観点から見れば、新空港には十分な意義がある。
 
-@ violence | noun | 4859 | B1
+@ violence | noun | 3208 | B1
 -  | 暴力、乱暴 | | Some parents worry that video games encourage {{violence}} among young people. | テレビゲームが若者の暴力を助長するのではないかと心配する親もいる。
 -  | （自然現象などの）激しさ | | Nobody expected the {{violence}} of the storm that hit the coast. | 海岸を襲った嵐があれほど激しいとは誰も予想していなかった。
 
-@ violently | adverb | 4860 | B1
+@ violently | adverb | 4265 | B1
 -  | 激しく、乱暴に | | The ground shook {{violently}} for almost a minute. | 地面はほぼ 1 分間激しく揺れた。
 
-@ virtual | adjective | 4861 | B1
+@ virtual | adjective | 4134 | B1
 -  | 仮想の、（コンピュータ上の）バーチャルな | virtual reality（仮想現実） | Visitors can take a {{virtual}} tour of the museum from their own homes. | 来館者は自宅にいながらその博物館をバーチャルに見学できる。
 -  | 事実上の、実質上の | | The government has a {{virtual}} monopoly on the sale of salt. | 政府は塩の販売を事実上独占している。
 
-@ visual | adjective | 4862 | B1
+@ visual | adjective | 3491 | B1
 -  | 視覚の、目に見える | | Charts and photographs are useful {{visual}} aids in a presentation. | 図表や写真はプレゼンテーションで役に立つ視覚資料だ。
 
-@ visually | adverb | 4863 | B1
+@ visually | adverb | 4452 | B1
 -  | 視覚的に | visually impaired（視覚障害のある） | The building is {{visually}} striking, but many people find it uncomfortable to work in. | その建物は見た目には印象的だが、働きにくいと感じる人が多い。
 
-@ vivid | adjective | 4864 | B1
+@ vivid | adjective | 4232 | B1
 -  | 鮮やかな、生き生きとした | a vivid memory（鮮明な記憶） | I still have {{vivid}} memories of the day my sister was born. | 妹が生まれた日のことを今でも鮮明に覚えている。
 
-@ vividly | adverb | 4865 | B1
+@ vividly | adverb | 4519 | B1
 -  | 鮮やかに、生々しく | | The author describes life in the wartime city {{vividly}}. | その著者は戦時下の都市の生活を生き生きと描いている。
 
-@ volunteer | verb | 4866 | B1
+@ volunteer | verb | 3601 | B1
 -  | 進んで～する、ボランティアをする | volunteer to do / volunteer for A | Several students {{volunteered}} to clean up the beach after the typhoon. | 台風の後、何人かの生徒が進んで浜辺の清掃を買って出た。
 - noun | ボランティア、志願者 | | The festival is run entirely by {{volunteers}} from the local community. | その祭りはすべて地域のボランティアによって運営されている。
 
-@ vowel | noun | 4867 | B1
+@ vowel | noun | 4474 | B1
 -  | 母音 | | Japanese has only five {{vowel}} sounds, while English has many more. | 日本語には母音が 5 つしかないが、英語にはそれよりずっと多くある。
 
-@ voyage | noun | 4868 | B1
+@ voyage | noun | 3823 | B1
 -  | 航海、（長い）旅 | | Columbus's first {{voyage}} across the Atlantic took more than two months. | コロンブスの最初の大西洋横断の航海には 2 か月以上かかった。
 
-@ ward | noun | 4869 | B1
+@ ward | noun | 3383 | B1
 -  | 病棟 | | Visitors are not allowed in the children's {{ward}} after eight in the evening. | 午後 8 時以降、小児病棟には面会者は入れない。
 -  | （行政上の）区 | | Shinjuku is one of the twenty-three {{wards}} of Tokyo. | 新宿は東京 23 区のひとつだ。
 
-@ wardrobe | noun | 4870 | B1
+@ wardrobe | noun | 3793 | B1
 -  | 洋服だんす、（個人の）衣装一式 | | She hung her new dress carefully in the {{wardrobe}}. | 彼女は新しいドレスを丁寧に洋服だんすに掛けた。
 
-@ warmly | adverb | 4871 | B1
+@ warmly | adverb | 4527 | B1
 -  | 温かく、心から | | Our host family welcomed us {{warmly}} and made us feel at home. | ホストファミリーは私たちを温かく迎え、くつろがせてくれた。
 
-@ warmth | noun | 4872 | B1
+@ warmth | noun | 3957 | B1
 -  | 暖かさ | | Small birds huddle together in winter for {{warmth}}. | 冬になると小鳥たちは暖を取るために身を寄せ合う。
 -  | 温かみ、思いやり | | I will never forget the {{warmth}} with which the villagers treated us. | 村の人たちが示してくれた温かい心遣いを、私は決して忘れない。
 
-@ warn | verb | 4873 | B1
+@ warn | verb | 3188 | B1
 -  | ～に警告する、注意する | warn A of/about B / warn A not to do | Scientists have {{warned}} that rising sea levels could flood coastal cities. | 科学者たちは海面上昇によって沿岸の都市が浸水する恐れがあると警告している。
 
-@ warning | noun | 4874 | B1
+@ warning | noun | 3136 | B1
 -  | 警告、注意 | without warning（予告なしに） | The bridge collapsed without {{warning}} during the morning rush hour. | 朝のラッシュアワーにその橋は何の前触れもなく崩落した。
 
-@ warranty | noun | 4875 | B1
+@ warranty | noun | 4453 | B1
 -  | 保証（書） | under warranty（保証期間中で） | The computer is still under {{warranty}}, so the repair will be free. | そのパソコンはまだ保証期間中なので、修理は無料だ。
 
-@ warrior | noun | 4876 | B1
+@ warrior | noun | 3554 | B1
 -  | 戦士、武人 | | The samurai were a class of {{warriors}} who served powerful lords. | 侍は有力な大名に仕える武人の階級だった。
 
-@ waste | noun | 4877 | B1
+@ waste | noun | 3065 | B1
 -  | 浪費、無駄 | a waste of A | Watching television all day is a {{waste}} of time. | 一日中テレビを見ているのは時間の無駄だ。
 -  | 廃棄物、ごみ | industrial waste（産業廃棄物） | The factory was fined for dumping toxic {{waste}} into the river. | その工場は有毒な廃棄物を川に投棄したとして罰金を科された。
 - verb | ～を浪費する、無駄にする | waste A on B / waste A (in) doing | Don't {{waste}} your money on things you don't really need. | 本当に必要でないものにお金を無駄遣いしてはいけない。
 
-@ wasteful | adjective | 4878 | B1
+@ wasteful | adjective | 4501 | B1
 -  | 無駄の多い、浪費的な | | It is {{wasteful}} to throw away food that is still safe to eat. | まだ安全に食べられる食べ物を捨てるのはもったいない。
 
-@ wax | noun | 4879 | B1
+@ wax | noun | 3618 | B1
 -  | ろう、ワックス | | Candles were once made from animal fat or bees' {{wax}}. | ろうそくはかつて動物の脂肪や蜜ろうから作られていた。
 
-@ weakness | noun | 4880 | B1
+@ weakness | noun | 3629 | B1
 -  | 弱点、短所 | strengths and weaknesses（長所と短所） | Every plan, however carefully prepared, has its strengths and {{weaknesses}}. | どんな計画にも長所と短所がある。
 -  | 弱さ、虚弱 | | Common symptoms of the disease include fever and {{weakness}} in the legs. | その病気のよくある症状には発熱や脚の脱力感がある。
 
-@ weapon | noun | 4881 | B1
+@ weapon | noun | 3078 | B1
 -  | 武器、兵器 | nuclear weapons（核兵器） | The treaty aims to reduce the number of nuclear {{weapons}} in the world. | その条約は世界の核兵器の数を減らすことを目指している。
 
-@ weird | adjective | 4882 | B1
+@ weird | adjective | 3015 | B1
 -  | 奇妙な、変な | | I heard a {{weird}} noise coming from the kitchen in the middle of the night. | 真夜中に台所から変な音が聞こえた。
 
-@ well-dressed | adjective | 4883 | B1
+@ well-dressed | adjective | 4315 | B1
 -  | 身なりのよい | | A tall, {{well-dressed}} man in a dark suit was waiting at the entrance. | 黒っぽいスーツを着た背の高い身なりのよい男性が入り口で待っていた。
 
-@ westward | adverb | 4884 | B1
+@ westward | adverb | 4528 | B1
 -  | 西へ、西方へ | | In the nineteenth century, many American settlers moved {{westward}} in search of land. | 19 世紀には、多くのアメリカの入植者が土地を求めて西へ移動した。
 
-@ wetland | noun | 4885 | B1
+@ wetland | noun | 4598 | B1
 -  | 湿地、湿原 | | {{Wetlands}} provide an important home for many kinds of birds and fish. | 湿地は多くの種類の鳥や魚にとって大切なすみかとなっている。
 
-@ whenever | conjunction | 4886 | B1
+@ whenever | conjunction | 3120 | B1
 -  | ～するときはいつでも | | {{Whenever}} I visit my grandparents, they show me old family photos. | 祖父母を訪ねるといつも、昔の家族写真を見せてくれる。
 -  | いつ～しようとも | | You can call me {{whenever}} you like, even late at night. | 夜遅くでも、いつでも好きなときに電話してくれていい。
 
-@ wherever | conjunction | 4887 | B1
+@ wherever | conjunction | 3145 | B1
 -  | どこへ（で）～しても、～するところならどこでも | | {{Wherever}} you go in the city, you will find convenience stores. | 市内のどこへ行っても、コンビニエンスストアがある。
 
-@ whether | conjunction | 4888 | B1
+@ whether | conjunction | 3043 | B1
 -  | ～かどうか | whether or not ... | Nobody knows {{whether}} the new policy will succeed. | 新しい政策がうまくいくかどうかは誰にもわからない。
 -  | ～であろうと（なかろうと） | whether A or B | {{Whether}} you agree or not, the rule will take effect next month. | あなたが賛成しようとしまいと、その規則は来月から施行される。
 
-@ whichever | other | 4889 | B1
+@ whichever | other | 4065 | B1
 -  | どちら（どれ）でも～するもの | | Take {{whichever}} seat you like; the rest of us will sit at the back. | どれでも好きな席に座ってください。残りの私たちは後ろに座ります。
 -  | どちら（どれ）を～しようとも | | {{Whichever}} route you take, the journey will last at least three hours. | どの道を行くにしても、少なくとも 3 時間はかかる。
 
-@ whisper | noun | 4890 | B1
+@ whisper | noun | 3690 | B1
 -  | ささやき、ひそひそ声 | in a whisper（小声で） | The librarian asked us to speak in a {{whisper}}. | 図書館員は私たちに小声で話すよう頼んだ。
 - verb | ささやく | whisper to A | She leaned over and {{whispered}} the answer to her friend. | 彼女は身を乗り出して友達に答えをささやいた。
 
-@ whistle | noun | 4891 | B1
+@ whistle | noun | 3351 | B1
 -  | 笛、ホイッスル、口笛 | blow a whistle（笛を吹く） | The game ended when the referee blew the final {{whistle}}. | 審判が試合終了の笛を吹き、試合は終わった。
 
-@ whoever | other | 4892 | B1
+@ whoever | other | 3090 | B1
 -  | ～する人は誰でも | | {{Whoever}} finishes the test first may leave the room. | 最初にテストを終えた人は誰でも退室してよい。
 -  | 誰が～しようとも | | {{Whoever}} wins the election, taxes are likely to go up. | 誰が選挙に勝とうとも、税金は上がりそうだ。
 
-@ wildlife | noun | 4893 | B1
+@ wildlife | noun | 4252 | B1
 -  | 野生生物 | | Oil spills can cause serious harm to marine {{wildlife}}. | 石油の流出は海の野生生物に深刻な被害をもたらしかねない。
 
-@ wildly | adverb | 4894 | B1
+@ wildly | adverb | 4253 | B1
 -  | 激しく、乱暴に | | The crowd cheered {{wildly}} as the band came on stage. | バンドがステージに登場すると、観客は熱狂的に歓声を上げた。
 -  | ひどく、極端に | wildly inaccurate（まったく不正確な） | Early estimates of the cost turned out to be {{wildly}} inaccurate. | 初期の費用見積もりはまったく見当はずれだったことがわかった。
 
-@ willingness | noun | 4895 | B1
+@ willingness | noun | 4361 | B1
 -  | 意欲、進んで～する気持ち | willingness to do | Many employers value a {{willingness}} to learn above years of experience. | 多くの雇用主は、長年の経験よりも学ぶ意欲を重視する。
 
-@ wing | noun | 4896 | B1
+@ wing | noun | 3248 | B1
 -  | 翼、羽 | | The bird spread its {{wings}} and flew off across the lake. | その鳥は翼を広げ、湖の向こうへ飛び去った。
 -  | （建物の）棟、（政党の）派 | the left/right wing（左派／右派） | The right {{wing}} of the party opposed any increase in taxes. | 党の右派はいかなる増税にも反対した。
 
-@ wire | noun | 4897 | B1
+@ wire | noun | 3158 | B1
 -  | 針金、電線 | | Birds often sit in a row on the telephone {{wires}}. | 鳥はよく電線の上に一列に並んでとまっている。
 
-@ wither | verb | 4898 | B1
+@ wither | verb | 4433 | B1
 -  | しおれる、枯れる、衰える | wither away | Without rain for a month, the crops began to {{wither}} in the fields. | 1 か月雨が降らず、畑の作物はしおれ始めた。
 
-@ witness | verb | 4899 | B1
+@ witness | verb | 3067 | B1
 -  | ～を目撃する | | Several people {{witnessed}} the accident and called an ambulance. | 何人かがその事故を目撃し、救急車を呼んだ。
 -  | （時代・場所が）～を経験する、～の舞台となる | | The second half of the twentieth century {{witnessed}} rapid economic growth in Asia. | 20 世紀後半、アジアは急速な経済成長を遂げた。
 - noun | 目撃者、証人 | | The police are looking for {{witnesses}} to the robbery. | 警察はその強盗事件の目撃者を探している。
 
-@ working | adjective | 4900 | B1
+@ working | adjective | 3000 | B1
 -  | 働いている、労働の | working conditions（労働条件） | {{Working}} conditions in the factory improved greatly after the new law. | 新しい法律ができてから、その工場の労働条件は大きく改善した。
 -  | 実用的な、役に立つ程度の | a working knowledge of A（A の実用的な知識） | Applicants must have a {{working}} knowledge of Spanish. | 応募者にはスペイン語の実用的な知識が求められる。
 
-@ workplace | noun | 4901 | B1
+@ workplace | noun | 4169 | B1
 -  | 職場 | | Laws have been passed to protect women from harassment in the {{workplace}}. | 職場でのハラスメントから女性を守るための法律が制定されてきた。
 
-@ worn | adjective | 4902 | B1
+@ worn | adjective | 3558 | B1
 -  | すり切れた、使い古した | worn out（すり切れた、疲れ果てた） | The old man's coat was {{worn}} at the elbows. | その老人のコートはひじのところがすり切れていた。
 -  | 疲れ果てた、やつれた | | After the night shift, the nurses looked pale and {{worn}}. | 夜勤の後、看護師たちは青白くやつれて見えた。
 
-@ worth | adjective | 4903 | B1
+@ worth | adjective | 3014 | B1
 -  | ～の価値がある | be worth A / be worth doing | The castle is well {{worth}} visiting if you are in the area. | 近くに来たら、その城はぜひ訪れる価値がある。
 - noun | 価値 | | The true {{worth}} of his work was not recognized until after his death. | 彼の作品の真価は死後になって初めて認められた。
 
-@ worthwhile | adjective | 4904 | B1
+@ worthwhile | adjective | 3992 | B1
 -  | やりがいのある、価値のある | it is worthwhile doing/to do | Volunteering abroad was the most {{worthwhile}} experience of my student life. | 海外でのボランティアは、学生生活で最も有意義な経験だった。
 
-@ worthy | adjective | 4905 | B1
+@ worthy | adjective | 3542 | B1
 -  | 値する、ふさわしい | be worthy of A（A に値する） | Her courage is {{worthy}} of the highest praise. | 彼女の勇気は最大の賞賛に値する。
 
-@ wound | noun | 4906 | B1
+@ wound | noun | 3170 | B1
 -  | 傷、けが | | The soldier died of his {{wounds}} two days after the battle. | その兵士は戦闘の 2 日後に傷がもとで亡くなった。
 - verb | ～を負傷させる、〈感情〉を傷つける | | Three people were seriously {{wounded}} in the attack. | その襲撃で 3 人が重傷を負った。
 
-@ wrap | verb | 4907 | B1
+@ wrap | verb | 3294 | B1
 -  | ～を包む、くるむ | wrap A in B | She {{wrapped}} the present in colorful paper and tied it with a ribbon. | 彼女はプレゼントをカラフルな紙で包み、リボンで結んだ。
 -  | （wrap up で）〈会議など〉を終える | wrap up A | Let's {{wrap}} up the meeting; we've covered everything on the agenda. | 会議を終わりにしましょう。議題はすべて済みました。
 
-@ wrist | noun | 4908 | B1
+@ wrist | noun | 3543 | B1
 -  | 手首 | | She wore a thin gold bracelet on her left {{wrist}}. | 彼女は左の手首に細い金のブレスレットをしていた。
 
-@ written | adjective | 4909 | B1
+@ written | adjective | 3087 | B1
 -  | 書かれた、書面による | written permission（書面での許可） | You need {{written}} permission from your parents to join the trip. | その旅行に参加するには、保護者の書面による許可が必要だ。
 
-@ yell | noun | 4910 | B1
+@ yell | noun | 3285 | B1
 -  | 叫び声、わめき声 | | With a {{yell}} of excitement, the boy jumped into the pool. | 興奮した叫び声を上げて、少年はプールに飛び込んだ。
 - verb | 叫ぶ、怒鳴る | yell at A | The coach {{yelled}} at the players for being late to practice. | コーチは練習に遅れた選手たちを怒鳴りつけた。
