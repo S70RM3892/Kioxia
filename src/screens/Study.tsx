@@ -1,3 +1,4 @@
+import { createPortal } from 'react-dom';
 /**
  * 学習画面。片手で使えるように、選択肢と操作ボタンは画面の下半分に固定し、
  * 問題と解答後の詳細は上のスクロール領域に出す（問題→解答でボタンの位置が動かない）。
@@ -511,7 +512,14 @@ export default function Study({
 
         {answered && (
           <>
-            <div className={answeredCorrect ? 'verdict ok' : 'verdict ng'}>
+            {!answeredCorrect &&
+              createPortal(
+                <div key={`flash:${currentId}:${session.answered}`} className="wrong-flash" aria-hidden="true">
+                  <span>{question.style === 'self' ? '忘れてた' : '不正解'}</span>
+                </div>,
+                document.body,
+              )}
+            <div className={answeredCorrect ? 'verdict ok' : 'verdict ng'} role="status">
               {question.style === 'self'
                 ? answeredCorrect
                   ? '覚えてた'
