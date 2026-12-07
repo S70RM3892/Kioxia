@@ -1,0 +1,34 @@
+# 京大の過去問と照合して見つかった抜け（語義・例文は自作）
+
+@ specific | adjective | 2950 | B1
+- | 特定の、具体的な | | Could you give me a {{specific}} example of what you mean? | 言いたいことの具体的な例を挙げてもらえますか。
+
+@ confuse | verb | 2951 | B1
+- | ～を混同する | confuse A with B | People often {{confuse}} being busy with being productive. | 人は忙しいことと成果を上げていることをよく混同する。
+- | ～を混乱させる、困惑させる | | The sudden change of plan {{confused}} everyone on the team. | 急な計画変更にチームの全員が戸惑った。
+
+@ accommodate | verb | 4380 | B2
+- | 〈人〉を収容する、宿泊させる | | The new hall can {{accommodate}} up to two thousand people. | 新しいホールは最大 2000 人を収容できる。
+- | 〈要求・変化など〉に対応する、受け入れる | | The timetable was revised to {{accommodate}} students who work part-time. | アルバイトをしている学生に対応できるよう、時間割が見直された。
+
+@ exposure | noun | 4381 | B2
+- | （危険・影響などに）さらされること | exposure to A | Long {{exposure}} to loud noise can damage your hearing. | 大きな音に長くさらされると聴力を損なうことがある。
+- | （情報・作品などに）触れること、接する機会 | exposure to A | Early {{exposure}} to books makes children more curious about words. | 幼いうちに本に触れると、子どもは言葉への好奇心が強くなる。
+
+@ pioneer | noun | 4382 | B2
+- | 先駆者、開拓者 | | She was a {{pioneer}} in the study of animal behavior. | 彼女は動物行動の研究における先駆者だった。
+
+@ disperse | verb | 4383 | B2
+- | 分散する、散らばる、～を散らす | | The crowd slowly {{dispersed}} after the fireworks ended. | 花火が終わると、群衆はゆっくりと散っていった。
+
+@ definitive | adjective | 4385 | B2
+- | 決定的な、最終的な | | No one has yet given a {{definitive}} answer to this old question. | この古くからの問いに、決定的な答えを出した人はまだいない。
+
+@ wear off | phrase | 4386 | B2
+- | （効果・新鮮さなどが）徐々に薄れる | | The excitement of the new job {{wore off}} after a few months. | 新しい仕事への高揚感は、数か月すると薄れていった。
+
+@ elite | noun | 4387 | B2
+- | エリート層、選ばれた少数の人々 | | For centuries, higher education was open only to a small {{elite}}. | 何世紀もの間、高等教育は少数のエリート層にしか開かれていなかった。
+
+@ polarize | verb | 4388 | B2
+- | ～を二極化させる、対立させる | | The proposal {{polarized}} public opinion, leaving little room for compromise. | その提案は世論を二分し、歩み寄りの余地をほとんど残さなかった。
