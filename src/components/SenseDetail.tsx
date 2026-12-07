@@ -5,6 +5,7 @@ import { ExampleText } from './ExampleText';
 import { senseExamples } from '../lib/example';
 import { coreFor, useCores } from '../lib/cores';
 import { CoreImage } from './CoreImage';
+import { noteIn, useNotes } from '../lib/notes';
 
 /** 語義の例文。問題に使った例文があれば先頭に */
 function orderedExamples(s: Sense, first?: string) {
@@ -37,6 +38,7 @@ export function SenseDetail({
     ref.current?.querySelector('.sense.current')?.scrollIntoView?.({ block: 'nearest' });
   }, [currentId]);
   const core = coreFor(useCores(), word, senses);
+  const note = noteIn(useNotes(), word.headword);
   return (
     <section className="detail" aria-label="語義の詳細" ref={ref}>
       <div className="detail-head">
@@ -48,6 +50,12 @@ export function SenseDetail({
         <StarButton wordId={word.id} />
       </div>
       {core && <CoreImage entry={core} />}
+      {note && (
+        <p className="word-note">
+          <span className="word-note-label">説明</span>
+          {note}
+        </p>
+      )}
       <ol className="sense-list">
         {senses.map((s, si) => (
           <li key={s.id} className={['sense', s.id === currentId && 'current', s.basic && 'basic'].filter(Boolean).join(' ')}>

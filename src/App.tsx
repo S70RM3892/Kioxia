@@ -21,8 +21,10 @@ const RankingScreen = lazy(() => import('./screens/Ranking'));
 const TestMode = lazy(() => import('./screens/TestMode'));
 // 長文読解（本文データごと、開いたときに読み込む）
 const Reading = lazy(() => import('./screens/Reading'));
+// 聞き流し
+const Listen = lazy(() => import('./screens/Listen'));
 
-export type Screen = 'home' | 'study' | 'words' | 'stats' | 'ranking' | 'import' | 'settings' | 'triage' | 'test' | 'reading';
+export type Screen = 'home' | 'study' | 'words' | 'stats' | 'ranking' | 'import' | 'settings' | 'triage' | 'test' | 'reading' | 'listen';
 
 /** タブのアイコン（24px の線画。色は currentColor） */
 const ICON_PATHS: Record<string, string[]> = {
@@ -239,6 +241,15 @@ export default function App() {
         {curtainEl}
       </>
     );
+  if (screen === 'listen')
+    return (
+      <>
+        <Suspense fallback={<div className="boot">読み込み中…</div>}>
+          <Listen onExit={backHome} />
+        </Suspense>
+        {curtainEl}
+      </>
+    );
   if (screen === 'test')
     return (
       <Suspense fallback={<div className="boot">読み込み中…</div>}>
@@ -259,6 +270,7 @@ export default function App() {
             onTriage={() => setScreen('triage')}
             onTest={() => setScreen('test')}
             onReading={openReading}
+            onListen={() => withCurtain('start', () => setScreen('listen'))}
             onFeedback={() => setFeedback({ screen: 'home' })}
           />
         )}

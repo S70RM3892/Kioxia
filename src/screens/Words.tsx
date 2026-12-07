@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { ALL_POS, POS_LABELS, type PartOfSpeech, type Sense, type Word } from '../db/types';
 import { deleteWord, getWordWithSenses, liveSenses, listWords, saveWord, type SenseDraft } from '../db/repo';
 import { autoMark, hasMark } from '../lib/example';
+import { noteIn, useNotes } from '../lib/notes';
 
 interface Row {
   word: Word;
@@ -107,6 +108,9 @@ function WordEditor({ wordId, onDone }: { wordId: string | null; onDone: () => v
   const [source, setSource] = useState<'builtin' | 'user'>('user');
   const [senses, setSenses] = useState<SenseForm[]>([emptySense()]);
   const [error, setError] = useState<string | null>(null);
+  const notes = useNotes();
+  /** 組み込み語の説明（読むだけ。編集はできない） */
+  const note = source === 'builtin' ? noteIn(notes, headword) : undefined;
 
   useEffect(() => {
     if (!wordId) return;
@@ -211,6 +215,13 @@ function WordEditor({ wordId, onDone }: { wordId: string | null; onDone: () => v
         <span>タグ（カンマ区切り）</span>
         <input className="input" value={tags} onChange={(e) => setTags(e.target.value)} />
       </label>
+
+      {note && (
+        <p className="word-note">
+          <span className="word-note-label">説明</span>
+          {note}
+        </p>
+      )}
 
       <h3>語義</h3>
       {senses.map((s, i) => {

@@ -1,0 +1,296 @@
+# 京大英語の自作教材（tango/extra）の注記から
+
+far-fetched | 語形: far + fetch(取ってくる)+ -ed で「遠くから無理に持ってきた」。後半の not so unlikely も裏づけになる
+time-honored | 語形: time + honor + -ed で「時間によって尊ばれてきた」。still も手がかり
+hard-won | 語形: hard(苦労して)+ won(win の過去分詞)。関係詞節が同じ内容を言い直している
+deep-seated | 語形: deep + seat(据える)+ -ed で「深く据えつけられた」
+overstate | 語形: over-(過度に)+ state(述べる)。反対は understate
+understatement | 語形: under-(不十分に)+ statement。コロンの後ろが「実際はもっとひどい」ことを示す
+misguided | 語形: mis-(誤って)+ guide + -ed で「誤って導かれた」。because 以下が理由を説明している
+unsettling | 語形: un- + settle(落ち着かせる)+ -ing。後半の feel uneasy が言い換え
+forerunner | 語形: fore-(前に)+ runner で「先に走った者」
+afterthought | 語形: after + thought。後ろの分詞句が具体的に説明している
+hindsight | 語形: hind(後ろ。behind の hind)+ sight。at the time との対比でも決まる
+foresight | 語形: fore-(前もって)+ sight。hindsight の反対
+wrongdoing | 語形: wrong + doing。後半の had broken no rules が内容を示す
+outspoken | 語形: speak out(はっきり意見を言う)の過去分詞形。and 以下が言い換え
+single-handedly | 語形: single + hand + -ed + -ly で「一人の手で」。後半の many researchers と対比
+wholeheartedly | 語形: whole + heart + -ed + -ly で「心の全部で」。half-hearted の反対
+age-old | 語形: age(時代)+ old。関係詞節が古さを具体的に示す
+workload | 語形: work + load(荷)で「背負っている仕事の量」
+downside | 語形: down + side。though 以下の advantages と対になる
+stepping stone | 語形: step + stone で「川を渡るための踏み石」。not A but B の対比でも決まる
+bottleneck | 語形: bottle + neck で「瓶の細い首」。そこで流れが滞る。関係詞節が働きを説明している
+backfire | 語形: back + fire で「火が逆に噴き出す」。コロンの後ろが予想と逆の結果を述べる
+sidestep | 語形: side + step で「横に一歩よける」。instead が手がかり
+outstrip | 語形: out-(〜よりまさって)が動詞についた形。prices have risen が結果として裏づける
+underpin | 語形: under + pin(留める)。although 節の rests on them が言い換え
+downplay | 語形: down + play。play down の語順を入れ替えた動詞。分詞句が具体的な内容
+uproot | 語形: up + root で「根を引き抜く」。人に使うと「住む場所を奪う」
+foreshadow | 語形: fore-(前もって)+ shadow(影)で「先に影を落とす」
+unlearn | 語形: un-(逆の動作)+ learn。learn との対比で使われる
+demystify | 語形: de-(取り除く)+ mystery + -ify。by 以下が方法を示す
+disproportionate | 語形: dis- + proportion(釣り合い)+ -ate。カンマ以下が言い換え
+irreplaceable | 語形: ir-(否定)+ replace + -able
+untapped | 語形: un- + tap(蛇口をつけて引き出す、利用する)+ -ed。関係詞節が言い換え
+unheard-of | 語形: un- + heard of(〜のことを聞いたことがある)
+unwarranted | 語形: un- + warrant(正当化する)+ -ed。後半が言い換え
+counterintuitive | 語形: counter-(反対の)+ intuitive(直感的な)。but 以下が意外な内容
+counterproductive | 語形: counter-(反対の)+ productive(成果を生む)
+multifaceted | 語形: multi- + facet(宝石などの面)+ -ed。with 以下で三つの aspects が並ぶ
+one-sided | 語形: one + side + -ed。only が手がかり
+open-ended | 語形: open + end + -ed で「端が開いている」。関係詞節が定義
+like-minded | 語形: like(似た)+ mind + -ed。関係詞節が言い換え
+tight-knit | 語形: tight(きつく)+ knit(編まれた)。主節が状況を説明する
+short-sighted | 語形: short + sight + -ed で「近くしか見えない」。long-term と対比
+painstaking | 語形: pains(苦労)+ taking。take pains「骨を折る」から。pain + staking ではない
+thought-provoking | 語形: thought + provoke(引き起こす)+ -ing で「考えを引き起こす」
+self-defeating | 語形: self + defeat + -ing で「自分を負かす」。since 以下が理由
+self-explanatory | 語形: self + explanatory(説明的な)で「それ自体が説明になっている」
+all-encompassing | 語形: all + encompass(包み込む)+ -ing。後半の only part と対比
+down-to-earth | 語形: down to earth で「地面に降りている」。practical が言い換え
+would-be | 語形: would be(〜になるであろう)がそのまま形容詞になったもの
+overreliance | 語形: over-(過度の)+ rely + -ance
+shortfall | 語形: fall short(届かない)の名詞化。後半の対応策が意味を裏づける
+guesswork | 語形: guess + work。Without reliable data が手がかり
+groundwork | 語形: ground + work。lay the groundwork for の形で使う
+debunk | 分詞句 showing that it has no scientific basis が言い換え
+makeshift | 直後の同格 a temporary structure built from ... が言い換え
+stopgap | 同格の a temporary measure が言い換え。stop + gap(穴をふさぐ)の語形もヒント
+pitfall | 補語の the hidden danger of ... が言い換え。pit(穴)+ fall
+conundrum | 同格の a puzzle with no obvious solution が言い換え
+caveat | 同格の a warning that readers should keep in mind が言い換え
+tenet | 挿入された同格 the principle on which ... が言い換え
+hunch | セミコロンの後ろの only a feeling, with no proof が言い換え
+fluke | 同格の a matter of pure luck が言い換え。or 以下と対比
+quirk | 同格の odd features that follow no rule が言い換え。such as の例も手がかり
+glitch | 挿入された同格 a small fault ... が言い換え
+hiatus | 同格の a break during which ... が言い換え
+lull | 同格の a short period of calm が言い換え。before 以下が「一時的」を示す
+respite | 同格の a short rest が言い換え
+heyday | 挿入された the period when it was most successful が言い換え
+upheaval | 同格の a sudden and violent change が言い換え。up + heave(持ち上げる)
+backlash | コロンの後ろの a strong negative reaction が言い換え
+stalemate | 同格の a situation in which ... が言い換え
+misnomer | 同格の a wrong name が言い換え。mis- + nom(名前)の語形もヒント
+panacea | 後半の cannot cure every problem が否定の形で言い換えている
+truism | 同格の a statement so obviously true that ... が言い換え。true + -ism
+euphemism | 同格の a gentler expression used in place of ... が言い換え
+crux | 挿入された the central point on which ... が言い換え
+snag | 同格の an unexpected difficulty が言い換え。hit a snag の形で使う
+drudgery | 同格の hard and boring work が言い換え
+pervasive | セミコロンの後ろの present in almost every part が言い換え
+elusive | コロンの後ろの it slips away が言い換え
+cumbersome | カンマ以下の so heavy and awkward that ... が言い換え
+arduous | 分詞句 demanding great effort が言い換え
+mundane | 同格の ordinary things that ... が言い換え。Great discoveries との落差もヒント
+haphazard | with no order or plan が言い換え
+rudimentary | カンマ以下の just enough to ... が程度を言い換えている
+dwindle | 分詞句 falling steadily from ... to ... が言い換え
+proliferate | 分詞句 growing so rapidly in number が言い換え
+exacerbate | 分詞句 making ... even worse が言い換え。Far from solving との対比もある
+lavish | While による対比。lived modestly / spent almost nothing の反対
+tacit | written down との対比。never stated openly が言い換えにもなっている
+benign | but 以下の cause serious illness との対比
+dormant | become active again との対比
+latent | became visible to everyone との対比
+covert | Open criticism との対比。such as の例も手がかり
+glut | shortage との対比。and 以下が結果を示す
+dearth | abundance との対比
+seasoned | students doing it for the first time との対比。season は「慣らす」
+boon | a disaster との対比
+bane | a source of pleasure との対比
+terse | ran to ten pages との対比。just two short sentences が言い換え
+opaque | clear and easy to follow との対比(whereas)
+austere | richly decorated との対比。with bare walls が具体化
+peripheral | central との対比(once / now)
+nocturnal | active during the day との対比(Unlike)。hunt after dark が言い換え
+malleable | fixed との対比。changes each time ... が言い換え
+shun | eagerly seek との対比。refuse all interviews が具体化
+reticent | talks freely との対比
+pristine | has been damaged との対比
+lenient | too severe との対比
+concur | strongly disagreed との対比。con-(共に)もヒント
+ostensibly | its real purpose との対比
+squander | saved との対比(whereas)
+inadvertently | deliberately との対比
+brittle | so ... that の結果(伸ばすと切れる)から性質を決める
+parched | without rain と cracks から決める
+stale | left for days と too ... to eat から決める
+frayed | 20 年着たという状況と loose threads から決める
+dilapidated | コロンの後ろの描写から決める
+sweltering | August と fan から「暑さ」だと決める
+eavesdrop | I did not mean to と hear every word から決める
+squint | 暗い所から急に明るい所へ出た場面から決める
+fidget | sitting still のあとの変化と、分詞句の具体例から決める
+wince | 傷の手当てという場面から「痛みへの反応」と決める
+meander | not run straight と in wide curves から決める
+trickle | shrunk と only a little water から決める
+seep | cracks を通ること、ゆっくりできる wet patch から決める
+germinate | seeds と shoots appear から決める
+wilt | 水やりを忘れた結果と heads hanging down から決める
+forage | food is scarce という状況と場所から決める
+pollinate | 花から花への移動と、実がなるかどうかの関係から決める。pollen「花粉」
+scavenger | セミコロンの後ろの行動の説明から決める
+burrow | 逃げ込む先であること、disappeared underground から決める
+sediment | sand and mud が settle on the bottom したものだと読み取る
+excavate | Archaeologists と removed tons of earth から決める
+decipher | 字が汚いことと時間がかかったことから決める。de- + cipher(暗号)
+ledger | 売上と支払いを書き込むものだと読み取る
+kiln | potter と fire(焼く)から決める
+placebo | 実験の設定から決める。同格の説明も添えた
+culprit | why に対する答えの位置にあることから決める
+tally | votes と won by twelve から決める
+heirloom | コロンの後ろの handed down から決める。heir「相続人」
+abacus | 計算の道具であること、beads と rods という形の説明から決める
+nothing short of | 強調。否定の意味ではない
+little short of | nothing short of より一段弱い
+short of | 文頭で条件を表す
+so much so that | 前の内容を so で受ける
+so much for | 「〜はその程度のものだ」という皮肉の用法もある
+for that matter | 追加して範囲を広げる
+what with | 理由を並べる
+not least | not least because ~ も頻出
+be it | whether it be A or B の倒置
+insofar as | in so far as とも綴る
+inasmuch as | 理由・限定を表す硬い表現
+as with | 文頭に置かれることが多い
+as to | as to whether / how など疑問詞節を伴う
+as yet | 否定文で用いる
+as good as | 「〜と同じくらい良い」ではない
+as it is | 仮定の話と対比して「実際には」の意も
+without so much as | not so much as do「〜さえしない」
+or rather | 直前の表現を言い直す
+if any | few / little とともに用いる
+if ever | seldom / rarely とともに用いる
+if only because | if only to do「〜するためだけにでも」
+if you will | 表現を断る挿入句
+were it not for | if の省略による倒置
+but for | 仮定法とともに用いる
+what little | what + 名詞 =「(少ないながら)すべての」
+such as it is | 価値や量が十分でないことを断る
+that said | having said that も同じ
+be that as it may | 譲歩の定型
+on no account | 文頭に出ると倒置が起こる
+to be sure | 譲歩。後に but が続く
+for all we know | 「知る限りでは」ではない
+in any event | at any rate / in any case と同義
+at any rate | 前言をより確かな形に言い直す
+per se | ラテン語由来。in itself と同義
+in effect | 「効力のある」の意もある
+in principle | 「実際には別だが」の含みを持つことが多い
+at large | 名詞の後に置く。「逃亡中で」の意もある
+in no small part | 二重否定的な強調
+with a view to | to の後は動名詞
+by way of | 「〜を経由して」の意もある
+for want of | want は「欠乏」
+hand in hand with | go hand in hand の形が多い
+cannot but | cannot help doing と同義
+remain to be | remain to be seen「まだわからない」
+the fact remains that | 譲歩の後で用いる
+with hindsight | with the benefit of hindsight とも
+on closer inspection | on closer examination も同じ
+to the contrary | 名詞の後に置く。on the contrary と区別
+at once | 「すぐに」ではない
+at length | 文頭では「ついに」の意が多い
+at issue | 名詞の後に置く
+at the same time | 「同時に」と訳すと譲歩が出ない
+to this end | end は「目的」
+an end in itself | a means to an end と対比
+by design | by accident と対
+on the face of it | 実際は違うという含み
+have yet to | 否定語がないが否定の意味
+account for | 「説明する」「〜の原因となる」の意もある
+turn on | 「スイッチを入れる」ではない
+all the more | because 節が続く形もある
+make sense of | make sense(意味をなす)と区別
+take on | 「引き受ける」の意もある
+come at a price | come at a cost も同じ
+fall into | 「落ちる」ではない
+hold true | hold good も同じ
+point to | 「指さす」の比喩的用法
+lend itself to | 悪い意味(誤用されやすい)にも使う
+lend weight to | lend support / credence to も同じ
+credit | be credited with ~ の形が多い
+subscribe to | 「定期購読する」ではない
+attend to | attend(出席する)と区別
+contribute to | 悪い結果にも使う。「貢献する」とは限らない
+yield to | yield(もたらす)と区別
+border on | 「〜に隣接する」の比喩的用法
+stand to | stand to gain / lose
+pass for | what passes for ~ の形が多い
+purport to | 真偽が疑わしいという含み
+shed light on | throw / cast light on も同じ
+admit of | 主語は物事。「認める」ではない
+at play | 「遊んでいる」ではない
+make | what to make of ~ の形が多い
+a measure of | 「〜の尺度」の意もある
+in place | in place of ~(〜の代わりに)と区別
+body | a body of ~ で「一群の・多量の」
+contend | contend with ~ は「〜と闘う・に対処する」
+case | the case for / against ~
+line | draw a line between A and B
+grounds | 複数形で用いる
+school | school of thought「学派・考え方」
+agent | 「代理人」のほか、化学では「〜剤」
+agency | 「代理店・機関」ではない
+instrument | 「楽器・器具」の比喩的用法
+engine | 「エンジン」の比喩的用法
+power | 可算名詞。「力」ではない
+circles | 複数形で「〜界」
+landscape | 「風景」の比喩的用法
+picture | 「絵・写真」ではない
+host | 「主催者」と区別
+tell | can tell の形が多い。「言う」ではない
+pay | 自動詞。It pays to do
+odds | against all odds「あらゆる困難に逆らって」
+crude | crude oil は「原油」
+marginal | 「周縁の」から転じた意味
+immaterial | 「非物質的な」の意もある
+particulars | 複数形の名詞
+proper | 名詞の直後に置く用法
+just | 形容詞。副詞「ちょうど」と区別
+back | 動詞。back up も同じ
+invite | 「招待する」ではない
+spell | 「つづる」ではない
+mark | 「印をつける」より広い
+dictate | 「書き取らせる」ではない
+realize | 「気づく」ではない
+allow | allow that 節。「許す」ではない
+product | a product of ~「〜の産物」
+return | 名詞。「戻ること」ではない
+price | pay a price for ~
+control | 実験の文脈。「支配」ではない
+population | 統計・生物の文脈。「人口」とは限らない
+bounds | 複数形。within the bounds of ~
+break | a break with ~。「休憩」ではない
+course | 「講座」ではない
+passage | 「(文章の)一節」「通路」と区別
+escape | 物事が主語、人が目的語になる
+air | an air of ~。「空気」ではない
+shade | shades of meaning。「陰」ではない
+fruit | the fruit(s) of ~
+branch | 「枝」の比喩的用法
+lot | one's lot。「たくさん」ではない
+standing | 名詞。long-standing は「長年の」
+represent | 「代表する」「表す」と訳さない
+people | a people / peoples と可算扱い
+student | a student of ~。「学生」とは限らない
+merit | 動詞。名詞「長所・価値」と区別
+warrant | 名詞「令状・保証」と区別
+check | 「確認する」ではない。名詞でも「抑制」
+coin | 動詞。名詞「硬貨」と区別
+forge | 「偽造する」の意もある
+wanting | be found wanting。「欲しがっている」ではない
+loose | 「ゆるい」の比喩的用法。lose と混同しない
+remote | 「遠い」の比喩的用法
+level | level A at / against B。動詞
+parallel | 名詞。「平行の」ではない。動詞で「匹敵する」
+set | 形容詞。set phrase「決まり文句」
+attendant | 形容詞。「係員」ではない
+unqualified | 「資格のない」ではない
+proposition | 「提案」の意もある
+conviction | 「有罪判決」の意もある
+sentiment | 「感傷」とは限らない
+gravity | 「重力」ではない
+elements | the elements の形で

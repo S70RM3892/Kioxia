@@ -10,7 +10,9 @@ import {
   parseExtrasFile,
   parseCoresFile,
   parseNearFile,
+  parseNotesFile,
   buildCores,
+  buildNotes,
   type CoreEntry,
   validateWords,
   type DataError,
@@ -67,4 +69,18 @@ export function loadCores(dataDir: string, words: ParsedWord[]): { cores: Record
   const nearDir = join(dataDir, 'near');
   const near = existsSync(nearDir) ? listDataFiles(nearDir).flatMap((f) => parseNearFile(`near/${f}`, readFileSync(join(nearDir, f), 'utf8'), errors)) : [];
   return { cores: buildCores(parsed, words, errors, near), errors, files: files.length };
+}
+
+/**
+ * 説明（src/data/notes）を読み込んで単語と突き合わせる。
+ * 書式の誤りは errors（ビルドを止める）、知らない見出し・重複は warnings（その行を飛ばすだけ）。
+ */
+export function loadNotes(dataDir: string, words: ParsedWord[]): { notes: Record<string, string>; errors: DataError[]; warnings: DataError[]; files: number } {
+  const dir = join(dataDir, 'notes');
+  const errors: DataError[] = [];
+  const warnings: DataError[] = [];
+  if (!existsSync(dir)) return { notes: {}, errors, warnings, files: 0 };
+  const files = listDataFiles(dir);
+  const parsed = files.flatMap((f) => parseNotesFile(`notes/${f}`, readFileSync(join(dir, f), 'utf8'), errors));
+  return { notes: buildNotes(parsed, words, warnings), errors, warnings, files: files.length };
 }

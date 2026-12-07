@@ -1,0 +1,249 @@
+# 京大の過去問に出た語句の説明 4
+exposure | 動詞 expose は ex 外へと pose 置くが合わさり、外にさらすのが核。危険への exposure to は「さらされること」、情報や文化への exposure は「触れる機会」と訳し分ける。
+wear off | wear は使ってすり減らす、off は離れていく感じ。すり減って効き目がなくなるイメージで、薬の効果や痛み、目新しさが主語になる。「切れる」「薄れる」と訳すと自然。
+all too | too を all で強めた形で、望ましくないことに使う。all too often は「あまりにも頻繁に」、all too familiar は「嫌というほどおなじみの」と、残念な気持ちを込めて訳す。
+in a sense | 全面的ではなく、ある見方に限って成り立つと断る表現。筆者が少し大胆な言い換えをする前置きによく使われ、in some sense や in one sense も同じ働きをする。
+misinterpret | mis は誤って、interpret は解釈するで、相手の言葉や行動、データの意味を取り違えること。misinterpret A as B で「AをBだと誤解する」の型になる。
+a handful of | 片手にのる量というのが元の意味で、数えられる名詞に付けて「ほんの数人の」「わずかな」と訳す。a few より少なさを強調する感じがある。
+allow for | allow は余地を与える。for が付くと、ある要素のために余地を残す、つまり計算に入れる意味になる。誤差や遅れなら「見込んでおく」、物が主語なら「可能にする」と訳す。
+as never before | これまで一度もなかったような仕方で、という意味の副詞句。動詞の後ろに置かれ、change as never before で「かつてないほど変化する」となる。like never before も同じ意味。
+be about to | about はまさにその周辺、直前にいるという感覚で、今にも起こりそうな近い未来を表す。be going to よりさらに差し迫っている。when が続くと「しようとしたそのときに」の型になる。
+be left with | leave の受け身で、何かが取り去られたあとに手元に残されるという感覚。好ましくないものを抱える場面が多く、be left with nothing は「何も残らない」と訳す。
+be suited to | suit は服などがぴったり合うことで、人や物がある目的や環境にうまく合っている状態を表す。to の後は名詞や動名詞。well suited のように副詞で程度を強めることが多い。
+benefit from | 名詞 benefit は利益。from の後ろに恩恵の出どころが来るので、主語が得をする側になる。逆に A benefits B は「AがBのためになる」で、誰が得をするかの向きを取り違えないこと。
+biomass | bio は生命、mass は量や塊で、ある地域に存在する生物の総量のこと。燃料として使う植物や廃材などの生物資源も指す。生態学の文では「生物量」、エネルギーの話では「バイオマス」と訳す。
+catch up | 前を行くものとの差を詰めるのが核。catch up with で「に追いつく」、catch up on で「遅れた仕事や睡眠を取り戻す」となる。久しぶりの相手と近況を語り合う意味でも使われる。
+clear-cut | 刃物ですっきり切ったような輪郭のはっきりさがもとのイメージ。問題や区別が明快で曖昧さがないことを表し、否定の not clear-cut は「白黒はっきりしない」と訳すとよい。
+conceptualize | concept 概念に動詞を作る ize が付いた語で、ばらばらの経験を頭の中の枠組みとしてまとめること。conceptualize A as B で「AをBとして捉える」となり、和訳では「捉える」が自然なことが多い。
+dig into | 掘って中へ入っていくイメージで、問題や資料を深く調べる意味になる。口語では食べ物を勢いよく食べ始める意味もある。look into より、徹底して掘り下げる感じが強い。
+even so | so は直前に述べた内容を指し、それが本当だとしても、という譲歩を表す。文頭に置いて逆接をつなぐ。however よりも、前の内容を認めたうえでという含みがはっきりしている。
+fall into place | ばらばらだったパズルのピースがあるべき場所に収まるイメージ。計画が順調に整う場合と、謎や話のつじつまが合ってわかる場合があり、文脈で訳し分ける。
+field of view | field は広がり、view は見えるもので、一度に見える範囲のこと。カメラや望遠鏡、目について使う。比喩として考え方の視野を言うときは perspective や horizon が使われやすい。
+for lack of | lack は不足で、それが原因となって何かができないことを表す。for lack of a better word は「ほかにうまい言葉がないので」という決まった言い方。for want of も同じ意味の硬い表現。
+go as far as | 行けるところまで行く、つまりそこまでやるかという極端な行動を表す。go as far as to say で「とまで言う」。go so far as to と同じで、「さえする」と訳すと自然。
+groundbreaking | 建設で最初に地面に鍬を入れる break ground から来た語。誰も手をつけていなかった分野を切り開くという意味で、研究や発見、作品を形容する。pioneering や revolutionary に近い。
+have got to | have to の口語的な言い方で、got はほぼ意味を持たない。must と同じく、義務の「しなければならない」と、確信の「に違いない」の二つの意味がある。会話では gotta と縮まることが多い。
+highly charged | charged はもともと電気を帯びた状態で、そこから感情や緊張が満ちている意味になる。話題や雰囲気に使い、a highly charged issue は「非常に議論を呼ぶ問題」。emotionally charged も同じ発想。
+if only | if に only が付いて、強い願望や後悔を表す。仮定法を伴い、if only I had known は「知ってさえいればなあ」。if only to do の形では「せめてするためだけでも」と最低限の理由を示す。
+in the form of | form は形、姿で、何かが具体的にどんな形をとって現れるかを示す。in the form of a letter で「手紙の形で」。訳すときは「として」と言い換えるとすっきりすることが多い。
+intersect | inter は間に、sect は切るで、互いを横切って交わること。道路や線の交差だけでなく、関心や研究分野、問題が重なり合う場合にも使う。名詞 intersection は交差点や重なりを表す。
+it follows that | follow は後に続くことで、前の前提から論理的に結論が出てくる感覚。it は形式主語で that 節が真の主語。論証文で筆者の結論を示す目印になる。
+labour of love | 愛ゆえの労働、つまりお金や見返りのためではなく好きだからこそする骨の折れる仕事のこと。labour はイギリス式のつづり。「好きでやっている苦労」と訳すとニュアンスが出る。
+the majority of | majority は major の名詞形で、半分を超える多い方の部分。後ろの名詞が複数なら動詞も複数で受ける。反対は the minority of で、a majority は多数決の「過半数」を指すこともある。
+manage to | manage は手でうまく扱うがもとで、困難を何とか乗り切ってやり遂げることを表す。実際にできたという結果を含むので、try to との違いに注意。皮肉で「よりによってしでかす」の意味にもなる。
+may well | well が may の可能性を強め、「十分ありうる」という意味になる。もう一つは「するのももっともだ」で、文脈で判断する。may as well は「したほうがいい」で別物なので混同しないこと。
+next to nothing | next to は「のすぐ隣」、つまり「ほとんど」の意味で、無に限りなく近いことを表す。know next to nothing で「ほとんど何も知らない」、cost next to nothing で「ただ同然」と訳す。
+of the day | the day がその当時という時代を指し、名詞の後ろに置いて「当時の」と訳す。the scientists of the day は「当時の科学者たち」。現在の話なら「今日の」の意味になり、文脈で判断する。
+plane | 平らな面がもとの意味で、数学の平面から、存在や思考の段階、次元へと広がる。on a different plane は「別の次元で」。同じつづりで飛行機の意味もあるので、文脈で見分ける。
+propensity | 物事がそちらへ傾いていく生まれつきの傾向のこと。propensity to do や propensity for の形で使う。好ましくない傾向に使われることが多く、tendency より硬い語。
+rationalization | rational 理にかなったに ize が付いた名詞。経営では無駄を省く合理化だが、心理の文脈では本当の動機を隠してもっともらしい理由をつけることを指し、「正当化」「言い訳」と訳す。
+be reserved for | reserve は先々のために取っておくことで、予約の意味もここから来る。受け身で、ある人や目的だけに限定されている状態を表す。訳では「にだけ使われる」「に限られる」とするとこなれる。
+set down | 下に置くのが基本で、紙の上に置く感覚から書き留める意味、規則として据える意味に広がる。set down rules で「規則を定める」。lay down も規則を定める意味で似た使い方をする。
+take turns | turn は順番。複数の人が順番を取り合う感覚で、主語は複数になる。take turns doing の形で「交代でする」。in turn は「順番に」「今度は」で、セットで覚えるとよい。
+the reverse | reverse は逆向きにすること。the reverse で前に述べた内容と正反対のことを指し、the reverse is true は「その逆が正しい」とよく使われる。関係の向きが逆だという感じが強い。
+to begin with | 始めるにあたって、という意味の独立した句。理由を並べる際の「まず第一に」、前提を確認する「そもそも」、時間的な「最初は」を文脈で訳し分ける。最初はの意味では後で変化した話が続く。
+utilitarian | utility 役に立つことから来た語。物については飾り気がなく実用一点張りであること、倫理学では最大多数の最大幸福を目指す功利主義を表す。家具や建物なら「実用本位の」と訳す。
+while | 本来は「の間」という時間を表すが、二つのことを並べて対比させる用法も多い。文頭の While 節は「だけれども」と譲歩に訳すと自然なことが多く、文の後半なら「一方で」と訳す。
+latter | late の比較級に由来し、二つのうち後の方を指す。the latter は単独で「後者」を表し、前者の the former と対で使う。the latter half で「後半」。三つ以上の最後には last を使う。
+that's why | why は理由を表す関係副詞で、the reason が省かれた形。前に理由が述べられ、that's why の後に結果が来る。that's because はその逆で、後ろに理由が来るので混同しないこと。
+be equipped with | equip は装備させる。受け身で必要な道具や機能、能力を備え付けられている状態を表す。物なら「を備えている」、人なら「を身につけている」と訳し分ける。be equipped to do は「する力がある」。
+reliably | rely 頼るに able と ly が付いて、頼れる仕方で、毎回きちんとという意味になる。reliably predict は「確実に予測する」。be reliably informed は「確かな筋から聞いている」の決まった言い方。
+no more | A is no more B than C is D の形で、CがDでないのと同じくAもBではない、と両方を否定する。クジラの公式として有名。no more than は「わずか」の意味なので訳し分けに注意。
+attention span | span は端から端までの長さで、ここでは注意を向け続けられる時間の長さ。short attention span で「集中力が続かない」。長さを表すので、形容詞は long や short を使う点に注意する。
+blandly | bland は味が薄く刺激がないことで、そこから感情を表さず平然と、当たり障りなくという意味になる。blandly smile なら「穏やかに」、blandly answer なら「そっけなく」と、場面で訳を選ぶ。
+deforested | de は取り除く、forest は森で、森林をなくした状態を表す。動詞 deforest の過去分詞で、deforested area は「森林が伐採された地域」。名詞 deforestation は環境問題の文章で頻出する。
+flash | ぱっと一瞬光るのが核。光の閃光から、頭にひらめく a flash of inspiration、ごく短い時間を表す in a flash へ広がる。動詞では「きらめく」「さっと見せる」。一瞬で消える感覚を押さえる。
+in any case | どの場合であっても、という意味で、それまでの議論を打ち切って要点を言うときに使う。anyway や at any rate とほぼ同じで、「いずれにせよ」「とにかく」と訳す。
+in writing | 書くという形の中で、つまり書面で、という意味。口頭ではなく文書の形で約束や同意をする場面で使い、put it in writing で「書面にする」。in print は印刷物で、という別の言い方。
+joyful | joy 喜びに ful 満ちたが付いた語。人の表情や気持ち、出来事に使う。happy より喜びがあふれて表に出ている感じが強く、joyous もほぼ同じ意味。
+loop | ひもでできた輪が原義で、そこから同じ道筋を回り続けること、ぐるぐる繰り返す仕組みを表す。feedback loop は「フィードバックの循環」。in the loop は「事情を知らされている」という口語表現。
+mix up | 混ぜ合わせるイメージから、区別すべきものを取り違える意味になる。mix up A with B で「AとBを混同する」。be mixed up in は「悪いことに巻き込まれる」と訳す。
+open up | up が完全さを強め、すっかり開くイメージ。道や市場、可能性を切り開く意味、閉ざしていた心を開いて打ち明ける意味へ広がる。open up to someone で「人に心を開く」。
+playful | play 遊びに ful が付き、遊び心にあふれた状態を表す。子どもや動物のふざけた様子にも、真剣すぎない軽やかな態度や発想にも使う。悪意のなさが含まれる点がポイント。
+see as | see A as B の形で、AをBとして見る、つまり捉えるという意味。regard A as B、view A as B、think of A as B と同じ型。和訳は「AをBとみなす」「AをBだと考える」とする。
+swamp | 名詞は水がたまったぬかるんだ湿地。動詞は水が押し寄せて沈めるイメージから、大量の仕事や人、情報で圧倒する意味になる。be swamped with work は「仕事に忙殺される」。
+unproductive | un 否定、productive 生産的なで、努力や時間をかけても成果が出ないことを表す。会議や議論、土地などに使う。「不毛な」と訳すと自然で、counterproductive 逆効果の、とは区別する。
+with the result that | 前の出来事の結果として後ろの事態が起きたことを示す接続表現。that 節に結果が来るので、前から順に「その結果」と訳し下ろす。論説文によく出る。
+consist of | con 共に、sist 立つが原義で、いくつかの要素が集まって全体を成していることを表す。受け身にはしない点に注意。consist in は「にある」で、本質のありかを示す別の意味になる。
+be immersed in | immerse は液体の中にすっぽり浸すこと。そこから、仕事や研究、ある文化や言語環境にどっぷり浸かって没頭している状態を表す。immersion は語学の「没入型学習」の意味でも使われる。
+famously | famous の副詞形で、誰もが知っている話を引き合いに出すときに使う。「よく知られているように」と訳し、文全体にかかる点に注意。口語の get on famously は「とても仲良くやる」。
+on top of | 何かのてっぺんに乗っている状態から、上乗せする「に加えて」、上から全体を見渡す「を掌握して」へ広がる。stay on top of things は「物事をきちんと把握している」。
+a far cry from | 叫んでも届かないほど遠い距離がもとのイメージで、比べものにならないほど違うことを表す。be a far cry from の形で、「とはかけ離れている」「とは大違いだ」と訳す。
+agreed-upon | agree upon が受け身になって名詞の前に置かれた形容詞で、関係者の間で合意済みであることを表す。agreed-upon rules で「取り決められた規則」。agreed-on とも書く。
+anesthesia | an は否定、esthesia は感覚で、感覚をなくすことが原義。aesthetic 美的とも同じ語根を持つ。under anesthesia で「麻酔をかけられて」。イギリスでは anaesthesia とつづる。
+assent | as はに向かって、sent は感じるで、相手の意見に心を寄せるのが原義。assent to で「に同意する」。つづりの似た ascent 上昇と混同しないこと。
+be composed of | compose は com 共に、pose 置くで、部品を組み合わせて作ること。受け身で構成要素を示し、consist of と同じ意味になる。能動の compose は「を構成する」や「を作曲する」。
+be taken aback | aback は後ろへで、不意を打たれて後ずさりするイメージ。予想外の言葉や出来事に一瞬戸惑う状態で、be taken aback by の形で使う。単なる驚きより動揺の色が濃い。
+blood vessel | vessel は器や船の意味で、ここでは血液を運ぶ管のこと。動脈 artery、静脈 vein、毛細血管 capillary の総称。vessel 単独で船を表すことも多いので、文脈で見分ける。
+by-product | by は脇のという意味で、本来の目的とは別にできてしまう産物。工業の副産物のほか、ある行為の意図しない結果を表すのによく使う。主たる成果ではないというニュアンスを訳でも生かしたい。
+coincidental | co 共に、incident 起こるで、二つのことが同時に起こるのが原義。そこに意図や因果関係がない、たまたまの一致であることを表す。it is not coincidental that は「偶然ではない」と訳す。
+come to | come to do で、自然な変化の結果として次第にそうなることを表す。know や believe、realize など認識の動詞と相性がよい。become は不定詞を取れないので、するようになるはこの形を使う。
+cordial | ラテン語の心臓 cor に由来し、心のこもったという意味。現代では人間関係や国同士について、礼儀正しく友好的だがやや形式ばった印象を与える。cordial relations で「友好関係」。
+demarcate | de と mark 印をつけるが組み合わさり、境界線を引くこと。土地や領域を区切る意味から、概念や分野の範囲をはっきり区別する意味へ広がる。名詞 demarcation は「境界設定」。
+dismiss as | dismiss は退ける、解散させる。dismiss A as B で、AをBだと決めつけてまともに取り合わないことを表す。dismiss an idea as nonsense で「考えをばかげたものとして一蹴する」。
+dwell in | dwell はある場所にとどまり住むという古風で硬い語で、dwell in は live in の文語的な言い方。city dwellers は「都市生活者」。dwell on は「くよくよ考える」で別の意味になる。
+equate | equal と同じ語源で、二つのものを等しいとみなすこと。equate A with B で「AをBと同一視する」。本来は別のものを同じと考えるという批判的な文脈で使われることが多い。
+foreign to | foreign は外国のが基本だが、foreign to で、ある人や性質にとって縁がない、なじみのないことを表す。Lying is foreign to his nature は「嘘は彼の性分に合わない」。
+get by with | get by は何とか切り抜けてやっていくこと。with の後に十分とは言えない手段や量が来て、それだけで間に合わせる意味になる。get by with a little money で「わずかなお金で何とかやっていく」。
+good-natured | nature はもともとの性質で、それが良いという意味の複合語。怒りっぽくなく人に優しい性格を表し、good-natured joke なら悪意のない冗談。ill-natured は反対で意地の悪いの意味。
+have no control over | control over は何かを思い通りに動かす力。それがまったくないことを表し、自分の手には負えないという無力さを示す。天候や他人の行動などが目的語に来ることが多い。
+illogical | il は否定の in が l の前で変化した形で、logical 論理的な、の否定。議論が筋道立っていない場合にも、行動が理屈に合わない場合にも使う。irrational は理性に欠けるで、少しずれる。
+in connection with | connection はつながりで、ある事柄と関係しているという意味。逮捕や調査、話題の対象を示す硬い表現で、about より改まっている。「に関連して」「に関して」と訳す。
+inclined | 傾いたが原義で、気持ちが一方へ傾いているイメージ。be inclined to do で「したい気がする」「しがちだ」。I'm inclined to agree は「どちらかというと賛成だ」と控えめに意見を言う表現。
+inflexible | in 否定、flexible 曲げられるで、曲がらない硬さが核。規則や制度、人の考え方が状況に応じて変わらないことを表す。「融通がきかない」「頑な」と訳し分け、rigid に近い。
+interplay | inter 互いに、play 作用するで、二つ以上の要素が影響を及ぼし合う関係。the interplay between A and B の型で使う。interaction と近いが、動きながら絡み合う感じが強い。
+let's face it | face は顔を向ける、つまり逃げずに向き合うこと。言いにくい現実や認めたくない事実を切り出す前置きとして使う。「はっきり言ってしまえば」「認めざるを得ないが」と訳すと自然。
+loom | 霧の中からぬっと大きく姿を現すのが核のイメージ。そこから危険や締め切り、問題が不気味に迫ってくる意味になる。loom large で「大きくのしかかる」。名詞では機織り機の意味もある。
+mismatch | mis 誤った、match 組み合わせで、うまく合っていない状態。需要と供給、能力と仕事、期待と現実のずれなどに使う。a mismatch between A and B の型で、「食い違い」と訳すことも多い。
+nine times out of ten | 十回のうち九回という意味で、ほとんどいつもそうであることを表す。日本語の「十中八九」と数字はずれるが、意味はほぼ同じ。文頭に置くことが多い。
+of use | of と抽象名詞で形容詞の働きをする型で、useful と同じ意味になる。be of great use で「大いに役立つ」、be of no use で「役に立たない」。of importance や of value も同じ型。
+over the years | over は期間全体に覆いかぶさる感覚で、長い年月をかけて少しずつ変化した、という文脈で使う。現在完了と相性がよい。「長年の間に」「年月を経て」と訳す。
+pick up | 拾い上げるのが核。そこから人を車で拾う、知識や言葉を自然に身につける、景気や風が上向く、話を再開するなどへ広がる。どれも手元に引き寄せるか上向くイメージで捉える。
+probe into | probe は医者が傷を調べる細い器具で、中に差し入れて探るイメージ。probe into で事件や問題を深く調べる意味になる。investigate に近く、報道で調査を表すのによく使われる。
+reflexively | reflex 反射の副詞形で、考える間もなく体が勝手に反応するように行うこと。習慣や偏見から深く考えずに反応する場合にも使い、「思わず」とも訳す。reflectively 熟考して、と混同しない。
+result in | 原因が主語に来て、in の後ろに結果が来る。result from はその逆で、後ろに原因が来る。in は結果の中へ入っていく、from は原因から出てくる、と覚えると向きを取り違えない。
+set out | 外へ向けて置くイメージから、旅に出発する、仕事に取りかかる、考えを整理して示すへと広がる。set out to do は「しようと着手する」で、set out for は「に向けて出発する」。
+straighten out | straight まっすぐにが核で、曲がったものを直す意味から、混乱した状況や問題を整理して解決する意味へ広がる。人について使うと「態度を改めさせる」。sort out とほぼ同じ。
+texture | ラテン語の織るに由来し、text や textile と同じ仲間。もとは織物の手触りで、そこから物の質感、食べ物の食感、文章や音楽の味わいへ広がる。
+to name but a few | but は only の意味で、ほんの少しだけ名前を挙げるとという前置き。例を並べた後に添えることが多い。to name just a few も同じ。網羅ではないと断っている点を訳でも出す。
+unearth | un は取り除く、earth は土で、土を取り払って掘り出すこと。遺物の発掘から、隠れていた事実や証拠を明るみに出す意味へ広がる。discover より「掘り当てる」感じが強い。
+wavelength | 物理では波の山から山までの長さ。そこから人の考え方や感じ方の波長を表し、on the same wavelength で「気が合う」「話がかみ合う」となる。日本語の「波長が合う」と同じ発想。
+zone | 帯がもとの意味で、ある特徴や目的で区切られた区域のこと。time zone は時間帯、war zone は戦闘地域。comfort zone は居心地のいい範囲で、in the zone は「極度に集中した状態」。
+asteroid | aster 星と oid のようなもので、望遠鏡で星のように見えたことに由来する。主に火星と木星の間を回る岩の天体。comet 彗星や meteor 流星と区別する。
+depend on | depend は下にぶら下がるが原義で、何かに寄りかかって支えられているイメージ。人や物に頼る意味と、結果が条件次第で決まる意味がある。It depends は「場合による」。
+chain | 輪がつながった鎖がもとで、そこから一続きになったものを表す。a chain of events は「一連の出来事」、food chain は食物連鎖。chain store のように同系列の店も指す。
+likely | 形容詞では be likely to do で「しそうだ」、It is likely that でも言える。副詞では most likely や very likely の形で「おそらく」。unlikely は反対の「ありそうにない」。
+the fact that | fact と that 節が同格になり、その内容という事実を表す。前置詞の後ろには that 節を直接置けないので、despite the fact that のように the fact を挟む。訳は「ということ」で十分なことも多い。
+aesthetically | aesthetic 美的なの副詞形で、美の観点から見て、という意味。aesthetically pleasing は「見た目に美しい」。ギリシャ語で感覚を表す語に由来し、anesthesia と同じ語根を持つ。
+as far as | 距離の「まで」が基本で、そこから範囲の限界を表すようになった。as far as I know は「私の知る限り」、as far as A is concerned は「Aに関する限り」。条件の as long as と区別する。
+be inhibited from | inhibit は抑えつける、押しとどめること。be inhibited from doing で、外からの力や心理的な抵抗のためにすることを妨げられる意味。prevent A from doing と同じ型で覚える。
+boastful | boast 自慢するに ful が付いた形容詞。自分の能力や持ち物を大げさに言い立てる様子を表し、否定的な評価を含む。boast of や boast about で「を自慢する」。modest が反対の語。
+exertion | exert は力や影響を出すことで、そこから力を振り絞る努力や骨折りを表す。physical exertion は「体を使った激しい運動」。exert influence on のように影響の行使にも使う。
+fruitlessly | fruit 実がない、つまり実を結ばないことを表す副詞。努力や捜索をしたのに成果が得られなかった場面で使う。in vain とほぼ同じ意味で、「むなしく」「無駄に」と訳す。
+have an impact on | impact はぶつかる衝撃がもとで、何かに強い影響を与えることを表す。on の後に影響を受ける対象が来る。have an effect on や affect と同じ意味で、形容詞で程度を表すことが多い。
+in office | office は職務の意味で、in office は公職、特に政治の職に就いている状態。take office は「就任する」、leave office は「退任する」。会社のオフィスにいるという意味ではない。
+introspective | intro 内へ、spect 見るで、自分の内面を見つめるという意味。自分の考えや感情を振り返る性質を表し、名詞は introspection 内省。inspect や respect と同じ spect を持つ。
+may or may not | may と may not を並べて、どちらとも言えないことを表す。断定を避けて可能性を開いておく言い方で、「するかもしれないし、しないかもしれない」と訳す。
+not only that | not only の後に that が来て、前の文の内容を受ける。それだけではないという意味で、次の文に情報を付け加える。but also を伴わず、独立して文頭に使われるのが特徴。
+or less | 数字の後ろに置き、その数かそれより少ないことを表す。in ten minutes or less で「十分以内で」。数そのものを含むので、less than と微妙に異なる点に注意。or more はその反対。
+pre-existing | pre 前に、existing 存在しているで、ある時点よりも前から存在していること。pre-existing condition は保険などで「既往症」。新たに作られたものと対比する文脈で使われる。
+range from | range は並びや幅で、range from A to B で、AからBまで幅がある、範囲が及ぶことを表す。種類や数値の多様さを示し、「AからBまでさまざまだ」と訳すと自然。
+solar system | solar は太陽の、system は体系で、太陽とその周りを回る惑星などの天体の集まり。英語では the solar system と the を付ける。lunar は月の、で対になる語。
+sweat | 汗が基本。そこから汗をかくほどの骨折り、苦労へ広がる。口語の don't sweat it は「くよくよするな」、no sweat は「お安い御用」。sweater は汗をかかせる服がもと。
+thinly | thin 薄いの副詞形。物を薄く広げる意味から、人や物がまばらに散らばる様子へ広がる。thinly populated は「人口がまばらな」、thinly veiled は「見え透いた」と訳す。
+very well | may very well や could very well の形で、may well をさらに強め「十分ありうる」の意味になる。単独で Very well と言えば「わかりました」としぶしぶ承諾する返事にもなる。
+mostly | most の副詞形で、大部分が、主に、と全体の中の割合を表す。almost ほとんど、や the most 最も、と混同しやすいので、mostly は大半や主な部分を表すと押さえておく。
+carry out | 運んで外に出す、つまり計画や命令を最後まで実行するイメージ。目的語には plan や experiment、research、task が来ることが多い。conduct や perform とほぼ同じ意味。
+humidity | humid 湿った、の名詞形で、空気中の湿り気の度合い。high humidity は「湿度が高い」。気温 temperature と並んで天気の話に出る。moisture は水分全般なので区別する。
+set up | 立てて据えるイメージ。組織や会社を作る、機器を設置する、場や計画を準備する、と目的語で訳し分ける。名詞の setup は配置や仕組み。口語では人をはめる意味もある。
+a thing of the past | 過去に属するもの、つまり今はもう存在しない、あるいは通用しないものを表す。become a thing of the past で「過去のものになる」。技術や習慣が廃れたことを言うときに使う。
+agitate | かき回して揺り動かすのが原義。そこから人の心を揺さぶって不安にさせる意味、世の中を揺り動かして運動する意味へ広がる。agitate for で「を求めて運動する」。
+along the way | 道の途中でという意味から、何かをやっていく過程で、という比喩に広がる。learn many things along the way で「その過程で多くを学ぶ」。目的達成までに付随して起きることを表す。
+arise from | arise は起き上がる、現れる。arise from で、問題や困難がある原因から生じることを表す。result from とほぼ同じで、主語には problems や difficulties がよく来る。rise と混同しない。
+at some point | 時間の流れのどこかの一点で、という意味で、具体的な時は言わない。過去にも未来にも使い、過去なら「ある時点で」、未来なら「いずれ」「いつか」と訳す。
+be doomed to | doom は破滅や悪い運命。be doomed to do は「必ずしてしまう運命にある」、be doomed to failure は「失敗する運命にある」。よくない結末が避けられないことを表す。
+be restricted to | restrict は縛って範囲を限ること。受け身で、ある範囲の中だけに限定されていることを表し、to の後ろに範囲が来る。be limited to と同じで、「に限られる」と訳す。
+by means of | means は手段で、何かを行うための方法や道具を示す。by や with よりも硬い言い方で、論説文によく出る。by no means は「決してない」という否定の表現なので区別する。
+coincidentally | coincidental の副詞形で、たまたま同時に起こったことを示す。文頭に置いて「偶然にも」と、話し手の気づきを表すことが多い。意図や因果関係がないことを強調している。
+consequential | consequence 結果、重大さの形容詞。主に「重大な結果をもたらす」という意味で使われ、important に近い。「結果として生じる」の意味もある。inconsequential は「取るに足らない」。
+date back to | date が動詞で、起源の日付がそこにある、という意味。date back to the 10th century で「十世紀にさかのぼる」。date from と同じ意味で、進行形にしないのが普通。
+eclectic | ギリシャ語の選び出すから来た語で、一つの流儀にとらわれず、さまざまな源からよいものを選び取ることを表す。音楽の趣味や建築様式などに使い、「幅広い」と訳すとこなれることも多い。
+enchanting | enchant は魔法をかけるが原義で、そこから人をうっとりさせる意味になる。chant は歌うで、呪文を唱えて魅了するイメージ。charming よりも幻想的な魅力を表す。
+ever since | since の前に ever を置いて、その時からずっと今まで続いていることを強める。接続詞としても副詞としても使う。完了形と使われることが多く、「以来ずっと」と訳す。
+fall flat | 平らに倒れるイメージで、期待された効果が出ずに失敗することを表す。冗談が受けない、計画がうまくいかない、などに使う。flat は状態を表す補語の形容詞。
+followed by | A followed by B は、Aの後にBが続くという順序を表す分詞構文。AがBに後から続かれる、という受け身の発想で考えると混乱しにくい。和訳は前から「A、続いてB」と訳し下ろす。
+get at | 手を伸ばして届くのが核。そこから真実や情報に到達する、言いたいことに近づく意味へ広がる。What are you getting at は「何が言いたいの」。口語では人に嫌味を言う意味もある。
+have difficulty | have difficulty doing の形で、することに苦労する、なかなかできないことを表す。in が入ることもあるが、to 不定詞は使わない点に注意。have trouble doing も同じ型。
+implicit | im 中へ、plic 折り込むで、言葉の中に折り込まれて表に出ていない意味。反対の explicit は明示的な、で対で覚える。implicit in で「に暗に含まれている」。
+in other words | 別の言葉で、つまり言い換えると、という意味。前の内容を分かりやすく言い直したり要約したりするときに使うので、後ろに筆者の主張が来ることが多い。読解での重要な目印。
+incomplete | in 否定、complete 完全なで、必要な部分が欠けていることを表す。情報やデータ、作業、理解などに使う。「不完全な」「不十分な」と訳し、名詞 incompleteness も覚える。
+insist on | in 上に、sist 立つで、ある立場の上にしっかり立って譲らないことを表す。on の後ろに名詞や動名詞が来る。insist that で要求を表すときは、that 節で should や原形を使う。
+it is no surprise that | 形式主語の it が that 節を受ける。予想通りで当然の結果だと言う表現で、「なのは驚くに当たらない」「当然だ」と訳す。it is little wonder that とも言う。
+live with | 一緒に住むが基本で、そこから嫌なことや問題と共に暮らす、つまり受け入れて我慢する意味が生まれる。learn to live with で「と折り合いをつけて生きる」。
+misconceive | mis 誤って、conceive 考える、心に抱くで、誤った考えを抱くこと。受け身の be misconceived は「計画が考え違いだ」の意味でよく使われる。名詞 misconception は「誤解」。
+on end | 端を下にして立てた状態がもとの意味。期間を表す語に付いて、for hours on end で「何時間もぶっ続けで」となる。hair stood on end は「髪の毛が逆立った」。
+overgeneralize | over 過度に、generalize 一般化するで、少ない事例から無理に一般的な結論を出すこと。論理の誤りや偏見を論じる文脈で使われる。名詞 overgeneralization も頻出。
+pile up | pile は積み重ねた山。up が付き、どんどん積み上がるイメージ。仕事や借金、証拠、問題などが増えてたまっていく場合に使う。他動詞では「を積み上げる」。
+preposterous | pre 前、post 後で、前と後ろが逆になったという原義。そこから順序が逆さま、つまり理屈に合わないばかげたという意味になる。absurd や ridiculous と同じ。
+raise questions | raise は持ち上げる。疑問を目の前に持ち上げて提示するイメージ。raise questions about で「について疑問を投げかける」。raise concerns 懸念を生む、も同じ型。
+reportedly | report の副詞形で、確認はしていないが報道や伝聞ではそうらしい、と情報源から距離を置く言い方。allegedly や supposedly と近い。「伝えられるところでは」と訳す。
+settle on | settle は落ち着く。いくつかの選択肢を検討した末、ある一つに落ち着くイメージ。settle on a name で「名前に決める」。decide on とほぼ同じで、迷いの末に決めた感じがある。
+sparse | まばらに散らばったという意味で、量が少なく密度が低いことを表す。人口や草木、髪、情報などに使う。dense 密集したが反対語。副詞は sparsely で「まばらに」。
+standardize | standard 基準に ize が付き、基準に合わせて統一すること。製品の規格や試験、手順などに使う。standardized test は「標準テスト」。多様性が失われるという批判の文脈でも出る。
+take aback | 不意打ちで人を後ずさりさせるイメージ。能動の形よりも、受け身の be taken aback で使われるのが普通。驚かせるといっても、戸惑わせるという意味合いが強い。
+tell the difference | tell は見分ける、識別するという意味で使われている。tell the difference between A and B で「AとBの違いがわかる」。tell A from B も同じ意味の型。
+turn away | 向きを変えて離れるのが核。自動詞では「顔をそむける」「から離れる」、他動詞では人を追い返す、入場を断る意味になる。turn away from で関心を失う比喩にも使う。
+unrecorded | un 否定、recorded 記録されたで、記録に残っていないこと。unrecorded history は「記録されていない歴史」で、文字以前の時代を指すこともある。
+well-being | well よく、being あることで、心身ともによい状態にあること。health より広く、幸福や満足を含む。和訳は「幸福」「健康」のほか、カタカナで「ウェルビーイング」とすることもある。
+would rather | rather は「むしろ」。would rather do で、二つのうち一方を選びたいことを表し、後ろは原形。than で比べる相手を示す。would rather の後に節が来ると仮定法を使う。
+at least | 少なくともという量の最低限が基本。そこから、ほかはともかく、せめてこれだけはという話し手の評価に広がる。文頭や挿入で使われると「とにかく」と訳すと自然なことがある。
+everyday | 一語の everyday は形容詞で、名詞の前に置いて「日常の」。二語の every day は副詞で「毎日」。つづりの違いで品詞が変わるので、和訳でも混同しない。
+line up | line は線、列で、up が並び終える感覚を加える。人が一列に並ぶ、物を並べる意味のほか、出演者や予定を手配しそろえる意味にもなる。名詞の lineup は顔ぶれ。
+divide into | divide A into B で、Aをいくつかの部分Bに分けること。into は分けた結果を表す。be divided into で「に分かれている」。divide by は割り算で、混同しない。
+accumulation | ac に向けて、cumulate 積み重ねるで、少しずつ積み重なってたまること。富や知識、データ、汚染物質などに使う。動詞 accumulate も頻出で、「蓄積」と訳すのが基本。
+be founded on | found は建てる、基礎を据えるという動詞で、find の過去形とは別物。be founded on で、考えや組織が何かを土台にしていることを表す。be based on とほぼ同じ。
+belong to | 所有と所属の二つを表す。物が人のものである場合と、人が集団に属する場合。進行形にしない動詞で、to の後ろには名詞が来る。名詞 belongings は「持ち物」。
+decision-making | decision 決定と making 作ることが組み合わさった名詞で、意思決定の過程を表す。decision-making process で「意思決定の過程」。形容詞的に名詞の前にもよく置かれる。
+get into | 中に入るのが核。乗り物や部屋に入る、ある状態や習慣に入り込む、趣味などにはまる、と広がる。get into trouble で「困ったことになる」。何に入るかで訳し分ける。
+in charge | charge は任された責任。in charge of で「を担当して」「の責任者で」。the person in charge は「責任者」。in the charge of と the が入ると「に管理されて」で向きが逆になる。
+just as | just as A, so B の形で「Aと同じようにBも」と、二つのことを並べる用法が評論でよく出る。もう一つは時を表す「ちょうどしようとしたそのときに」で、文脈で訳し分ける。
+no less | no less than で「にほかならない」「ほども」と、多さや重要さを強調する。A is no less B than C は「CがBなのと同様にAもBだ」。否定が二重になる発想で考える。
+prove to be | prove は証明するが基本だが、自動詞では結果としてそうだとわかることを表す。prove to be useful で「役立つとわかる」。to be は省かれることも多く、turn out to be とほぼ同じ。
+sustainably | sustain 支え続けるに able と ly が付き、将来にわたって続けられるような形で、という意味。資源や環境を損なわずに、という文脈で使う。sustainable development は「持続可能な開発」。
+untrustworthy | un 否定、trust 信頼、worthy に値するで、信頼するに値しないこと。人や情報源に使う。unreliable 頼りにならない、と近いが、こちらは人柄の不誠実さを含む。
+in response to | response は応答。何かの刺激や要求に応える形で行動することを表す。in response to criticism で「批判を受けて」。訳では「を受けて」とするとこなれる。
+cognition | co 共に、gnition 知るで、知覚、記憶、思考などの頭の働き全体を指す。形容詞 cognitive は「認知の」で、cognitive science は認知科学。recognize と同じ語根を持つ。
+it is not that | 誤解されそうな理由をあらかじめ打ち消す前置き。後ろには but や it is that が続き、本当の理由を示すことが多い。「というわけではない」と訳し、筆者の主張は後ろにある。
+subtly | subtle 微妙なの副詞形で、b を発音しない。はっきりとは見えない形でわずかに、という意味。subtly different で「微妙に異なる」。気づかれにくく巧みに、という意味でも使う。
+a great many | many を強めた言い方で、後ろには複数名詞が来る。a great deal of は量を表し、数えられない名詞に使うので区別する。a good many も同じ意味。
+alive and well | 生きていて元気だというもとの意味から、慣習や考え方がいまだに健在で、衰えていないことを表す。廃れたと思われがちなものについて使われることが多い。
+archaeological | archae 古い、logy 学問で、考古学の形容詞形。archaeological site は「遺跡」、archaeological evidence は「考古学的証拠」。名詞 archaeology もセットで覚える。
+at birth | 生まれた時点で、という意味。separated at birth で「生まれてすぐに引き離された」。from birth は「生まれた時から」で、継続を表す点が異なる。
+be based on | base 土台の上に置かれているイメージで、考えや判断、作品などが何かを根拠にしていることを表す。based on a true story は「実話に基づく」。前置詞は on を使う。
+be involved in | involve は巻き込むが原義。be involved in で積極的に参加している場合と、事件や問題に巻き込まれた場合がある。どちらかを文脈で判断し、「関わる」と訳すと両方に対応できる。
+beyond doubt | 疑いの範囲を越えている、つまり疑う余地がないことを表す。prove beyond doubt で「疑いなく証明する」。beyond は範囲の外に出ている感覚で、beyond description も同じ発想。
+by so doing | so doing は前に述べた行為を指し、そうすることによって、という手段を表す硬い表現。in so doing は「その際に」で、行為に伴う結果を表すので少し異なる。
+come in for | 非難や批判を受ける対象になるという意味。come in for criticism の形で使われることが圧倒的に多い。主語が意図せず受け身の立場に立たされるという感覚で覚える。
+cosmology | cosmos 宇宙と logy 学問で、宇宙の起源や構造を研究する学問。文化や宗教の世界観を表すこともある。cosmos は秩序ある宇宙という意味で、chaos と対になる。
+date from | date が動詞で、起源の時期を示す。date from the 1800s で「1800年代から存在する」。date back to と同じ意味だが、こちらは起点から今まで続いている感じがある。
+developing country | developing は発展しつつあるという現在分詞で、経済が発展途上にある国を指す。developed country は先進国。developing と developed の語尾の違いで意味が分かれる。
+drift away | drift は流れにまかせて漂うこと。away が付き、ゆっくり離れていくイメージ。人間関係が自然に疎遠になる場合や、注意や関心がそれていく場合にも使う。
+eject | e 外へ、ject 投げるで、外へ投げ出すこと。人を場所から追い出す、機械からディスクを取り出す、物質を噴出させるなどに使う。inject は中へ、reject は投げ返すで、セットで覚える。
+engage in | engage は関わらせるで、engage in で活動に携わることを表す。in の後に活動を表す名詞や動名詞が来る。be engaged in も同じ意味。訳は「に従事する」「を行う」とする。
+exponential | exponent 指数の形容詞で、数学では指数関数的な。一般には、増え方がどんどん加速する急激な増加を表し、exponential growth は「爆発的な増加」。
+footage | もとはフィルムの長さをフィートで測ったことから来た語で、撮影された映像のことを表す。数えられない名詞で、news footage は「ニュース映像」。
+from scratch | scratch は地面に引いたスタートラインのことで、そこから何もない状態から始めることを表す。start from scratch で「ゼロから始める」。料理なら材料から手作りする意味にもなる。
+hallowed | hallow は神聖なものとしてあがめる。hallowed ground は「聖地」。比喩的に、長く尊ばれてきた伝統や場所を表す。Halloween も同じ語に由来する。
+have in mind | have A in mind の形で、Aを頭の中に置いている、つまり考えている、意図していることを表す。目的語が長いと have in mind A の語順になるので、読解で見落とさない。
+however much | however は「どれほど」という意味で、much と組んで譲歩を表す。however much you try で「どれほど努力しても」。no matter how much と同じ。
+in conjunction with | conjunction は結合で、join と同じ語根を持つ。何かと組み合わせて、あるいは協力してという意味。in conjunction with other methods で「他の方法と併用して」。
+inarticulate | in 否定、articulate はっきり話すで、考えや気持ちをうまく言葉にできないこと。人に使う場合と、言葉にならない感情に使う場合がある。articulate は動詞では「明確に述べる」。
+interconnection | inter 互いに、connection つながりで、ものが互いに結びついている関係。インターネットや生態系、経済などの複雑なつながりを論じる文で出る。interconnected は形容詞。
+leave off | 置いて離れるイメージで、何かを途中でやめることを表す。where we left off は「前回やめたところ」で、会話や授業の再開でよく使う。リストから外すという意味もある。
+long-standing | 長い間立ち続けているという意味で、問題や関係、伝統などが昔から続いていることを表す。long-standing dispute で「長年の論争」。最近始まったものには使わない。
+morph | metamorphosis 変身の一部を取ったもので、形が別のものに滑らかに変わること。morph into で「に変化する」。映像技術の morphing もここから来ている。
+of all time | 時間全体の中で、という意味で、最上級と一緒に使う。the greatest player of all time で「史上最高の選手」。ever と同じ働きで、比べる範囲を示す。
+out there | 外のあそこに、つまり自分の身近な範囲の外にある世の中を指す。there are many people out there who で「世の中にはする人がたくさんいる」。宇宙の果てを指すこともある。
+play on words | play が名詞で、言葉を使った遊び、つまりしゃれやだじゃれを表す。同じ音や意味の重なりを利用するもので、pun とほぼ同じ。和訳では「掛け言葉」とすることもある。
+preemptive | pre 前に、empt 取るで、相手より先に取ってしまうことが原義。攻撃や対策を相手が動く前に打つことを表し、preemptive strike は「先制攻撃」。
+qualitative | quality 質の形容詞で、数ではなく性質や特徴に注目すること。対になる quantitative は量的な。qualitative research は「質的研究」で、統計よりも観察やインタビューを重視する。
+return the favor | favor は親切な行為で、return は返す。受けた親切に対して同じように報いること。悪意への仕返しに皮肉で使うこともある。「お返しをする」と訳せば両方に対応できる。
+sea level | 海面の高さという意味で、高度の基準になる。above sea level で「海抜」、rising sea levels は「海面上昇」。地球温暖化の文脈で頻出する。
+snapshot | 素早く撮る写真がもとの意味。そこから、ある瞬間の様子を切り取った短い概要や記述の意味になる。a snapshot of society で「社会の一断面」。全体像ではない点を押さえる。
+suffer from | suffer は苦しむで、from の後に苦しみの原因が来る。病気や長く続く問題に悩む場合に使う。suffer だけで他動詞になると、損害や痛みを「被る」の意味になる。
+that is why | 前に理由が来て、why 以下に結果が来る。that is because はその逆で、後ろに理由が来るので訳し間違えないように。文章の結論を示す目印にもなる。
+think of | think of A as B で「AをBとみなす」、think of A で「Aを思いつく」「Aのことを考える」。think about がじっくり考えるのに対し、think of はふと頭に浮かぶ感じがある。
+turn into | turn は向きや状態が変わることで、into は変化の結果を表す。turn A into B で「AをBに変える」。become よりも変化の過程がはっきりしている。
+what if | what will happen if の略で、仮定の結果を問いかける。提案として「してみたらどうか」の意味や、不安を表す「だったらどうしよう」の意味にもなる。
+hunter-gatherer | hunter 狩る人と gatherer 集める人の複合語で、農耕以前に狩りと採集で暮らしていた人々のこと。進化や人類学の文章に頻出し、農耕民と対比される。
+decode | de は逆にする、code 暗号で、暗号を元に戻して読み解くこと。比喩的に、遺伝情報や表情、メッセージの意味を読み取る意味にも使う。encode は「符号化する」。
+inferiority | inferior 劣ったの名詞形で、ラテン語の下のに由来する。inferiority complex は「劣等感」。反対は superiority 優越。inferior to のように than ではなく to を使う点にも注意。
+a whole host of | host は大勢、群れの意味で、主人とは別の使い方。a host of で「多数の」、whole を入れてさらに強めた形。後ろには複数名詞が来る。
+creed | ラテン語の信じるに由来し、credit や credible と同じ仲間。宗教の信条や、個人や集団の基本的な信念を表す。people of every creed は「あらゆる信仰の人々」。
+stalwart | 頑丈で揺るがないことがもとの意味。名詞では、組織や主義を長く忠実に支え続ける中心的な人物を表す。形容詞としても使い、stalwart supporter で「熱心な支持者」。
+bemoan | be が強め、moan はうめくで、何かを嘆き悲しむこと。不満や残念な気持ちを口にする場合が多く、lament とほぼ同じ。bemoan the fact that の形もよく出る。
+come of age | age は成人の年齢で、そこに達することが元の意味。比喩的に、分野や技術が成熟する、一人前になる意味で使われる。名詞の coming-of-age は「成長物語」の意味でも使う。
+subterranean | sub 下、terra 大地で、地面の下を意味する。underground の硬い言い方で、地下水や洞窟などに使う。terrain や territory も同じ terra を持つ。
+resurrect | re 再び、surrect 起き上がるで、死から再び立ち上がらせること。比喩的に忘れられた習慣や計画、技術をよみがえらせる意味で使う。名詞 resurrection は「復活」。
+time span | span は端から端までの長さで、時間の幅や期間を表す。over a short time span で「短期間に」。life span は寿命、attention span は集中の持続時間で、同じ発想。
+pulsate | pulse 脈と同じ語源で、心臓のように規則正しく脈打つこと。光や音が一定のリズムで強弱を繰り返す様子にも使う。pulsating music は「躍動する音楽」。

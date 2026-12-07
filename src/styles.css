@@ -4420,3 +4420,148 @@ html[data-skin='glass'] .ranking-table tr.top td.num {
   font-weight: 700;
   color: var(--ng);
 }
+
+/* ==================== 説明（単語の補足） ==================== */
+.word-note {
+  margin: 0.4rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.word-note-label {
+  display: inline-block;
+  margin-right: 0.45rem;
+  padding: 0 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+/* ==================== 聞き流し ==================== */
+.tile-row.tiles-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+.tile-row.tiles-5 .btn.tile {
+  font-size: 0.72rem;
+  padding-left: 0.1rem;
+  padding-right: 0.1rem;
+}
+.listen .screen {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding-bottom: 1rem;
+}
+.listen-back {
+  margin-left: auto;
+}
+.listen-sets {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.listen-set-wrap {
+  display: contents;
+}
+.listen-sep {
+  height: 0.3rem;
+}
+.btn.listen-set {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+}
+.btn.listen-set.on {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.listen-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+}
+.listen-row > .small {
+  flex: none;
+  min-width: 4.5em;
+}
+.listen-row .segmented {
+  flex: 1;
+}
+.listen-opts {
+  margin: 0.6rem 0 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+}
+.listen-count {
+  margin: 1rem 0 0.5rem;
+}
+.listen-start {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.listen-progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 0.5rem;
+  font-variant-numeric: tabular-nums;
+}
+.listen-progress .hero-bar {
+  flex-basis: 100%;
+}
+.listen-card {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.listen-card > div,
+.listen-card > p {
+  border-left: 3px solid transparent;
+  padding-left: 0.5rem;
+  transition: border-color 0.2s, color 0.2s;
+}
+.listen-card .on {
+  border-left-color: var(--accent);
+  color: var(--text);
+}
+.listen-head {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.listen-head.on {
+  color: var(--accent);
+}
+.listen-meaning {
+  font-size: 1.15rem;
+}
+.listen-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0.5rem 0;
+}
+.listen-controls .btn {
+  min-width: 4rem;
+}
+.listen-play {
+  min-width: 6rem;
+}
+.listen-more {
+  margin-top: 0.5rem;
+}

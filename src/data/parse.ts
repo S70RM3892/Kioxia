@@ -696,3 +696,66 @@ export function buildCores(cores: ParsedCore[], words: Pick<DataWord, 'headword'
   group = {};
   return out;
 }
+
+// ---------------- 説明（src/data/notes） ----------------
+//
+// 単語に添える短い説明（語形の成り立ち・覚え方など）。1 行に 1 語:
+//   見出し語 | 説明
+// 見出しは大文字小文字を区別せずに単語データと結び付ける。1 語に 1 行まで。
+
+/** 説明の最大の長さ（字） */
+export const NOTE_MAX_LENGTH = 220;
+
+export interface ParsedNote {
+  headword: string;
+  note: string;
+  file: string;
+  line: number;
+}
+
+/** 説明のファイルを読む。書式の誤り（区切りがない・空・長すぎる）はエラー */
+export function parseNotesFile(file: string, text: string, errors: DataError[]): ParsedNote[] {
+  const out: ParsedNote[] = [];
+  text.split(/\r?\n/).forEach((raw, i) => {
+    const line = i + 1;
+    const t = raw.trim();
+    if (!t || t.startsWith('#')) return;
+    const err = (message: string) => void errors.push({ file, line, message });
+    const at = t.indexOf('|');
+    if (at < 0) return err(`「見出し | 説明」の形でない: ${t.slice(0, 30)}`);
+    const headword = t.slice(0, at).trim().replace(/\s+/g, ' ');
+    const note = t.slice(at + 1).trim();
+    if (!headword) return err('見出しがない');
+    if (!note) return err(`${headword}: 説明が空`);
+    const len = [...note].length;
+    if (len > NOTE_MAX_LENGTH) return err(`${headword}: 説明が長い（${len} 字。${NOTE_MAX_LENGTH} 字まで）`);
+    out.push({ headword, note, file, line });
+  });
+  return out;
+}
+
+/**
+ * 説明を単語と突き合わせて 見出し（小文字）→ 説明 の表にする。
+ * 単語データにない見出し・2 回目以降の同じ見出しは warnings に入れて飛ばす（ビルドは止めない）。
+ */
+export function buildNotes(notes: ParsedNote[], words: Pick<DataWord, 'headword'>[], warnings: DataError[]): Record<string, string> {
+  const heads = new Set(words.map((w) => w.headword.toLowerCase()));
+  const out: Record<string, string> = {};
+  const firstAt = new Map<string, ParsedNote>();
+  for (const n of notes) {
+    const key = n.headword.toLowerCase();
+    const warn = (message: string) => void warnings.push({ file: n.file, line: n.line, message: `${n.headword}: ${message}` });
+    if (!heads.has(key)) {
+      warn('単語データにない見出し（飛ばします）');
+      continue;
+    }
+    const prev = firstAt.get(key);
+    if (prev) {
+      warn(`同じ見出しの説明が 2 つある（先の ${prev.file}:${prev.line} を使います）`);
+      continue;
+    }
+    firstAt.set(key, n);
+    out[key] = n.note;
+  }
+  return out;
+}
