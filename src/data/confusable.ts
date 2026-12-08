@@ -4,6 +4,11 @@
  */
 export const CONFUSABLE_PAIRS: [string, string][] = [
   ['exact', 'identical'],
+  ['sound', 'fine'],
+  ['extensive', 'broad'],
+  ['bust', 'crash'],
+  ['bent on', 'be fascinated by'],
+  ['bent on', 'devote to'],
   ['measure', 'policy'],
   ['appear', 'seem'],
   ['appear', 'sound'],

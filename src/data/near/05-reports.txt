@@ -11,3 +11,4 @@ occasion | 1 2 3
 recover | 1 2
 involve | 1 2
 serious | 1 2
+whoever | 1 2
