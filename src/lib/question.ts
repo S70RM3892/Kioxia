@@ -92,6 +92,8 @@ export function isContextVariant(card: Card, sense: Sense, wordSenseCount: numbe
 export interface QuestionOptions {
   /** テスト: 例文・文脈問題なし、回答方式は日本語の 4 択だけ */
   noHints?: boolean;
+  /** 「文脈で選ぶ」問題（同じ単語の別の意味を誤答に並べる）を出さない */
+  noContext?: boolean;
   /** 使う回答方式（en2ja だけに効く）。省略時は日本語の 4 択 */
   styles?: AnswerStyle[];
   /** 自己判定で続けて「覚えてた」とできる回数 */
@@ -247,7 +249,7 @@ function buildWithStyle(
   );
   const context =
     !PHRASE_NOTE.test(sense.meaning) &&
-    !opts.noHints && (style === 'ja4' || style === 'kanji') && distinct.length > 0 && isContextVariant(card, sense, wordSenses.length, !!core);
+    !opts.noHints && !opts.noContext && (style === 'ja4' || style === 'kanji') && distinct.length > 0 && isContextVariant(card, sense, wordSenses.length, !!core);
   const variant: QuestionVariant = context ? 'context' : 'standard';
   // 多義語は例文（訳なし）を添えて、どの語義を問うているか分かるようにする（判定問題は文そのものを見せる）
   const showExample =

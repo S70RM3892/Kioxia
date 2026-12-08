@@ -164,6 +164,7 @@ export default function Study({
       styles: settings.answerStyles,
       selfGradeLimit: settings.selfGradeLimit,
       rotateGlosses: settings.rotateGlosses,
+      noContext: settings.contextQuestions !== true,
       audioOnly: settings.audioOnly && canSpeak,
       cores,
     };
@@ -188,7 +189,7 @@ export default function Study({
     setPhase(recall ? 'prompt' : 'choices');
     shownAt.current = performance.now();
     if (q && (q.audioOnly || (settings.autoPlay && q.card.mode === 'en2ja'))) speak(q.word.headword, rate);
-  }, [data, pool, currentId, session?.answered, settings.recallFirst, settings.autoPlay, settings.answerStyles, settings.selfGradeLimit, settings.rotateGlosses, settings.audioOnly, canSpeak, rate, quizModes, cores]);
+  }, [data, pool, currentId, session?.answered, settings.recallFirst, settings.autoPlay, settings.answerStyles, settings.selfGradeLimit, settings.rotateGlosses, settings.contextQuestions, settings.audioOnly, canSpeak, rate, quizModes, cores]);
 
   const cancelAuto = useCallback(() => {
     if (autoTimer.current !== null) window.clearTimeout(autoTimer.current);

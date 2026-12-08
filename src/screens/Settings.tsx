@@ -255,6 +255,16 @@ export default function SettingsScreen({
       </label>
 
       <label className="toggle">
+        <input type="checkbox" checked={settings.contextQuestions === true} onChange={(e) => onChange({ contextQuestions: e.target.checked })} />
+        <span>
+          多義語の別の意味を選択肢に出す
+          <span className="muted small block">
+            例文を読んで、同じ単語のどの意味かを選ぶ問題です。切ると、選択肢はほかの単語の意味だけになります
+          </span>
+        </span>
+      </label>
+
+      <label className="toggle">
         <input type="checkbox" checked={settings.rotateGlosses} onChange={(e) => onChange({ rotateGlosses: e.target.checked })} />
         <span>
           訳語を毎回変える

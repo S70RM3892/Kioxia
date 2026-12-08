@@ -281,6 +281,8 @@ export interface Settings extends SyncFields {
   flames?: boolean;
   /** 不正解のとき画面を赤く光らせて大きく表示する（未設定は入） */
   wrongFlash?: boolean;
+  /** 多義語で、同じ単語の別の意味を選択肢に並べる「文脈で選ぶ」問題を出す（既定は出さない） */
+  contextQuestions?: boolean;
   /** 入試日（YYYY-MM-DD、端末の暦の日付）。1 日の量と目標定着率の提案、ホームの残り日数に使う。空・未設定なら使わない */
   examDate?: string;
 }
