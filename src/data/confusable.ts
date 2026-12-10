@@ -4,6 +4,7 @@
  */
 export const CONFUSABLE_PAIRS: [string, string][] = [
   ['exact', 'identical'],
+  ['confirm', 'demonstrate'],
   ['sound', 'fine'],
   ['extensive', 'broad'],
   ['bust', 'crash'],

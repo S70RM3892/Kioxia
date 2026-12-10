@@ -225,6 +225,13 @@ export default function Study({
   );
   const nextRef = useRef(next);
   nextRef.current = next;
+  // 「正解したらすぐ次へ」: 解答の画面が描かれた（phase が answered になった）あとで進む
+  const [instant, setInstant] = useState(false);
+  useEffect(() => {
+    if (!instant || phase !== 'answered') return;
+    setInstant(false);
+    void next();
+  }, [instant, phase, next]);
 
   // 選んだ瞬間に保存する（不正解 → Again、正解 → Good）。途中で閉じても失われない。
   const choose = useCallback(
@@ -250,8 +257,10 @@ export default function Study({
       // 間違えた直後の出し直し（覚え直しの時刻より前）は確認だけ。記録すると 10 分後の確認を飛ばしてしまう
       if (isPracticeAnswer(real, Date.now())) {
         recorded.current = { card: real, before: real, log: { correct } as RecordedReview['log'] };
-        if (settings.autoPlay && question.card.mode !== 'en2ja' && question.card.mode !== 'listen') speak(question.word.headword, rate);
-        if (correct && settings.autoAdvanceMs > 0) {
+        if (!(correct && settings.instantNext) && settings.autoPlay && question.card.mode !== 'en2ja' && question.card.mode !== 'listen') speak(question.word.headword, rate);
+        if (correct && settings.instantNext) {
+          setInstant(true);
+        } else if (correct && settings.autoAdvanceMs > 0) {
           setAutoNext(true);
           autoTimer.current = window.setTimeout(() => {
             autoTimer.current = null;
@@ -296,8 +305,10 @@ export default function Study({
         void nextRef.current(p.override);
         return;
       }
-      if (settings.autoPlay && question.card.mode !== 'en2ja' && question.card.mode !== 'listen') speak(question.word.headword, rate);
-      if (correct && settings.autoAdvanceMs > 0) {
+      if (!(correct && settings.instantNext) && settings.autoPlay && question.card.mode !== 'en2ja' && question.card.mode !== 'listen') speak(question.word.headword, rate);
+      if (correct && settings.instantNext) {
+        setInstant(true);
+      } else if (correct && settings.autoAdvanceMs > 0) {
         setAutoNext(true);
         autoTimer.current = window.setTimeout(() => {
           autoTimer.current = null;
@@ -306,7 +317,7 @@ export default function Study({
         }, settings.autoAdvanceMs);
       }
     },
-    [phase, question, saving, settings.desiredRetention, settings.soundEffects, settings.soundVolume, settings.skin, settings.theme, settings.autoPlay, settings.autoAdvanceMs, settings.dailyNewLimit, rate],
+    [phase, question, saving, settings.desiredRetention, settings.soundEffects, settings.soundVolume, settings.skin, settings.theme, settings.autoPlay, settings.autoAdvanceMs, settings.instantNext, settings.dailyNewLimit, rate],
   );
 
   useEffect(() => cancelAuto, [cancelAuto]);

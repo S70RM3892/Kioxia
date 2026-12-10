@@ -107,7 +107,11 @@ export default function App() {
   }, []);
 
   // 同期で設定が変わったら読み直す
-  useEffect(() => onSyncApplied(() => void getSettings().then(setSettings)), []);
+  // 読み直しの間に手元で変えた設定を、古い読み込み結果で上書きしない
+  useEffect(
+    () => onSyncApplied(() => void getSettings().then((s) => setSettings((prev) => (!prev || s.updatedAt >= prev.updatedAt ? s : prev)))),
+    [],
+  );
 
   useEffect(() => {
     if (!settings) return;
@@ -122,7 +126,8 @@ export default function App() {
   }, [settings?.flames]);
 
   const updateSettings = useCallback(async (patch: Partial<Settings>) => {
-    setSettings(await saveSettings(patch));
+    const saved = await saveSettings(patch);
+    setSettings((prev) => (!prev || saved.updatedAt >= prev.updatedAt ? saved : prev));
   }, []);
 
   /**

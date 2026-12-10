@@ -256,6 +256,8 @@ export interface Settings extends SyncFields {
   speechRate: number;
   /** 正解したら自動で次へ進むまでの時間（ms、0 で無効） */
   autoAdvanceMs: number;
+  /** 正解したら結果を見せずにすぐ次の問題へ（autoAdvanceMs より優先） */
+  instantNext?: boolean;
   /** 夜の区切り（"23:00" など、空なら無効）。過ぎたら新しいカードを勧めない */
   nightCutoff: string;
   /** 新しい語を出す範囲 */

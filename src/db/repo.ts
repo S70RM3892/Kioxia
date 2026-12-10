@@ -44,10 +44,16 @@ export async function getSettings(): Promise<Settings> {
 }
 
 export async function saveSettings(patch: Partial<Settings>): Promise<Settings> {
-  const cur = await getSettings();
-  const next: Settings = { ...cur, ...patch, id: SETTINGS_ID, updatedAt: Date.now() };
-  await getDb().settings.put(next);
-  return next;
+  const db = getDb();
+  // 読んで書くまでを 1 つのトランザクションに（続けて変えたとき、先の変更を後の保存で消さない）。
+  // updatedAt は手元の行より必ず新しくする: 時計の進んだ別の端末から受け取った設定があっても、
+  // ここで変えた内容が同期で古い側として捨てられ、元に戻ってしまわないように
+  return db.transaction('rw', db.settings, async () => {
+    const cur = await getSettings();
+    const next: Settings = { ...cur, ...patch, id: SETTINGS_ID, updatedAt: Math.max(Date.now(), (cur.updatedAt ?? 0) + 1) };
+    await db.settings.put(next);
+    return next;
+  });
 }
 
 // ---------------- 単語・語義・カード ----------------

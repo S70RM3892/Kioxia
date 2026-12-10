@@ -231,7 +231,15 @@ export default function SettingsScreen({
         </span>
       </label>
 
-      <label className="field">
+      <label className="toggle">
+        <input type="checkbox" checked={settings.instantNext === true} onChange={(e) => onChange({ instantNext: e.target.checked })} />
+        <span>
+          正解したらすぐ次へ
+          <span className="muted small block">正解の画面を出さずに次の問題へ進みます。間違えたときは今までどおり答えと解説が出ます</span>
+        </span>
+      </label>
+
+      <label className="field" style={settings.instantNext ? { opacity: 0.5 } : undefined}>
         <span>正解したら自動で次へ</span>
         <span className="num-row">
           <input
