@@ -4,6 +4,13 @@
  */
 export const CONFUSABLE_PAIRS: [string, string][] = [
   ['exact', 'identical'],
+  ['as it is', 'in the wild'],
+  ['on the grounds that', 'by virtue of'],
+  ['dim', 'bleak'],
+  ['dim', 'dark'],
+  ['minute', 'thorough'],
+  ['minute', 'meticulous'],
+  ['minute', 'close'],
   ['confirm', 'demonstrate'],
   ['sound', 'fine'],
   ['extensive', 'broad'],
