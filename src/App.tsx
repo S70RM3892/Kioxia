@@ -23,8 +23,10 @@ const TestMode = lazy(() => import('./screens/TestMode'));
 const Reading = lazy(() => import('./screens/Reading'));
 // 聞き流し
 const Listen = lazy(() => import('./screens/Listen'));
+// 語源博物館（展示データごと、開いたときに読み込む）
+const Museum = lazy(() => import('./screens/Museum'));
 
-export type Screen = 'home' | 'study' | 'words' | 'stats' | 'ranking' | 'import' | 'settings' | 'triage' | 'test' | 'reading' | 'listen';
+export type Screen = 'home' | 'study' | 'words' | 'stats' | 'ranking' | 'import' | 'settings' | 'triage' | 'test' | 'reading' | 'listen' | 'museum';
 
 /** タブのアイコン（24px の線画。色は currentColor） */
 const ICON_PATHS: Record<string, string[]> = {
@@ -246,6 +248,15 @@ export default function App() {
         {curtainEl}
       </>
     );
+  if (screen === 'museum')
+    return (
+      <>
+        <Suspense fallback={<div className="boot">読み込み中…</div>}>
+          <Museum settings={settings} onExit={backHome} onStudyWord={(wordId) => startStudy({ kind: 'word', wordId })} />
+        </Suspense>
+        {curtainEl}
+      </>
+    );
   if (screen === 'listen')
     return (
       <>
@@ -276,6 +287,7 @@ export default function App() {
             onTest={() => setScreen('test')}
             onReading={openReading}
             onListen={() => withCurtain('start', () => setScreen('listen'))}
+            onMuseum={() => withCurtain('start', () => setScreen('museum'))}
             onFeedback={() => setFeedback({ screen: 'home' })}
           />
         )}
