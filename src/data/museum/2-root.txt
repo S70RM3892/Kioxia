@@ -1,0 +1,619 @@
+# 語源博物館: 語根の部屋（書式は 1-prefix.txt の先頭を参照）
+
+# 部屋: root | 語根の部屋 | 語の中心になる部分。意味の核を運ぶ
+
+## 行く・来る・動く
+@ cede / ceed / cess | 行く・譲る | ラテン語 cedere「行く、退く」
+- precede | pre=前に + cede=行く | 先行する
+- exceed | ex=外へ + ceed=行く | 超える
+- access | ac=〜へ + cess=行く | 接近、利用する権利
+- concede | con=完全に + cede=譲る | 認める、譲歩する
+
+@ vent / ven / vene | 来る | ラテン語 venire「来る」
+- prevent | pre=前に + vent=来る | 防ぐ
+- intervene | inter=間に + vene=来る | 介入する
+- convention | con=共に + vent=来る + ion=こと | 大会、慣習
+- advent | ad=〜へ + vent=来る | 到来
+
+@ gress / grad / grade | 歩む・段階 | ラテン語 gradi「歩む」、gradus「段」
+- progress | pro=前へ + gress=進む | 進歩
+- aggressive | ag=〜へ + gress=進む + ive=〜な | 攻撃的な
+- gradual | grad=段階 + ual=〜の | 徐々の
+- degrade | de=下へ + grade=段階 | 低下させる
+
+@ mot / mov / mob / move / mote | 動く | ラテン語 movere「動かす」
+- promote | pro=前へ + mote=動かす | 促進する
+- emotion | e=外へ + mot=動く + ion=こと | 感情
+- mobile | mob=動く + ile=できる | 動かせる
+- remove | re=離して + move=動かす | 取り除く
+
+@ cur / curr / curs | 走る・流れる | ラテン語 currere「走る」
+- occur | oc=〜に向かって + cur=走る | 起こる、思い浮かぶ
+- current | curr=流れる + ent=〜している | 現在の、流れ
+- excursion | ex=外へ + curs=走る + ion=こと | 遠足、小旅行
+- recur | re=再び + cur=走る | 再発する
+
+@ vade / vas | 行く | ラテン語 vadere「行く」
+- invade | in=中へ + vade=行く | 侵略する
+- evade | e=外へ + vade=行く | 逃れる、回避する
+- pervasive | per=通して + vas=行く + ive=〜な | 広く行き渡った
+
+@ it | 行く | ラテン語 ire（過去分詞 itum）「行く」
+- exit | ex=外へ + it=行く | 出口
+- transit | trans=越えて + it=行く | 通過、輸送
+- initial | in=中へ + it=行く + ial=〜の | 最初の
+
+## 運ぶ・送る・投げる・引く
+@ port | 運ぶ | ラテン語 portare「運ぶ」
+- import | im=中へ + port=運ぶ | 輸入する
+- export | ex=外へ + port=運ぶ | 輸出する
+- support | sup=下から + port=運ぶ | 支える
+- portable | port=運ぶ + able=できる | 持ち運べる
+
+@ fer / fert | 運ぶ・生む | ラテン語 ferre「運ぶ、もたらす」
+- transfer | trans=越えて + fer=運ぶ | 移す
+- refer | re=元へ + fer=運ぶ | 言及する、参照する
+- differ | dif=離れて + fer=運ぶ | 異なる
+- infer | in=中へ + fer=運ぶ | 推論する
+- fertile | fert=生む + ile=できる | 肥沃な
+
+@ mit / miss | 送る・放つ | ラテン語 mittere「送る」
+- transmit | trans=越えて + mit=送る | 伝える
+- submit | sub=下に + mit=送る | 提出する、服従する
+- permit | per=通して + mit=送る | 許可する
+- dismiss | dis=離れて + miss=送る | 退ける、解雇する
+- mission | miss=送る + ion=こと | 使命
+
+@ ject | 投げる | ラテン語 iacere「投げる」
+- project | pro=前へ + ject=投げる | 計画、投影する
+- reject | re=後ろへ + ject=投げる | 拒否する
+- inject | in=中へ + ject=投げる | 注入する
+- subject | sub=下に + ject=投げる | 主題、支配下の
+
+@ duc / duce / duct | 導く | ラテン語 ducere「導く」
+- produce | pro=前へ + duce=導く | 生産する
+- reduce | re=後ろへ + duce=導く | 減らす
+- conduct | con=共に + duct=導く | 行う、行為
+- induce | in=中へ + duce=導く | 引き起こす、説得する
+
+@ tract | 引く | ラテン語 trahere（過去分詞 tractum）「引く」
+- attract | at=〜へ + tract=引く | 引きつける
+- distract | dis=離れて + tract=引く | 気をそらす
+- extract | ex=外へ + tract=引く | 抜き出す
+- contract | con=共に + tract=引く | 契約、縮む
+
+@ pel / puls / pulse | 押す・駆り立てる | ラテン語 pellere（過去分詞 pulsum）「押しやる」
+- compel | com=強く + pel=駆り立てる | 強いる
+- expel | ex=外へ + pel=押す | 追い出す
+- propel | pro=前へ + pel=押す | 推進する
+- impulse | im=中へ + pulse=押すこと | 衝動
+
+@ press | 押す | ラテン語 premere（過去分詞 pressum）「押す」
+- express | ex=外へ + press=押す | 表現する
+- impress | im=上に + press=押す | 感銘を与える
+- depress | de=下へ + press=押す | 落ち込ませる
+- oppress | op=逆らって + press=押す | 抑圧する
+
+@ pon / pone / pos / pose | 置く | ラテン語 ponere（過去分詞 positum）「置く」
+? 英語の -pose はフランス語 poser の形をしているが、意味はラテン語 ponere「置く」を受け継いでいる。
+- postpone | post=後に + pone=置く | 延期する
+- component | com=共に + pon=置く + ent=もの | 構成要素
+- expose | ex=外に + pose=置く | さらす
+- impose | im=上に + pose=置く | 課す、押しつける
+- deposit | de=下に + pos=置く + ~it=もの | 預金、堆積物
+
+@ pend / pens / pense | つるす・量る・払う | ラテン語 pendere「つるす、量る」
+? 昔はてんびんに金属をつるして量り、支払った。そこから「払う」の意味になる。
+- depend | de=〜から + pend=つるす | 頼る
+- suspend | sus=下に + pend=つるす | つるす、一時停止する
+- expense | ex=外へ + pense=払う | 費用
+- compensate | com=共に + pens=量る + ate=〜する | 埋め合わせる
+
+## 見る・聞く・言う・書く
+@ spect / spic | 見る | ラテン語 specere「見る」
+- inspect | in=中を + spect=見る | 検査する
+- respect | re=振り返って + spect=見る | 尊敬
+- prospect | pro=前を + spect=見る | 見込み
+- conspicuous | con=完全に + spic=見る + uous=〜な | 目立つ
+
+@ vis / vise / vid | 見る | ラテン語 videre（過去分詞 visum）「見る」
+- revise | re=再び + vise=見る | 修正する
+- evident | e=外へ + vid=見える + ent=〜な | 明らかな
+- visible | vis=見る + ible=できる | 目に見える
+- supervise | super=上から + vise=見る | 監督する
+
+@ scope | 見る | ギリシャ語 skopein「見る」
+- telescope | tele=遠く + scope=見る | 望遠鏡
+- microscope | micro=小さい + scope=見る | 顕微鏡
+
+@ aud | 聞く | ラテン語 audire「聞く」
+- audience | aud=聞く + ience=こと | 聴衆
+- audible | aud=聞く + ible=できる | 聞こえる
+
+@ dict | 言う | ラテン語 dicere（過去分詞 dictum）「言う」
+- predict | pre=前もって + dict=言う | 予測する
+- contradict | contra=反対に + dict=言う | 矛盾する
+- dictate | dict=言う + ate=〜する | 書き取らせる、命じる
+- verdict | ver=真実 + dict=言うこと | 評決
+
+@ voc / voke | 声・呼ぶ | ラテン語 vox「声」、vocare「呼ぶ」
+- vocal | voc=声 + al=〜の | 声の、声高に主張する
+- advocate | ad=〜へ + voc=呼ぶ + ate=〜する | 主張する、擁護者
+- provoke | pro=前へ + voke=呼ぶ | 引き起こす、怒らせる
+- evoke | e=外へ + voke=呼ぶ | 呼び起こす
+
+@ log / logue / logy | 言葉・論理・学問 | ギリシャ語 logos「言葉、理性」
+- dialogue | dia=間で + logue=言葉 | 対話
+- logic | log=論理 + ic=〜の | 論理
+- apology | apo=離れて + logy=言葉 | 謝罪
+
+@ scribe / script | 書く | ラテン語 scribere（過去分詞 scriptum）「書く」
+- describe | de=下に + scribe=書く | 描写する
+- prescribe | pre=前もって + scribe=書く | 処方する、規定する
+- manuscript | manu=手 + script=書いたもの | 原稿
+- subscribe | sub=下に + scribe=書く | 定期購読する、署名する
+
+@ graph / graphy / gram | 書く・描く | ギリシャ語 graphein「書く」
+- biography | bio=生涯 + graphy=書くこと | 伝記
+- paragraph | para=そばに + graph=書く | 段落
+- diagram | dia=通して + gram=描いたもの | 図表
+
+@ nounce / nunc | 告げる | ラテン語 nuntiare「知らせる」
+- announce | an=〜へ + nounce=告げる | 発表する
+- pronounce | pro=前へ + nounce=告げる | 発音する、宣言する
+- denounce | de=強く + nounce=告げる | 非難する
+
+@ lect | 集める・選ぶ・読む | ラテン語 legere（過去分詞 lectum）「集める、選ぶ、読む」
+? 法の leg（legal）とは別の語根。
+- collect | col=共に + lect=集める | 集める
+- select | se=離れて + lect=選ぶ | 選ぶ
+- elect | e=外へ + lect=選ぶ | 選挙で選ぶ
+- lecture | lect=読む + ure=こと | 講義
+
+## 知る・感じる・心
+@ cogn / gnose | 知る | ラテン語 cognoscere、ギリシャ語 gignoskein「知る」
+- recognize | re=再び + cogn=知る + ize=〜する | 認識する
+- cognitive | cogn=知る + itive=〜の | 認知の
+- diagnose | dia=通して + gnose=知る | 診断する
+
+@ sci | 知る | ラテン語 scire「知る」
+- science | sci=知る + ence=こと | 科学
+- conscious | con=共に + sci=知る + ous=〜の | 意識している
+- conscience | con=共に + sci=知る + ence=こと | 良心
+
+@ sens / sent / senti | 感じる | ラテン語 sentire（過去分詞 sensum）「感じる」
+? absent・present の sent は別の語（ラテン語 esse「いる」の分詞）。
+- sensitive | sens=感じる + itive=〜な | 敏感な
+- consent | con=共に + sent=感じる | 同意
+- resent | re=強く + sent=感じる | 憤慨する
+- sentiment | senti=感じる + ment=こと | 感情、心情
+
+@ path / pathy | 感じる・苦しむ | ギリシャ語 pathos「感情、苦しみ」
+- sympathy | sym=共に + pathy=感じること | 同情
+- empathy | em=中に入って + pathy=感じること | 共感
+- apathy | a=ない + pathy=感情 | 無関心
+
+@ cred | 信じる | ラテン語 credere「信じる」
+- credible | cred=信じる + ible=できる | 信頼できる
+- incredible | in=〜でない + cred=信じる + ible=できる | 信じられない
+- credit | cred=信じる + ~it=こと | 信用、功績
+
+@ fid | 信頼 | ラテン語 fides「信頼」
+- confident | con=完全に + fid=信頼する + ent=〜な | 自信のある
+- fidelity | fid=信頼 + elity=こと | 忠実
+
+@ put / pute | 考える・数える | ラテン語 putare「考える、計算する」
+- compute | com=共に + pute=数える | 計算する
+- dispute | dis=別々に + pute=考える | 論争
+- reputation | re=繰り返し + put=考える + ation=こと | 評判
+
+@ anim | 心・息・命 | ラテン語 anima「息、魂」、animus「心」
+- animate | anim=命 + ate=〜を与える | 生気を与える
+- unanimous | un=一つの + anim=心 + ous=〜の | 満場一致の
+
+@ psych | 心 | ギリシャ語 psyche「魂、心」
+- psychology | psych=心 + ology=学問 | 心理学
+- psychiatry | psych=心 + iatry=治療 | 精神医学
+
+@ vol | 望む | ラテン語 velle（vol-）「望む」
+- voluntary | vol=望む + untary=〜の | 自発的な
+- benevolent | bene=よく + vol=望む + ent=〜な | 慈悲深い
+
+@ cord / cor | 心臓・心 | ラテン語 cor（属格 cordis）「心臓」
+? 心は記憶の場所とされたので、record は「心に呼び戻す」。
+- accord | ac=〜へ + cord=心 | 一致、協定
+- record | re=元へ + cord=心 | 記録する
+- cordial | cord=心 + ial=〜の | 心からの
+
+@ mem / memor | 記憶 | ラテン語 memor「覚えている」
+- memorable | memor=記憶 + able=できる | 記憶に残る
+- commemorate | com=共に + memor=記憶 + ate=〜する | 記念する
+
+## 作る・する・持つ・置く
+@ fac / fact / fect / fic | 作る・する | ラテン語 facere（過去分詞 factum）「作る、する」
+- factory | fact=作る + ory=場所 | 工場
+- affect | af=〜に + fect=作用する | 影響する
+- sufficient | suf=下から + fic=作る + ient=〜な | 十分な
+- artificial | arti=技 + fic=作る + ial=〜の | 人工の
+
+@ struct | 積む・築く | ラテン語 struere（過去分詞 structum）「積み上げる」
+- construct | con=共に + struct=積む | 建設する
+- instruct | in=中に + struct=積む | 指示する、教える
+- obstruct | ob=逆らって + struct=積む | 妨げる
+- infrastructure | infra=下の + struct=築く + ure=もの | 社会基盤
+
+@ form | 形 | ラテン語 forma「形」
+- transform | trans=別の状態へ + form=形 | 変形させる
+- inform | in=中に + form=形づくる | 知らせる
+- reform | re=再び + form=形づくる | 改革する
+
+@ tain / ten / tin | 保つ・持つ | ラテン語 tenere「保つ」
+- maintain | main=手 + tain=保つ | 維持する
+- contain | con=共に + tain=保つ | 含む
+- sustain | sus=下から + tain=保つ | 持続させる
+- obtain | ob=〜に向かって + tain=保つ | 手に入れる
+- continue | con=共に + tin=保つ + ue=〜する | 続ける
+
+@ hib | 持つ・保つ | ラテン語 habere（-hibere）「持つ」
+- exhibit | ex=外へ + hib=持つ + ~it=〜する | 展示する
+- prohibit | pro=前で + hib=持つ + ~it=〜する | 禁止する
+- inhibit | in=中に + hib=保つ + ~it=〜する | 抑制する
+
+@ sta / stant / sist / stitute / stance | 立つ | ラテン語 stare「立っている」、sistere「立たせる」
+- insist | in=上に + sist=立つ | 主張する
+- resist | re=逆らって + sist=立つ | 抵抗する
+- constant | con=完全に + stant=立っている | 一定の
+- obstacle | ob=向かって + sta=立つ + cle=もの | 障害
+- institute | in=中に + stitute=立てる | 設立する、研究所
+
+@ side / sid / sess | 座る | ラテン語 sedere（過去分詞 sessum）「座る」
+- reside | re=後ろに + side=座る | 住む
+- president | pre=前に + sid=座る + ent=人 | 大統領、社長
+- session | sess=座る + ion=こと | 会期、集まり
+
+@ cap / capt / cept / ceive / cip | つかむ・取る | ラテン語 capere（過去分詞 captum）「つかむ」
+- accept | ac=〜へ + cept=取る | 受け入れる
+- receive | re=元へ + ceive=取る | 受け取る
+- perceive | per=完全に + ceive=つかむ | 知覚する
+- capable | cap=つかむ + able=できる | 能力がある
+- anticipate | anti=前もって + cip=取る + ate=〜する | 予期する
+
+@ sume / sumpt | 取る | ラテン語 sumere（過去分詞 sumptum）「取る」
+- assume | as=〜へ + sume=取る | 想定する、引き受ける
+- consume | con=完全に + sume=取る | 消費する
+- presume | pre=前もって + sume=取る | 推定する
+- assumption | as=〜へ + sumpt=取る + ion=こと | 想定
+
+@ rupt | 破る・壊れる | ラテン語 rumpere（過去分詞 ruptum）「破る」
+- interrupt | inter=間に + rupt=破る | 中断させる
+- erupt | e=外へ + rupt=破る | 噴火する
+- corrupt | cor=完全に + rupt=壊れた | 腐敗した
+- disrupt | dis=ばらばらに + rupt=破る | 混乱させる
+- abrupt | ab=離れて + rupt=破れた | 突然の
+
+@ clude / clus | 閉じる | ラテン語 claudere（過去分詞 clausum）「閉じる」
+- include | in=中に + clude=閉じる | 含む
+- exclude | ex=外に + clude=閉じる | 除外する
+- conclude | con=完全に + clude=閉じる | 結論を下す
+- exclusive | ex=外に + clus=閉じる + ive=〜な | 排他的な、独占的な
+
+@ fin / fine | 終わり・境界 | ラテン語 finis「終わり、境界」
+- final | fin=終わり + al=〜の | 最後の
+- infinite | in=〜でない + fin=終わり + ite=〜の | 無限の
+- define | de=完全に + fine=境界を決める | 定義する
+- confine | con=共に + fine=境界 | 限定する、閉じ込める
+
+## 変える・曲げる・伸ばす
+@ vert / vers / verse | 回す・向ける | ラテン語 vertere（過去分詞 versum）「回す」
+- convert | con=完全に + vert=向ける | 変換する、改宗させる
+- reverse | re=後ろへ + verse=回す | 逆にする
+- diverse | di=別々に + verse=向いた | 多様な
+- controversy | contro=反対に + vers=向く + ~y=こと | 論争
+
+@ volve / volu | 転がる・巻く | ラテン語 volvere（過去分詞 volutum）「転がす」
+- involve | in=中に + volve=巻き込む | 巻き込む、含む
+- evolve | e=外へ + volve=転がす | 進化する、発展する
+- revolution | re=元へ + volu=回る + tion=こと | 革命、回転
+
+@ tort | ねじる | ラテン語 torquere（過去分詞 tortum）「ねじる」
+- distort | dis=ばらばらに + tort=ねじる | ゆがめる
+- torture | tort=ねじる + ure=こと | 拷問
+
+@ flect / flex | 曲げる | ラテン語 flectere（過去分詞 flexum）「曲げる」
+- reflect | re=後ろへ + flect=曲げる | 反射する、反映する
+- flexible | flex=曲げる + ible=できる | 柔軟な
+
+@ tend / tens / tent | 伸ばす・張る | ラテン語 tendere（過去分詞 tentum, tensum）「伸ばす」
+- extend | ex=外へ + tend=伸ばす | 延長する
+- intend | in=〜へ + tend=伸ばす | 意図する
+- attend | at=〜へ + tend=伸ばす | 出席する、注意を向ける
+- tension | tens=張る + ion=こと | 緊張
+- intention | in=〜へ + tent=伸ばす + ion=こと | 意図
+
+@ solve / solu / solute | ゆるめる・解く | ラテン語 solvere（過去分詞 solutum）「ゆるめる」
+- dissolve | dis=ばらばらに + solve=解く | 溶かす、解散させる
+- solution | solu=解く + tion=こと | 解決、溶液
+- absolute | ab=離れて + solute=解かれた | 絶対的な
+
+@ plete / ple / ply / plic / plex | 満たす・折る・重ねる | ラテン語 plere「満たす」、plicare「折る」
+? ple・plete は「満たす」、ply・plic・plex は「折る・重ねる」。形が近いので一つの展示にまとめた。
+- complete | com=完全に + plete=満たす | 完全な、完成させる
+- supplement | sup=下から + ple=満たす + ment=もの | 補足
+- complicated | com=共に + plic=折り重ねる + ated=〜された | 複雑な
+- imply | im=中に + ply=折り込む | 暗に示す
+- explicit | ex=外へ + plic=折る + ~it=〜された | 明白な
+- complex | com=共に + plex=重ねた | 複雑な
+
+@ mod / moder | 尺度・型 | ラテン語 modus「尺度、やり方」
+- modest | mod=尺度 + est=〜の | 控えめな（ほどを守る）
+- moderate | moder=ほどよくする + ate=〜した | 適度な
+- modify | mod=型 + ify=〜にする | 修正する
+- accommodate | ac=〜へ + com=共に + mod=尺度 + ate=〜する | 収容する、適応させる
+
+## 生命・人・社会
+@ gen / gener | 生む・種族 | ラテン語 genus、gignere「生む」（ギリシャ語 genos）
+- generate | gener=生む + ate=〜する | 生み出す
+- genetic | gen=生まれ + etic=〜の | 遺伝の
+- indigenous | indi=中で + gen=生まれた + ous=〜の | 土着の、先住の
+- hydrogen | hydro=水 + gen=生む | 水素
+
+@ nat / nate | 生まれる | ラテン語 nasci（過去分詞 natus）「生まれる」
+- native | nat=生まれ + ive=〜の | 生まれつきの、母語の
+- innate | in=中に + nate=生まれた | 生まれつきの
+- nation | nat=生まれ + ion=集まり | 国家
+
+@ viv / vive / vit | 生きる・命 | ラテン語 vivere「生きる」、vita「命」
+- survive | sur=越えて + vive=生きる | 生き残る
+- revive | re=再び + vive=生きる | 生き返らせる
+- vivid | viv=生き生きした + id=〜な | 鮮やかな
+- vital | vit=命 + al=〜の | 不可欠な
+
+@ bio | 生命・生涯 | ギリシャ語 bios「生命、生活」
+- biology | bio=生命 + logy=学問 | 生物学
+- biodiversity | bio=生物の + diversity=多様性 | 生物多様性
+- antibiotic | anti=対抗 + bio=生命 + tic=〜の | 抗生物質
+
+@ mort | 死 | ラテン語 mors（属格 mortis）「死」
+- mortal | mort=死 + al=〜の | 死を免れない
+- immortal | im=〜でない + mort=死 + al=〜の | 不死の
+- mortality | mort=死 + ality=こと | 死亡率
+
+@ corpor | 体 | ラテン語 corpus（属格 corporis）「体」
+- corporate | corpor=体 + ate=〜にした | 法人の、企業の
+- incorporate | in=中に + corpor=体 + ate=〜する | 組み込む
+
+@ manu / mani / main | 手 | ラテン語 manus「手」
+- manual | manu=手 + al=〜の | 手動の、説明書
+- manufacture | manu=手 + fact=作る + ure=こと | 製造する
+- manipulate | mani=手 + pul=いっぱい + ate=〜する | 操作する
+
+@ ped | 足 | ラテン語 pes（属格 pedis）「足」
+? 小児科の pediatric の ped はギリシャ語 pais「子ども」で別の語源。
+- pedestrian | ped=足 + estrian=〜の人 | 歩行者
+- expedition | ex=外へ + ped=足 + ition=こと | 遠征、探検
+
+@ dem / demo | 人々 | ギリシャ語 demos「民衆」
+- democracy | demo=民衆 + cracy=支配 | 民主主義
+- epidemic | epi=〜の上に + dem=人々 + ic=〜の | 伝染病（の）
+- pandemic | pan=すべての + dem=人々 + ic=〜の | 世界的流行病
+
+@ cracy / crat | 支配・権力 | ギリシャ語 kratos「力、支配」
+- bureaucracy | bureau=役所 + cracy=支配 | 官僚制
+- aristocracy | aristo=最良の人 + cracy=支配 | 貴族階級
+
+@ polis / polit | 都市・市民 | ギリシャ語 polis「都市国家」
+- politics | polit=市民 + ics=学 | 政治
+- metropolis | metro=母 + polis=都市 | 大都市
+- cosmopolitan | cosmo=世界 + polit=市民 + an=〜の | 国際的な
+
+@ civ | 市民 | ラテン語 civis「市民」
+- civil | civ=市民 + il=〜の | 市民の
+- civilization | civ=市民 + il=〜の + ization=〜化 | 文明
+
+@ leg / legis | 法 | ラテン語 lex（属格 legis）「法」
+? 選ぶ・読むの lect（legere）とは別の語根。
+- legal | leg=法 + al=〜の | 法律の、合法の
+- legislation | legis=法 + lat=運んだ + ion=こと | 法律の制定
+- legitimate | leg=法 + itimate=〜にかなった | 正当な
+
+@ jus / jud | 法・正義 | ラテン語 ius「法」、iudex「裁判官」
+- justice | jus=正義 + tice=こと | 正義
+- judicial | jud=裁判 + icial=〜の | 司法の
+- prejudice | pre=前もって + jud=判断 + ice=こと | 偏見
+
+@ mun / mune | 務め・分かち合い | ラテン語 munus「務め」、communis「共通の」
+? immune はもと「公の務め（税）を免れた」。
+- community | com=共に + mun=務め + ity=こと | 地域社会
+- communicate | com=共に + mun=分かち合う + icate=〜する | 伝える
+- immune | im=〜でない + mune=務め | 免疫のある、免れている
+
+@ dom / domin | 家・主人 | ラテン語 domus「家」、dominus「主人」
+- domestic | dom=家 + estic=〜の | 家庭の、国内の
+- dominate | domin=主人 + ate=〜になる | 支配する
+
+@ nomin / nym / onym | 名前 | ラテン語 nomen、ギリシャ語 onyma「名前」
+- nominate | nomin=名前 + ate=〜を挙げる | 指名する
+- anonymous | an=ない + onym=名前 + ous=〜の | 匿名の
+- synonym | syn=同じ + onym=名前 | 同義語
+
+## 時・場所・自然
+@ chron / chrono | 時 | ギリシャ語 chronos「時」
+- chronic | chron=時 + ic=〜の | 慢性の
+- chronological | chrono=時 + logic=論理 + al=〜の | 年代順の
+
+@ tempor | 時 | ラテン語 tempus（属格 temporis）「時」
+- temporary | tempor=時 + ary=〜の | 一時的な
+- contemporary | con=同じ + tempor=時 + ary=〜の | 同時代の、現代の
+
+@ ann / anni / enn | 年 | ラテン語 annus「年」
+- annual | ann=年 + ual=〜の | 毎年の
+- anniversary | anni=年 + vers=回る + ary=もの | 記念日
+- perennial | per=通して + enn=年 + ial=〜の | 長く続く、多年生の
+
+@ geo | 大地 | ギリシャ語 ge「大地」
+- geography | geo=大地 + graphy=書くこと | 地理
+- geology | geo=大地 + logy=学問 | 地質学
+- geometry | geo=大地 + metry=測ること | 幾何学
+
+@ terr | 土地 | ラテン語 terra「土地」
+? terrible・terrify の terr はラテン語 terrere「怖がらせる」で別の語根。
+- territory | terr=土地 + itory=場所 | 領土
+- Mediterranean | medi=中間の + terr=土地 + anean=〜の | 地中海（の）
+
+@ loc | 場所 | ラテン語 locus「場所」
+- local | loc=場所 + al=〜の | 地元の
+- allocate | al=〜へ + loc=場所 + ate=〜にする | 割り当てる
+
+@ hydr / hydro | 水 | ギリシャ語 hydor「水」
+- hydrogen | hydro=水 + gen=生む | 水素
+- dehydration | de=取り去る + hydr=水 + ation=こと | 脱水
+
+@ aqu | 水 | ラテン語 aqua「水」
+- aquatic | aqu=水 + atic=〜の | 水生の
+
+@ photo | 光 | ギリシャ語 phos（属格 photos）「光」
+- photograph | photo=光 + graph=描く | 写真
+- photosynthesis | photo=光 + synthesis=合成 | 光合成
+
+@ therm / thermo | 熱 | ギリシャ語 therme「熱」
+- thermometer | thermo=熱 + meter=計 | 温度計
+- thermal | therm=熱 + al=〜の | 熱の
+
+@ meter / metry | 測る | ギリシャ語 metron「尺度」
+- diameter | dia=横切って + meter=測る | 直径
+- symmetry | sym=同じ + metry=測ること | 対称
+- geometry | geo=大地 + metry=測ること | 幾何学
+
+@ phone / phony | 音・声 | ギリシャ語 phone「音、声」
+- telephone | tele=遠く + phone=音 | 電話
+- symphony | sym=共に + phony=音 | 交響曲
+
+@ morph | 形 | ギリシャ語 morphe「形」
+- metamorphosis | meta=変化 + morph=形 + osis=こと | 変態、変身
+- amorphous | a=ない + morph=形 + ous=〜の | 無定形の
+
+@ astro / aster | 星 | ギリシャ語 astron「星」
+? disaster はイタリア語 disastro「星回りが悪い」から。災いを星のせいにした占星術の考え方。
+- astronomy | astro=星 + nomy=法則 | 天文学
+- disaster | dis=悪い + aster=星 | 災害
+
+@ stell | 星 | ラテン語 stella「星」
+- constellation | con=共に + stell=星 + ation=こと | 星座
+
+@ phil / philo | 愛する | ギリシャ語 philos「愛する」
+- philosophy | philo=愛する + sophy=知恵 | 哲学
+- philanthropy | phil=愛する + anthrop=人間 + ~y=こと | 慈善
+
+@ soph / sophy | 知恵 | ギリシャ語 sophia「知恵」
+- philosophy | philo=愛する + sophy=知恵 | 哲学
+- sophisticated | soph=知恵 + ist=人 + icated=〜された | 洗練された
+
+@ anthrop / anthropo | 人間 | ギリシャ語 anthropos「人間」
+- anthropology | anthropo=人間 + logy=学問 | 人類学
+- philanthropy | phil=愛する + anthrop=人間 + ~y=こと | 慈善
+
+## 性質・程度
+@ equ / equi | 等しい | ラテン語 aequus「等しい」
+- equal | equ=等しい + al=〜の | 等しい
+- equivalent | equi=等しい + val=価値がある + ent=〜な | 同等の
+- adequate | ad=〜へ + equ=等しい + ate=〜にした | 十分な、適切な
+
+@ val / valu / vail | 価値・強さ | ラテン語 valere「強い、価値がある」
+- evaluate | e=外へ + valu=価値 + ate=〜する | 評価する
+- valid | val=強い + id=〜な | 有効な、妥当な
+- prevail | pre=前に + vail=強い | 普及している、勝る
+
+@ grav | 重い | ラテン語 gravis「重い」
+- gravity | grav=重い + ity=こと | 重力、重大さ
+- aggravate | ag=〜へ + grav=重い + ate=〜にする | 悪化させる
+
+@ lev / lieve | 軽い・持ち上げる | ラテン語 levis「軽い」、levare「持ち上げる」
+? relevant は「助けになる、持ち上げる」から「関係のある」へ。
+- elevate | e=上へ + lev=持ち上げる + ate=〜する | 高める
+- relieve | re=再び + lieve=軽くする | 和らげる
+- relevant | re=再び + lev=持ち上げる + ant=〜な | 関係のある
+
+@ magn | 大きい | ラテン語 magnus「大きい」
+- magnify | magn=大きい + ify=〜にする | 拡大する
+- magnitude | magn=大きい + itude=こと | 大きさ、規模
+
+@ min | 小さい | ラテン語 minor「より小さい」、minuere「小さくする」
+- minimum | min=小さい + imum=最も | 最小限
+- diminish | di=離れて + min=小さくする + ~ish=〜する | 減少する
+
+@ nov | 新しい | ラテン語 novus「新しい」
+- innovation | in=中に + nov=新しい + ation=こと | 革新
+- renovate | re=再び + nov=新しい + ate=〜にする | 改修する
+- novel | nov=新しい + el=小さなもの | 小説、斬新な
+
+@ sequ / secu | 続く・従う | ラテン語 sequi「続く」
+- consequence | con=共に + sequ=続く + ence=こと | 結果
+- subsequent | sub=下に + sequ=続く + ent=〜な | その後の
+- consecutive | con=共に + secu=続く + tive=〜の | 連続した
+
+@ simil / simul | 似た・同時の | ラテン語 similis「似た」、simul「同時に」
+- similar | simil=似た + ar=〜の | 似ている
+- simulate | simul=まねる + ate=〜する | 模擬実験する
+- simultaneous | simul=同時に + taneous=〜の | 同時の
+
+@ spire / spir | 息をする | ラテン語 spirare「息をする」
+- inspire | in=中に + spire=息を吹き込む | 奮い立たせる
+- aspire | a=〜へ + spire=息をする | 熱望する
+- respiration | re=繰り返し + spir=息をする + ation=こと | 呼吸
+
+@ cide / cise | 切る・殺す | ラテン語 caedere（-cidere, -cisum）「切る、殺す」
+- decide | de=離して + cide=切る | 決める
+- precise | pre=前もって + cise=切った | 正確な
+- concise | con=完全に + cise=切った | 簡潔な
+- pesticide | pesti=害虫 + cide=殺す | 殺虫剤
+
+@ sect | 切る | ラテン語 secare（過去分詞 sectum）「切る」
+- section | sect=切る + ion=こと | 部分、区画
+- insect | in=中に + sect=切れ目 | 昆虫
+
+@ medi | 中間 | ラテン語 medius「中間の」
+- medium | medi=中間 + um=もの | 媒体、中間の
+- intermediate | inter=間の + medi=中間 + ate=〜の | 中級の
+- medieval | medi=中間の + ev=時代 + al=〜の | 中世の
+
+@ prim | 第一の | ラテン語 primus「第一の」
+- primary | prim=第一の + ary=〜の | 主要な、初等の
+- primitive | prim=最初の + itive=〜の | 原始的な
+
+@ act / ag | 行う・動かす | ラテン語 agere（過去分詞 actum）「行う、動かす」
+- agent | ag=行う + ent=人 | 代理人、薬剤
+- react | re=返して + act=働く | 反応する
+- transaction | trans=越えて + act=行う + ion=こと | 取引
+
+@ labor | 働く | ラテン語 labor「労働」
+- elaborate | e=外へ + labor=働く + ate=〜する | 念入りな、詳しく述べる
+- collaborate | col=共に + labor=働く + ate=〜する | 協力する
+
+@ fund / funda / found | 底 | ラテン語 fundus「底」
+- fundamental | funda=底 + ment=もの + al=〜の | 根本的な
+- profound | pro=前に + found=底 | 深い、深遠な
+
+@ vac / vacu | 空の | ラテン語 vacare「空である」
+- vacant | vac=空の + ant=〜な | 空いている
+- vacuum | vacu=空の + um=もの | 真空
+- evacuate | e=外へ + vacu=空にする + ate=〜する | 避難させる
+
+@ fort | 強い | ラテン語 fortis「強い」
+- effort | ef=外へ + fort=力 | 努力
+- comfort | com=完全に + fort=強くする | 慰め、快適さ
+
+@ firm | 固い | ラテン語 firmus「固い」
+- confirm | con=完全に + firm=固める | 確認する
+- affirm | af=〜へ + firm=固くする | 断言する
+
+@ grat | 喜び・感謝 | ラテン語 gratus「喜ばしい、感謝した」
+- gratitude | grat=感謝 + itude=こと | 感謝
+- congratulate | con=共に + grat=喜ぶ + ulate=〜する | 祝う
+
+@ liber | 自由な | ラテン語 liber「自由な」
+- liberal | liber=自由な + al=〜の | 自由主義の、寛大な
+- liberate | liber=自由な + ate=〜にする | 解放する
+
+@ util / use | 使う | ラテン語 uti（過去分詞 usum）「使う」
+- utilize | util=役に立つ + ize=〜にする | 利用する
+- abuse | ab=離れて + use=使う | 乱用する、虐待する

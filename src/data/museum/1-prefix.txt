@@ -1,0 +1,273 @@
+# 語源博物館: 接頭辞の部屋
+# 書式（museumParse.ts）:
+#   # 部屋: room | 部屋の名前 | ひとこと
+#   ## 展示ケースの名前
+#   @ 形 / 異形 | 意味 | 由来
+#   ? 推測のコツ・注意（任意、複数行可）
+#   - 例語 | 部分=意味 + 部分=意味 | 例語の意味
+#   部分の頭に ~ をつけると「形は同じだが別の語源」（他の展示へリンクしない）
+#   部分をつなげると例語のつづりと一致しなければならない（テストで確認）
+
+# 部屋: prefix | 接頭辞の部屋 | 語の頭について、否定・向き・時間・数を足す
+
+## 否定・反対
+@ un | 〜でない・逆にする | 古英語 un-
+? 形容詞につくと否定、動詞につくと「元に戻す」。undo は「しないこと」ではなく「したことを元に戻す」。
+- unlikely | un=〜でない + likely=ありそうな | ありそうにない
+- undo | un=逆に + do=する | 元に戻す
+- unprecedented | un=〜でない + precedent=前例 + ed=〜のある | 前例のない
+
+@ in / im / il / ir | 〜でない | ラテン語 in-「〜でない」
+? 後ろの音に合わせて形が変わる（p・b・m の前で im、l の前で il、r の前で ir）。「中へ」の in- と同じ形なので、文脈で見分ける。
+- inevitable | in=〜でない + evit=避ける + able=できる | 避けられない
+- impossible | im=〜でない + possible=可能な | 不可能な
+- illegal | il=〜でない + legal=合法の | 違法の
+- irrelevant | ir=〜でない + relevant=関係のある | 無関係な
+
+@ dis / di / dif | 否定・逆・離れて | ラテン語 dis-「離れて、ばらばらに」
+? 動詞につくと逆の動作（appear → disappear）、名詞につくと欠如。
+- disagree | dis=〜でない + agree=同意する | 意見が合わない
+- disappear | dis=逆 + appear=現れる | 消える
+- distract | dis=離れて + tract=引く | 気をそらす
+
+@ non | 〜でない | ラテン語 non「〜でない」
+? 中立的な「〜以外」。un- や in- のような「悪い」響きは弱い。
+- nonsense | non=〜でない + sense=意味 | ばかげたこと
+- nonverbal | non=〜でない + verbal=言葉の | 言葉によらない
+
+@ a / an | 〜がない | ギリシャ語 a-, an-「〜がない」
+? 母音の前で an。ギリシャ語系の学術語に多い。
+- anonymous | an=ない + onym=名前 + ous=〜の | 匿名の
+- apathy | a=ない + pathy=感情 | 無関心
+- atypical | a=〜でない + typical=典型的な | 典型的でない
+
+@ anti | 反対・対抗 | ギリシャ語 anti「〜に対して」
+? ante-（前）と形が似ているので注意。anticipate の anti は ante（前）の古い形。
+- antibiotic | anti=対抗 + bio=生命 + tic=〜の | 抗生物質
+- antisocial | anti=反 + social=社会の | 反社会的な
+
+@ contra / counter | 逆に・対抗して | ラテン語 contra「〜に反して」（counter はフランス語経由）
+- contradict | contra=反対に + dict=言う | 矛盾する、反論する
+- counterpart | counter=向かい合う + part=部分 | 対応するもの、相手方
+
+@ mis | 誤って・悪く | 古英語 mis-
+- misunderstand | mis=誤って + understand=理解する | 誤解する
+- mislead | mis=誤って + lead=導く | 誤解させる
+- misguided | mis=誤って + guided=導かれた | 見当違いの
+
+@ mal | 悪い・不良の | ラテン語 male「悪く」
+- malfunction | mal=悪く + function=働き | 故障
+- malnutrition | mal=悪い + nutrition=栄養 | 栄養不良
+
+## 位置・方向
+@ ad / ac / af / ag / al / an / ap / ar / as / at / a | 〜へ・〜に | ラテン語 ad「〜へ」
+? 後ろの子音に合わせて ac・ap・at などに変わる。子音が二つ重なっていたら（accept・attract）ad- を疑う。
+- adapt | ad=〜へ + apt=合った | 適合させる、順応する
+- accept | ac=〜へ + cept=取る | 受け入れる
+- attract | at=〜へ + tract=引く | 引きつける
+- accelerate | ac=〜へ + celer=速い + ate=〜にする | 加速する
+- aspire | a=〜へ + spire=息をする | 熱望する
+
+@ ab / abs | 離れて | ラテン語 ab「〜から離れて」
+- abnormal | ab=離れて + normal=標準の | 異常な
+- abstract | abs=離れて + tract=引く | 抽象的な
+- absorb | ab=〜から + sorb=吸う | 吸収する
+- absent | ab=離れて + ~sent=いる | 不在の
+
+@ de | 下へ・離れて・完全に | ラテン語 de「〜から下へ、離れて」
+- decline | de=下へ + cline=傾く | 減少する、断る
+- decrease | de=下へ + crease=増える | 減少する
+- deprive | de=完全に + prive=奪う | 奪う
+
+@ ex / e / ef | 外へ・完全に | ラテン語 ex「〜から外へ」
+- export | ex=外へ + port=運ぶ | 輸出する
+- exclude | ex=外へ + clude=閉じる | 除外する
+- emerge | e=外へ + merge=浸す | 現れる
+- effect | ef=外へ + fect=作る | 結果、効果
+
+@ in / im | 中へ・上に | ラテン語 in「〜の中へ」
+? 否定の in- と同じ形。import・include のように「中」の意味が通るかで見分ける。
+- import | im=中へ + port=運ぶ | 輸入する
+- include | in=中へ + clude=閉じる | 含む
+- inject | in=中へ + ject=投げる | 注入する
+- invade | in=中へ + vade=行く | 侵略する
+
+@ inter / intel | 間に・相互に | ラテン語 inter「〜の間に」
+- interact | inter=相互に + act=働く | 相互に作用する
+- interrupt | inter=間に + rupt=破る | 中断させる
+- intervene | inter=間に + vene=来る | 介入する
+- intellect | intel=間に + lect=選ぶ | 知性
+
+@ intro | 内へ | ラテン語 intro「内側へ」
+- introduce | intro=中へ + duce=導く | 紹介する、導入する
+- introspection | intro=内へ + spect=見る + ion=こと | 内省
+
+@ trans | 越えて・別の状態へ | ラテン語 trans「〜を越えて」
+- transport | trans=越えて + port=運ぶ | 輸送する
+- transform | trans=別の状態へ + form=形 | 変形させる
+- transmit | trans=越えて + mit=送る | 伝える、送信する
+
+@ per | 通して・完全に | ラテン語 per「〜を通して」
+- perceive | per=完全に + ceive=つかむ | 知覚する、気づく
+- persist | per=通して + sist=立つ | 固執する、持続する
+- perspective | per=通して + spect=見る + ive=〜の | 見方、遠近法
+
+@ pro | 前へ・〜のために | ラテン語 pro「前へ」
+- progress | pro=前へ + gress=進む | 進歩
+- promote | pro=前へ + mote=動かす | 促進する、昇進させる
+- produce | pro=前へ + duce=導く | 生み出す
+- project | pro=前へ + ject=投げる | 計画、投影する
+
+@ re | 再び・元へ・後ろへ | ラテン語 re-「後ろへ、再び」
+? 「もう一度」だけでなく「後ろへ・元へ」の意味が多い。reject は「投げ返す」。
+- reject | re=後ろへ + ject=投げる | 拒否する
+- retain | re=後ろに + tain=保つ | 保持する
+- revise | re=再び + vise=見る | 修正する
+- react | re=返して + act=働く | 反応する
+
+@ sub / suc / suf / sup / sus | 下に・下から | ラテン語 sub「〜の下に」
+- submit | sub=下に + mit=送る | 提出する、服従する
+- support | sup=下から + port=運ぶ | 支える
+- suppress | sup=下に + press=押す | 抑圧する
+- suspend | sus=下に + pend=つるす | つるす、一時停止する
+
+@ super / sur | 上に・越えて | ラテン語 super「〜の上に」（sur はフランス語経由）
+- supervise | super=上から + vise=見る | 監督する
+- surpass | sur=越えて + pass=通る | しのぐ
+- survive | sur=越えて + vive=生きる | 生き残る
+- surface | sur=上の + face=面 | 表面
+
+@ over | 上に・過度に | 古英語 ofer
+- overlook | over=上を越えて + look=見る | 見落とす、見渡す
+- overestimate | over=過度に + estimate=見積もる | 過大評価する
+- overcome | over=上を越えて + come=来る | 克服する
+
+@ under | 下に・不十分に | 古英語 under
+- underestimate | under=不十分に + estimate=見積もる | 過小評価する
+- undergo | under=下を + go=行く | 経験する
+- undermine | under=下を + mine=掘る | 徐々に弱める
+
+@ out | 外へ・〜より勝って | 古英語 ut
+? 動詞につくと「〜で上回る」（outweigh = 重さで勝る）。
+- outcome | out=外へ + come=来る | 結果
+- outweigh | out=上回って + weigh=重さがある | 〜より重要である
+- outnumber | out=上回って + number=数える | 数で勝る
+
+@ ob / oc / of / op | 〜に向かって・反対に | ラテン語 ob「〜に向かって、逆らって」
+- object | ob=向かって + ject=投げる | 反対する、物体
+- oppose | op=逆らって + pose=置く | 反対する
+- obstacle | ob=向かって + sta=立つ + cle=もの | 障害
+- obstruct | ob=逆らって + struct=積む | 妨げる
+
+@ se | 離れて | ラテン語 se-「離れて」
+- select | se=離れて + lect=選ぶ | 選ぶ
+- secure | se=〜のない + cure=心配 | 安全な
+- separate | se=離れて + parate=整える | 分ける
+
+@ circum | 周りに | ラテン語 circum「周りに」
+- circumstance | circum=周りに + stance=立つこと | 状況
+- circumference | circum=周りに + fer=運ぶ + ence=こと | 円周
+
+@ dia | 横切って・通して | ギリシャ語 dia「〜を通して」
+- diameter | dia=横切って + meter=測る | 直径
+- dialogue | dia=間で + logue=言葉 | 対話
+- diagnose | dia=通して + gnose=知る | 診断する
+
+@ tele | 遠く | ギリシャ語 tele「遠く」
+- telescope | tele=遠く + scope=見る | 望遠鏡
+- telephone | tele=遠く + phone=音 | 電話
+
+@ sym / syn | 共に・同時に | ギリシャ語 syn「共に」
+? b・m・p の前で sym になる。
+- sympathy | sym=共に + pathy=感じること | 同情、共感
+- synthesis | syn=共に + thesis=置くこと | 合成、統合
+- symmetry | sym=共に + metry=測ること | 対称
+- synchronize | syn=同時に + chron=時 + ize=〜にする | 同時に起こす
+
+@ con / com / col / cor / co | 共に・完全に | ラテン語 com「共に」
+? 「共に」のほか、意味を強めるだけのこともある（complete = 完全に満たす）。
+- connect | con=共に + nect=結ぶ | つなぐ
+- combine | com=共に + bine=二つずつ | 組み合わせる
+- collect | col=共に + lect=集める | 集める
+- correspond | cor=共に + respond=応じる | 一致する、文通する
+- cooperate | co=共に + operate=働く | 協力する
+
+@ en / em | 〜の状態にする・中に入れる | フランス語 en-（ラテン語 in- から）
+? 形容詞・名詞について動詞を作る。
+- enable | en=〜にする + ~able=できる | 可能にする
+- enrich | en=〜にする + rich=豊かな | 豊かにする
+- empower | em=〜を与える + power=力 | 権限を与える
+- endanger | en=中に入れる + danger=危険 | 危険にさらす
+
+@ extra | 範囲の外の | ラテン語 extra「〜の外に」
+- extraordinary | extra=外の + ordinary=普通の | 並外れた
+- extracurricular | extra=外の + curricular=教育課程の | 課外の
+
+@ with | 後ろへ・逆らって | 古英語 wiþ「〜に逆らって」
+? 現代の with（〜と共に）とは逆の「離れて・逆らって」の意味が残っている。
+- withdraw | with=後ろへ + draw=引く | 引き出す、撤退する
+- withhold | with=後ろへ + hold=持つ | 差し控える
+- withstand | with=逆らって + stand=立つ | 耐える
+
+## 時間・順序
+@ pre | 前に・前もって | ラテン語 prae「前に」
+- predict | pre=前もって + dict=言う | 予測する
+- prevent | pre=前に + vent=来る | 防ぐ
+- precede | pre=前に + cede=行く | 先行する
+- prejudice | pre=前もって + jud=判断 + ice=こと | 偏見
+
+@ post | 後に | ラテン語 post「後に」
+- postpone | post=後に + pone=置く | 延期する
+- postwar | post=後の + war=戦争 | 戦後の
+
+@ fore | 前に・前もって | 古英語 fore
+- foresee | fore=前もって + see=見る | 予見する
+- forecast | fore=前もって + cast=投げる | 予報する
+- forerunner | fore=前を + runner=走る者 | 先駆け
+
+## 数・量
+@ uni / un | 一つ | ラテン語 unus「一つ」
+- uniform | uni=一つの + form=形 | 制服、一様な
+- universe | uni=一つに + verse=回った | 宇宙
+- unanimous | un=一つの + anim=心 + ous=〜の | 満場一致の
+
+@ mono | 一つ・単独の | ギリシャ語 monos「単独の」
+- monotonous | mono=一つの + ton=調子 + ous=〜の | 単調な
+- monologue | mono=一人の + logue=言葉 | 独白
+- monopoly | mono=単独で + ~poly=売る | 独占
+
+@ bi | 二つ | ラテン語 bi-「二つ」
+- bilingual | bi=二つの + lingu=舌、言語 + al=〜の | 二言語を話す
+- bicycle | bi=二つの + cycle=輪 | 自転車
+
+@ tri | 三つ | ラテン語・ギリシャ語 tri-「三つ」
+? trivial はラテン語 trivium「三本の道が交わる所（どこにでもある場所）」から「ありふれた」。
+- triangle | tri=三つの + angle=角 | 三角形
+- trivial | tri=三つの + vi=道 + al=〜の | ささいな
+
+@ multi | 多い | ラテン語 multus「多い」
+- multinational | multi=多くの + national=国の | 多国籍の
+- multiply | multi=多く + ply=折る | 増やす、掛け算する
+
+@ poly | 多い | ギリシャ語 polys「多い」
+? monopoly の poly は別の語（ギリシャ語 polein「売る」）。
+- polygon | poly=多くの + gon=角 | 多角形
+- polymer | poly=多くの + mer=部分 | 重合体、ポリマー
+
+@ semi / hemi | 半分 | ラテン語 semi- / ギリシャ語 hemi-
+- semiconductor | semi=半分 + conductor=導体 | 半導体
+- semicircle | semi=半分の + circle=円 | 半円
+- hemisphere | hemi=半分の + sphere=球 | 半球
+
+## 程度・その他
+@ auto | 自分で | ギリシャ語 autos「自分自身」
+- autonomy | auto=自分で + nomy=法を定めること | 自治、自律
+- autobiography | auto=自分の + bio=生涯 + graphy=書くこと | 自伝
+
+@ micro | 小さい | ギリシャ語 mikros「小さい」
+- microscope | micro=小さい + scope=見る | 顕微鏡
+- microorganism | micro=小さい + organism=生物 | 微生物
+
+@ bene | よく | ラテン語 bene「よく」
+- benefit | bene=よく + fit=なすこと | 利益
+- benevolent | bene=よく + vol=望む + ent=〜な | 慈悲深い

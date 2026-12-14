@@ -50,6 +50,7 @@ export default function Home({
   onTest,
   onReading,
   onListen,
+  onMuseum,
   onFeedback,
   seeding = null,
 }: {
@@ -61,6 +62,7 @@ export default function Home({
   onTest: () => void;
   onReading: () => void;
   onListen: () => void;
+  onMuseum: () => void;
   onFeedback: () => void;
 }) {
   const [stats, setStats] = useState<HomeStats | null>(lastStats);
@@ -226,7 +228,7 @@ export default function Home({
             {stats && stats.canStudy && stats.due > 0 && <span className="cta-sub">復習 {stats.due}</span>}
           </button>
         </div>
-        <div className="tile-row tiles-4 tiles-5">
+        <div className="tile-row tiles-6">
           <button className="btn tile" onClick={() => onStart({ kind: 'starred' })} disabled={stars === 0}>
             <span className="tile-icon" aria-hidden>★</span>
             <span>スター{stars ? ` ${stars}` : ''}</span>
@@ -246,6 +248,10 @@ export default function Home({
           <button className="btn tile" onClick={onListen}>
             <span className="tile-icon" aria-hidden>♪</span>
             <span>聞き流し</span>
+          </button>
+          <button className="btn tile" onClick={onMuseum}>
+            <span className="tile-icon" aria-hidden>√</span>
+            <span>語源</span>
           </button>
         </div>
       </div>

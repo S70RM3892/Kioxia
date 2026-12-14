@@ -4565,3 +4565,202 @@ html[data-skin='glass'] .ranking-table tr.top td.num {
 .listen-more {
   margin-top: 0.5rem;
 }
+
+/* ==================== 語源博物館 ==================== */
+/* ホームのタイルが 6 つになったとき（3 列 × 2 段） */
+.tile-row.tiles-6 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+.tile-row.tiles-6 .btn.tile {
+  font-size: 0.78rem;
+}
+.museum .museum-scroll.screen {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0.5rem 0 1rem;
+  gap: 0.8rem;
+}
+.museum .museum-scroll.screen > * {
+  flex-shrink: 0;
+}
+.museum-lead {
+  margin: 0;
+  line-height: 1.6;
+}
+.museum-rooms {
+  margin-top: 0.2rem;
+}
+.museum-room-blurb {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin: 0;
+}
+.museum-gallery h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  margin: 0.4rem 0 0.5rem;
+  font-size: 0.95rem;
+}
+.museum-count {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: normal;
+}
+.museum-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.5rem;
+}
+.museum-plaque {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  padding: 0.6rem 0.7rem;
+  text-align: left;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.museum-plaque:active {
+  background: var(--surface-2);
+}
+.museum-form {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--accent);
+  letter-spacing: 0.01em;
+}
+.museum-meaning {
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.museum-room-tag {
+  font-size: 0.68rem;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0 0.4rem;
+}
+.museum-sheet-head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.museum-sheet-head .muted {
+  margin-left: auto;
+}
+.museum-title {
+  margin: 0.5rem 0 0.2rem;
+  font-size: 1.5rem;
+  color: var(--accent);
+}
+.museum-sheet-meaning {
+  margin: 0 0 0.3rem;
+  font-weight: 600;
+}
+.museum-origin {
+  margin: 0 0 0.4rem;
+}
+.museum-note {
+  margin: 0 0 0.4rem;
+  padding: 0.5rem 0.7rem;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  background: var(--accent-soft);
+  border-radius: var(--radius);
+}
+.museum-sheet h3 {
+  margin: 0.8rem 0 0.4rem;
+  font-size: 0.95rem;
+}
+.museum-examples {
+  list-style: none;
+  margin: 0 0 0.6rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+.museum-example {
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--border);
+}
+.museum-ex-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.museum-word {
+  font: inherit;
+  font-weight: 700;
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+}
+.museum-word.plain {
+  color: var(--text);
+  cursor: default;
+}
+.museum-ex-meaning {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.museum-parts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 0.3rem;
+}
+.museum-part-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.museum-plus {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.museum-part {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.15rem 0.45rem;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.museum-part.on {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+.museum-part.link {
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.museum-part-text {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.museum-part-gloss {
+  font-size: 0.68rem;
+  color: var(--muted);
+}
+.word-etym {
+  margin: 0.5rem 0 0;
+}

@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react';
 import { getWordWithSenses } from '../db/repo';
 import type { Sense, Word } from '../db/types';
 import { SenseDetail } from './SenseDetail';
+import { formatBreakdown } from '../data/museumParse';
 
 export function WordEntry({
   wordId,
@@ -21,6 +22,20 @@ export function WordEntry({
   useEffect(() => {
     getWordWithSenses(wordId).then(setEntry);
   }, [wordId]);
+  // 語源博物館に例語として出ている語なら、その分解を 1 行添える（展示データは開いたときに読む）
+  const headword = entry?.word.headword;
+  const [etym, setEtym] = useState<{ word: string; text: string } | null>(null);
+  useEffect(() => {
+    if (!headword) return;
+    let live = true;
+    import('../data/museum').then(({ loadMuseum }) => {
+      const hit = loadMuseum().byWord.get(headword.toLowerCase())?.[0];
+      if (live && hit) setEtym({ word: headword, text: formatBreakdown(hit.example) });
+    });
+    return () => {
+      live = false;
+    };
+  }, [headword]);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
     window.addEventListener('keydown', onKey);
@@ -32,6 +47,7 @@ export function WordEntry({
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet" role="dialog" aria-modal="true" aria-label={entry.word.headword} onClick={(e) => e.stopPropagation()}>
         <SenseDetail word={entry.word} senses={entry.senses} rate={rate} />
+        {etym && etym.word === entry.word.headword && <p className="muted small word-etym">語源: {etym.text}</p>}
         <div className="row gap sheet-actions">
           <button className="btn" onClick={onClose}>
             閉じる

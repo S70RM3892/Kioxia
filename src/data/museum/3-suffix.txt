@@ -1,0 +1,205 @@
+# 語源博物館: 接尾辞の部屋（書式は 1-prefix.txt の先頭を参照）
+
+# 部屋: suffix | 接尾辞の部屋 | 語の終わりについて、品詞と大まかな意味を決める
+
+## 人・ものを表す名詞
+@ er / or | 〜する人・もの | 古英語 -ere、ラテン語 -or
+- employer | employ=雇う + er=人 | 雇い主
+- inventor | invent=発明する + or=人 | 発明者
+- translator | translat=訳す + or=人 | 翻訳者
+
+@ ee | 〜される人 | フランス語 -é（過去分詞）から
+? -er が「する人」、-ee は「される人」。employer と employee を取り違えない。
+- employee | employ=雇う + ee=される人 | 従業員
+- trainee | train=訓練する + ee=される人 | 研修生
+- interviewee | interview=面接する + ee=される人 | 面接を受ける人
+
+@ ist | 〜する人・〜主義者 | ギリシャ語 -istes（ラテン語・フランス語経由）
+- scientist | scient=知識 + ist=人 | 科学者
+- economist | econom=経済 + ist=専門家 | 経済学者
+- specialist | special=専門の + ist=人 | 専門家
+
+@ ian / an | 〜の人・〜に関する | ラテン語 -ianus, -anus
+- musician | music=音楽 + ian=人 | 音楽家
+- historian | histor=歴史 + ian=人 | 歴史家
+- civilian | civil=市民の + ian=人 | 一般市民
+
+@ ant / ent | 〜する人・〜している | ラテン語 -antem, -entem（現在分詞）
+? 名詞なら「〜する人・もの」、形容詞なら「〜している、〜な」。
+- assistant | assist=助ける + ant=人 | 助手
+- participant | particip=参加する + ant=人 | 参加者
+- resident | resid=住む + ent=人 | 住民
+- dependent | depend=頼る + ent=〜している | 依存している
+
+## こと・状態・性質を表す名詞
+@ tion / sion / ion / ation | 〜すること・〜した状態 | ラテン語 -ionem
+- education | educat=育てる + ion=こと | 教育
+- decision | decis=決める + ion=こと | 決定
+- revolution | re=元へ + volu=回る + tion=こと | 革命
+- discussion | discuss=話し合う + ion=こと | 議論
+
+@ ment | 〜すること・〜の結果 | ラテン語 -mentum（フランス語経由）
+- development | develop=発達する + ment=こと | 発達、開発
+- argument | argu=論じる + ment=こと | 議論、主張
+- achievement | achieve=成し遂げる + ment=こと | 業績
+
+@ ness | 〜であること | 古英語 -nes
+- awareness | aware=気づいている + ness=こと | 意識、認識
+- happiness | happi=幸せな + ness=こと | 幸福
+- consciousness | conscious=意識している + ness=こと | 意識
+
+@ ity / ty | 〜であること・性質 | ラテン語 -itatem（フランス語 -ité 経由）
+- ability | abil=できる + ity=こと | 能力
+- diversity | divers=多様な + ity=こと | 多様性
+- reality | real=現実の + ity=こと | 現実
+- safety | safe=安全な + ty=こと | 安全
+
+@ ance / ence / ancy / ency | 〜すること・状態 | ラテン語 -antia, -entia
+- performance | perform=行う + ance=こと | 実行、演奏、成績
+- existence | exist=存在する + ence=こと | 存在
+- tendency | tend=向かう + ency=こと | 傾向
+- frequency | frequ=たびたびの + ency=こと | 頻度
+
+@ ism | 主義・特徴 | ギリシャ語 -ismos
+- capitalism | capital=資本 + ism=主義 | 資本主義
+- optimism | optim=最良の + ism=考え方 | 楽観主義
+- criticism | critic=批評 + ism=こと | 批判、批評
+
+@ ship | 状態・資格・技能 | 古英語 -scipe「形、状態」
+- friendship | friend=友人 + ship=関係 | 友情
+- leadership | leader=指導者 + ship=資質 | 指導力
+- citizenship | citizen=市民 + ship=資格 | 市民権
+
+@ hood | 時期・状態・集団 | 古英語 had「状態、身分」
+- childhood | child=子ども + hood=時期 | 子ども時代
+- neighborhood | neighbor=隣人 + hood=集団 | 近所
+- likelihood | likeli=ありそうな + hood=状態 | 可能性
+
+@ dom | 状態・領域 | 古英語 dom「定め、状態」
+- freedom | free=自由な + dom=状態 | 自由
+- wisdom | wis=賢い + dom=状態 | 知恵
+- kingdom | king=王 + dom=領域 | 王国
+
+@ logy / ology | 学問・論 | ギリシャ語 -logia（logos「言葉」から）
+- biology | bio=生命 + logy=学問 | 生物学
+- psychology | psych=心 + ology=学問 | 心理学
+- technology | techno=技術 + logy=学 | 科学技術
+
+@ ure | 〜すること・結果 | ラテン語 -ura
+- failure | fail=失敗する + ure=こと | 失敗
+- pressure | press=押す + ure=こと | 圧力
+- exposure | expos=さらす + ure=こと | さらされること
+
+@ age | 〜すること・集合・状態 | フランス語 -age（ラテン語 -aticum から）
+- shortage | short=不足した + age=状態 | 不足
+- storage | stor=蓄える + age=こと | 保管
+- heritage | herit=受け継ぐ + age=もの | 遺産
+
+@ th | 〜であること | 古英語 -þu
+? 形容詞・動詞から名詞を作る。つづりが少し変わる（deep → depth、long → length）。
+- growth | grow=育つ + th=こと | 成長
+- width | wid=広い + th=こと | 幅
+- strength | streng=強い + th=こと | 強さ
+
+## 形容詞を作る
+@ able / ible | 〜できる・〜に値する | ラテン語 -abilis, -ibilis
+? 受け身の「〜されうる」になることが多い。reliable は「頼られうる」→ 頼りになる。
+- reliable | reli=頼る + able=できる | 頼りになる
+- sustainable | sustain=持続させる + able=できる | 持続可能な
+- visible | vis=見る + ible=できる | 目に見える
+- considerable | consider=考える + able=値する | かなりの
+
+@ ful | 〜に満ちた | 古英語 full「いっぱいの」
+- meaningful | meaning=意味 + ful=満ちた | 意味のある
+- harmful | harm=害 + ful=満ちた | 有害な
+- grateful | grate=感謝の + ful=満ちた | 感謝している
+
+@ less | 〜のない | 古英語 leas「〜を欠いた」
+? -less は「less（より少ない）」ではなく「〜がない」。countless は「数えきれない」で量が多い。
+- careless | care=注意 + less=ない | 不注意な
+- countless | count=数える + less=できない | 無数の
+- helpless | help=助け + less=ない | 無力な
+
+@ ous / ious / uous | 〜に満ちた・〜の性質の | ラテン語 -osus（フランス語経由）
+- dangerous | danger=危険 + ous=満ちた | 危険な
+- various | vari=さまざまな + ous=〜の | さまざまな
+- ambitious | ambiti=野心 + ous=満ちた | 野心的な
+
+@ al / ial | 〜の・〜に関する | ラテン語 -alis
+- cultural | cultur=文化 + al=〜の | 文化的な
+- natural | natur=自然 + al=〜の | 自然な
+- essential | essenti=本質 + al=〜の | 不可欠な、本質的な
+
+@ ive / itive | 〜の性質がある・〜しがちな | ラテン語 -ivus
+- active | act=行う + ive=性質のある | 活動的な
+- effective | effect=効果 + ive=性質のある | 効果的な
+- creative | creat=作り出す + ive=性質のある | 創造的な
+- sensitive | sens=感じる + itive=しやすい | 敏感な
+
+@ ic / ical / ics | 〜の・〜に関する（学問） | ギリシャ語 -ikos、ラテン語 -icus
+? economic は「経済の」、economical は「節約になる」。-ic と -ical で意味がずれる語に注意。複数形の -ics は学問名。
+- economic | econom=経済 + ic=〜の | 経済の
+- economical | econom=経済 + ical=〜な | 経済的な、節約になる
+- historical | histor=歴史 + ical=〜の | 歴史の
+- economics | econom=経済 + ics=学 | 経済学
+
+@ ish | 〜のような・〜じみた・やや | 古英語 -isc
+? 人を表す語につくと「〜じみた（悪い意味）」になりやすい。childlike はよい意味、childish は悪い意味。
+- childish | child=子ども + ish=じみた | 子どもっぽい
+- selfish | self=自分 + ish=〜な | 利己的な
+- foolish | fool=ばか + ish=のような | 愚かな
+
+@ y | 〜の多い・〜の性質の | 古英語 -ig
+- healthy | health=健康 + y=多い | 健康な
+- noisy | nois=騒音 + y=多い | うるさい
+- wealthy | wealth=富 + y=多い | 裕福な
+
+@ ary / ory / atory | 〜に関する・〜の場所 | ラテン語 -arius, -orius
+- imaginary | imagin=想像する + ary=〜の | 想像上の
+- compulsory | compuls=強いる + ory=〜の | 義務的な
+- laboratory | labor=働く + atory=場所 | 実験室
+
+@ ward | 〜の方向へ | 古英語 -weard
+- backward | back=後ろ + ward=方向へ | 後ろ向きの、遅れた
+- toward | to=〜へ + ward=方向に | 〜の方へ
+
+@ some | 〜を生じる・〜の傾向がある | 古英語 -sum
+- troublesome | trouble=面倒 + some=生じる | 厄介な
+- tiresome | tire=疲れさせる + some=傾向がある | うんざりする
+
+## 動詞を作る
+@ ize / ise | 〜にする・〜化する | ギリシャ語 -izein（ラテン語・フランス語経由）
+- realize | real=現実の + ize=〜にする | 実現する、気づく
+- modernize | modern=現代の + ize=〜化する | 近代化する
+- criticize | critic=批評 + ize=〜する | 批判する
+- utilize | util=役に立つ + ize=〜にする | 利用する
+
+@ ify / fy | 〜にする | ラテン語 -ficare（facere「作る」から）
+- simplify | simpl=単純な + ify=〜にする | 単純化する
+- identify | ident=同じ + ify=〜にする | 特定する、同一視する
+- justify | just=正しい + ify=〜にする | 正当化する
+- classify | class=分類 + ify=〜にする | 分類する
+
+@ en | 〜にする・〜になる | 古英語 -nian
+- widen | wid=広い + en=〜にする | 広げる
+- strengthen | strength=強さ + en=〜にする | 強化する
+- shorten | short=短い + en=〜にする | 短くする
+- weaken | weak=弱い + en=〜にする | 弱める
+
+@ ate | 〜にする・〜させる | ラテン語 -atus（過去分詞）
+? 形容詞の -ate（fortunate など）もあるので、動詞とは限らない。
+- motivate | motiv=動機 + ate=〜させる | 動機づける
+- activate | activ=活動的な + ate=〜にする | 活性化する
+- regulate | regul=規則 + ate=〜にする | 規制する
+
+## 副詞を作る
+@ ly | 〜に・〜のように | 古英語 -lice「〜の形をした」
+? 形容詞の -ly（friendly・costly）もある。hardly は「ほとんど〜ない」と意味が大きく変わる。
+- rapidly | rapid=速い + ly=〜に | 急速に
+- largely | large=大きい + ly=〜に | 主に、大部分は
+- hardly | hard=懸命な + ly=〜に | ほとんど〜ない
+
+@ wise | 〜の方法で・〜に関して | 古英語 wise「方法」
+- otherwise | other=ほかの + wise=方法で | さもなければ、別のやり方で
+- likewise | like=同様の + wise=方法で | 同様に
+- clockwise | clock=時計 + wise=方向に | 時計回りに
