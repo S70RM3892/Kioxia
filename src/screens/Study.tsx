@@ -411,6 +411,7 @@ export default function Study({
         {question.forced && <span className="chip">確認</span>}
         {/* やさしい語の難しい語義では、語のレベル（A1 など）を出すと誤解を招くので「多義」とする */}
         {word.level && <span className="level-chip">{word.level === 'A1' || word.level === 'A2' ? '多義' : word.level}</span>}
+        {word.tags?.includes('推測') && <span className="level-chip">推測語</span>}
         {PLAN_TITLES[plan.kind] && <span className="chip">{PLAN_TITLES[plan.kind]}</span>}
         {paceNote && (
           <span className="chip pace-chip" role="status">

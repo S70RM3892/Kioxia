@@ -47,6 +47,7 @@ export function SenseDetail({
         {word.pronunciation && <span className="muted"> {word.pronunciation}</span>}
         <span className="pos-chip">{POS_LABELS[word.pos]}</span>
         {word.level && <span className="level-chip">{word.level}</span>}
+        {word.tags?.includes('推測') && <span className="level-chip" title="京大では語形・文脈から推測すれば足りる語">推測語</span>}
         <StarButton wordId={word.id} />
       </div>
       {core && <CoreImage entry={core} />}

@@ -8,7 +8,7 @@
 - | 年代記、記録 | | A monk kept a detailed {{chronicle}} of the famines that struck the region. | ある修道士が、その地方を襲った飢饉の詳しい年代記を残した。
 - verb | ～を記録する、年代順に記す | | Her diary {{chronicles}} the daily life of a small fishing village during the war. | 彼女の日記は、戦時中の小さな漁村の日々の暮らしを記録している。
 
-@ archival | adjective | 7890 | 予想,B2
+@ archival | adjective | 7890 | 予想,B2,推測
 - | 記録文書の、公文書館の | archival records | Historians found the letters while searching through {{archival}} material in the city library. | 歴史家たちは、市の図書館で記録資料を調べている間にその手紙を見つけた。
 
 @ imperialism | noun | 7610 | 予想,B2
@@ -20,7 +20,7 @@
 @ colonize | verb | 7523 | 予想,B2
 - | ～を植民地化する、～に入植する | | When Europeans {{colonized}} the islands, they ignored the land rights of the people already living there. | ヨーロッパ人がその島々を植民地化したとき、すでにそこに住んでいた人々の土地の権利を無視した。
 
-@ subjugate | verb | 8032 | 予想,B2
+@ subjugate | verb | 8032 | 予想,B2,推測
 - | ～を支配下に置く、征服する | | The empire {{subjugated}} neighboring peoples and forced them to pay heavy taxes. | その帝国は近隣の民族を支配下に置き、重い税を払わせた。
 
 @ assimilation | noun | 7627 | 予想,B2
@@ -29,7 +29,7 @@
 @ nomadic | adjective | 7478 | 予想,B2
 - | 遊牧の、放浪する | | {{Nomadic}} herders moved with their animals according to the seasons. | 遊牧民は季節に合わせて家畜とともに移動した。
 
-@ agrarian | adjective | 7701 | 予想,B2
+@ agrarian | adjective | 7701 | 予想,B2,推測
 - | 農業の、農耕社会の | an agrarian society | In an {{agrarian}} society, the rhythm of life followed the planting and harvesting of crops. | 農耕社会では、生活のリズムは作物の植え付けと収穫に従っていた。
 
 
@@ -37,23 +37,23 @@
 @ clan | noun | 4321 | 予想,B1
 - | 氏族、一族 | | Each {{clan}} claimed descent from a different animal ancestor. | それぞれの氏族は、異なる動物の祖先の子孫であると主張していた。
 
-@ folktale | noun | 4993 | 予想,B1
+@ folktale | noun | 4993 | 予想,B1,推測
 - | 民話、昔話 | | The same {{folktale}} appears in slightly different forms in many parts of Asia. | 同じ民話が、アジアの多くの地域で少しずつ違った形で現れる。
 
 @ literate | adjective | 7428 | 予想,B2
 - | 読み書きのできる | | Only a small fraction of the population was {{literate}} in the eighteenth century. | 18 世紀には、読み書きのできる人は人口のごく一部にすぎなかった。
 - | （分野に）精通した | computer literate | To be fully {{literate}} in science, one must understand how evidence is weighed. | 科学に十分通じているためには、証拠がどのように評価されるかを理解していなければならない。
 
-@ scribe | noun | 7548 | 予想,B2
+@ scribe | noun | 7548 | 予想,B2,推測
 - | 書記、写字生 | | Ancient {{scribes}} spent years learning hundreds of written symbols. | 古代の書記たちは何百もの文字を覚えるのに何年も費やした。
 
-@ transcribe | verb | 7793 | 予想,B2
+@ transcribe | verb | 7793 | 予想,B2,推測
 - | ～を書き起こす、書き写す | | Researchers {{transcribed}} the elders' stories before the last speakers of the language passed away. | 研究者たちは、その言語の最後の話者が亡くなる前に長老たちの物語を書き起こした。
 
 @ scroll | noun | 4556 | 予想,B1
 - | 巻物 | | The {{scroll}} was so fragile that it could only be opened with special tools. | その巻物はとてももろく、特別な道具を使わなければ開くことができなかった。
 
-@ lexicon | noun | 7781 | 予想,B2
+@ lexicon | noun | 7781 | 予想,B2,推測
 - | 語彙、語彙目録 | | New technologies constantly add words to the {{lexicon}} of everyday speech. | 新しい技術は、日常の話し言葉の語彙に絶えず言葉を加えている。
 
 @ syntax | noun | 7411 | 予想,B2
@@ -66,10 +66,10 @@
 @ bilingual | adjective | 4937 | 予想,B1
 - | 2 か国語を話す、2 言語の | | Children raised in {{bilingual}} homes often switch between languages without effort. | 2 言語の家庭で育った子どもは、しばしば苦もなく言語を切り替える。
 
-@ multilingual | adjective | 8084 | 予想,B2
+@ multilingual | adjective | 8084 | 予想,B2,推測
 - | 多言語の、多言語を話す | | In this {{multilingual}} city, a single shop sign may be written in four languages. | この多言語の都市では、一枚の店の看板が 4 つの言語で書かれていることもある。
 
-@ monolingual | adjective | 8083 | 予想,B2
+@ monolingual | adjective | 8083 | 予想,B2,推測
 - | 1 言語だけを話す、単一言語の | | {{Monolingual}} speakers may not notice how much their language shapes their thinking. | 1 つの言語しか話さない人は、言語がどれほど自分の思考を形作っているかに気づかないかもしれない。
 
 @ revitalize | verb | 7546 | 予想,B2
@@ -79,7 +79,7 @@
 - | ～を（ある状態に）する | render A B | The flood {{rendered}} the ancient documents almost impossible to read. | 洪水によって、その古文書はほとんど読めない状態になった。
 - | ～を翻訳する、表現する | render A into B | It is difficult to {{render}} the poet's playful rhythms into another language. | その詩人の遊び心ある韻律を別の言語に訳すのは難しい。
 
-@ untranslatable | adjective | 7934 | 予想,B2
+@ untranslatable | adjective | 7934 | 予想,B2,推測
 - | 翻訳できない | | Some words are said to be {{untranslatable}} because they carry a whole way of life. | ある語は生活様式全体を担っているため、翻訳できないと言われる。
 
 
@@ -100,7 +100,7 @@
 @ allude | verb | 7626 | 予想,B2
 - | それとなく言及する、ほのめかす | allude to A | The title of the novel {{alludes}} to a famous ancient myth. | その小説の題名は、ある有名な古代神話をほのめかしている。
 
-@ allusion | noun | 7765 | 予想,B2
+@ allusion | noun | 7765 | 予想,B2,推測
 - | 言及、ほのめかし | make an allusion to A | The poem is full of {{allusions}} to the Bible that modern readers may miss. | その詩は、現代の読者が見落としかねない聖書への言及に満ちている。
 
 @ symbolize | verb | 4929 | 予想,B1
@@ -120,10 +120,10 @@
 - | 年代順、年表、年代学 | | Without written records, establishing the {{chronology}} of early events is extremely difficult. | 文字記録がなければ、初期の出来事の年代順を確定するのは極めて難しい。
 
 
-@ premodern | adjective | 8099 | 予想,B2
+@ premodern | adjective | 8099 | 予想,B2,推測
 - | 前近代の | | In {{premodern}} societies, most people never traveled far from where they were born. | 前近代の社会では、ほとんどの人は生まれた場所から遠くへ旅することがなかった。
 
-@ anachronism | noun | 7800 | 予想,B2
+@ anachronism | noun | 7800 | 予想,B2,推測
 - | 時代錯誤、時代遅れのもの | | Judging ancient people by modern moral standards is a kind of {{anachronism}}. | 古代の人々を現代の道徳基準で裁くのは、一種の時代錯誤である。
 
 
@@ -131,13 +131,13 @@
 - | 回顧的な、過去にさかのぼる | | {{Retrospective}} accounts written decades later are often shaped by what happened afterward. | 何十年も後に書かれた回想的な記述は、その後の出来事に影響されていることが多い。
 - noun | 回顧展 | | The museum held a {{retrospective}} of the artist's work from all periods of her career. | その美術館は、その画家の全時期の作品の回顧展を開いた。
 
-@ bygone | adjective | 7522 | 予想,B2
+@ bygone | adjective | 7522 | 予想,B2,推測
 - | 過ぎ去った、昔の | a bygone era | The photographs offer a glimpse of a {{bygone}} age when the streets were full of horses. | その写真は、通りが馬であふれていた過ぎ去った時代を垣間見せてくれる。
 
-@ contemporaneous | adjective | 8056 | 予想,B2
+@ contemporaneous | adjective | 8056 | 予想,B2,推測
 - | 同時代の、同時期の | contemporaneous with A | {{Contemporaneous}} reports of the battle disagree on almost every detail. | その戦いについての同時代の報告は、ほとんどあらゆる細部で食い違っている。
 
-@ commemoration | noun | 7804 | 予想,B2
+@ commemoration | noun | 7804 | 予想,B2,推測
 - | 記念、追悼 | in commemoration of A | A ceremony was held in {{commemoration}} of those who died in the earthquake. | 地震で亡くなった人々を追悼して式典が開かれた。
 
 
@@ -167,20 +167,20 @@
 @ ethnicity | noun | 7604 | 予想,B2
 - | 民族性、民族 | | Language is often a stronger marker of {{ethnicity}} than appearance. | 言語は、外見よりも民族を示す強いしるしであることが多い。
 
-@ ethnography | noun | 8066 | 予想,B2
+@ ethnography | noun | 8066 | 予想,B2,推測
 - | 民族誌 | | Her {{ethnography}} describes the daily lives of fishermen on a remote island. | 彼女の民族誌は、遠く離れた島の漁師たちの日常生活を記述している。
 
-@ fieldwork | noun | 7605 | 予想,B2
+@ fieldwork | noun | 7605 | 予想,B2,推測
 - | 現地調査、実地研究 | | During two years of {{fieldwork}}, the anthropologist lived with a family in the village. | 2 年間の現地調査の間、その人類学者は村の一家と暮らした。
 
 @ informant | noun | 6055 | 予想,B2
 - | （調査の）情報提供者、話者 | | The linguist relied on a few elderly {{informants}} who still remembered the old words. | その言語学者は、古い言葉をまだ覚えている数人の年配の話者に頼った。
 
 
-@ ethnocentric | adjective | 8004 | 予想,B2
+@ ethnocentric | adjective | 8004 | 予想,B2,推測
 - | 自民族中心の | | Early explorers often gave {{ethnocentric}} descriptions of the peoples they met. | 初期の探検家は、出会った民族について自民族中心的な記述をすることが多かった。
 
-@ barbarian | noun | 6503 | 予想,B2
+@ barbarian | noun | 6503 | 予想,B2,推測
 - | 野蛮人、未開人 | | The Greeks called anyone who did not speak Greek a {{barbarian}}. | ギリシャ人は、ギリシャ語を話さない者を誰でも野蛮人と呼んだ。
 
 @ civilized | adjective | 4120 | 予想,B1
@@ -196,10 +196,10 @@
 @ storytelling | noun | 4912 | 予想,B1
 - | 物語ること、語り | | {{Storytelling}} was the main way that history was preserved before writing. | 文字以前には、物語ることが歴史を保存する主な方法だった。
 
-@ recitation | noun | 7256 | 予想,B2
+@ recitation | noun | 7256 | 予想,B2,推測
 - | 暗唱、朗読 | | Students learned the poems through daily {{recitation}} rather than silent reading. | 生徒たちは黙読ではなく毎日の暗唱によって詩を覚えた。
 
-@ mnemonic | adjective | 7253 | 予想,B2
+@ mnemonic | adjective | 7253 | 予想,B2,推測
 - | 記憶を助ける | | Rhyme and rhythm served as {{mnemonic}} devices for poets who could not write. | 韻と韻律は、文字を書けない詩人にとって記憶を助ける工夫だった。
 
 @ chant | verb | 4554 | 予想,B1
@@ -222,17 +222,17 @@
 @ parody | noun | 7074 | 予想,B2
 - | 風刺的な模倣、パロディー | | The play is a {{parody}} of the heroic tales that were popular at the time. | その劇は、当時人気のあった英雄物語をもじったものである。
 
-@ allegory | noun | 7556 | 予想,B2
+@ allegory | noun | 7556 | 予想,B2,推測
 - | 寓話、寓意 | | The story of the farm can be read as an {{allegory}} of a political revolution. | その農場の物語は、政治革命の寓話として読むことができる。
 
 @ fable | noun | 4932 | 予想,B1
 - | 寓話、作り話 | | In the {{fable}}, a proud rabbit loses a race to a slow but steady turtle. | その寓話では、うぬぼれたウサギが、のろいが着実なカメに競走で負ける。
 
-@ parable | noun | 7680 | 予想,B2
+@ parable | noun | 7680 | 予想,B2,推測
 - | たとえ話 | | Teachers have long used {{parables}} to convey moral lessons in simple form. | 教師たちは昔から、道徳的な教えを簡単な形で伝えるためにたとえ話を用いてきた。
 
 
-@ authorship | noun | 7802 | 予想,B2
+@ authorship | noun | 7802 | 予想,B2,推測
 - | 著者であること、原作者 | | Scholars still debate the {{authorship}} of several plays from that period. | 学者たちは、その時代のいくつかの劇の作者が誰かについて今も議論している。
 
 
@@ -242,49 +242,49 @@
 - | 多数性、多様性 | a plurality of A | The city has always been home to a {{plurality}} of faiths and languages. | その都市は昔から多様な信仰と言語の拠り所となってきた。
 
 
-@ etymology | noun | 7742 | 予想,B2
+@ etymology | noun | 7742 | 予想,B2,推測
 - | 語源、語源学 | | The {{etymology}} of a word can reveal surprising links between distant cultures. | 単語の語源は、遠く離れた文化の間の意外なつながりを明らかにすることがある。
 
-@ loanword | noun | 8082 | 予想,B2
+@ loanword | noun | 8082 | 予想,B2,推測
 - | 借用語、外来語 | | Japanese contains thousands of {{loanwords}} taken from Chinese and English. | 日本語には中国語や英語から取り入れられた何千もの借用語がある。
 
 @ intonation | noun | 7644 | 予想,B2
 - | 抑揚、イントネーション | | The same sentence can be a statement or a question depending on its {{intonation}}. | 同じ文でも、抑揚によって平叙文にも疑問文にもなりうる。
 
 
-@ juxtapose | verb | 7913 | 予想,B2
+@ juxtapose | verb | 7913 | 予想,B2,推測
 - | ～を並べて置く、並置する | juxtapose A with B | The exhibition {{juxtaposes}} ancient pottery with modern designs inspired by it. | その展覧会は古代の陶器と、それに着想を得た現代のデザインを並べて展示している。
 
-@ juxtaposition | noun | 7714 | 予想,B2
+@ juxtaposition | noun | 7714 | 予想,B2,推測
 - | 並置、対比 | | The poem's power comes from the {{juxtaposition}} of beauty and violence. | その詩の力は、美と暴力の対比から生まれている。
 
 @ attest | verb | 7289 | 予想,B2
 - | 証明する、裏付ける | attest to A | The many surviving letters {{attest}} to the close friendship between the two writers. | 残された多くの手紙は、2 人の作家の間の親しい友情を裏付けている。
 
-@ vestige | noun | 7490 | 予想,B2
+@ vestige | noun | 7490 | 予想,B2,推測
 - | 名残、痕跡 | | A few stone walls are the only {{vestige}} of the once-great city. | わずかな石壁が、かつての大都市の唯一の名残である。
 
 @ remnant | noun | 7585 | 予想,B2
 - | 残り、残存物、名残 | | The festival is a {{remnant}} of an older religion that existed before Buddhism arrived. | その祭りは、仏教伝来以前に存在した古い宗教の名残である。
 
-@ shard | noun | 7062 | 予想,B2
+@ shard | noun | 7062 | 予想,B2,推測
 - | （陶器・ガラスの）破片 | | Archaeologists pieced together thousands of pottery {{shards}} to reconstruct the vessels. | 考古学者たちは何千もの土器の破片をつなぎ合わせて器を復元した。
 
 @ ceramic | adjective | 5455 | 予想,B2
 - | 陶磁器の、焼き物の | | {{Ceramic}} pots survive far longer in the ground than wooden tools. | 陶器の壺は木製の道具よりはるかに長く地中で残る。
 
-@ fragmentary | adjective | 7956 | 予想,B2
+@ fragmentary | adjective | 7956 | 予想,B2,推測
 - | 断片的な | | Our knowledge of the ancient kingdom is {{fragmentary}}, based on a few broken inscriptions. | その古代王国についての我々の知識は、いくつかの壊れた碑文に基づく断片的なものである。
 
 
-@ perishable | adjective | 7540 | 予想,B2
+@ perishable | adjective | 7540 | 予想,B2,推測
 - | 腐りやすい、消えやすい | | Because cloth and wood are {{perishable}}, we know little about everyday objects of the period. | 布や木は朽ちやすいので、その時代の日用品についてはほとんどわかっていない。
 
-@ ephemeral | adjective | 7638 | 予想,B2
+@ ephemeral | adjective | 7638 | 予想,B2,推測
 - | はかない、つかの間の | | Unlike printed books, oral performances were {{ephemeral}} and left no physical trace. | 印刷された本とは異なり、口頭の上演ははかなく、物理的な痕跡を残さなかった。
 
 
-@ connoisseur | noun | 7135 | 予想,B2
+@ connoisseur | noun | 7135 | 予想,B2,推測
 - | 目利き、鑑定家、通 | | Even {{connoisseurs}} were fooled by the skillful copy of the old master. | その巨匠の巧みな模写には、目利きでさえだまされた。
 
 @ acclaim | noun | 7286 | 予想,B2
@@ -295,39 +295,39 @@
 @ prolific | adjective | 7408 | 予想,B2
 - | 多作の、多産な | | A {{prolific}} writer, he produced more than a hundred books in his lifetime. | 多作な作家で、彼は生涯に 100 冊以上の本を著した。
 
-@ virtuoso | noun | 7262 | 予想,B2
+@ virtuoso | noun | 7262 | 予想,B2,推測
 - | 名人、達人 | | The young violinist was hailed as a {{virtuoso}} at the age of twelve. | その若いバイオリン奏者は 12 歳で名手と称された。
 
-@ improvisation | noun | 7348 | 予想,B2
+@ improvisation | noun | 7348 | 予想,B2,推測
 - | 即興、即興演奏 | | Jazz musicians value {{improvisation}} over strict faithfulness to a written score. | ジャズ奏者は書かれた楽譜への厳密な忠実さよりも即興を重んじる。
 
 @ curator | noun | 6924 | 予想,B2
 - | （博物館・美術館の）学芸員 | | The {{curator}} chose objects that would tell the story of ordinary people. | その学芸員は、普通の人々の物語を伝える品々を選んだ。
 
-@ repatriate | verb | 7877 | 予想,B2
+@ repatriate | verb | 7877 | 予想,B2,推測
 - | ～を本国へ返す、送還する | | The museum agreed to {{repatriate}} the sacred objects to the community they came from. | その博物館は聖なる品々を元の共同体に返還することに同意した。
 
 
 
 
 
-@ revisionist | adjective | 7545 | 予想,B2
+@ revisionist | adjective | 7545 | 予想,B2,推測
 - | 修正主義の、通説を見直す | | {{Revisionist}} historians argue that the famous victory was largely a matter of luck. | 修正主義の歴史家たちは、その有名な勝利は大部分が運によるものだったと主張する。
 
-@ reinterpret | verb | 8102 | 予想,B2
+@ reinterpret | verb | 8102 | 予想,B2,推測
 - | ～を解釈し直す | | Each generation {{reinterprets}} the classics in the light of its own concerns. | どの世代も、自らの関心に照らして古典を解釈し直す。
 
-@ erasure | noun | 7904 | 予想,B2
+@ erasure | noun | 7904 | 予想,B2,推測
 - | 消去、抹消 | | Critics warned that the new textbook led to the {{erasure}} of women from national history. | 批評家たちは、新しい教科書が国の歴史から女性を消し去ることにつながると警告した。
 
-@ obliterate | verb | 7403 | 予想,B2
+@ obliterate | verb | 7403 | 予想,B2,推測
 - | ～を跡形もなく消し去る、破壊する | | The flood {{obliterated}} the village, leaving only a few foundations behind. | 洪水はその村を跡形もなく消し去り、わずかな土台だけが残った。
 
-@ romanticize | verb | 7618 | 予想,B2
+@ romanticize | verb | 7618 | 予想,B2,推測
 - | ～を美化する、理想化して描く | | It is easy to {{romanticize}} rural life while forgetting its hardship and poverty. | 農村の暮らしを、その苦労や貧しさを忘れて美化するのはたやすい。
 
 
-@ legitimize | verb | 7814 | 予想,B2
+@ legitimize | verb | 7814 | 予想,B2,推測
 - | ～を正当化する、合法化する | | Rulers used myths of divine descent to {{legitimize}} their power. | 支配者たちは自らの権力を正当化するために、神の血を引くという神話を利用した。
 
 
@@ -342,7 +342,7 @@
 
 
 
-@ westernize | verb | 8113 | 予想,B2
+@ westernize | verb | 8113 | 予想,B2,推測
 - | ～を西洋化する | | The government sought to {{westernize}} the country by importing foreign laws and dress. | 政府は外国の法律や服装を取り入れることで国を西洋化しようとした。
 
 @ colloquial | adjective | 7896 | 予想,B2
@@ -358,20 +358,20 @@
 @ afterlife | noun | 6580 | 予想,B2
 - | 来世、死後の世界 | | Objects placed in the tomb were meant to serve the king in the {{afterlife}}. | 墓に納められた品々は、来世で王に仕えるためのものだった。
 
-@ custodian | noun | 6900 | 予想,B2
+@ custodian | noun | 6900 | 予想,B2,推測
 - | 管理者、守り手 | | Elders were regarded as the {{custodians}} of the community's history and laws. | 長老たちは、共同体の歴史と掟の守り手とみなされていた。
 
-@ dispossess | verb | 7850 | 予想,B2
+@ dispossess | verb | 7850 | 予想,B2,推測
 - | ～から（土地・財産を）奪う | dispossess A of B | Settlers {{dispossessed}} the native people of their hunting grounds. | 入植者たちは先住民から狩猟地を奪った。
 
-@ emancipate | verb | 7708 | 予想,B2
+@ emancipate | verb | 7708 | 予想,B2,推測
 - | ～を解放する | emancipate A from B | Reading {{emancipated}} many workers from complete dependence on their employers' opinions. | 読書は、多くの労働者を雇い主の意見への全面的な依存から解き放った。
 
 
 @ elder | noun | 4050 | 予想,B1
 - | 長老、年長者 | | The village {{elders}} met to decide how the water would be shared. | 村の長老たちが集まり、水をどう分けるかを決めた。
 
-@ craftsmanship | noun | 7116 | 予想,B2
+@ craftsmanship | noun | 7116 | 予想,B2,推測
 - | 職人の技能、技巧 | | The fine {{craftsmanship}} of the jewelry suggests that it was made for royalty. | その装身具の精巧な細工は、それが王族のために作られたことを示している。
 
 @ paraphrase | verb | 7580 | 予想,B2
@@ -381,16 +381,16 @@
 - | 注釈、語釈 | | Medieval readers wrote {{glosses}} in the margins to explain difficult words. | 中世の読者は難しい語を説明するため余白に注釈を書き込んだ。
 - verb | 取り繕う、うわべを飾る | gloss over A | Official histories tend to {{gloss}} over the darker episodes of the nation's past. | 公式の歴史は、国の過去の暗い出来事を取り繕いがちである。
 
-@ annotate | verb | 7889 | 予想,B2
+@ annotate | verb | 7889 | 予想,B2,推測
 - | ～に注釈を付ける | | The editor carefully {{annotated}} the letters for modern readers. | 編者は現代の読者のためにその手紙に丁寧に注釈を付けた。
 
-@ unwritten | adjective | 5523 | 予想,B2
+@ unwritten | adjective | 5523 | 予想,B2,推測
 - | 文字のない、不文の、暗黙の | an unwritten rule | For most of human history, languages were {{unwritten}} and existed only in speech. | 人類の歴史の大部分において、言語は文字をもたず、話し言葉としてのみ存在した。
 
 @ legible | adjective | 7612 | 予想,B2
 - | 判読できる、読みやすい | | Only a few lines of the damaged letter remain {{legible}}. | 傷んだ手紙のうち、判読できるのはわずか数行だけだ。
 
-@ illegible | adjective | 7678 | 予想,B2
+@ illegible | adjective | 7678 | 予想,B2,推測
 - | 判読できない | | The scribe's handwriting was so poor that parts of the record are {{illegible}}. | 書記の字があまりにひどかったため、記録の一部は判読できない。
 
 
@@ -409,7 +409,7 @@
 @ amnesia | noun | 6115 | 予想,B2
 - | 記憶喪失、忘却 | collective amnesia | Some historians speak of a national {{amnesia}} about the war's victims. | その戦争の犠牲者について国民的な忘却があると語る歴史家もいる。
 
-@ steeped in | phrase | 8042 | 予想,B2
+@ steeped in | phrase | 8042 | 予想,B2,推測
 - | ～に満ちた、～が染み込んだ | be steeped in A | The old town is {{steeped in}} history, with every street named after a past event. | その古い町は歴史に満ちていて、どの通りも過去の出来事にちなんで名付けられている。
 
 @ come into being | phrase | 5045 | 予想,B2
@@ -418,7 +418,7 @@
 @ give voice to | phrase | 6243 | 予想,B2
 - | ～を表明する、～の声を代弁する | | Her novels {{give voice to}} people who were ignored by official histories. | 彼女の小説は、公式の歴史で無視された人々の声を代弁している。
 
-@ fall into disuse | phrase | 8046 | 予想,B2
+@ fall into disuse | phrase | 8046 | 予想,B2,推測
 - | 使われなくなる、すたれる | | Many traditional tools {{fell into disuse}} once factories began to make cheap substitutes. | 工場が安価な代用品を作り始めると、多くの伝統的な道具は使われなくなった。
 
 @ at the hands of | phrase | 5788 | 予想,B2
@@ -434,7 +434,7 @@
 - | ～を証言する、～の証拠となる | | The ruined castle walls {{bear witness to}} the violent history of the region. | 崩れた城壁はその地方の激しい歴史を物語っている。
 
 
-@ lingua franca | phrase | 8081 | 予想,B2
+@ lingua franca | phrase | 8081 | 予想,B2,推測
 - | 共通語、媒介言語 | | For centuries, Latin served as the {{lingua franca}} of European scholars. | 何世紀もの間、ラテン語はヨーロッパの学者たちの共通語の役割を果たした。
 
 @ oral tradition | phrase | 7727 | 予想,B2

@@ -6,7 +6,7 @@
 @ peril | noun | 8071 | C1
 - | （差し迫った）危険 | in peril | Scientists warn that coral reefs around the world are now in grave {{peril}}. | 科学者たちは、世界中のサンゴ礁が今や重大な危険にさらされていると警告している。
 
-@ pretentious | adjective | 8315 | C1
+@ pretentious | adjective | 8315 | C1,推測
 - | もったいぶった、気取った | | Some critics found the novel {{pretentious}}, full of difficult words that added little meaning. | 一部の批評家は、その小説を意味の乏しい難語に満ちた気取った作品だと感じた。
 
 @ spouse | noun | 6473 | B2
@@ -29,7 +29,7 @@
 - | 使い捨ての | | The city plans to ban {{disposable}} plastic cups in all public buildings next year. | 市は来年、すべての公共施設で使い捨てのプラスチックカップを禁止する予定だ。
 - | （収入が）自由に使える | disposable income | Young workers today have less {{disposable}} income than their parents did at the same age. | 今日の若い労働者は、同じ年齢の頃の親よりも自由に使える収入が少ない。
 
-@ inhuman | adjective | 6516 | B2
+@ inhuman | adjective | 6516 | B2,推測
 - | 非人間的な、冷酷な | | The report described the {{inhuman}} conditions in which the prisoners were forced to live. | 報告書は、囚人たちが強いられた非人間的な生活環境を記述していた。
 
 @ tenure | noun | 8324 | C1
@@ -67,7 +67,7 @@
 @ credible | adjective | 6559 | B2
 - | 信頼できる、信用できる | | Journalists must check that their sources are {{credible}} before publishing a story. | 記者は記事を発表する前に、情報源が信頼できるかを確かめなければならない。
 
-@ manipulative | adjective | 8343 | C1
+@ manipulative | adjective | 8343 | C1,推測
 - | 人を操ろうとする、操作的な | | Some advertising is {{manipulative}}, playing on our fears rather than giving us facts. | 広告の中には、事実を伝えるのではなく恐怖心につけ込んで人を操ろうとするものがある。
 
 @ relevance | noun | 6576 | B2
@@ -124,7 +124,7 @@
 @ livelihood | noun | 8360 | C1
 - | 生計、暮らしの手段 | | Rising sea levels threaten the {{livelihood}} of millions of people who depend on fishing. | 海面上昇は、漁業に頼る何百万もの人々の生計を脅かしている。
 
-@ firsthand | adjective | 6644 | B2
+@ firsthand | adjective | 6644 | B2,推測
 - | 直接の、じかの | firsthand experience | Volunteering abroad gave her {{firsthand}} experience of poverty and its causes. | 海外でのボランティア活動によって、彼女は貧困とその原因をじかに経験した。
 
 @ conspicuous | adjective | 8366 | C1
@@ -152,7 +152,7 @@
 @ tedious | adjective | 6662 | B2
 - | 退屈な、うんざりする | | Machines now perform many {{tedious}} tasks that workers once had to do by hand. | かつて労働者が手作業でこなさねばならなかった退屈な作業の多くを今では機械が行う。
 
-@ unorthodox | adjective | 8380 | C1
+@ unorthodox | adjective | 8380 | C1,推測
 - | 型破りな、正統でない | | Her {{unorthodox}} teaching methods were at first criticized but later widely adopted. | 彼女の型破りな教授法は当初批判されたが、後に広く取り入れられた。
 
 @ accountable | adjective | 6666 | B2
@@ -189,7 +189,7 @@
 @ judicial | adjective | 8390 | C1
 - | 司法の、裁判の | | An independent {{judicial}} system is essential to protect citizens' rights. | 市民の権利を守るには独立した司法制度が不可欠だ。
 
-@ secretive | adjective | 6712 | B2
+@ secretive | adjective | 6712 | B2,推測
 - | 秘密主義の、隠し立てする | | The company has been very {{secretive}} about how it uses customers' data. | その会社は顧客のデータをどう使っているかについて非常に秘密主義的だ。
 
 @ adjacent | adjective | 8394 | C1
@@ -247,7 +247,7 @@
 @ hereditary | adjective | 8431 | C1
 - | 遺伝性の、世襲の | | Some forms of heart disease are {{hereditary}} and run in families. | 心臓病の中には遺伝性のものがあり、家系に現れる。
 
-@ uncharted | adjective | 8438 | C1
+@ uncharted | adjective | 8438 | C1,推測
 - | 未知の、地図にない | uncharted territory | Artificial intelligence is taking society into {{uncharted}} territory. | 人工知能は社会を未知の領域へと導いている。
 
 @ persecution | noun | 8434 | C1
@@ -265,7 +265,7 @@
 @ blatant | adjective | 8446 | C1
 - | あからさまな、露骨な | | The decision was a {{blatant}} violation of the workers' basic rights. | その決定は労働者の基本的権利のあからさまな侵害だった。
 
-@ unspoken | adjective | 8452 | C1
+@ unspoken | adjective | 8452 | C1,推測
 - | 暗黙の、口に出されない | unspoken rule | In every workplace there are {{unspoken}} rules that newcomers must gradually learn. | どの職場にも、新人が徐々に学ばねばならない暗黙のルールがある。
 
 @ collaborate | verb | 5366 | B2
@@ -277,7 +277,7 @@
 @ tact | noun | 8463 | C1
 - | 如才なさ、気配り | | Criticizing a colleague's work requires a great deal of {{tact}}. | 同僚の仕事を批判するには、かなりの気配りが必要だ。
 
-@ cynic | noun | 8460 | C1
+@ cynic | noun | 8460 | C1,推測
 - | 皮肉屋、冷笑家 | | {{Cynics}} argue that politicians care more about winning elections than solving problems. | 冷笑的な人々は、政治家は問題解決より選挙に勝つことを気にかけていると主張する。
 
 @ reside | verb | 8006 | C1
@@ -305,7 +305,7 @@
 @ monumental | adjective | 8092 | C1
 - | 記念碑的な、途方もない | | Compiling the first complete dictionary of the language was a {{monumental}} task. | その言語の最初の完全な辞書を編さんすることは途方もない仕事だった。
 
-@ willpower | noun | 6850 | B2
+@ willpower | noun | 6850 | B2,推測
 - | 意志の力、自制心 | | Changing a bad habit takes more than {{willpower}}; it also requires a good plan. | 悪い習慣を変えるには意志の力だけでは足りず、良い計画も必要だ。
 
 @ manifestation | noun | 8042 | C1
@@ -360,7 +360,7 @@
 @ fruitful | adjective | 8531 | C1
 - | 実りの多い、有益な | | The two leaders described their meeting as frank and {{fruitful}}. | 両首脳は会談を率直で実りの多いものだったと述べた。
 
-@ deplorable | adjective | 8529 | C1
+@ deplorable | adjective | 8529 | C1,推測
 - | 嘆かわしい、ひどい | | The refugees were living in {{deplorable}} conditions without clean water. | 難民たちはきれいな水もないひどい環境で暮らしていた。
 
 @ predecessor | noun | 8037 | C1
@@ -390,7 +390,7 @@
 @ reassure | verb | 6948 | B2
 - | ～を安心させる | reassure A that ～ | The doctor {{reassured}} the patient that the operation was quite safe. | 医師は手術が十分安全であると言って患者を安心させた。
 
-@ philanthropist | noun | 8551 | C1
+@ philanthropist | noun | 8551 | C1,推測
 - | 慈善家 | | A wealthy {{philanthropist}} donated millions to build schools in rural areas. | 裕福な慈善家が農村部に学校を建てるため何百万も寄付した。
 
 @ enlarge | verb | 5488 | B2
@@ -426,7 +426,7 @@
 @ extinguish | verb | 8096 | C1
 - | （火など）を消す、（希望など）を失わせる | | Firefighters took several hours to {{extinguish}} the forest fire. | 消防士たちが森林火災を消し止めるのに数時間かかった。
 
-@ impressionable | adjective | 8569 | C1
+@ impressionable | adjective | 8569 | C1,推測
 - | 影響を受けやすい、感じやすい | | Advertisers often target children because they are {{impressionable}}. | 子どもは影響を受けやすいので、広告主はしばしば子どもを標的にする。
 
 @ revisit | verb | 6971 | B2
@@ -435,7 +435,7 @@
 @ individuality | noun | 8097 | C1
 - | 個性 | | Some schools are criticized for suppressing students' {{individuality}}. | 生徒の個性を抑えつけているとして批判される学校もある。
 
-@ gratification | noun | 8578 | C1
+@ gratification | noun | 8578 | C1,推測
 - | 満足、喜び | instant gratification | Social media encourages a desire for instant {{gratification}}. | ソーシャルメディアは即座の満足を求める欲求を助長する。
 
 @ monarchy | noun | 7098 | B2
@@ -450,7 +450,7 @@
 @ novice | noun | 8589 | C1
 - | 初心者、未熟者 | | The course is designed for {{novices}} with no experience of programming. | その講座はプログラミングの経験がない初心者向けに作られている。
 
-@ antisocial | adjective | 6983 | B2
+@ antisocial | adjective | 6983 | B2,推測
 - | 反社会的な、非社交的な | antisocial behavior | The town introduced new measures to reduce {{antisocial}} behavior at night. | 町は夜間の迷惑行為を減らすための新たな対策を導入した。
 
 @ autobiography | noun | 6985 | B2
@@ -459,7 +459,7 @@
 @ deprivation | noun | 8597 | C1
 - | 欠乏、剝奪、貧困 | sleep deprivation | Long-term sleep {{deprivation}} can damage both memory and physical health. | 長期の睡眠不足は記憶力と身体の健康の両方を損ないうる。
 
-@ subtlety | noun | 8605 | C1
+@ subtlety | noun | 8605 | C1,推測
 - | 微妙さ、繊細さ、微妙な点 | | Machine translation often fails to capture the {{subtleties}} of poetry. | 機械翻訳は詩の微妙なニュアンスをとらえ損なうことが多い。
 
 @ misconduct | noun | 8602 | C1
@@ -517,7 +517,7 @@
 @ devoid | adjective | 8634 | C1
 - | （～が）欠けている、ない | be devoid of | The speech was long but completely {{devoid}} of new ideas. | その演説は長かったが、新しい考えがまったくなかった。
 
-@ mediocrity | noun | 8637 | C1
+@ mediocrity | noun | 8637 | C1,推測
 - | 凡庸、平凡 | | Fear of failure can trap a company in {{mediocrity}}. | 失敗への恐れが、会社を凡庸さの中に閉じ込めてしまうことがある。
 
 @ skepticism | noun | 8641 | C1
@@ -538,13 +538,13 @@
 @ bigotry | noun | 8647 | C1
 - | 偏見、偏狭さ | | Education is one of the most effective weapons against {{bigotry}}. | 教育は偏見に対抗する最も有効な武器の一つだ。
 
-@ headway | noun | 8655 | C1
+@ headway | noun | 8655 | C1,推測
 - | 前進、進歩 | make headway | Negotiators have made little {{headway}} in the talks on trade. | 交渉担当者たちは貿易協議でほとんど進展を見せていない。
 
 @ communal | adjective | 8070 | C1
 - | 共同の、共有の、地域社会の | | Students in the dormitory share a {{communal}} kitchen and bathroom. | 寮の学生たちは共同の台所と浴室を使っている。
 
-@ precautionary | adjective | 8661 | C1
+@ precautionary | adjective | 8661 | C1,推測
 - | 予防の、用心のための | as a precautionary measure | As a {{precautionary}} measure, the school was closed for two days. | 予防措置として、その学校は 2 日間休校となった。
 
 @ absurdity | noun | 8666 | C1
@@ -569,13 +569,13 @@
 @ redundancy | noun | 8677 | C1
 - | 余剰、冗長さ、（人員）整理 | | The factory closure led to hundreds of {{redundancies}} in the small town. | 工場の閉鎖により、その小さな町で何百人もの人員整理が行われた。
 
-@ animosity | noun | 8679 | C1
+@ animosity | noun | 8679 | C1,推測
 - | 敵意、憎しみ | animosity toward | Decades of conflict created deep {{animosity}} between the two communities. | 数十年にわたる対立が二つの共同体の間に深い敵意を生んだ。
 
 @ notable | adjective | 7140 | B2
 - | 注目すべき、著名な | | The most {{notable}} change in recent years is the rise of remote work. | 近年の最も注目すべき変化はリモートワークの広がりだ。
 
-@ rationalize | verb | 8114 | C1
+@ rationalize | verb | 8114 | C1,推測
 - | ～を正当化する、合理化する | | People often {{rationalize}} bad decisions instead of admitting their mistakes. | 人は過ちを認める代わりに、悪い決定をしばしば正当化する。
 
 @ conspire | verb | 8680 | C1
@@ -615,7 +615,7 @@
 @ ancestral | adjective | 8707 | C1
 - | 先祖の、先祖代々の | | The family still lives in its {{ancestral}} home in the mountains. | その一家は今も山あいの先祖代々の家に住んでいる。
 
-@ bureaucrat | noun | 8708 | C1
+@ bureaucrat | noun | 8708 | C1,推測
 - | 官僚、役人 | | Important decisions should be made by elected leaders, not unelected {{bureaucrats}}. | 重要な決定は選挙で選ばれていない官僚ではなく、選ばれた指導者が下すべきだ。
 
 @ repetitive | adjective | 7171 | B2
@@ -624,7 +624,7 @@
 @ multitude | noun | 8712 | C1
 - | 多数、大勢 | a multitude of | The internet offers a {{multitude}} of opinions on every possible subject. | インターネットはありとあらゆる話題について多数の意見を提供している。
 
-@ apprehensive | adjective | 8722 | C1
+@ apprehensive | adjective | 8722 | C1,推測
 - | 不安な、気づかう | be apprehensive about | Many parents are {{apprehensive}} about letting their children use smartphones. | 多くの親は子どもにスマートフォンを使わせることに不安を抱いている。
 
 @ intimidation | noun | 8730 | C1
@@ -633,7 +633,7 @@
 @ resilient | adjective | 8733 | C1
 - | 回復力のある、立ち直りの早い | | Children are often more {{resilient}} than adults expect after difficult experiences. | 子どもはつらい経験の後、大人が思う以上に立ち直りが早いことが多い。
 
-@ civility | noun | 8723 | C1
+@ civility | noun | 8723 | C1,推測
 - | 礼儀正しさ、丁重さ | | Online debate often lacks the basic {{civility}} found in face-to-face conversation. | ネット上の議論には、対面の会話に見られる基本的な礼儀が欠けていることが多い。
 
 @ longevity | noun | 8118 | C1
@@ -651,13 +651,13 @@
 @ linear | adjective | 8731 | C1
 - | 直線的な、一次元的な、線形の | | History does not always follow a {{linear}} path of progress. | 歴史は必ずしも直線的な進歩の道をたどるわけではない。
 
-@ justifiable | adjective | 8743 | C1
+@ justifiable | adjective | 8743 | C1,推測
 - | 正当と認められる、もっともな | | Is it ever {{justifiable}} to break the law for a moral cause? | 道徳的な理由のために法を破ることが正当化されることはあるのだろうか。
 
 @ depict | verb | 5545 | B2
 - | ～を描く、描写する | depict A as B | The film {{depicts}} scientists as lonely figures working in secret. | その映画は科学者を秘密裏に働く孤独な人物として描いている。
 
-@ indecisive | adjective | 7196 | B2
+@ indecisive | adjective | 7196 | B2,推測
 - | 優柔不断な、決着のつかない | | Voters lost patience with the {{indecisive}} leader who could never make up his mind. | 有権者は決して決断できない優柔不断な指導者に我慢できなくなった。
 
 @ shareholder | noun | 8746 | C1
@@ -675,10 +675,10 @@
 @ habitual | adjective | 8758 | C1
 - | 習慣的な、常習的な | | {{Habitual}} use of smartphones before bed can disturb sleep. | 寝る前に習慣的にスマートフォンを使うと睡眠が妨げられることがある。
 
-@ methodical | adjective | 8762 | C1
+@ methodical | adjective | 8762 | C1,推測
 - | 几帳面な、体系的な | | A {{methodical}} approach is essential when analyzing large amounts of data. | 大量のデータを分析するときには体系的な取り組み方が不可欠だ。
 
-@ reciprocate | verb | 8764 | C1
+@ reciprocate | verb | 8764 | C1,推測
 - | （好意など）に報いる、返礼する | | When someone helps us, we usually feel a strong urge to {{reciprocate}}. | 誰かに助けられると、私たちはたいてい何かお返しをしたいと強く感じる。
 
 @ electoral | adjective | 8755 | C1
@@ -696,7 +696,7 @@
 @ elicit | verb | 8771 | C1
 - | ～を引き出す | elicit A from B | The survey was designed to {{elicit}} honest answers from teenagers. | その調査は十代の若者から正直な回答を引き出すように作られていた。
 
-@ futility | noun | 8773 | C1
+@ futility | noun | 8773 | C1,推測
 - | 無益、むなしさ | | The novel explores the {{futility}} of war through the eyes of a young soldier. | その小説は若い兵士の目を通して戦争のむなしさを探っている。
 
 @ masculinity | noun | 8774 | C1
@@ -708,10 +708,10 @@
 @ tentative | adjective | 8781 | C1
 - | 仮の、暫定的な、ためらいがちな | | The two sides reached a {{tentative}} agreement late last night. | 両者は昨夜遅く暫定的な合意に達した。
 
-@ unattainable | adjective | 8782 | C1
+@ unattainable | adjective | 8782 | C1,推測
 - | 達成できない、手の届かない | | Advertising often promotes {{unattainable}} standards of beauty. | 広告はしばしば手の届かない美の基準を広めている。
 
-@ abnormality | noun | 8748 | C1
+@ abnormality | noun | 8748 | C1,推測
 - | 異常、異常なもの | | The scan revealed a small {{abnormality}} in the patient's heart. | 検査で患者の心臓に小さな異常が見つかった。
 
 @ paradigm | noun | 8010 | C1

@@ -115,7 +115,7 @@
 @ hang onto | phrase | 4208 | 京大,B2
 - | ～にしがみつく、～を手放さない | hang on to A とも | Many people {{hang onto}} old beliefs even when the evidence is against them. | 多くの人は証拠に反していても古い信念にしがみつく。
 
-@ hereafter | adverb | 4209 | 京大,B2
+@ hereafter | adverb | 4209 | 京大,B2,推測
 - | 今後は、以下では | | The World Health Organization ({{hereafter}} WHO) published the report. | 世界保健機関（以下 WHO）がその報告書を発表した。
 
 
@@ -132,7 +132,7 @@
 - | ～の順に | in order of importance / in alphabetical order | Please list the tasks {{in order of}} importance. | 作業を重要な順に並べてください。
 
 
-@ introverted | adjective | 4214 | 京大,B2
+@ introverted | adjective | 4214 | 京大,B2,推測
 - | 内向的な | 反対は extroverted | {{Introverted}} people often recharge their energy by spending time alone. | 内向的な人はしばしば一人で過ごすことで元気を取り戻す。
 
 @ just as | phrase | 4215 | 京大,B1
@@ -166,19 +166,19 @@
 @ prove to be | phrase | 4223 | 京大,B1
 - | ～だとわかる、結局～となる | prove (to be) A | The quiet new student {{proved to be}} an excellent speaker. | その物静かな転校生はすばらしい話し手だとわかった。
 
-@ purportedly | adverb | 4224 | 京大,B2
+@ purportedly | adverb | 4224 | 京大,B2,推測
 - | うわさでは、～とされている | | The letter was {{purportedly}} written by the king himself, but many doubt it. | その手紙は王自身が書いたとされているが、疑う人も多い。
 
-@ reappear | verb | 4225 | 京大,B2
+@ reappear | verb | 4225 | 京大,B2,推測
 - | 再び現れる | | The cat disappeared for a week and then {{reappeared}} as if nothing had happened. | 猫は 1 週間姿を消し、それから何事もなかったかのように再び現れた。
 
 @ stay up | phrase | 4226 | 京大,B1
 - | 寝ずに起きている | stay up late | I {{stayed up}} until two in the morning finishing my report. | 報告書を仕上げるため、私は午前 2 時まで起きていた。
 
-@ sustainably | adverb | 4227 | 京大,B2
+@ sustainably | adverb | 4227 | 京大,B2,推測
 - | 持続可能な形で | | The village manages its forest {{sustainably}}, cutting only what can grow back. | その村は再び生えてくる分だけを伐採し、持続可能な形で森を管理している。
 
-@ synchronization | noun | 4228 | 京大,B2
+@ synchronization | noun | 4228 | 京大,B2,推測
 - | 同期、同時に起こること | | The {{synchronization}} of the dancers' movements amazed the audience. | 踊り手たちの動きがぴたりと合っていることに観客は驚いた。
 
 
@@ -189,7 +189,7 @@
 @ unequal | adjective | 4230 | 京大,B2
 - | 不平等な、等しくない | | Wealth remains highly {{unequal}} between the north and south of the country. | その国の北部と南部では富の格差が依然として大きい。
 
-@ untrustworthy | adjective | 4231 | 京大,B2
+@ untrustworthy | adjective | 4231 | 京大,B2,推測
 - | 信頼できない | | Readers began to see the newspaper as {{untrustworthy}} after the scandal. | その不祥事の後、読者はその新聞を信頼できないと考えるようになった。
 
 @ who are you to | phrase | 4232 | 京大,B2
@@ -226,7 +226,7 @@
 @ far-reaching | adjective | 4281 | 京大,B2
 - | 広範囲に及ぶ、影響の大きい | | The invention of printing had {{far-reaching}} effects on religion and politics. | 印刷術の発明は宗教や政治に広範な影響を及ぼした。
 
-@ immemorial | adjective | 4282 | 京大,B2
+@ immemorial | adjective | 4282 | 京大,B2,推測
 - | 太古の、記憶にないほど昔の | from time immemorial（太古から） | People have told stories around fires since time {{immemorial}}. | 人々は太古の昔から火を囲んで物語を語ってきた。
 
 @ it is not that | phrase | 4283 | 京大,B2
@@ -251,19 +251,19 @@
 @ the key to | phrase | 4288 | 京大,B1
 - | ～の鍵、～の秘訣 | the key to A（to は前置詞なので doing が続く） | Patience is {{the key to}} learning a musical instrument. | 忍耐こそが楽器を習得する秘訣だ。
 
-@ vertebrate | noun | 4289 | 京大,B2
+@ vertebrate | noun | 4289 | 京大,B2,推測
 - | 脊椎動物 | 反対は invertebrate | Fish were the first {{vertebrates}} to appear on Earth. | 魚類は地球上に最初に現れた脊椎動物だった。
 
 @ a great many | phrase | 4603 | 京大,B2
 - | 非常に多くの | a great many A（A は複数名詞） | {{A great many}} people have visited the temple since it reopened. | 再開以来、非常に多くの人々がその寺を訪れている。
 
-@ acidification | noun | 4604 | 京大,B2
+@ acidification | noun | 4604 | 京大,B2,推測
 - | 酸性化 | ocean acidification | Ocean {{acidification}} makes it harder for shellfish to build their shells. | 海洋の酸性化によって貝類は殻を作るのが難しくなる。
 
 @ adolescence | noun | 4605 | 京大,B2
 - | 思春期、青年期 | | Many people discover their lifelong interests during {{adolescence}}. | 多くの人が思春期に一生続く関心を見つける。
 
-@ affront | noun | 4606 | 京大,B2
+@ affront | noun | 4606 | 京大,B2,推測
 - | 侮辱、無礼 | an affront to A | The villagers saw the new law as an {{affront}} to their traditions. | 村人たちは新しい法律を自分たちの伝統への侮辱だと受け止めた。
 
 @ alive and well | phrase | 4607 | 京大,B2
@@ -340,7 +340,7 @@
 @ blind to | phrase | 4629 | 京大,B2
 - | ～に気づかない、～が見えていない | be blind to A | Parents are sometimes {{blind to}} the faults of their own children. | 親は時に自分の子どもの欠点が見えていない。
 
-@ blurry | adjective | 4630 | 京大,B2
+@ blurry | adjective | 4630 | 京大,B2,推測
 - | ぼやけた、かすんだ | | Without my glasses, everything on the board looks {{blurry}}. | 眼鏡がないと、黒板の文字がすべてぼやけて見える。
 
 @ by so doing | phrase | 4631 | 京大,B2
@@ -364,13 +364,13 @@
 @ comprehensible | adjective | 4636 | 京大,B2
 - | 理解できる、わかりやすい | | The teacher made the difficult theory {{comprehensible}} to young students. | 先生はその難しい理論を若い生徒にも理解できるようにした。
 
-@ constancy | noun | 4637 | 京大,B2
+@ constancy | noun | 4637 | 京大,B2,推測
 - | 不変性、忠実さ | | The {{constancy}} of the seasons gave farmers a sense of security. | 季節が変わらず巡ることは農民に安心感を与えた。
 
 @ cope with | phrase | 4638 | 京大,B1
 - | ～にうまく対処する | | Many students find it hard to {{cope with}} the pressure of exams. | 多くの学生は試験の重圧にうまく対処するのが難しいと感じる。
 
-@ cosmology | noun | 4639 | 京大,B2
+@ cosmology | noun | 4639 | 京大,B2,推測
 - | 宇宙論 | | Modern {{cosmology}} tries to explain how the universe began. | 現代の宇宙論は宇宙がどのように始まったかを説明しようとする。
 
 @ creep | verb | 4640 | 京大,B2
@@ -404,7 +404,7 @@
 @ domesticate | verb | 4649 | 京大,B2
 - | ～を家畜化する、栽培化する | | Humans first {{domesticated}} dogs more than ten thousand years ago. | 人間が初めて犬を家畜化したのは 1 万年以上前のことだ。
 
-@ dramatize | verb | 4650 | 京大,B2
+@ dramatize | verb | 4650 | 京大,B2,推測
 - | ～を劇にする、～を大げさに言う | 英では dramatise | The writer {{dramatized}} the life of a famous scientist for television. | その作家は有名な科学者の生涯をテレビ用にドラマ化した。
 
 @ drift away | phrase | 4651 | 京大,B2
@@ -419,7 +419,7 @@
 @ each and every | phrase | 4654 | 京大,B2
 - | 一つ残らずすべての | each and every A（単数扱い） | {{Each and every}} student deserves a fair chance to succeed. | 生徒の一人一人が成功する公平な機会を与えられるべきだ。
 
-@ eject | verb | 4655 | 京大,B2
+@ eject | verb | 4655 | 京大,B2,推測
 - | ～を追い出す、放出する | eject A from B | The volcano {{ejected}} huge amounts of ash into the sky. | 火山は大量の灰を空へ噴き上げた。
 
 @ emit | verb | 4656 | 京大,B2
@@ -442,7 +442,7 @@
 @ ever-increasing | adjective | 4661 | 京大,B2
 - | 増え続ける | | Cities struggle to meet the {{ever-increasing}} demand for housing. | 都市は増え続ける住宅需要に応えるのに苦労している。
 
-@ exasperation | noun | 4662 | 京大,B2
+@ exasperation | noun | 4662 | 京大,B2,推測
 - | 激しいいらだち | in exasperation | She threw up her hands in {{exasperation}} when the computer crashed again. | コンピューターがまた止まると、彼女はいらだって両手を上げた。
 
 @ exponential | adjective | 4663 | 京大,B2
@@ -451,7 +451,7 @@
 @ factual | adjective | 4664 | 京大,B2
 - | 事実の、事実に基づく | | The report contains several {{factual}} errors about the town's history. | その報告書には町の歴史について事実の誤りがいくつかある。
 
-@ fastidious | adjective | 4665 | 京大,B2
+@ fastidious | adjective | 4665 | 京大,B2,推測
 - | 細かいことにうるさい、潔癖な | be fastidious about A | He is {{fastidious}} about keeping his desk perfectly tidy. | 彼は机を完璧に整頓しておくことにうるさい。
 
 @ fit into | phrase | 4666 | 京大,B1
@@ -482,13 +482,13 @@
 @ gulf | noun | 4674 | 京大,B2
 - | （意見・立場などの）大きな隔たり | a gulf between A and B | There is a wide {{gulf}} between rich and poor in that city. | その都市では富裕層と貧困層の間に大きな隔たりがある。
 
-@ hallowed | adjective | 4675 | 京大,B2
+@ hallowed | adjective | 4675 | 京大,B2,推測
 - | 神聖な、崇められた | | Visitors spoke in whispers inside the {{hallowed}} halls of the old library. | 訪問者たちはその古い図書館の神聖な広間の中でささやき声で話した。
 
 @ harden | verb | 4676 | 京大,B2
 - | 固まる、～を固める、（態度が）硬化する | | The clay {{hardens}} as it dries in the sun. | 粘土は日に当てて乾かすと固まる。
 
-@ harmonize | verb | 4677 | 京大,B2
+@ harmonize | verb | 4677 | 京大,B2,推測
 - | 調和する、～を調和させる | harmonize with A | The new building was designed to {{harmonize}} with the old streets around it. | 新しい建物は周囲の古い町並みと調和するように設計された。
 
 @ have a taste for | phrase | 4678 | 京大,B2
@@ -512,7 +512,7 @@
 @ if only to | phrase | 4684 | 京大,B2
 - | ただ～するためだけでも | if only to do | You should visit him, {{if only to}} show that you care. | 気にかけていることを示すだけでも、彼を訪ねるべきだ。
 
-@ immediacy | noun | 4685 | 京大,B2
+@ immediacy | noun | 4685 | 京大,B2,推測
 - | 直接性、即時性 | | Live broadcasts have an {{immediacy}} that recorded programs lack. | 生放送には録画番組にはない臨場感がある。
 
 
@@ -531,21 +531,21 @@
 @ in such a way that | phrase | 4689 | 京大,B2
 - | ～するような仕方で | in such a way that S V | The room was arranged {{in such a way that}} everyone could see the screen. | その部屋は誰もが画面を見られるように配置されていた。
 
-@ inarticulate | adjective | 4690 | 京大,B2
+@ inarticulate | adjective | 4690 | 京大,B2,推測
 - | うまく言葉にできない、口下手な | | He felt {{inarticulate}} when he tried to explain his feelings. | 自分の気持ちを説明しようとすると、彼はうまく言葉にできなかった。
 
 
 @ indicator | noun | 4691 | 京大,B2
 - | 指標、表れ | an indicator of A | Unemployment is an important {{indicator}} of the health of the economy. | 失業率は経済の健全性を示す重要な指標だ。
 
-@ inescapable | adjective | 4692 | 京大,B2
+@ inescapable | adjective | 4692 | 京大,B2,推測
 - | 避けられない | | The {{inescapable}} conclusion is that the plan has failed. | 避けられない結論は、その計画が失敗したということだ。
 
 
 @ inner | adjective | 4693 | 京大,B1
 - | 内側の、内面の | 名詞の前で用いる | Meditation is said to bring {{inner}} peace. | 瞑想は心の平穏をもたらすと言われている。
 
-@ interconnection | noun | 4694 | 京大,B2
+@ interconnection | noun | 4694 | 京大,B2,推測
 - | 相互の結びつき | | The book explores the {{interconnection}} between climate and culture. | その本は気候と文化の相互関係を探っている。
 
 @ irrespective | adverb | 4695 | 京大,B2
@@ -585,10 +585,10 @@
 @ monarch | noun | 4704 | 京大,B2
 - | 君主 | | The {{monarch}} has little political power in many modern democracies. | 多くの現代の民主国家では、君主はほとんど政治的な権力を持たない。
 
-@ morph | verb | 4705 | 京大,B2
+@ morph | verb | 4705 | 京大,B2,推測
 - | 姿を変える、変化する | morph into A | The small online shop slowly {{morphed}} into a global company. | その小さなネット店は次第に世界的な企業へと姿を変えた。
 
-@ naturalist | noun | 4706 | 京大,B2
+@ naturalist | noun | 4706 | 京大,B2,推測
 - | 博物学者、自然観察家 | | The young {{naturalist}} spent years recording the birds of the island. | その若い博物学者は何年もかけて島の鳥を記録した。
 
 @ nitrogen | noun | 4707 | 京大,B2
@@ -614,13 +614,13 @@
 @ out there | phrase | 4712 | 京大,B2
 - | 世の中に、外の世界に | | There are many people {{out there}} who need our help. | 世の中には私たちの助けを必要としている人がたくさんいる。
 
-@ peruse | verb | 4713 | 京大,B2
+@ peruse | verb | 4713 | 京大,B2,推測
 - | ～を熟読する、～に目を通す | | She {{perused}} the contract carefully before signing it. | 彼女は署名する前に契約書を注意深く読んだ。
 
 @ pilgrimage | noun | 4714 | 京大,B2
 - | 巡礼、聖地詣で | make a pilgrimage to A | Every year, thousands of people make a {{pilgrimage}} to the mountain temple. | 毎年何千人もの人々がその山の寺へ巡礼に出かける。
 
-@ pithy | adjective | 4715 | 京大,B2
+@ pithy | adjective | 4715 | 京大,B2,推測
 - | 簡潔で要を得た | | The professor was famous for his {{pithy}} comments on students' essays. | その教授は学生の小論文に対する簡潔で的確な評で有名だった。
 
 @ play on words | noun | 4716 | 京大,B2
@@ -629,19 +629,19 @@
 @ pollen | noun | 4717 | 京大,B2
 - | 花粉 | | Bees carry {{pollen}} from one flower to another. | ハチは花から花へと花粉を運ぶ。
 
-@ popularly | adverb | 4718 | 京大,B2
+@ popularly | adverb | 4718 | 京大,B2,推測
 - | 一般に、俗に | popularly known as A | The disease is {{popularly}} known as the "kissing disease." | その病気は俗に「キス病」として知られている。
 
 @ precursor | noun | 4719 | 京大,B2
 - | 先駆け、前身 | a precursor of [to] A | The abacus can be seen as a {{precursor}} of the modern calculator. | そろばんは現代の電卓の先駆けと見なすことができる。
 
-@ preemptive | adjective | 4720 | 京大,B2
+@ preemptive | adjective | 4720 | 京大,B2,推測
 - | 先制の、先手を打った | | The company took {{preemptive}} action to protect its customers' data. | その会社は顧客のデータを守るため先手を打った。
 
 @ procession | noun | 4721 | 京大,B2
 - | 行列、行進 | in procession（列をなして） | A long {{procession}} of people carried lanterns through the streets. | 長い人々の行列がちょうちんを持って通りを進んだ。
 
-@ proverbial | adjective | 4722 | 京大,B2
+@ proverbial | adjective | 4722 | 京大,B2,推測
 - | ことわざにある、例の | | Finding the error was like looking for the {{proverbial}} needle in a haystack. | 誤りを見つけるのは、ことわざで言う干し草の山から針を探すようなものだった。
 
 @ pun | noun | 4723 | 京大,B2
@@ -650,7 +650,7 @@
 @ qualitative | adjective | 4724 | 京大,B2
 - | 質的な | 反対は quantitative（量的な） | The study used {{qualitative}} methods such as long interviews. | その研究は長時間の面接などの質的な方法を用いた。
 
-@ rationalism | noun | 4725 | 京大,B2
+@ rationalism | noun | 4725 | 京大,B2,推測
 - | 合理主義 | | The age of {{rationalism}} placed great trust in human reason. | 合理主義の時代は人間の理性に大きな信頼を置いた。
 
 @ refrain from | phrase | 4726 | 京大,B2
@@ -740,13 +740,13 @@
 @ turn into | phrase | 4751 | 京大,B1
 - | ～に変わる、～に変える | turn into A / turn A into B | In a few weeks, the caterpillar will {{turn into}} a butterfly. | 数週間すれば、その芋虫は蝶に変わるだろう。
 
-@ underscore | verb | 4752 | 京大,B2
+@ underscore | verb | 4752 | 京大,B2,推測
 - | ～を強調する、浮き彫りにする | | The accident {{underscores}} the need for better safety rules. | その事故は安全規則の改善の必要性を浮き彫りにしている。
 
-@ unknowingly | adverb | 4753 | 京大,B2
+@ unknowingly | adverb | 4753 | 京大,B2,推測
 - | 知らず知らずのうちに | | Many people {{unknowingly}} share false news online. | 多くの人が知らず知らずのうちにネットで誤った情報を広めている。
 
-@ unremarkable | adjective | 4754 | 京大,B2
+@ unremarkable | adjective | 4754 | 京大,B2,推測
 - | 平凡な、目立たない | | From the outside, the house looked completely {{unremarkable}}. | 外から見ると、その家はまったく平凡に見えた。
 
 

@@ -4,14 +4,14 @@
 - | （～という）仮説を立てる、～と推測する | hypothesize that ... | Darwin {{hypothesized}} that all living things share a common ancestor. | ダーウィンは、すべての生物は共通の祖先をもつという仮説を立てた。
 
 
-@ empirically | adverb | 7709 | 予想,B2
+@ empirically | adverb | 7709 | 予想,B2,推測
 - | 経験的に、実証的に | | Whether the claim is true can only be decided {{empirically}}, not by argument alone. | その主張が正しいかどうかは、議論だけでなく実証的にしか決められない。
 
 
-@ falsifiable | adjective | 8070 | 予想,B2
+@ falsifiable | adjective | 8070 | 予想,B2,推測
 - | 反証可能な | | Popper argued that a theory is scientific only if it is {{falsifiable}}. | ポパーは、理論は反証可能である場合にのみ科学的だと論じた。
 
-@ falsification | noun | 7906 | 予想,B2
+@ falsification | noun | 7906 | 予想,B2,推測
 - | 反証 | | Scientists should actively seek the {{falsification}} of their own theories. | 科学者は自分自身の理論の反証を積極的に求めるべきだ。
 - | 改ざん、偽造 | | The {{falsification}} of results damages public trust in science as a whole. | 結果の改ざんは科学全体への社会の信頼を損なう。
 
@@ -22,15 +22,15 @@
 @ replication | noun | 7617 | 予想,B2
 - | （実験の）再現、追試 | | Many famous findings in psychology have failed {{replication}} in recent years. | 心理学の多くの有名な発見が、近年の追試で再現されなかった。
 
-@ reproducible | adjective | 7975 | 予想,B2
+@ reproducible | adjective | 7975 | 予想,B2,推測
 - | 再現可能な | | A result that is not {{reproducible}} cannot be accepted as scientific knowledge. | 再現できない結果は科学的知識として受け入れられない。
 
-@ anomalous | adjective | 7414 | 予想,B2
+@ anomalous | adjective | 7414 | 予想,B2,推測
 - | 異常な、例外的な、説明のつかない | | At first, the {{anomalous}} readings were dismissed as errors in the equipment. | 当初、その異常な測定値は装置の誤差として片付けられた。
 
 
 
-@ postulate | verb | 7926 | 予想,B2
+@ postulate | verb | 7926 | 予想,B2,推測
 - | ～を仮定する、前提とする | postulate that ... | Einstein {{postulated}} that the speed of light is the same for all observers. | アインシュタインは、光の速さはすべての観測者にとって同じだと仮定した。
 
 
@@ -41,19 +41,19 @@
 - | 推測に基づく、思弁的な | | Ideas about life on other planets are still largely {{speculative}}. | 他の惑星の生命についての考えは、いまだ大部分が推測にすぎない。
 
 
-@ plausibility | noun | 7874 | 予想,B2
+@ plausibility | noun | 7874 | 予想,B2,推測
 - | もっともらしさ、妥当性 | | The {{plausibility}} of an explanation is not the same as its truth. | 説明のもっともらしさは、その正しさと同じではない。
 
-@ parsimony | noun | 8092 | 予想,B2
+@ parsimony | noun | 8092 | 予想,B2,推測
 - | （説明の）簡潔さ、節約 | the principle of parsimony | The principle of {{parsimony}} tells us to prefer the simplest adequate explanation. | 簡潔さの原理は、十分な説明のうち最も単純なものを選べと教える。
 
-@ observable | adjective | 7866 | 予想,B2
+@ observable | adjective | 7866 | 予想,B2,推測
 - | 観察できる、目に見える | | Science deals with {{observable}} events, not with what lies beyond experience. | 科学は観察できる出来事を扱い、経験を超えたものは扱わない。
 
 @ explanatory | adjective | 7954 | 予想,B2
 - | 説明的な、説明する力のある | explanatory power | The new model had far greater {{explanatory}} power than the old one. | 新しいモデルは古いものよりはるかに大きな説明力をもっていた。
 
-@ derivation | noun | 7525 | 予想,B2
+@ derivation | noun | 7525 | 予想,B2,推測
 - | （理論・式の）導出 | | The {{derivation}} of the formula takes only a few lines. | その公式の導出はほんの数行ですむ。
 - | 起源、由来 | | The {{derivation}} of the word "planet" is a Greek term meaning "wanderer." | 「惑星」という語の由来は「さまよう者」を意味するギリシャ語だ。
 
@@ -64,22 +64,22 @@
 - | 量的な、定量的な | | Chemistry became a modern science when it adopted {{quantitative}} methods. | 化学は定量的な方法を取り入れたとき、近代科学になった。
 
 
-@ deterministic | adjective | 7768 | 予想,B2
+@ deterministic | adjective | 7768 | 予想,B2,推測
 - | 決定論的な | | In a {{deterministic}} universe, the future would follow entirely from the present. | 決定論的な宇宙では、未来は完全に現在から導かれるだろう。
 
 
-@ mechanistic | adjective | 7915 | 予想,B2
+@ mechanistic | adjective | 7915 | 予想,B2,推測
 - | 機械論的な | | The {{mechanistic}} view of nature treated the world as a vast clock. | 機械論的な自然観は、世界を巨大な時計とみなした。
 
-@ reductionism | noun | 8101 | 予想,B2
+@ reductionism | noun | 8101 | 予想,B2,推測
 - | 還元主義 | | Critics of {{reductionism}} argue that the mind cannot be explained by chemistry alone. | 還元主義を批判する人々は、心は化学だけでは説明できないと主張する。
 
-@ reductionist | adjective | 7973 | 予想,B2
+@ reductionist | adjective | 7973 | 予想,B2,推測
 - | 還元主義的な | | A purely {{reductionist}} approach may miss properties that appear only in whole systems. | 純粋に還元主義的な方法では、全体としての系にのみ現れる性質を見逃すかもしれない。
 
 
 
-@ orthodoxy | noun | 7869 | 予想,B2
+@ orthodoxy | noun | 7869 | 予想,B2,推測
 - | 正統（派の考え）、定説 | | Galileo's observations challenged the scientific {{orthodoxy}} of his day. | ガリレオの観測は当時の科学の定説に異を唱えた。
 
 @ orthodox | adjective | 6857 | 予想,B2
@@ -88,22 +88,22 @@
 @ heresy | noun | 6878 | 予想,B2
 - | 異端、異説 | | The idea that the earth moves was once condemned as {{heresy}}. | 地球が動くという考えは、かつて異端として非難された。
 
-@ heretical | adjective | 7677 | 予想,B2
+@ heretical | adjective | 7677 | 予想,B2,推測
 - | 異端の、型破りな | | His {{heretical}} ideas about disease were ignored for decades. | 病気についての彼の型破りな考えは何十年も無視された。
 
-@ serendipity | noun | 7172 | 予想,B2
+@ serendipity | noun | 7172 | 予想,B2,推測
 - | 偶然の幸運な発見、思わぬ発見をする才能 | | The discovery of penicillin is often cited as a case of {{serendipity}}. | ペニシリンの発見は、偶然の幸運な発見の例としてよく挙げられる。
 
-@ calibrate | verb | 7559 | 予想,B2
+@ calibrate | verb | 7559 | 予想,B2,推測
 - | （計器）を較正する、目盛りを合わせる | | Every instrument must be carefully {{calibrated}} before the measurement begins. | 測定を始める前に、すべての計器を注意深く較正しなければならない。
 
-@ invalidate | verb | 7400 | 予想,B2
+@ invalidate | verb | 7400 | 予想,B2,推測
 - | ～を無効にする、～の誤りを証明する | | A flaw in the design of the experiment {{invalidated}} all of its results. | 実験の設計上の欠陥によって、その結果はすべて無効になった。
 
-@ tentatively | adverb | 7690 | 予想,B2
+@ tentatively | adverb | 7690 | 予想,B2,推測
 - | 暫定的に、仮に | | Scientists {{tentatively}} accept a theory until better evidence appears. | 科学者は、よりよい証拠が現れるまで理論を暫定的に受け入れる。
 
-@ supersede | verb | 7724 | 予想,B2
+@ supersede | verb | 7724 | 予想,B2,推測
 - | ～に取って代わる | | Newton's theory of gravity was eventually {{superseded}} by Einstein's. | ニュートンの重力理論は、やがてアインシュタインの理論に取って代わられた。
 
 @ refine | verb | 7302 | 予想,B2
@@ -118,18 +118,18 @@
 @ cumulative | adjective | 7599 | 予想,B2
 - | 累積的な、積み重なった | | Science is often described as a {{cumulative}} enterprise built on earlier work. | 科学はしばしば先行研究の上に築かれる累積的な営みだと言われる。
 
-@ alchemy | noun | 7594 | 予想,B2
+@ alchemy | noun | 7594 | 予想,B2,推測
 - | 錬金術 | | Newton spent many years secretly studying {{alchemy}}. | ニュートンは長年ひそかに錬金術を研究していた。
 
 @ astrology | noun | 6918 | 予想,B2
 - | 占星術 | | Astronomy gradually separated itself from {{astrology}} during the seventeenth century. | 天文学は 17 世紀の間に次第に占星術から分かれていった。
 
-@ pseudoscience | noun | 8028 | 予想,B2
+@ pseudoscience | noun | 8028 | 予想,B2,推測
 - | 疑似科学、えせ科学 | | It is not always easy to draw a clear line between science and {{pseudoscience}}. | 科学と疑似科学の間にはっきりした線を引くのは必ずしも簡単ではない。
 
 
 
-@ presupposition | noun | 7970 | 予想,B2
+@ presupposition | noun | 7970 | 予想,B2,推測
 - | 前提、仮定 | | The hidden {{presuppositions}} of a theory are often the hardest to notice. | 理論の隠れた前提は、気づくのが最も難しいことが多い。
 
 
@@ -137,7 +137,7 @@
 @ contingency | noun | 6612 | 予想,B2
 - | 偶然性、偶発事 | | The role of {{contingency}} in evolution means that history cannot be replayed exactly. | 進化における偶然性の役割は、歴史がそのままには繰り返されないことを意味する。
 
-@ idealize | verb | 7777 | 予想,B2
+@ idealize | verb | 7777 | 予想,B2,推測
 - | ～を理想化する、単純化してとらえる | | Physics often {{idealizes}} objects as points with no size at all. | 物理学は物体を大きさをもたない点として理想化することが多い。
 
 @ negligible | adjective | 7352 | 予想,B2
@@ -154,7 +154,7 @@
 @ proportional | adjective | 7514 | 予想,B2
 - | 比例した | proportional to A | The force between two bodies is {{proportional}} to the product of their masses. | 2 つの物体の間の力は、それらの質量の積に比例する。
 
-@ inversely | adverb | 7960 | 予想,B2
+@ inversely | adverb | 7960 | 予想,B2,推測
 - | 反比例して、逆に | inversely proportional to A | Brightness decreases {{inversely}} with the square of the distance. | 明るさは距離の 2 乗に反比例して減少する。
 
 @ inverse | adjective | 7505 | 予想,B2
@@ -163,7 +163,7 @@
 @ exponentially | adverb | 7376 | 予想,B2
 - | 指数関数的に、急激に | | The amount of scientific data has grown {{exponentially}} in recent decades. | 科学データの量はここ数十年で指数関数的に増えた。
 
-@ extrapolate | verb | 7397 | 予想,B2
+@ extrapolate | verb | 7397 | 予想,B2,推測
 - | （既知のことから）～を推定する、外挿する | extrapolate from A | It is risky to {{extrapolate}} from a small sample to the whole population. | 小さな標本から集団全体を推定するのは危険だ。
 
 @ computation | noun | 7844 | 予想,B2
@@ -173,13 +173,13 @@
 @ symmetrical | adjective | 7156 | 予想,B2
 - | 左右対称の、釣り合いのとれた | | Many physicists believe the laws of nature should be beautifully {{symmetrical}}. | 多くの物理学者は、自然法則は美しく対称的であるはずだと信じている。
 
-@ asymmetry | noun | 7891 | 予想,B2
+@ asymmetry | noun | 7891 | 予想,B2,推測
 - | 非対称、不均衡 | | A slight {{asymmetry}} between matter and antimatter may explain why we exist. | 物質と反物質のわずかな非対称が、私たちが存在する理由を説明するのかもしれない。
 
-@ regularity | noun | 7454 | 予想,B2
+@ regularity | noun | 7454 | 予想,B2,推測
 - | 規則性、規則正しさ | | Early astronomers noticed the {{regularity}} of the movements of the stars. | 初期の天文学者たちは星の動きの規則性に気づいた。
 
-@ invariant | adjective | 8080 | 予想,B2
+@ invariant | adjective | 8080 | 予想,B2,推測
 - | 不変の、一定の | | The speed of light is {{invariant}}, no matter how fast the observer moves. | 観測者がどれほど速く動いても、光の速さは不変だ。
 
 @ observatory | noun | 6882 | 予想,B2
@@ -195,14 +195,14 @@
 @ meteor | noun | 6139 | 予想,B2
 - | 流星 | | Thousands of people stayed up late to watch the {{meteor}} shower. | 何千人もの人が流星群を見るために夜ふかしした。
 
-@ singularity | noun | 6743 | 予想,B2
+@ singularity | noun | 6743 | 予想,B2,推測
 - | 特異点 | | According to the theory, the universe began from a {{singularity}} of infinite density. | その理論によれば、宇宙は密度が無限大の特異点から始まった。
 - | 特異性、独自性 | | Scholars have long debated the {{singularity}} of the scientific revolution in Europe. | 学者たちはヨーロッパにおける科学革命の特異性について長く議論してきた。
 
-@ primordial | adjective | 7170 | 予想,B2
+@ primordial | adjective | 7170 | 予想,B2,推測
 - | 原始の、最初からある | | Life may have arisen in a {{primordial}} soup of simple chemicals. | 生命は単純な化学物質からなる原始のスープの中で生じたのかもしれない。
 
-@ extraterrestrial | adjective | 6442 | 予想,B2
+@ extraterrestrial | adjective | 6442 | 予想,B2,推測
 - | 地球外の | | No convincing evidence of {{extraterrestrial}} life has yet been found. | 地球外生命の説得力ある証拠はまだ見つかっていない。
 
 @ habitable | adjective | 7641 | 予想,B2
@@ -214,16 +214,16 @@
 @ interdisciplinary | adjective | 8013 | 予想,B2
 - | 学際的な、複数の分野にまたがる | | Climate research is an {{interdisciplinary}} field involving physics, chemistry and biology. | 気候研究は、物理学・化学・生物学にまたがる学際的な分野だ。
 
-@ enigmatic | adjective | 7603 | 予想,B2
+@ enigmatic | adjective | 7603 | 予想,B2,推測
 - | なぞめいた、不可解な | | Dark energy remains one of the most {{enigmatic}} features of the universe. | 暗黒エネルギーは、宇宙の最も不可解な特徴の 1 つであり続けている。
 
-@ numeracy | noun | 8086 | 予想,B2
+@ numeracy | noun | 8086 | 予想,B2,推測
 - | 数を扱う力、計算能力 | | Basic {{numeracy}} is as important as literacy for understanding the news. | ニュースを理解するには、基本的な数の力も読み書きの力と同じくらい大切だ。
 
 @ digit | noun | 7151 | 予想,B2
 - | （数字の）桁、数字 | | Computers have calculated pi to trillions of {{digits}}. | コンピューターは円周率を何兆桁も計算した。
 
-@ randomness | noun | 7684 | 予想,B2
+@ randomness | noun | 7684 | 予想,B2,推測
 - | 無作為性、でたらめさ | | People tend to see patterns even in pure {{randomness}}. | 人は純然たるでたらめの中にさえパターンを見いだしがちだ。
 
 @ statistically | adverb | 6691 | 予想,B2
@@ -239,7 +239,7 @@
 - | ばらつき、相違 | at variance with A | His conclusions were at {{variance}} with those of most other researchers. | 彼の結論はほかの大半の研究者の結論と食い違っていた。
 
 
-@ skew | verb | 7760 | 予想,B2
+@ skew | verb | 7760 | 予想,B2,推測
 - | ～をゆがめる、偏らせる | | Asking only volunteers may {{skew}} the results of the study. | 志願者だけに尋ねると研究結果が偏るおそれがある。
 
 @ calculus | noun | 6920 | 予想,B2
@@ -306,23 +306,23 @@
 - | ～に疑問を投げかける | call A into question | The new findings {{call into question}} what we thought we knew about the early universe. | 新しい発見は、初期宇宙について分かっていたと思っていたことに疑問を投げかける。
 
 
-@ a priori | adjective | 8047 | 予想,B2
+@ a priori | adjective | 8047 | 予想,B2,推測
 - | 先験的な、経験に先立つ | | Kant asked how {{a priori}} knowledge of the world could be possible. | カントは、世界についての先験的な知識がいかにして可能かを問うた。
 
 
-@ methodological | adjective | 8017 | 予想,B2
+@ methodological | adjective | 8017 | 予想,B2,推測
 - | 方法論的な、方法上の | | The study was criticized for serious {{methodological}} weaknesses. | その研究は方法上の深刻な弱点を批判された。
 
 @ contested | adjective | 7767 | 予想,B2
 - | 論争の的になっている、異論のある | | The origin of language remains a hotly {{contested}} question. | 言語の起源は依然として激しく議論されている問題だ。
 
-@ demonstrable | adjective | 7807 | 予想,B2
+@ demonstrable | adjective | 7807 | 予想,B2,推測
 - | 証明できる、明白な | | Belief should be in proportion to {{demonstrable}} evidence. | 信念は証明できる証拠に見合ったものであるべきだ。
 
 
 
 
-@ conceivably | adverb | 7161 | 予想,B2
+@ conceivably | adverb | 7161 | 予想,B2,推測
 - | 考えられる限りでは、ひょっとすると | | The signal could {{conceivably}} come from a distant civilization. | その信号はひょっとすると遠くの文明から来ているのかもしれない。
 
 @ prevailing | adjective | 5465 | 予想,B2
@@ -334,7 +334,7 @@
 @ renowned | adjective | 6717 | 予想,B2
 - | 有名な、名高い | renowned for A | She was {{renowned}} for her careful and patient experiments. | 彼女は注意深く根気強い実験で名高かった。
 
-@ laureate | noun | 7746 | 予想,B2
+@ laureate | noun | 7746 | 予想,B2,推測
 - | 受賞者 | a Nobel laureate | Several Nobel {{laureates}} signed the letter warning about climate change. | 何人ものノーベル賞受賞者が気候変動を警告する書簡に署名した。
 
 @ collaboration | noun | 6805 | 予想,B2
@@ -349,17 +349,17 @@
 @ scholarly | adjective | 7303 | 予想,B2
 - | 学術的な、学者らしい | | The book is {{scholarly}} but still accessible to general readers. | その本は学術的だが、一般の読者にも読みやすい。
 
-@ subatomic | adjective | 6943 | 予想,B2
+@ subatomic | adjective | 6943 | 予想,B2,推測
 - | 原子より小さい、素粒子の | | At the {{subatomic}} level, the familiar rules of everyday life break down. | 原子より小さな次元では、日常生活のなじみの規則が通用しなくなる。
 
 
-@ metaphysics | noun | 7647 | 予想,B2
+@ metaphysics | noun | 7647 | 予想,B2,推測
 - | 形而上学 | | Early modern science tried to free itself from medieval {{metaphysics}}. | 近代初期の科学は中世の形而上学から自らを解放しようとした。
 
-@ epistemology | noun | 8064 | 予想,B2
+@ epistemology | noun | 8064 | 予想,B2,推測
 - | 認識論 | | {{Epistemology}} asks how we can know anything at all. | 認識論は、そもそも私たちはどのようにして何かを知りうるのかを問う。
 
-@ empiricism | noun | 8002 | 予想,B2
+@ empiricism | noun | 8002 | 予想,B2,推測
 - | 経験論、経験主義 | | British {{empiricism}} held that all knowledge comes from experience. | イギリス経験論は、すべての知識は経験に由来すると考えた。
 
 @ realism | noun | 7075 | 予想,B2
@@ -370,23 +370,23 @@
 @ credentials | noun | 6176 | 予想,B2
 - | 資格、経歴、信用を裏付けるもの | | Her scientific {{credentials}} made her views hard to ignore. | 彼女の科学者としての経歴のため、その見解は無視しがたいものになった。
 
-@ layperson | noun | 7747 | 予想,B2
+@ layperson | noun | 7747 | 予想,B2,推測
 - | 素人、専門外の人 | | The book explains quantum physics in terms any {{layperson}} can follow. | その本は、どんな素人でもついていける言葉で量子物理学を説明している。
 
-@ popularization | noun | 6895 | 予想,B2
+@ popularization | noun | 6895 | 予想,B2,推測
 - | 大衆化、一般向けの解説 | | The {{popularization}} of science helps citizens make informed decisions. | 科学の一般向けの解説は、市民が十分な情報に基づいて判断する助けとなる。
 
 
-@ charlatan | noun | 6952 | 予想,B2
+@ charlatan | noun | 6952 | 予想,B2,推測
 - | ペテン師、いかさま師 | | In the nineteenth century, many {{charlatans}} sold useless cures as scientific medicine. | 19 世紀には、多くのペテン師が役に立たない治療薬を科学的な医薬として売った。
 
 @ fabrication | noun | 6966 | 予想,B2
 - | 捏造、でっち上げ | | The {{fabrication}} of data is one of the most serious forms of scientific misconduct. | データの捏造は、科学における不正行為の中でも最も重大なものの 1 つだ。
 
-@ retract | verb | 6657 | 予想,B2
+@ retract | verb | 6657 | 予想,B2,推測
 - | （発言・論文など）を撤回する | | The journal {{retracted}} the paper after the errors were discovered. | 誤りが見つかったあと、学術誌はその論文を撤回した。
 
-@ probabilistic | adjective | 7971 | 予想,B2
+@ probabilistic | adjective | 7971 | 予想,B2,推測
 - | 確率的な、確率論的な | | Quantum mechanics makes only {{probabilistic}} predictions about single events. | 量子力学は個々の出来事について確率的な予測しかしない。
 
 @ conditional | adjective | 7443 | 予想,B2
@@ -426,32 +426,32 @@
 @ interstellar | adjective | 7105 | 予想,B2
 - | 恒星間の | | {{Interstellar}} travel remains far beyond the reach of current technology. | 恒星間の旅行は、今の技術ではまだはるかに手が届かない。
 
-@ curvature | noun | 7564 | 予想,B2
+@ curvature | noun | 7564 | 予想,B2,推測
 - | 曲がり具合、曲率 | | Einstein explained gravity as the {{curvature}} of space and time. | アインシュタインは重力を時空のゆがみとして説明した。
 
 
 
-@ nascent | adjective | 7817 | 予想,B2
+@ nascent | adjective | 7817 | 予想,B2,推測
 - | 生まれたばかりの、発展初期の | | In the seventeenth century, chemistry was still a {{nascent}} science. | 17 世紀には、化学はまだ生まれたばかりの科学だった。
 
 @ hit upon | phrase | 6426 | 予想,B2
 - | （考えなど）をふと思いつく、偶然見つける | | After years of failure, he finally {{hit upon}} a simple solution. | 何年も失敗したあと、彼はついに単純な解決策を思いついた。
 
 
-@ discernible | adjective | 7672 | 予想,B2
+@ discernible | adjective | 7672 | 予想,B2,推測
 - | 見分けられる、認識できる | | The treatment had no {{discernible}} effect on the patients. | その治療は患者に何ら認められる効果をもたらさなかった。
 
 
 
 
-@ fallibility | noun | 7955 | 予想,B2
+@ fallibility | noun | 7955 | 予想,B2,推測
 - | 誤りを犯しうること、可謬性 | | Admitting our {{fallibility}} is the first step toward better knowledge. | 自分が誤りうると認めることが、よりよい知識への第一歩だ。
 
-@ imprecise | adjective | 7712 | 予想,B2
+@ imprecise | adjective | 7712 | 予想,B2,推測
 - | 不正確な、あいまいな | | Early estimates of the earth's age were extremely {{imprecise}}. | 地球の年齢についての初期の推定は極めて不正確だった。
 
-@ anachronistic | adjective | 7887 | 予想,B2
+@ anachronistic | adjective | 7887 | 予想,B2,推測
 - | 時代錯誤の | | It is {{anachronistic}} to judge ancient thinkers by modern scientific standards. | 古代の思想家を現代の科学の基準で裁くのは時代錯誤だ。
 
-@ geologist | noun | 6877 | 予想,B2
+@ geologist | noun | 6877 | 予想,B2,推測
 - | 地質学者 | | Nineteenth-century {{geologists}} realized that the earth was far older than anyone had thought. | 19 世紀の地質学者たちは、地球が誰の想像よりもはるかに古いことに気づいた。
