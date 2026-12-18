@@ -39,7 +39,7 @@
 @ reliably | adverb | 4030 | 京大,B2
 - | 確実に、信頼できる形で | | No test can {{reliably}} predict how well a student will do in later life. | 生徒が後の人生でどれほどうまくやるかを確実に予測できる試験はない。
 
-@ subjectivity | noun | 4031 | 京大,B2
+@ subjectivity | noun | 4031 | 京大,B2,推測
 - | 主観性、主観 | | Judging a work of art always involves a degree of {{subjectivity}}. | 芸術作品を評価するには常にある程度の主観が入る。
 
 @ not only | phrase | 4014 | 京大,B1
@@ -73,19 +73,19 @@
 @ bent on | phrase | 4061 | 京大,B2
 - | ～しようと決心して、～に熱中して | be bent on doing | The young explorer was {{bent on}} reaching the summit before winter arrived. | その若い探検家は冬が来る前に山頂に到達しようと固く決意していた。
 
-@ blandly | adverb | 4062 | 京大,B2
+@ blandly | adverb | 4062 | 京大,B2,推測
 - | 穏やかに、そっけなく、当たり障りなく | | The spokesman {{blandly}} repeated that the company had done nothing wrong. | 広報担当者は、会社は何も悪いことはしていないと淡々と繰り返した。
 
 @ certain to | phrase | 4063 | 京大,B1
 - | きっと～する、～するのは確実だ | be certain to do | The new law is {{certain to}} change the way small shops do business. | 新しい法律は小さな店の商売のやり方をきっと変えるだろう。
 
-@ clinch | verb | 4064 | 京大,B2
+@ clinch | verb | 4064 | 京大,B2,推測
 - | ～を決定的にする、（勝利・契約など）を勝ち取る | clinch a deal | A last-minute goal {{clinched}} the championship for the small village team. | 終了間際のゴールが、小さな村のチームの優勝を決定づけた。
 
 @ cut out | phrase | 4065 | 京大,B1
 - | ～を切り抜く、～を取り除く、（飲食など）をやめる | cut out A ／ be cut out for A（～に向いている） | The doctor advised him to {{cut out}} sugar from his diet completely. | 医者は彼に食事から砂糖を完全に断つよう助言した。
 
-@ deforested | adjective | 4066 | 京大,B2
+@ deforested | adjective | 4066 | 京大,B2,推測
 - | 森林が伐採された | | Heavy rain caused landslides on the {{deforested}} hills above the village. | 大雨により、村の上の森林が伐採された丘で地滑りが起きた。
 
 @ devote to | phrase | 4067 | 京大,B1
@@ -107,7 +107,7 @@
 @ groove | noun | 4072 | 京大,B2
 - | 溝、（物事の）決まった型・調子 | get into a groove | Water slowly cut a deep {{groove}} into the soft stone over centuries. | 何世紀もかけて、水が柔らかい石に深い溝を少しずつ刻んだ。
 
-@ hesitancy | noun | 4073 | 京大,B2
+@ hesitancy | noun | 4073 | 京大,B2,推測
 - | ためらい、躊躇 | | Her {{hesitancy}} to speak in class disappeared once she made a few friends. | 何人か友達ができると、授業中に発言することへの彼女のためらいは消えた。
 
 @ in any case | phrase | 4074 | 京大,B1
@@ -128,10 +128,10 @@
 @ inequality | noun | 4079 | 京大,B2
 - | 不平等、格差 | income inequality | Rising {{inequality}} between cities and rural areas has become a political issue. | 都市と農村の間の格差の拡大が政治問題になっている。
 
-@ instinctively | adverb | 4080 | 京大,B2
+@ instinctively | adverb | 4080 | 京大,B2,推測
 - | 本能的に、直感的に | | When the ball flew toward her face, she {{instinctively}} closed her eyes. | ボールが顔に向かって飛んできたとき、彼女は本能的に目を閉じた。
 
-@ interwoven | adjective | 4081 | 京大,B2
+@ interwoven | adjective | 4081 | 京大,B2,推測
 - | 織り交ざった、密接に絡み合った | be interwoven with A | In this region, religion is closely {{interwoven}} with everyday farming life. | この地域では、宗教が日々の農業生活と密接に絡み合っている。
 
 
@@ -150,7 +150,7 @@
 @ loop | noun | 4086 | 京大,B1
 - | 輪、循環、繰り返し | feedback loop ／ in the loop（事情に通じて） | Worry and lack of sleep can form a {{loop}} that is hard to break. | 不安と睡眠不足は断ち切りにくい悪循環を形づくることがある。
 
-@ marginalization | noun | 4087 | 京大,B2
+@ marginalization | noun | 4087 | 京大,B2,推測
 - | 周縁化、（社会の）片隅に追いやること | | The report describes the {{marginalization}} of older workers in the digital economy. | その報告書はデジタル経済における高齢労働者の周縁化を述べている。
 
 @ may have | phrase | 4088 | 京大,B1
@@ -192,7 +192,7 @@
 @ proclamation | noun | 4100 | 京大,B2
 - | 宣言、布告 | | The king's {{proclamation}} declared the following day a national holiday. | 王の布告により、翌日は国民の祝日とされた。
 
-@ psychoanalysis | noun | 4101 | 京大,B2
+@ psychoanalysis | noun | 4101 | 京大,B2,推測
 - | 精神分析 | | {{Psychoanalysis}} tries to explain behavior by looking at hidden memories and desires. | 精神分析は隠れた記憶や欲望に目を向けて行動を説明しようとする。
 
 @ see as | phrase | 4102 | 京大,B1
@@ -218,10 +218,10 @@
 @ take up | phrase | 4108 | 京大,B1
 - | （趣味など）を始める、（時間・場所）を取る | take up A | He {{took up}} painting after he retired from his job at the bank. | 彼は銀行を退職した後、絵を描き始めた。
 
-@ underutilize | verb | 4109 | 京大,B2
+@ underutilize | verb | 4109 | 京大,B2,推測
 - | ～を十分に活用しない | | Many schools {{underutilize}} their libraries, which stay empty most of the day. | 多くの学校は図書館を十分活用しておらず、図書館は一日の大半が空っぽだ。
 
-@ unproductive | adjective | 4110 | 京大,B2
+@ unproductive | adjective | 4110 | 京大,B2,推測
 - | 非生産的な、実りのない | | After three {{unproductive}} meetings, the team decided to change its approach. | 実りのない会議が 3 回続いた後、チームはやり方を変えることにした。
 
 @ venture into | phrase | 4111 | 京大,B2
@@ -296,13 +296,13 @@
 @ a far cry from | phrase | 4291 | 京大,B2
 - | ～とはかけ離れたもの、～とは大違い | | The modern city is {{a far cry from}} the quiet fishing village it once was. | 現代のその都市は、かつての静かな漁村とはかけ離れている。
 
-@ adamant | adjective | 4292 | 京大,B2
+@ adamant | adjective | 4292 | 京大,B2,推測
 - | 断固とした、譲らない | be adamant that S V | She was {{adamant}} that she had locked the door before leaving. | 彼女は出かける前に鍵をかけたと断固として言い張った。
 
 @ add to | phrase | 4293 | 京大,B1
 - | ～を増す、～に加える | add to A ／ add A to B | The heavy rain only {{added to}} the difficulties of the rescue team. | 大雨は救助隊の困難を増すばかりだった。
 
-@ adroitly | adverb | 4294 | 京大,B2
+@ adroitly | adverb | 4294 | 京大,B2,推測
 - | 巧みに、器用に | | The chairman {{adroitly}} changed the subject before the argument grew worse. | 議長は口論がひどくなる前に巧みに話題を変えた。
 
 @ agreed-upon | adjective | 4295 | 京大,B2
@@ -329,7 +329,7 @@
 @ as early as | phrase | 4302 | 京大,B1
 - | 早くも～に、～という早い時期に | | People were making bread {{as early as}} fourteen thousand years ago. | 人々は早くも 1 万 4 千年前にパンを作っていた。
 
-@ assent | noun | 4303 | 京大,B2
+@ assent | noun | 4303 | 京大,B2,推測
 - | 同意、賛成 | give one's assent to A | The plan could not go ahead without the {{assent}} of the local council. | その計画は地元議会の同意なしには進められなかった。
 
 @ at risk | phrase | 4304 | 京大,B1
@@ -338,7 +338,7 @@
 @ at worst | phrase | 4305 | 京大,B2
 - | 最悪の場合でも、悪くすると | at best A, at worst B | The advice was useless at best and, {{at worst}}, dangerous. | その助言はよくても役に立たず、悪くすると危険だった。
 
-@ battleground | noun | 4306 | 京大,B2
+@ battleground | noun | 4306 | 京大,B2,推測
 - | 戦場、争いの場 | | Social media has become a {{battleground}} for competing political ideas. | ソーシャルメディアは対立する政治思想の争いの場となった。
 
 @ be composed of | phrase | 4307 | 京大,B1
@@ -390,7 +390,7 @@
 @ clay | noun | 4321 | 京大,B1
 - | 粘土 | | The children shaped animals out of {{clay}} and dried them in the sun. | 子どもたちは粘土で動物を形作り、日に当てて乾かした。
 
-@ coincidental | adjective | 4322 | 京大,B2
+@ coincidental | adjective | 4322 | 京大,B2,推測
 - | 偶然の（一致の） | | The similarity between the two stories is purely {{coincidental}}. | 2 つの物語の類似はまったくの偶然である。
 
 @ collision course | phrase | 4323 | 京大,B2
@@ -414,7 +414,7 @@
 @ contentious | adjective | 4329 | 京大,B2
 - | 論争を呼ぶ、議論の多い | | Whether animals have feelings was once a {{contentious}} question among scientists. | 動物に感情があるかどうかは、かつて科学者の間で議論の多い問題だった。
 
-@ cordial | adjective | 4330 | 京大,B2
+@ cordial | adjective | 4330 | 京大,B2,推測
 - | 心からの、丁重な、友好的な | | Relations between the two neighbors remained {{cordial}} despite the dispute. | 争いがあっても、隣り合う二人の関係は友好的なままだった。
 
 @ cottage industry | phrase | 4331 | 京大,B2
@@ -426,7 +426,7 @@
 @ date to | phrase | 4333 | 京大,B2
 - | （年代が）～にさかのぼる | date to A ／ date back to A ／ date from A | The oldest part of the temple {{dates to}} the eighth century. | その寺の最も古い部分は 8 世紀にさかのぼる。
 
-@ demarcate | verb | 4334 | 京大,B2
+@ demarcate | verb | 4334 | 京大,B2,推測
 - | ～の境界を定める、～を区別する | | Stone walls {{demarcate}} the fields of different families in the valley. | 谷では、石垣が各家の畑の境界を示している。
 
 @ developmental | adjective | 4335 | 京大,B2
@@ -447,7 +447,7 @@
 @ dominion | noun | 4340 | 京大,B2
 - | 支配（権）、領土 | dominion over A | Ancient rulers claimed {{dominion}} over the land and everything that lived on it. | 古代の支配者は土地とそこに住むすべてのものに対する支配権を主張した。
 
-@ dualism | noun | 4341 | 京大,B2
+@ dualism | noun | 4341 | 京大,B2,推測
 - | 二元論 | | {{Dualism}} treats mind and body as two completely different kinds of thing. | 二元論は心と体をまったく異なる 2 種類のものとして扱う。
 
 @ dwell in | phrase | 4342 | 京大,B2
@@ -456,7 +456,7 @@
 @ embody | verb | 4343 | 京大,B2
 - | ～を具体化する、～を体現する | | The old castle {{embodies}} the pride and history of the whole town. | その古城は町全体の誇りと歴史を体現している。
 
-@ empathetic | adjective | 4344 | 京大,B2
+@ empathetic | adjective | 4344 | 京大,B2,推測
 - | 共感的な、思いやりのある | | An {{empathetic}} doctor listens carefully to patients' worries before giving advice. | 共感的な医者は助言をする前に患者の不安に注意深く耳を傾ける。
 
 
@@ -466,7 +466,7 @@
 @ equate | verb | 4346 | 京大,B2
 - | ～を同一視する、等しいとみなす | equate A with B | Many people {{equate}} success with money, but that view is too narrow. | 多くの人は成功をお金と同一視するが、その見方は狭すぎる。
 
-@ exhilarating | adjective | 4347 | 京大,B2
+@ exhilarating | adjective | 4347 | 京大,B2,推測
 - | 爽快な、気分を高揚させる | | Reaching the top of the mountain after hours of climbing was {{exhilarating}}. | 何時間も登った末に山頂にたどり着くのは爽快だった。
 
 @ feel like | phrase | 4348 | 京大,B1
@@ -499,10 +499,10 @@
 @ go so far as to | phrase | 4357 | 京大,B2
 - | ～しさえする、～までする | go so far as to do | Some critics {{went so far as to}} call the film the worst of the decade. | 批評家の中にはその映画を 10 年で最悪とまで言う者もいた。
 
-@ good-natured | adjective | 4358 | 京大,B2
+@ good-natured | adjective | 4358 | 京大,B2,推測
 - | 気立てのよい、温厚な | | The crowd laughed at his {{good-natured}} jokes about his own mistakes. | 自分の失敗についての彼の人のよい冗談に聴衆は笑った。
 
-@ habitation | noun | 4359 | 京大,B2
+@ habitation | noun | 4359 | 京大,B2,推測
 - | 居住、住居 | | The island shows no sign of human {{habitation}} before the tenth century. | その島には 10 世紀以前に人が住んでいた形跡がない。
 
 @ hands-on | adjective | 4360 | 京大,B2
@@ -523,10 +523,10 @@
 @ ideological | adjective | 4365 | 京大,B2
 - | 思想的な、イデオロギーの | | The two parties are divided by deep {{ideological}} differences. | 2 つの政党は深い思想的な違いによって分断されている。
 
-@ illogical | adjective | 4366 | 京大,B2
+@ illogical | adjective | 4366 | 京大,B2,推測
 - | 非論理的な、筋の通らない | | It seems {{illogical}} to build new roads while the old ones are falling apart. | 古い道路が崩れかけているのに新しい道路を造るのは筋が通らないように思える。
 
-@ impenetrable | adjective | 4367 | 京大,B2
+@ impenetrable | adjective | 4367 | 京大,B2,推測
 - | 通り抜けられない、（難解で）理解できない | | The forest was so thick that it seemed almost {{impenetrable}}. | 森はあまりに深く、ほとんど通り抜けられないように思えた。
 
 @ importantly | adverb | 4368 | 京大,B1
@@ -550,7 +550,7 @@
 @ inclined | adjective | 4374 | 京大,B2
 - | ～したい気がする、～する傾向がある | be inclined to do | I am {{inclined}} to agree with you, though I have a few doubts. | いくつか疑問はあるが、私はあなたに賛成したい気持ちだ。
 
-@ incubation | noun | 4375 | 京大,B2
+@ incubation | noun | 4375 | 京大,B2,推測
 - | 孵化、（病気の）潜伏期間、（構想の）温める期間 | incubation period | The {{incubation}} period of the disease is about a week. | その病気の潜伏期間は約 1 週間である。
 
 @ indispensable to | phrase | 4376 | 京大,B2
@@ -559,10 +559,10 @@
 @ inexpensive | adjective | 4377 | 京大,B1
 - | 安価な、費用のかからない | | Rice is an {{inexpensive}} and filling food eaten all over the world. | 米は世界中で食べられている安価で腹持ちのよい食べ物だ。
 
-@ inflexible | adjective | 4378 | 京大,B2
+@ inflexible | adjective | 4378 | 京大,B2,推測
 - | 柔軟性のない、融通のきかない | | {{Inflexible}} rules can stop workers from solving problems creatively. | 融通のきかない規則は、労働者が問題を創造的に解決するのを妨げることがある。
 
-@ ingrained | adjective | 4379 | 京大,B2
+@ ingrained | adjective | 4379 | 京大,B2,推測
 - | 深くしみついた、根深い | deeply ingrained | Habits formed in childhood can become deeply {{ingrained}} and hard to change. | 子どもの頃に身についた習慣は深くしみついて変えにくくなることがある。
 
 @ innumerable | adjective | 4380 | 京大,B2
@@ -601,13 +601,13 @@
 @ make up | phrase | 4117 | 京大,B1
 - | ～を構成する、～をでっち上げる、仲直りする | make up A ／ be made up of A ／ make up for A（埋め合わせる） | Women {{make up}} more than half of the students at the college. | その大学では女性が学生の半数以上を占めている。
 
-@ meager | adjective | 4390 | 京大,B2
+@ meager | adjective | 4390 | 京大,B2,推測
 - | 乏しい、わずかな | | The family lived on a {{meager}} income from selling vegetables. | その家族は野菜を売って得るわずかな収入で暮らしていた。
 
 @ mining | noun | 4118 | 京大,B2
 - | 採掘、鉱業 | | {{Mining}} brought wealth to the town but also polluted its rivers. | 鉱業は町に富をもたらしたが、川を汚しもした。
 
-@ mismatch | noun | 4391 | 京大,B2
+@ mismatch | noun | 4391 | 京大,B2,推測
 - | 不一致、ずれ、不釣り合い | a mismatch between A and B | There is a {{mismatch}} between the skills schools teach and the skills employers need. | 学校が教える技能と雇用主が求める技能との間にずれがある。
 
 @ more or less | phrase | 4392 | 京大,B1
@@ -625,10 +625,10 @@
 @ no different from | phrase | 4396 | 京大,B1
 - | ～と少しも変わらない | be no different from A | In many ways, children today are {{no different from}} children a century ago. | 多くの点で、今日の子どもは 1 世紀前の子どもと少しも変わらない。
 
-@ nonlinear | adjective | 4397 | 京大,B2
+@ nonlinear | adjective | 4397 | 京大,B2,推測
 - | 非線形の、一直線に進まない | | Learning is often {{nonlinear}}, with sudden jumps after long periods of slow progress. | 学習はしばしば一直線ではなく、ゆっくりした進歩が長く続いた後に急に伸びる。
 
-@ obstinately | adverb | 4398 | 京大,B2
+@ obstinately | adverb | 4398 | 京大,B2,推測
 - | 頑固に、かたくなに | | The old man {{obstinately}} refused to leave his house even as the flood rose. | 洪水の水位が上がっても、その老人はかたくなに家を離れようとしなかった。
 
 @ of use | phrase | 4399 | 京大,B2
@@ -646,7 +646,7 @@
 @ over the years | phrase | 4403 | 京大,B1
 - | 長年の間に、何年にもわたって | | {{Over the years}}, the two rivals slowly became close friends. | 長年の間に、その 2 人のライバルは少しずつ親友になった。
 
-@ overgrazing | noun | 4404 | 京大,B2
+@ overgrazing | noun | 4404 | 京大,B2,推測
 - | 過放牧 | | {{Overgrazing}} by sheep and goats has turned the grassland into desert. | 羊や山羊による過放牧で、その草原は砂漠に変わってしまった。
 
 
@@ -665,7 +665,7 @@
 @ plentiful | adjective | 4409 | 京大,B2
 - | 豊富な、たくさんの | | Fish were once so {{plentiful}} here that people caught them by hand. | かつてここでは魚がとても豊富で、人々は手で捕まえていた。
 
-@ predate | verb | 4410 | 京大,B2
+@ predate | verb | 4410 | 京大,B2,推測
 - | ～より前に存在する、～に先立つ | | These cave paintings {{predate}} the invention of farming by thousands of years. | これらの洞窟壁画は農耕の発明より何千年も前のものだ。
 
 @ probe into | phrase | 4411 | 京大,B2
@@ -680,10 +680,10 @@
 @ reduce to | phrase | 4414 | 京大,B2
 - | ～を…にまで減らす、（悪い状態）に追いやる、単純化する | reduce A to B ／ be reduced to doing | A complex culture cannot be {{reduced to}} a few simple stereotypes. | 複雑な文化をいくつかの単純な固定観念に還元することはできない。
 
-@ reflexively | adverb | 4415 | 京大,B2
+@ reflexively | adverb | 4415 | 京大,B2,推測
 - | 反射的に | | When someone calls our name, we {{reflexively}} turn our heads. | 名前を呼ばれると、私たちは反射的に振り向く。
 
-@ refutation | noun | 4416 | 京大,B2
+@ refutation | noun | 4416 | 京大,B2,推測
 - | 反駁、論駁 | | The paper offered a careful {{refutation}} of the popular theory. | その論文は広く知られた理論に対する入念な反論を示した。
 
 @ regardless of | phrase | 4417 | 京大,B1
@@ -720,7 +720,7 @@
 @ straighten out | phrase | 4427 | 京大,B2
 - | ～を解決する、～を整理する、～をまっすぐにする | straighten out A | We need to {{straighten out}} this misunderstanding before it causes more trouble. | さらに問題が起きる前に、この誤解を解く必要がある。
 
-@ strew | verb | 4119 | 京大,B2
+@ strew | verb | 4119 | 京大,B2,推測
 - | ～をまき散らす | be strewn with A | After the storm, the beach was {{strewn}} with broken branches and plastic. | 嵐の後、浜辺には折れた枝やプラスチックが散乱していた。
 
 
@@ -755,13 +755,13 @@
 @ ubiquitous | adjective | 4437 | 京大,B2
 - | どこにでもある、遍在する | | Smartphones have become {{ubiquitous}}, even in remote mountain villages. | スマートフォンは人里離れた山村でさえどこにでもあるものになった。
 
-@ unearth | verb | 4438 | 京大,B2
+@ unearth | verb | 4438 | 京大,B2,推測
 - | ～を発掘する、～を明るみに出す | | Builders {{unearthed}} ancient coins while digging the foundations of a new school. | 新しい学校の基礎を掘っていた作業員が古代の硬貨を掘り当てた。
 
-@ uninspiring | adjective | 4439 | 京大,B2
+@ uninspiring | adjective | 4439 | 京大,B2,推測
 - | 退屈な、感動を与えない | | The speech was so {{uninspiring}} that half the audience fell asleep. | その演説はあまりに退屈で、聴衆の半分が寝てしまった。
 
-@ unstructured | adjective | 4440 | 京大,B2
+@ unstructured | adjective | 4440 | 京大,B2,推測
 - | 決まった形式のない、自由な | unstructured play | Children need some {{unstructured}} time to play and use their imagination. | 子どもには自由に遊んで想像力を働かせる、決まりのない時間が必要だ。
 
 @ wasteland | noun | 4441 | 京大,B2

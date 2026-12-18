@@ -178,7 +178,8 @@ export async function triageCandidates(limit = 30, stage?: Stage, data?: StudyDa
       const ia = info(a);
       const ib = info(b);
       // 学習の流れと同じく頻度順（レベル順にしない: B1 を全部仕分けるまで B2 が出なくなる）
-      return ia.rank - ib.rank || a.wordId.localeCompare(b.wordId);
+      // 推測語は必修の語の後
+      return Number(!!ia.guess) - Number(!!ib.guess) || ia.rank - ib.rank || a.wordId.localeCompare(b.wordId);
     });
   for (const c of cands) {
     const w = d.words.get(c.wordId)!;

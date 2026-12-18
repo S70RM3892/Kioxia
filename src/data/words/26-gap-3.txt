@@ -208,7 +208,7 @@
 @ eccentric | adjective | 8186 | C1
 - | 風変わりな、奇抜な | | The {{eccentric}} professor always wore a hat, even inside the classroom. | その風変わりな教授は教室の中でもいつも帽子をかぶっていた。
 
-@ merciful | adjective | 8187 | C1
+@ merciful | adjective | 8187 | C1,推測
 - | 慈悲深い、情け深い | | The king was {{merciful}} and pardoned the prisoners on his birthday. | 王は慈悲深く、自分の誕生日に囚人たちを赦免した。
 
 @ solitary | adjective | 8193 | C1

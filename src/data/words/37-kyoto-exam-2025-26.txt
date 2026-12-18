@@ -6,7 +6,7 @@
 @ at present | phrase | 3951 | 京大,B1
 - | 現在のところ、目下 | | {{At present}}, there is no cure for the disease, but research is advancing quickly. | 現在のところその病気の治療法はないが、研究は急速に進んでいる。
 
-@ hunter-gatherer | noun | 3952 | 京大,B2
+@ hunter-gatherer | noun | 3952 | 京大,B2,推測
 - | 狩猟採集民 | | For most of human history, people lived as {{hunter-gatherers}} in small groups. | 人類史の大半において、人々は小さな集団の狩猟採集民として暮らしていた。
 
 @ rugged | adjective | 3953 | 京大,B2
@@ -15,7 +15,7 @@
 @ go some way | phrase | 3954 | 京大,B2
 - | （～に）ある程度役立つ、いくらか説明になる | go some way to doing / toward A | The new evidence {{goes some way}} to explaining why the bridge collapsed. | その新しい証拠は、橋が崩落した理由をある程度説明してくれる。
 
-@ testable | adjective | 3955 | 京大,B2
+@ testable | adjective | 3955 | 京大,B2,推測
 - | 検証可能な | | A good scientific theory must make {{testable}} predictions. | 優れた科学理論は検証可能な予測を立てなければならない。
 
 @ decode | verb | 3956 | 京大,B2
@@ -60,13 +60,13 @@
 @ stamp out | phrase | 3969 | 京大,B2
 - | ～を根絶する、撲滅する | | The government tried for years to {{stamp out}} the local dialects. | 政府は何年にもわたってその地方の方言を根絶しようとした。
 
-@ stigmatize | verb | 3970 | 京大,B2
+@ stigmatize | verb | 3970 | 京大,B2,推測
 - | ～に汚名を着せる、非難の烙印を押す | | Speakers of the dialect were {{stigmatized}} as uneducated. | その方言の話者は、無教養だという烙印を押された。
 
 @ archipelago | noun | 3971 | 京大,B2
 - | 群島、列島 | | The {{archipelago}} consists of more than a thousand small islands. | その群島は千を超える小さな島々から成る。
 
-@ stalwart | noun | 3972 | 京大,B2
+@ stalwart | noun | 3972 | 京大,B2,推測
 - | 忠実で頼りになる支持者 | | She has been a {{stalwart}} of the local history society for thirty years. | 彼女は 30 年にわたり地元の歴史協会を支えてきた頼れる会員だ。
 
 @ be stuck with | phrase | 3973 | 京大,B2
@@ -78,7 +78,7 @@
 @ bolster | verb | 3975 | 京大,B2
 - | ～を強化する、支える | | The discovery {{bolstered}} the theory that life began in the deep sea. | その発見は、生命が深海で始まったという説を補強した。
 
-@ bemoan | verb | 3976 | 京大,B2
+@ bemoan | verb | 3976 | 京大,B2,推測
 - | ～を嘆く | | Teachers often {{bemoan}} the fact that students read fewer books than before. | 教師たちは、生徒が以前ほど本を読まなくなったことをよく嘆く。
 
 @ grapple with | phrase | 3977 | 京大,B2
@@ -102,10 +102,10 @@
 @ airborne | adjective | 3983 | 京大,B2
 - | 空気中を運ばれる、空中の | | The illness is spread by {{airborne}} particles too small to see. | その病気は、目に見えないほど小さな空気中の粒子によって広がる。
 
-@ subterranean | adjective | 3984 | 京大,B2
+@ subterranean | adjective | 3984 | 京大,B2,推測
 - | 地下の | | The city is supplied by a {{subterranean}} river that flows beneath the desert. | その都市は、砂漠の下を流れる地下の川から水を得ている。
 
-@ unforgiving | adjective | 3985 | 京大,B2
+@ unforgiving | adjective | 3985 | 京大,B2,推測
 - | 〈環境などが〉過酷な、容赦のない | | Few plants can survive in the {{unforgiving}} climate of the high plateau. | 高原の過酷な気候の中で生き延びられる植物はほとんどない。
 
 @ stand the test of time | phrase | 3986 | 京大,B2
@@ -114,7 +114,7 @@
 @ durability | noun | 3987 | 京大,B2
 - | 耐久性 | | Stone was chosen for its {{durability}} rather than its beauty. | 石は美しさよりも耐久性を理由に選ばれた。
 
-@ resurrect | verb | 3988 | 京大,B2
+@ resurrect | verb | 3988 | 京大,B2,推測
 - | ～を復活させる、よみがえらせる | | The community is working to {{resurrect}} a language that no one has spoken for decades. | その共同体は、何十年も誰も話していない言語を復活させようと取り組んでいる。
 
 @ evolve into | phrase | 3989 | 京大,B1
@@ -138,5 +138,5 @@
 @ as needed | phrase | 3995 | 京大,B2
 - | 必要に応じて | | Speakers switch between the two languages {{as needed}}. | 話者は必要に応じて 2 つの言語を切り替える。
 
-@ pulsate | verb | 3996 | 京大,B2
+@ pulsate | verb | 3996 | 京大,B2,推測
 - | 脈打つ、規則的に明滅・振動する | | The star {{pulsates}} every few seconds, growing brighter and then dimmer. | その星は数秒ごとに脈動し、明るくなっては暗くなる。

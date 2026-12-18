@@ -271,6 +271,16 @@ describe('新しい語義の枠: やさしい語（A1・A2）・標準（B1）�
     const out = buildQueue({ cards, info, now: NOW, firstCorrect: new Map(), newRemaining: 10, unlockRemaining: 0 });
     expect(out.map((c) => c.wordId)).toEqual(['h5', 'e7', 'm9', 'm0']);
   });
+  it('推測語は、必修の語がどの帯にも残っていないときだけ出る', () => {
+    const info = (c: Card) => ({ ...lv(c), guess: c.wordId[0] === 'h' });
+    // 発展の帯が推測語だけでも、標準・やさしい語が残っていれば推測語は出ない
+    const some = buildQueue({ cards: [...easy, ...main, ...high], info, now: NOW, firstCorrect: new Map(), newRemaining: 10, unlockRemaining: 0 });
+    expect(count(some, 'h')).toBe(0);
+    expect(some).toHaveLength(10);
+    // 必修が尽きたら、余った枠に頻度順で出る
+    const rest = buildQueue({ cards: [...mk('m', 3), ...high], info, now: NOW, firstCorrect: new Map(), newRemaining: 10, unlockRemaining: 0 });
+    expect(rest.map((c) => c.wordId)).toEqual(['m0', 'm1', 'm2', 'h100', 'h101', 'h102', 'h103', 'h104', 'h105', 'h106']);
+  });
   it('上のレベルが足りなければ、やさしい語で埋める', () => {
     const out = run([...easy, ...main.slice(0, 3)], 10);
     expect(out).toHaveLength(10);

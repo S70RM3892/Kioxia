@@ -7,14 +7,14 @@
 - | 機械学習 | | Through {{machine learning}}, a computer can improve its performance without being explicitly programmed. | 機械学習によって、コンピューターは明示的にプログラムされなくても性能を高めることができる。
 
 
-@ automate | verb | 7842 | 予想,B2
+@ automate | verb | 7842 | 予想,B2,推測
 - | ～を自動化する | | Many factories have {{automated}} tasks that once required dozens of workers. | 多くの工場が、かつては何十人もの労働者を必要とした作業を自動化した。
 
 
-@ outperform | verb | 7922 | 予想,B2
+@ outperform | verb | 7922 | 予想,B2,推測
 - | ～をしのぐ、～より優れた成績を上げる | | The program now {{outperforms}} human experts at diagnosing certain diseases. | そのプログラムは今や、ある種の病気の診断で人間の専門家をしのいでいる。
 
-@ supplant | verb | 7931 | 予想,B2
+@ supplant | verb | 7931 | 予想,B2,推測
 - | ～に取って代わる | | Printed books did not immediately {{supplant}} handwritten manuscripts. | 印刷された本がすぐに手書きの写本に取って代わったわけではない。
 
 @ augment | verb | 7369 | 予想,B2
@@ -25,7 +25,7 @@
 @ human-like | adjective | 6057 | 予想,B2
 - | 人間のような、人間らしい | | The robot's {{human-like}} face made some visitors feel uneasy. | そのロボットの人間のような顔に、落ち着かない気分になる来場者もいた。
 
-@ anthropomorphize | verb | 8051 | 予想,B2
+@ anthropomorphize | verb | 8051 | 予想,B2,推測
 - | ～を擬人化する、～に人間の性質を当てはめる | | We tend to {{anthropomorphize}} machines that respond to us in natural language. | 私たちは自然な言葉で応答する機械を擬人化しがちである。
 
 @ eerie | adjective | 6527 | 予想,B2
@@ -45,28 +45,28 @@
 
 
 
-@ offload | verb | 7868 | 予想,B2
+@ offload | verb | 7868 | 予想,B2,推測
 - | ～を（他に）任せる、肩代わりさせる | offload A onto B | We increasingly {{offload}} the work of remembering onto our devices. | 私たちは記憶するという作業をますます機器に任せるようになっている。
 
 @ labor-saving | adjective | 7335 | 予想,B2
 - | 省力化の、手間を省く | | {{Labor-saving}} machines did not always give people more free time. | 省力化の機械が必ずしも人々により多くの自由時間を与えたわけではなかった。
 
-@ deskill | verb | 8062 | 予想,B2
+@ deskill | verb | 8062 | 予想,B2,推測
 - | ～から熟練を奪う、～を単純作業化する | | Critics argued that the new machines would {{deskill}} experienced craftsmen. | 批判者たちは、新しい機械が熟練した職人から技能を奪うと主張した。
 
-@ retrain | verb | 7826 | 予想,B2
+@ retrain | verb | 7826 | 予想,B2,推測
 - | ～を再訓練する、（新しい技能を）学び直す | | Workers whose jobs disappear may need to {{retrain}} for entirely new fields. | 仕事がなくなった労働者は、まったく新しい分野に向けて学び直す必要があるかもしれない。
 
 
 
-@ unskilled | adjective | 7933 | 予想,B2
+@ unskilled | adjective | 7933 | 予想,B2,推測
 - | 未熟練の、特別な技能のいらない | | {{Unskilled}} jobs were the first to be replaced by machines. | 特別な技能のいらない仕事が最初に機械に置き換えられた。
 
 
-@ obsolescence | noun | 7867 | 予想,B2
+@ obsolescence | noun | 7867 | 予想,B2,推測
 - | 時代遅れになること、陳腐化 | | Rapid {{obsolescence}} forces us to replace our devices every few years. | 急速な陳腐化のせいで、私たちは数年ごとに機器を買い替えざるを得ない。
 
-@ outmoded | adjective | 7717 | 予想,B2
+@ outmoded | adjective | 7717 | 予想,B2,推測
 - | 時代遅れの、すたれた | | Some teachers still rely on {{outmoded}} methods that bore their students. | 生徒を退屈させる時代遅れの方法にいまだに頼っている教師もいる。
 
 @ phase out | phrase | 7334 | 予想,B2
@@ -98,7 +98,7 @@
 - | ～を埋め込む、深く根付かせる | be embedded in A | Technology is now so deeply {{embedded}} in daily life that we hardly notice it. | 技術は今や日常生活に深く入り込んでいて、私たちはほとんど気づかない。
 
 
-@ instantaneously | adverb | 7535 | 予想,B2
+@ instantaneously | adverb | 7535 | 予想,B2,推測
 - | 即座に、瞬時に | | News now travels around the world almost {{instantaneously}}. | ニュースは今やほとんど瞬時に世界中に伝わる。
 
 @ real-time | adjective | 5632 | 予想,B2
@@ -113,7 +113,7 @@
 @ disruptive | adjective | 7291 | 予想,B2
 - | 破壊的な、混乱を引き起こす | | {{Disruptive}} technologies can destroy established industries within a decade. | 破壊的な技術は、既存の産業を 10 年のうちに壊してしまうことがある。
 
-@ unintended | adjective | 7655 | 予想,B2
+@ unintended | adjective | 7655 | 予想,B2,推測
 - | 意図しない、思わぬ | unintended consequences | Every new technology has {{unintended}} consequences that its inventors never imagined. | どの新技術にも、発明者が想像もしなかった思わぬ結果が伴う。
 
 @ mixed blessing | phrase | 7439 | 予想,B2
@@ -125,7 +125,7 @@
 @ hinder | verb | 7049 | 予想,B2
 - | ～を妨げる、邪魔する | hinder A from doing | Constant notifications {{hinder}} our ability to concentrate. | ひっきりなしの通知は私たちの集中力を妨げる。
 
-@ atrophy | verb | 7308 | 予想,B2
+@ atrophy | verb | 7308 | 予想,B2,推測
 - | 衰える、萎縮する | | Skills that are never used will gradually {{atrophy}}. | 使われない技能は次第に衰えていく。
 
 @ wane | verb | 7553 | 予想,B2
@@ -134,10 +134,10 @@
 @ utopia | noun | 6827 | 予想,B2
 - | 理想郷、理想社会 | | Early computer pioneers imagined the internet as a kind of {{utopia}} of free information. | 初期のコンピューターの先駆者たちは、インターネットを自由な情報の理想郷のようなものと考えていた。
 
-@ dystopia | noun | 8001 | 予想,B2
+@ dystopia | noun | 8001 | 予想,B2,推測
 - | 暗黒郷、反理想社会 | | The novel describes a {{dystopia}} in which every citizen is constantly watched. | その小説は全市民が絶えず監視されている暗黒の社会を描いている。
 
-@ envisage | verb | 8003 | 予想,B2
+@ envisage | verb | 8003 | 予想,B2,推測
 - | ～を心に描く、予想する | | Few people {{envisaged}} how widely computers would be used in homes. | コンピューターが家庭でどれほど広く使われるようになるかを予想した人はほとんどいなかった。
 
 @ herald | verb | 6299 | 予想,B2
@@ -170,7 +170,7 @@
 @ black box | phrase | 6216 | 予想,B2
 - | 中身のわからない仕組み、ブラックボックス | | For most users, the system remains a {{black box}} whose workings are hidden. | 大半の利用者にとって、そのシステムは仕組みが隠された中身の見えない箱のままだ。
 
-@ inscrutable | adjective | 7252 | 予想,B2
+@ inscrutable | adjective | 7252 | 予想,B2,推測
 - | 不可解な、理解できない | | The reasons behind the machine's decisions are often {{inscrutable}} even to its designers. | その機械の判断の理由は、設計者にさえ理解できないことが多い。
 
 
@@ -180,7 +180,7 @@
 @ discriminatory | adjective | 7706 | 予想,B2
 - | 差別的な | | The hiring software was found to be {{discriminatory}} against women. | その採用ソフトウェアは女性に対して差別的であることがわかった。
 
-@ skewed | adjective | 7549 | 予想,B2
+@ skewed | adjective | 7549 | 予想,B2,推測
 - | 偏った、ゆがんだ | | A survey of only university students gives a {{skewed}} picture of public opinion. | 大学生だけを対象にした調査では、世論のゆがんだ姿しか得られない。
 
 @ equitable | adjective | 7396 | 予想,B2
@@ -192,10 +192,10 @@
 
 
 
-@ disseminate | verb | 7851 | 予想,B2
+@ disseminate | verb | 7851 | 予想,B2,推測
 - | ～を広める、普及させる | | The printing press made it possible to {{disseminate}} ideas cheaply. | 印刷機によって思想を安価に広めることが可能になった。
 
-@ quantifiable | adjective | 7875 | 予想,B2
+@ quantifiable | adjective | 7875 | 予想,B2,推測
 - | 数量化できる | | Not everything valuable in education is {{quantifiable}}. | 教育において価値のあるものがすべて数量化できるわけではない。
 
 @ measurable | adjective | 7783 | 予想,B2
@@ -206,7 +206,7 @@
 
 
 
-@ judicious | adjective | 7713 | 予想,B2
+@ judicious | adjective | 7713 | 予想,B2,推測
 - | 思慮深い、賢明な | | {{Judicious}} use of technology can make lessons more engaging. | 技術を賢明に使えば授業はより魅力的になる。
 
 @ in the absence of | phrase | 7623 | 予想,B2
@@ -215,13 +215,13 @@
 @ weed out | phrase | 7362 | 予想,B2
 - | ～を取り除く、ふるい落とす | | Entrance exams are designed to {{weed out}} unprepared applicants. | 入学試験は準備不足の受験者をふるい落とすよう作られている。
 
-@ digitize | verb | 7849 | 予想,B2
+@ digitize | verb | 7849 | 予想,B2,推測
 - | ～をデジタル化する | | The museum is {{digitizing}} its collection of old maps. | その博物館は古地図の収蔵品をデジタル化している。
 
 
 
 
-@ outlast | verb | 7380 | 予想,B2
+@ outlast | verb | 7380 | 予想,B2,推測
 - | ～より長持ちする、～より長く続く | | Clay tablets have {{outlasted}} the civilizations that produced them. | 粘土板はそれを作った文明よりも長く残ってきた。
 
 
@@ -240,13 +240,13 @@
 
 
 
-@ retouch | verb | 8103 | 予想,B2
+@ retouch | verb | 8103 | 予想,B2,推測
 - | （写真など）に手を加える、修整する | | Almost every advertising image has been {{retouched}} in some way. | ほとんどすべての広告写真は何らかの形で修整されている。
 
 @ aura | noun | 6497 | 予想,B2
 - | 独特の雰囲気、オーラ | | An original painting has an {{aura}} that no copy can reproduce. | 本物の絵画には、どんな複製も再現できない独特の雰囲気がある。
 
-@ uniqueness | noun | 5590 | 予想,B2
+@ uniqueness | noun | 5590 | 予想,B2,推測
 - | 唯一無二であること、独自性 | | Mass production threatened the {{uniqueness}} of handmade objects. | 大量生産は手作りの品の独自性を脅かした。
 
 @ mass-produced | adjective | 7697 | 予想,B2
@@ -274,10 +274,10 @@
 @ fragmented | adjective | 7529 | 予想,B2
 - | 断片化した、ばらばらの | | Reading on screens tends to be {{fragmented}} and hurried. | 画面での読書は断片的で慌ただしくなりがちだ。
 
-@ participatory | adjective | 8020 | 予想,B2
+@ participatory | adjective | 8020 | 予想,B2,推測
 - | 参加型の | | The internet has created a more {{participatory}} culture. | インターネットはより参加型の文化を生み出した。
 
-@ immersive | adjective | 8074 | 予想,B2
+@ immersive | adjective | 8074 | 予想,B2,推測
 - | 没入感のある、（その中に）入り込んだような | | {{Immersive}} games can make players forget the passage of time. | 没入感のあるゲームは、遊ぶ人に時間の経過を忘れさせることがある。
 
 @ virtual reality | phrase | 4998 | 予想,B1
@@ -287,7 +287,7 @@
 @ innovate | verb | 7861 | 予想,B2
 - | 革新する、新しいものを取り入れる | | Companies that fail to {{innovate}} soon fall behind their rivals. | 革新できない企業はすぐに競争相手に遅れをとる。
 
-@ pedagogy | noun | 8093 | 予想,B2
+@ pedagogy | noun | 8093 | 予想,B2,推測
 - | 教授法、教育学 | | Good {{pedagogy}} starts from what students already know. | よい教授法は生徒がすでに知っていることから始まる。
 
 @ schooling | noun | 6660 | 予想,B2
@@ -310,7 +310,7 @@
 @ fine-tune | verb | 7204 | 予想,B2
 - | ～を微調整する | | The researchers {{fine-tuned}} the program to reduce its errors. | 研究者たちは誤りを減らすためにそのプログラムを微調整した。
 
-@ tinker | verb | 6388 | 予想,B2
+@ tinker | verb | 6388 | 予想,B2,推測
 - | いじくり回す、あれこれ手を加える | tinker with A | As a child, he loved to {{tinker}} with old radios. | 子どものころ、彼は古いラジオをいじくり回すのが大好きだった。
 
 
@@ -327,7 +327,7 @@
 
 
 
-@ memorization | noun | 7748 | 予想,B2
+@ memorization | noun | 7748 | 予想,B2,推測
 - | 暗記 | | Education once relied heavily on the {{memorization}} of facts. | 教育はかつて事実の暗記に大きく頼っていた。
 
 
@@ -349,7 +349,7 @@
 
 
 
-@ multitask | verb | 7648 | 予想,B2
+@ multitask | verb | 7648 | 予想,B2,推測
 - | 同時に複数のことをする | | People who {{multitask}} constantly may become worse at focusing on one thing. | 絶えず複数のことを同時にこなす人は、一つのことに集中するのが下手になるかもしれない。
 
 @ sustained | adjective | 5791 | 予想,B2
@@ -359,24 +359,24 @@
 - | 熟考、沈思 | | Books once offered a space for quiet {{contemplation}}. | 本はかつて静かに思いを巡らす場を与えてくれた。
 
 
-@ voracious | adjective | 7436 | 予想,B2
+@ voracious | adjective | 7436 | 予想,B2,推測
 - | 貪欲な、むさぼるような | a voracious reader | As a child, he was a {{voracious}} reader who finished several books a week. | 子どものころ、彼は週に何冊も読み終える貪欲な読書家だった。
 
-@ engrossed | adjective | 7740 | 予想,B2
+@ engrossed | adjective | 7740 | 予想,B2,推測
 - | 夢中になった、没頭した | be engrossed in A | She was so {{engrossed}} in the novel that she missed her stop. | 彼女は小説に夢中になって降りる駅を乗り過ごした。
 
 @ captivate | verb | 7667 | 予想,B2
 - | ～を魅了する、心を奪う | | The story {{captivated}} readers of all ages. | その物語はあらゆる年齢の読者を魅了した。
 
-@ vicarious | adjective | 7552 | 予想,B2
+@ vicarious | adjective | 7552 | 予想,B2,推測
 - | 他人の経験を通じて味わう、代理の | | Reading allows us to have {{vicarious}} experiences of lives very different from our own. | 読書によって、自分とはまったく違う人生を間接的に体験できる。
 
 
 
-@ didactic | adjective | 7952 | 予想,B2
+@ didactic | adjective | 7952 | 予想,B2,推測
 - | 教訓的な、説教じみた | | Children often dislike stories that are too {{didactic}}. | 子どもは教訓的すぎる物語を嫌うことが多い。
 
-@ indoctrinate | verb | 7860 | 予想,B2
+@ indoctrinate | verb | 7860 | 予想,B2,推測
 - | ～に（思想などを）教え込む | indoctrinate A with B | Education should teach children to think, not {{indoctrinate}} them. | 教育は子どもに考えることを教えるべきで、思想を吹き込むべきではない。
 
 
@@ -411,7 +411,7 @@
 - | 信頼性 | | Students should question the {{reliability}} of what they read online. | 生徒はネットで読むものの信頼性を疑ってみるべきだ。
 
 
-@ erudite | adjective | 7905 | 予想,B2
+@ erudite | adjective | 7905 | 予想,B2,推測
 - | 博識な、学識のある | | The professor gave an {{erudite}} lecture on medieval manuscripts. | その教授は中世の写本について博識な講義をした。
 
 

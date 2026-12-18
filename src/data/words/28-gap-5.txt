@@ -382,7 +382,7 @@
 @ drastic | adjective | 8244 | C1
 - | 思い切った、徹底的な | | {{Drastic}} measures are needed to reduce carbon emissions. | 炭素排出を減らすには思い切った対策が必要だ。
 
-@ knack | noun | 8248 | C1
+@ knack | noun | 8248 | C1,推測
 - | こつ、才能 | have a knack for A | She has a {{knack}} for explaining difficult ideas simply. | 彼女は難しい考えを簡単に説明するこつを心得ている。
 
 @ mute | adjective | 8249 | C1
@@ -425,13 +425,13 @@
 @ dire | adjective | 8277 | C1
 - | 悲惨な、差し迫った | dire consequences | Ignoring the warning could have {{dire}} consequences for the planet. | その警告を無視すれば地球にとって悲惨な結果を招きかねない。
 
-@ quaint | adjective | 8282 | C1
+@ quaint | adjective | 8282 | C1,推測
 - | 古風で趣のある | | We stayed in a {{quaint}} little village with stone houses. | 私たちは石造りの家が並ぶ古風で趣のある小さな村に滞在した。
 
 @ sterile | adjective | 8284 | C1
 - | 無菌の、不毛な | | Surgeons must work in a completely {{sterile}} environment. | 外科医は完全に無菌の環境で手術をしなければならない。
 
-@ formality | noun | 8287 | C1
+@ formality | noun | 8287 | C1,推測
 - | 形式、形式的な手続き | | The interview is just a {{formality}}; the job is already yours. | 面接は形式にすぎない。その職はもう君のものだ。
 
 @ fearful | adjective | 6401 | B2
@@ -456,7 +456,7 @@
 @ teamwork | noun | 4598 | B1
 - | 協力、チームワーク | | The project succeeded because of excellent {{teamwork}}. | その計画はすばらしい協力のおかげで成功した。
 
-@ perceptive | adjective | 8308 | C1
+@ perceptive | adjective | 8308 | C1,推測
 - | 洞察力のある、鋭い | | The critic made some very {{perceptive}} comments about the novel. | その批評家はその小説について非常に鋭い意見を述べた。
 
 @ intercept | verb | 8164 | C1

@@ -57,9 +57,13 @@ export interface CardInfo {
   level?: number;
   /** 入試で問われにくい語義。新しい語義の順番で、ほかのすべての後に回す */
   late?: boolean;
+  /** 推測語（京大では語形・文脈から推測すれば足りる語）。新しい語義の順番で、必修の語をすべて出し終えた後に回す */
+  guess?: boolean;
 }
 
 /** やさしい語（A1 = 0, A2 = 1）とみなすレベルの上限と、新しい語義の枠に占める割合の上限 */
+/** 推測語の印（単語データのタグ） */
+export const GUESS_TAG = '推測';
 export const EASY_MAX_LEVEL = 1;
 export const EASY_SHARE = 0.2;
 /** B1 を「標準」、B2 以上を「発展」として、新しい語義の枠を分け合う（標準の割合。残りが発展） */
@@ -219,6 +223,7 @@ export function buildQueue(input: QueueInput): Card[] {
     const ib = info(b);
     // レベル順にはしない: B1 を全部終えるまで B2（compensate など入試の標準語）が 1 語も出なくなるため
     return (
+      Number(!!ia.guess) - Number(!!ib.guess) ||
       Number(!!ia.late) - Number(!!ib.late) ||
       ia.rank - ib.rank ||
       a.wordId.localeCompare(b.wordId) ||
@@ -243,17 +248,20 @@ export function buildQueue(input: QueueInput): Card[] {
   // どれか 1 つの帯を終えるまで次へ進まない並べ方だと、何百問解いても入試の標準語に届かない。
   // 自分で追加した語（レベルなし）は帯に関係なく最優先。帯の中は頻度順、後回しの語義は最後
   const candidates = fresh.filter((c) => c.mode === 'en2ja' && c.triage !== 'known' && (!input.inStage || input.inStage(c)));
+  // 推測語（帯 4）は枠を持たない: 必修の語がどの帯にも残っていないときだけ、余った枠に出す
   const band = (c: Card) => {
-    const l = info(c).level;
+    const i = info(c);
+    if (i.guess) return 4;
+    const l = i.level;
     return l === undefined ? 0 : l <= EASY_MAX_LEVEL ? 1 : l <= MID_LEVEL ? 2 : 3;
   };
   const n = Math.max(0, input.newRemaining);
-  const quota = [n, Math.ceil(n * EASY_SHARE), Math.ceil(n * MID_SHARE), n];
-  const taken = [0, 0, 0, 0];
+  const quota = [n, Math.ceil(n * EASY_SHARE), Math.ceil(n * MID_SHARE), n, 0];
+  const taken = [0, 0, 0, 0, 0];
   const newSenses: Card[] = [];
   // 1 巡目は帯ごとの上限を守り、2 巡目で余った枠を頻度順に埋める。発展（3）から先に取って枠を確保する
   for (const capped of [true, false]) {
-    for (const b of [0, 3, 2, 1]) {
+    for (const b of [0, 3, 2, 1, 4]) {
       for (const c of candidates) {
         if (newSenses.length >= n) break;
         if (band(c) !== b || wordsTaken.has(c.wordId)) continue;

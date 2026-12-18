@@ -27,7 +27,7 @@ import {
 import { newId, builtinSenseId, builtinWordId, cardId } from '../lib/ids';
 import { hasMark } from '../lib/example';
 import { applyReview, newCard, mirrorReview, outcomeToRating, type RatingOverride } from '../lib/scheduler';
-import { buildQueue, dayStart, selectDue, type CardInfo, type QueueInput } from '../lib/session';
+import { buildQueue, dayStart, GUESS_TAG, selectDue, type CardInfo, type QueueInput } from '../lib/session';
 
 const DAY_MS = 24 * 3600 * 1000;
 import { countToday, effectiveLogs, type TodayCounts } from '../lib/logs';
@@ -579,6 +579,7 @@ export function cardInfoFor(data: StudyData): (c: Card) => CardInfo {
       prevSenseId: prevQuizSenseId(data.sensesByWord.get(c.wordId) ?? [], c.senseId),
       level: word?.level ? CEFR_LEVELS.indexOf(word.level) : undefined,
       late: !!data.senses.get(c.senseId)?.late,
+      guess: !!word?.tags?.includes(GUESS_TAG),
     };
   };
 }

@@ -41,7 +41,7 @@
 @ compared to | phrase | 4037 | 京大,B1
 - | ～と比べると | compared to/with A | {{Compared to}} his older brother, he is quiet and rarely speaks in public. | 兄と比べると、彼は物静かで人前で話すことはめったにない。
 
-@ desertification | noun | 4038 | 京大,B2
+@ desertification | noun | 4038 | 京大,B2,推測
 - | 砂漠化 | | Overgrazing and drought have accelerated {{desertification}} in many parts of Africa. | 過放牧と干ばつにより、アフリカの多くの地域で砂漠化が加速している。
 
 @ epoch | noun | 4039 | 京大,B2
@@ -65,7 +65,7 @@
 @ the fact that | phrase | 4044 | 京大,B1
 - | ～という事実 | despite the fact that ... | Despite {{the fact that}} he had little money, he gave generously to those in need. | 彼はほとんどお金を持っていなかったにもかかわらず、困っている人に気前よく与えた。
 
-@ unexplored | adjective | 4045 | 京大,B2
+@ unexplored | adjective | 4045 | 京大,B2,推測
 - | 未踏の、まだ調べられていない | | The deep sea remains one of the largest {{unexplored}} regions on our planet. | 深海は地球上で最大の未踏の領域の一つであり続けている。
 
 @ a pack of lies | phrase | 4120 | 京大,B2
@@ -74,7 +74,7 @@
 @ a range of | phrase | 4121 | 京大,B1
 - | さまざまな、広範囲の | a wide range of A | The museum offers {{a range of}} programs for visitors of all ages. | その博物館はあらゆる年齢の来館者向けにさまざまな企画を用意している。
 
-@ aesthetically | adverb | 4122 | 京大,B2
+@ aesthetically | adverb | 4122 | 京大,B2,推測
 - | 美的に、美学的に | aesthetically pleasing | The new library is not only practical but also {{aesthetically}} pleasing. | 新しい図書館は実用的なだけでなく、見た目にも美しい。
 
 @ along with | phrase | 4123 | 京大,B1
@@ -111,7 +111,7 @@
 @ biodiversity | noun | 4133 | 京大,B2
 - | 生物多様性 | | The destruction of rain forests is a serious threat to global {{biodiversity}}. | 熱帯雨林の破壊は地球の生物多様性にとって深刻な脅威だ。
 
-@ boastful | adjective | 4134 | 京大,B2
+@ boastful | adjective | 4134 | 京大,B2,推測
 - | 自慢げな、うぬぼれた | | Nobody liked him because he was so {{boastful}} about his family's wealth. | 彼は家の財産をひどく自慢するので、誰にも好かれなかった。
 
 @ con | noun | 4135 | 京大,B2
@@ -132,10 +132,10 @@
 @ find it | phrase | 4140 | 京大,B1
 - | ～するのは…だと思う、～するのが…だとわかる | find it + 形容詞 + to do | Many adults {{find it}} hard to learn a new language as quickly as children do. | 多くの大人は、子どもほど速く新しい言語を習得するのは難しいと感じる。
 
-@ fluidity | noun | 4141 | 京大,B2
+@ fluidity | noun | 4141 | 京大,B2,推測
 - | 流動性、なめらかさ | | The {{fluidity}} of modern society makes traditional social roles less stable. | 現代社会の流動性により、伝統的な社会的役割は不安定になっている。
 
-@ fruitlessly | adverb | 4142 | 京大,B2
+@ fruitlessly | adverb | 4142 | 京大,B2,推測
 - | むなしく、成果なく | | They searched {{fruitlessly}} for the lost ring until it grew dark. | 彼らは暗くなるまでなくした指輪をむなしく探した。
 
 @ get to | phrase | 4143 | 京大,B1
@@ -173,7 +173,7 @@
 @ infancy | noun | 4153 | 京大,B2
 - | 幼年期、初期段階 | in its infancy | When I was young, the internet was still in its {{infancy}}. | 私が若いころ、インターネットはまだ揺籃期にあった。
 
-@ introspective | adjective | 4154 | 京大,B2
+@ introspective | adjective | 4154 | 京大,B2,推測
 - | 内省的な、自己を見つめる | | After her grandfather's death, she became quiet and {{introspective}} for a long time. | 祖父の死後、彼女は長い間、無口で内省的になった。
 
 @ keep in touch with | phrase | 4155 | 京大,B1
@@ -215,7 +215,7 @@
 @ over the course of | phrase | 4167 | 京大,B1
 - | ～の間に、～にわたって | | {{Over the course of}} the century, the town grew from a village into a city. | その世紀の間に、その町は村から都市へと成長した。
 
-@ passerby | noun | 4758 | 京大,B2
+@ passerby | noun | 4758 | 京大,B2,推測
 - | 通行人 | 複数形 passersby | A kind {{passerby}} helped the old man when he fell on the icy street. | 老人が凍った道で転んだとき、親切な通行人が助けた。
 
 @ pleasing | adjective | 4168 | 京大,B2
@@ -230,13 +230,13 @@
 @ pronounce on | phrase | 4171 | 京大,B2
 - | ～について意見を述べる、判断を下す | pronounce on A | Scientists should be careful before they {{pronounce on}} matters outside their field. | 科学者は専門外の事柄について意見を述べる前に慎重であるべきだ。
 
-@ psychoanalyst | noun | 4172 | 京大,B2
+@ psychoanalyst | noun | 4172 | 京大,B2,推測
 - | 精神分析医 | | The {{psychoanalyst}} asked her to talk freely about her dreams. | 精神分析医は彼女に夢について自由に話すよう求めた。
 
 @ range from | phrase | 4173 | 京大,B1
 - | （範囲が）～から…に及ぶ | range from A to B | The ages of the students in the evening class {{range from}} sixteen to sixty. | 夜間クラスの生徒の年齢は16歳から60歳まで幅がある。
 
-@ redirect | verb | 4174 | 京大,B2
+@ redirect | verb | 4174 | 京大,B2,推測
 - | ～を向け直す、～の方向を変える | redirect A to B | The government decided to {{redirect}} funds from road building to education. | 政府は道路建設の資金を教育に振り向けることにした。
 
 @ right and wrong | phrase | 4175 | 京大,B1
@@ -266,19 +266,19 @@
 @ take for | phrase | 4759 | 京大,B2
 - | ～を…だと思う、～を…と間違える | take A for B / take A for granted | He looks so young that he is often {{taken for}} a student. | 彼はとても若く見えるので、よく学生と間違えられる。
 
-@ temperamentally | adverb | 4182 | 京大,B2
+@ temperamentally | adverb | 4182 | 京大,B2,推測
 - | 気質的に、性格上 | | He was {{temperamentally}} unsuited to a job that required patience. | 彼は忍耐を要する仕事には性格的に向いていなかった。
 
 @ the rest of | phrase | 4183 | 京大,B1
 - | ～の残り、残りの～ | the rest of A | She spent {{the rest of}} her life in a small house by the sea. | 彼女は余生を海辺の小さな家で過ごした。
 
-@ thinly | adverb | 4184 | 京大,B2
+@ thinly | adverb | 4184 | 京大,B2,推測
 - | 薄く、まばらに | thinly populated | The northern part of the country is {{thinly}} populated. | その国の北部は人口がまばらだ。
 
 @ treat as | phrase | 4760 | 京大,B1
 - | ～を…として扱う | treat A as B / be treated as B | Workers want to be {{treated as}} partners, not as machines. | 労働者は機械としてではなくパートナーとして扱われることを望んでいる。
 
-@ undiscovered | adjective | 4185 | 京大,B2
+@ undiscovered | adjective | 4185 | 京大,B2,推測
 - | 未発見の、知られていない | | Scientists think millions of species may still remain {{undiscovered}} in tropical forests. | 熱帯の森には何百万もの種がまだ未発見のまま残っているかもしれないと科学者は考えている。
 
 @ unresolved | adjective | 4186 | 京大,B2
@@ -424,7 +424,7 @@
 @ be sure to | phrase | 4473 | 京大,B1
 - | 必ず～する、きっと～する | be sure to do | {{Be sure to}} lock the door when you leave the house. | 家を出るときは必ずドアに鍵をかけなさい。
 
-@ bittersweet | adjective | 4474 | 京大,B2
+@ bittersweet | adjective | 4474 | 京大,B2,推測
 - | ほろ苦い、うれしくも悲しい | | Graduation was a {{bittersweet}} moment for all of us, full of hope and sadness. | 卒業は私たち全員にとって、希望と悲しみに満ちたうれしくも切ない瞬間だった。
 
 @ bring to light | phrase | 4475 | 京大,B2
@@ -442,7 +442,7 @@
 @ champion | verb | 4479 | 京大,B2
 - | ～を擁護する、～を支持する | | Throughout her long career, she {{championed}} the rights of poor workers. | 長い経歴を通じて、彼女は貧しい労働者の権利を擁護した。
 
-@ coincidentally | adverb | 4480 | 京大,B2
+@ coincidentally | adverb | 4480 | 京大,B2,推測
 - | 偶然にも、たまたま | | {{Coincidentally}}, the two scientists made the same discovery in the same year. | 偶然にも、二人の科学者が同じ年に同じ発見をした。
 
 @ combined with | phrase | 4761 | 京大,B1
@@ -451,16 +451,16 @@
 @ common good | phrase | 4481 | 京大,B2
 - | 公益、共通善 | the common good | Citizens should sometimes put the {{common good}} before their own interests. | 市民は時に自分の利益より公益を優先すべきだ。
 
-@ congruence | noun | 4482 | 京大,B2
+@ congruence | noun | 4482 | 京大,B2,推測
 - | 一致、調和 | congruence between A and B | There is little {{congruence}} between what he says and what he does. | 彼の言うこととすることはほとんど一致していない。
 
-@ consequential | adjective | 4483 | 京大,B2
+@ consequential | adjective | 4483 | 京大,B2,推測
 - | 重大な、結果として起こる | | Choosing a university is one of the most {{consequential}} decisions young people make. | 大学選びは若者が下す最も重大な決断の一つだ。
 
 @ correspond to | phrase | 4484 | 京大,B2
 - | ～に一致する、～に相当する | | The word does not exactly {{correspond to}} any expression in Japanese. | その語は日本語のどの表現にも正確には相当しない。
 
-@ credential | noun | 4485 | 京大,B2
+@ credential | noun | 4485 | 京大,B2,推測
 - | 資格、経歴（通例複数形） | | She has impressive academic {{credentials}}, including a degree from a famous university. | 彼女は有名大学の学位を含め、立派な学歴を持っている。
 
 @ cut down on | phrase | 4486 | 京大,B1
@@ -469,13 +469,13 @@
 @ date back to | phrase | 4487 | 京大,B1
 - | ～にさかのぼる | | The custom of sending seasonal greetings {{dates back to}} the eighth century. | 季節のあいさつを送る習慣は8世紀にさかのぼる。
 
-@ demeanor | noun | 4488 | 京大,B2
+@ demeanor | noun | 4488 | 京大,B2,推測
 - | 態度、物腰 | | Despite the bad news, he kept a calm {{demeanor}} in front of the reporters. | 悪い知らせにもかかわらず、彼は記者の前で落ち着いた態度を保った。
 
 @ discriminate between | phrase | 4489 | 京大,B2
 - | ～を区別する、見分ける | discriminate between A and B | Babies can {{discriminate between}} their mother's voice and those of strangers. | 赤ん坊は母親の声と見知らぬ人の声を区別できる。
 
-@ distill | verb | 4490 | 京大,B2
+@ distill | verb | 4490 | 京大,B2,推測
 - | ～を蒸留する、（要点）を抽出する | distill A into B | The author {{distilled}} years of research into a short, readable book. | 著者は長年の研究を短く読みやすい本に凝縮した。
 
 @ eclectic | adjective | 4491 | 京大,B2
@@ -484,19 +484,19 @@
 @ either way | phrase | 4492 | 京大,B1
 - | どちらにしても | | We can take the train or the bus; {{either way}}, we will arrive by noon. | 電車でもバスでもいい。どちらにしても正午までには着く。
 
-@ elongate | verb | 4493 | 京大,B2
+@ elongate | verb | 4493 | 京大,B2,推測
 - | ～を長くする、伸びる | | Over many generations, the neck of this animal gradually {{elongated}} to reach higher leaves. | 何世代もかけて、この動物の首は高い所の葉に届くよう徐々に長くなった。
 
-@ emergent | adjective | 4494 | 京大,B2
+@ emergent | adjective | 4494 | 京大,B2,推測
 - | 新たに出現した、発生しつつある | | Scientists are studying how {{emergent}} diseases spread from animals to humans. | 科学者たちは新興の病気が動物から人間へどう広がるかを研究している。
 
-@ enchanting | adjective | 4495 | 京大,B2
+@ enchanting | adjective | 4495 | 京大,B2,推測
 - | 魅惑的な、うっとりさせる | | With its lanterns and narrow streets, the old town has an {{enchanting}} atmosphere at night. | ちょうちんと細い路地のあるその古い町は、夜になると魅惑的な雰囲気を帯びる。
 
 @ end in | phrase | 4496 | 京大,B1
 - | 結局～に終わる | end in failure | The long negotiations between the two companies finally {{ended in}} failure. | 両社の長い交渉は結局失敗に終わった。
 
-@ epithet | noun | 4497 | 京大,B2
+@ epithet | noun | 4497 | 京大,B2,推測
 - | あだ名、形容語句 | | The king was given the {{epithet}} "the Wise" for his fair judgments. | その王は公正な裁きによって「賢王」というあだ名を与えられた。
 
 @ equate with | phrase | 4498 | 京大,B2
@@ -565,7 +565,7 @@
 @ implicit | adjective | 4519 | 京大,B2
 - | 暗黙の、それとなく示された | implicit in A | Although his comment sounded polite, there was an {{implicit}} criticism in it. | 彼の発言は丁寧に聞こえたが、そこには暗に批判が込められていた。
 
-@ impracticable | adjective | 4520 | 京大,B2
+@ impracticable | adjective | 4520 | 京大,B2,推測
 - | 実行不可能な | | The committee rejected the plan as too expensive and completely {{impracticable}}. | 委員会はその計画を、費用がかかりすぎてまったく実行不可能だとして却下した。
 
 @ in contrast | phrase | 4521 | 京大,B1
@@ -589,25 +589,25 @@
 @ incomplete | adjective | 4527 | 京大,B1
 - | 不完全な、未完成の | | Our knowledge of the early history of the region is still {{incomplete}}. | その地域の初期の歴史に関する私たちの知識はまだ不完全だ。
 
-@ indefatigable | adjective | 4528 | 京大,B2
+@ indefatigable | adjective | 4528 | 京大,B2,推測
 - | 疲れを知らない、根気強い | | Thanks to her {{indefatigable}} efforts, the village finally got a new school. | 彼女の疲れを知らない努力のおかげで、村はついに新しい学校を得た。
 
-@ inductive | adjective | 4529 | 京大,B2
+@ inductive | adjective | 4529 | 京大,B2,推測
 - | 帰納的な | inductive reasoning | {{Inductive}} reasoning draws general rules from many particular cases that we have observed. | 帰納的推論は、観察した多くの個別の事例から一般的な法則を引き出す。
 
-@ inexpressible | adjective | 4530 | 京大,B2
+@ inexpressible | adjective | 4530 | 京大,B2,推測
 - | 言葉では表せない | | She felt an {{inexpressible}} joy when she held her baby for the first time. | 初めて赤ん坊を抱いたとき、彼女は言葉では表せない喜びを感じた。
 
 @ insist on | phrase | 4531 | 京大,B1
 - | ～を主張する、～を強く要求する | insist on doing | My grandfather {{insists on}} walking to the store even in the rain. | 祖父は雨の日でも店まで歩いて行くと言って聞かない。
 
-@ interchangeably | adverb | 4532 | 京大,B2
+@ interchangeably | adverb | 4532 | 京大,B2,推測
 - | 区別なく、交換可能に | use A and B interchangeably | The two words are often used {{interchangeably}}, but they differ slightly in meaning. | その二つの語はしばしば区別なく使われるが、意味がわずかに異なる。
 
-@ introspection | noun | 4190 | 京大,B2
+@ introspection | noun | 4190 | 京大,B2,推測
 - | 内省、自己観察 | | Long walks alone in the forest give him valuable time for {{introspection}}. | 森の中を一人で長く歩くことは、彼に内省のための貴重な時間を与えてくれる。
 
-@ irreconcilable | adjective | 4533 | 京大,B2
+@ irreconcilable | adjective | 4533 | 京大,B2,推測
 - | 和解できない、両立しない | | The two parties had {{irreconcilable}} differences over the new law. | 両党は新しい法律をめぐって相いれない意見の違いを抱えていた。
 
 @ it is no surprise that | phrase | 4534 | 京大,B1
@@ -634,7 +634,7 @@
 @ mean by | phrase | 4541 | 京大,B1
 - | ～で…を意味する | What do you mean by A? | Before we argue further, tell me what exactly you {{mean by}} "success." | これ以上議論する前に、「成功」という言葉で正確には何を意味しているのか教えてほしい。
 
-@ misconceive | verb | 4542 | 京大,B2
+@ misconceive | verb | 4542 | 京大,B2,推測
 - | ～を誤解する、～を誤って計画する | | Critics argued that the whole project was {{misconceived}} from the beginning. | 批評家たちは計画全体が最初から誤った考えに基づいていたと主張した。
 
 @ nation-state | noun | 4543 | 京大,B2
@@ -643,7 +643,7 @@
 @ need only | phrase | 4544 | 京大,B2
 - | ～しさえすればよい | need only do | To understand the problem, you {{need only}} look at the numbers. | その問題を理解するには、数字を見さえすればよい。
 
-@ normalize | verb | 4545 | 京大,B2
+@ normalize | verb | 4545 | 京大,B2,推測
 - | ～を正常化する、～を当たり前のものにする | | The two countries agreed to {{normalize}} relations after years of conflict. | 両国は長年の対立の後、関係を正常化することで合意した。
 
 @ on end | phrase | 4546 | 京大,B2
@@ -652,13 +652,13 @@
 @ on a global scale | phrase | 4547 | 京大,B1
 - | 世界的な規模で | | Climate change is a problem that must be solved {{on a global scale}}. | 気候変動は世界的な規模で解決されなければならない問題だ。
 
-@ opportunistic | adjective | 4548 | 京大,B2
+@ opportunistic | adjective | 4548 | 京大,B2,推測
 - | 日和見主義的な、機会をうまく利用する | | Crows are {{opportunistic}} feeders that will eat almost anything they find. | カラスは見つけたものはほとんど何でも食べる、機に乗じた食性の鳥だ。
 
-@ outsource | verb | 4549 | 京大,B2
+@ outsource | verb | 4549 | 京大,B2,推測
 - | ～を外部に委託する | outsource A to B | To reduce costs, many companies {{outsource}} their customer service to other countries. | 経費を減らすため、多くの企業が顧客サービスを他国に委託している。
 
-@ overgeneralize | verb | 4550 | 京大,B2
+@ overgeneralize | verb | 4550 | 京大,B2,推測
 - | 過度に一般化する | | It is dangerous to {{overgeneralize}} about a whole country from a single short visit. | 一度の短い訪問から国全体について過度に一般化するのは危険だ。
 
 @ owe nothing to | phrase | 4551 | 京大,B2
@@ -679,16 +679,16 @@
 @ play a key role in | phrase | 4556 | 京大,B1
 - | ～で重要な役割を果たす | | Researchers believe that sleep {{plays a key role in}} forming long-term memories. | 研究者たちは、睡眠が長期記憶の形成に重要な役割を果たすと考えている。
 
-@ predispose | verb | 4557 | 京大,B2
+@ predispose | verb | 4557 | 京大,B2,推測
 - | ～を（…の）傾向にする、～をかかりやすくする | predispose A to B / be predisposed to do | Some genes may {{predispose}} people to certain diseases, but lifestyle also matters. | ある種の遺伝子は人を特定の病気にかかりやすくするかもしれないが、生活習慣も重要だ。
 
-@ preposterous | adjective | 4558 | 京大,B2
+@ preposterous | adjective | 4558 | 京大,B2,推測
 - | ばかげた、とんでもない | | The idea that the moon is made of cheese is {{preposterous}}. | 月がチーズでできているという考えはばかげている。
 
 @ proceed to | phrase | 4559 | 京大,B2
 - | 続いて～する、～へ進む | proceed to do / proceed to A | After a short greeting, he {{proceeded to}} explain the rules of the game. | 短いあいさつの後、彼は続いて試合の規則を説明した。
 
-@ proffer | verb | 4560 | 京大,B2
+@ proffer | verb | 4560 | 京大,B2,推測
 - | ～を差し出す、～を申し出る | | Several theories have been {{proffered}} to explain the strange event. | その奇妙な出来事を説明するためにいくつかの説が出されている。
 
 @ protective of | phrase | 4561 | 京大,B2
@@ -713,7 +713,7 @@
 @ reside in | phrase | 4567 | 京大,B2
 - | ～に住む、（性質などが）～にある | | The value of the painting {{resides in}} its history rather than its beauty. | その絵の価値は美しさよりもその来歴にある。
 
-@ savor | verb | 4277 | 京大,B2
+@ savor | verb | 4277 | 京大,B2,推測
 - | ～を味わう、～をじっくり楽しむ | | Take time to {{savor}} the small pleasures of daily life. | 日々の小さな楽しみをじっくり味わう時間を取りなさい。
 
 @ self-interested | adjective | 4568 | 京大,B2
@@ -740,7 +740,7 @@
 @ split into | phrase | 4575 | 京大,B1
 - | ～に分かれる、～に分ける | split A into B | The class {{split into}} small groups to discuss the question. | クラスは小グループに分かれてその問題を話し合った。
 
-@ sprawl | verb | 4576 | 京大,B2
+@ sprawl | verb | 4576 | 京大,B2,推測
 - | （都市などが）無秩序に広がる、手足を伸ばして寝そべる | | The city has {{sprawled}} into the farmland that once surrounded it. | 都市はかつて周囲にあった農地へと無秩序に広がった。
 
 @ standardize | verb | 4577 | 京大,B2
@@ -749,10 +749,10 @@
 @ starting point | phrase | 4578 | 京大,B1
 - | 出発点、起点 | | A simple question from a child can be the {{starting point}} of serious research. | 子どもの素朴な疑問が本格的な研究の出発点になることもある。
 
-@ streamline | verb | 4579 | 京大,B2
+@ streamline | verb | 4579 | 京大,B2,推測
 - | ～を合理化する、～を効率化する | | The company {{streamlined}} its procedures to save time and money. | その会社は時間とお金を節約するため手続きを合理化した。
 
-@ surmise | verb | 4580 | 京大,B2
+@ surmise | verb | 4580 | 京大,B2,推測
 - | ～を推測する | surmise that ... | From his silence, I {{surmised}} that he disagreed with the plan. | 彼が黙っていたことから、彼はその計画に反対なのだと私は推測した。
 
 @ take aback | phrase | 4581 | 京大,B2
@@ -764,7 +764,7 @@
 @ takeaway | noun | 4583 | 京大,B2
 - | 要点、得られる教訓 | | The main {{takeaway}} from the study is that sleep matters more than we think. | その研究の主な教訓は、睡眠が思っている以上に重要だということだ。
 
-@ taut | adjective | 4584 | 京大,B2
+@ taut | adjective | 4584 | 京大,B2,推測
 - | ぴんと張った、緊張した | | Pull the rope until it is {{taut}}, then tie it to the tree. | ロープをぴんと張るまで引いてから木に結びなさい。
 
 @ tell the difference | phrase | 4585 | 京大,B1
@@ -776,7 +776,7 @@
 @ the story goes | phrase | 4587 | 京大,B2
 - | 話によれば、言い伝えでは | | {{The story goes}} that the bridge was built in a single night. | 言い伝えによれば、その橋はたった一晩で架けられたという。
 
-@ theorize | verb | 4588 | 京大,B2
+@ theorize | verb | 4588 | 京大,B2,推測
 - | 理論を立てる、～と推論する | theorize that ... | Some scientists {{theorize}} that water was brought to earth by comets. | 水は彗星によって地球にもたらされたと推論する科学者もいる。
 
 @ turn away | phrase | 4589 | 京大,B1
@@ -785,16 +785,16 @@
 @ underlie | verb | 4590 | 京大,B2
 - | ～の根底にある | | A deep fear of change often {{underlies}} people's opposition to new ideas. | 変化への深い恐れが、新しい考えに対する人々の反対の根底にあることが多い。
 
-@ unheralded | adjective | 4591 | 京大,B2
+@ unheralded | adjective | 4591 | 京大,B2,推測
 - | 世に知られていない、予告なしの | | The success of the team owed much to the {{unheralded}} work of its coaches. | そのチームの成功は、コーチたちの人知れぬ努力に負うところが大きかった。
 
-@ universality | noun | 4592 | 京大,B2
+@ universality | noun | 4592 | 京大,B2,推測
 - | 普遍性 | | The {{universality}} of music suggests that it plays a basic role in human life. | 音楽の普遍性は、音楽が人間の生活で基本的な役割を果たしていることを示唆する。
 
-@ unrecorded | adjective | 4593 | 京大,B2
+@ unrecorded | adjective | 4593 | 京大,B2,推測
 - | 記録されていない | | Much of the history of ordinary people has gone {{unrecorded}}. | 庶民の歴史の多くは記録されないまま失われてきた。
 
-@ untroubled | adjective | 4594 | 京大,B2
+@ untroubled | adjective | 4594 | 京大,B2,推測
 - | 悩みの無い、平穏な | untroubled by A | She seemed {{untroubled}} by the criticism and continued her work. | 彼女は批判に動じた様子もなく仕事を続けた。
 
 @ valiant | adjective | 4595 | 京大,B2
@@ -818,5 +818,5 @@
 @ would rather | phrase | 4601 | 京大,B1
 - | むしろ～したい | would rather do (than do) / would rather + 節（仮定法） | I {{would rather}} stay home tonight than go to a crowded restaurant. | 今夜は混んだレストランに行くより家にいたい。
 
-@ zoology | noun | 4602 | 京大,B2
+@ zoology | noun | 4602 | 京大,B2,推測
 - | 動物学 | | She studied {{zoology}} at university and now works at a wildlife park. | 彼女は大学で動物学を学び、今は野生動物公園で働いている。
